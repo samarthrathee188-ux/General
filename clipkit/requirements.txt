@@ -1,0 +1,8 @@
+# Pinned to versions verified working together on CPU, 7 Dec 2026.
+# av<16 matters: faster-whisper 1.2.1 calls av.open(metadata_errors=...),
+# which PyAV removed in 16.x. Without this pin transcription crashes.
+faster-whisper==1.2.1
+av<16
+auto-editor==31.11.0
+yt-dlp>=2026.12.6
+pytest>=8.0

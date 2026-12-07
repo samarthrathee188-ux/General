@@ -1,0 +1,8 @@
+.venv/
+/out/
+src/
+*.words.json
+*.moments.json
+*.ass
+__pycache__/
+*.pyc
