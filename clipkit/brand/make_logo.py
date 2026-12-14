@@ -76,9 +76,12 @@ def build(initials: str, palette: str, shape: str, size: int = 1024) -> Image.Im
 
     # Accent bar under the monogram: the one element that makes two accounts
     # with the same initials look different, and it matches the caption colour.
-    bar_w = tw * 0.82
+    # A pointed glyph (V, A, W) ends where the bar wants to sit, so short
+    # monograms need a wider gap or the two read as one broken shape.
+    gap = 0.105 if len(text) > 1 else 0.165
+    bar_w = tw * (0.82 if len(text) > 1 else 1.15)
     bar_h = max(6, int(size * 0.035))
-    bar_y = y + th + size * 0.105
+    bar_y = y + th + size * gap
     draw.rounded_rectangle(
         [((size - bar_w) / 2, bar_y), ((size + bar_w) / 2, bar_y + bar_h)],
         radius=bar_h // 2,
