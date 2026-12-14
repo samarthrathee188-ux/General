@@ -34,6 +34,23 @@ python scout.py maths   --views 40000 --minutes 18
 shortlist for you to read, not a verdict — it cannot tell you whether a
 topic is interesting.
 
+## The trap in search results
+
+`search` returns a topic's **best** videos, not its typical ones. Measured
+14 Dec 2026, searching "how stock prices move":
+
+| Channel | Views on the video that ranked | That channel's median over 30 videos |
+|---|---|---|
+| Lumovest | 1,256,723 | **3,600** |
+| Concerning Reality | 2,613,161 | **994** |
+
+Both produced a million-view video. Both typically get four figures or
+fewer. A niche can look healthy in search and still be a lottery.
+
+**So never judge a niche from search medians alone.** Run `channel` on the
+channels the search surfaced and read *their* medians. That is the number
+you would be signing up to match.
+
 ## Speed and limits
 
 - `search` and `channel` listings: one request each, ~1–10s.
