@@ -67,27 +67,28 @@ Stay on commerce, pricing, grading and deception. There is more than enough.
 
 ## 2. Identity
 
-**Name:** Varnish
-**Handle:** `@varnishfilms` (first choice) · `@varnishdoc` · `@watchvarnish`
+Finalised. Full detail in `docs/varnish-brand.md`; assets in
+`clipkit/brand/varnish/`.
 
-`@varnish06` exists as an Indonesian comedy account, so the bare handle is
-likely gone. Check all three before you commit. Note also that *Varnish
-Software* is a real company in web caching — different category, low collision
-risk, but it exists.
-
-**Logo:** `clipkit/brand/out/logo_v_ink_circle.png` — black field, white V,
-gold accent bar. Gold is the right accent for this subject. Verified legible
-at 40px, which is the only size that matters in a feed.
-
-**Bio:**
+**Name:** Varnish · **Tagline:** The shine is the product.
+**Handle:** first free of `@varnishfilms` · `@varnishdoc` · `@watchvarnish`
+**Colourway:** lacquer red `#D81E28` on ink `#0A0A0A`
 
 ```
 Varnish
-Everything valuable has a story someone paid to hide.
-Diamonds, gold, luxury — what they cost, and what they're worth.
+
+The shine is the product.
+
+Diamonds, gold, luxury and fakes — what they cost to make,
+what you pay, and who profits from the gap.
+
+New film every week. Every figure sourced.
 ```
 
----
+**Correction logged:** this document originally scoped the channel to diamonds
+alone. That was too narrow — it gives neither the range to catch an outlier
+nor the recognisable nouns that drive the comparison channels. Diamonds are
+now one of **seven sub-niches**; see the brand sheet.
 
 ## 3. The title formula, from the data
 

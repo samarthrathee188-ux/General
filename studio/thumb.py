@@ -18,10 +18,12 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from PIL import Image  # noqa: E402
 
 from studio.thumbnail import (  # noqa: E402
+    BRANDS,
     FULL,
     PREVIEW_WIDTHS,
     ThumbSpec,
     _legibility_strip,
+    apply_brand,
     render,
 )
 
@@ -47,6 +49,8 @@ def cmd_make(a) -> int:
         max_words=a.max_words,
         size=(a.width, int(a.width * 9 / 16)),
     )
+    if a.brand:
+        apply_brand(spec, a.brand)
     _report(render(spec))
     print("\nOpen the legibility strip. If you cannot read the headline in the "
           f"leftmost tile ({PREVIEW_WIDTHS[0]}px), the design has failed.")
@@ -58,12 +62,15 @@ def cmd_ab(a) -> int:
     outdir = Path(a.out or "thumbs/ab")
     strips = []
     for i, headline in enumerate(a.headline):
-        r = render(ThumbSpec(
+        spec_v = ThumbSpec(
             headline=headline, background=a.bg,
             out=outdir / f"v{i}.jpg", anchor=a.anchor, accent=a.accent,
             darken=a.darken, max_words=a.max_words,
             size=(a.width, int(a.width * 9 / 16)),
-        ))
+        )
+        if a.brand:
+            apply_brand(spec_v, a.brand)
+        r = render(spec_v)
         print(f"[{i}] {headline}")
         _report(r)
         print()
@@ -116,6 +123,8 @@ def main(argv=None) -> int:
         s.add_argument("--darken", type=float, default=0.55)
         s.add_argument("--max-words", type=int, default=4)
         s.add_argument("--width", type=int, default=FULL[0])
+        s.add_argument("--brand", default=None, choices=list(BRANDS),
+                       help="apply a channel brand preset")
         s.add_argument("--out", default=None)
 
     s = sub.add_parser("make", help="render one thumbnail")

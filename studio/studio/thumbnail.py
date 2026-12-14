@@ -26,6 +26,17 @@ MAX_BYTES = 50 * 1024 * 1024
 # one that kills most designs.
 PREVIEW_WIDTHS = (168, 246, 360)
 
+# Named brand presets, so every thumbnail on a channel matches without
+# anyone remembering hex codes. Varnish: lacquer red field, black ink.
+BRANDS = {
+    "varnish": {
+        "accent": "#D81E28",       # lacquer red - the channel's field colour
+        "text_colour": "#FFFFFF",
+        "gradient": ("#1A1012", "#070505"),
+        "darken": 0.58,
+    },
+}
+
 FONT_CANDIDATES = [
     "/usr/share/fonts/opentype/inter/InterDisplay-Bold.otf",
     "/usr/share/fonts/opentype/inter/Inter-Bold.otf",
@@ -106,6 +117,16 @@ def _cover(img: Image.Image, size: tuple[int, int]) -> Image.Image:
 
 def _wrap(words: list[str], per_line: int = 2) -> list[str]:
     return [" ".join(words[i : i + per_line]) for i in range(0, len(words), per_line)]
+
+
+def apply_brand(spec: "ThumbSpec", brand: str) -> "ThumbSpec":
+    """Stamp a named brand's colours onto a spec."""
+    b = BRANDS[brand]
+    spec.accent = b["accent"]
+    spec.text_colour = b["text_colour"]
+    spec.gradient = b["gradient"]
+    spec.darken = b["darken"]
+    return spec
 
 
 def render(spec: ThumbSpec) -> dict:
