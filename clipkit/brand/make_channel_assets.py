@@ -24,7 +24,7 @@ from __future__ import annotations
 import argparse
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 import sys
 
@@ -122,9 +122,10 @@ def main() -> int:
     mark.resize((98, 98), Image.LANCZOS).save(p)
     made.append(p)
 
-    p = out / "watermark_300.png"
+    p = out / "watermark_solid_300.png"
     mark.resize((WATERMARK, WATERMARK), Image.LANCZOS).save(p)
     made.append(p)
+    made.extend(write_watermarks(out, a.letter))
 
     banner = build_banner(a.colourway, a.wordmark, a.tagline)
     p = out / "banner_2560x1440.png"
@@ -153,6 +154,62 @@ def main() -> int:
         print("  ! banner exceeds YouTube's 6 MB limit")
     return 0
 
+
+
+
+# --- watermark -------------------------------------------------------------
+# The avatar makes a poor watermark. YouTube overlays it on the bottom-right
+# of the video, so a solid red square reads as a sticker pasted on the frame.
+# A watermark wants a transparent field, and breathing room rather than a
+# full-bleed glyph, because YouTube's own margin is small.
+
+def build_watermark(
+    letter: str = "v",
+    ink: str = "#FFFFFF",
+    size: int = 480,
+    fill_frac: float = 0.62,
+    shadow: bool = True,
+) -> Image.Image:
+    """Transparent-background mark for the video overlay."""
+    img = Image.new("RGBA", (size, size), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(img)
+
+    pt = int(size * 0.5)
+    font = _font(pt)
+    for _ in range(80):
+        bb = draw.textbbox((0, 0), letter, font=font)
+        if (bb[2] - bb[0]) >= size * fill_frac or pt > size * 2:
+            break
+        pt = int(pt * 1.05) + 2
+        font = _font(pt)
+
+    bb = draw.textbbox((0, 0), letter, font=font)
+    gw, gh = bb[2] - bb[0], bb[3] - bb[1]
+    x = (size - gw) / 2 - bb[0]
+    y = (size - gh) / 2 - bb[1]
+
+    if shadow:
+        # Footage is unpredictable; a soft dark halo keeps a white mark
+        # readable over a pale frame without drawing a box around it.
+        halo = Image.new("RGBA", (size, size), (0, 0, 0, 0))
+        hd = ImageDraw.Draw(halo)
+        hd.text((x, y), letter, font=font, fill=(0, 0, 0, 150))
+        halo = halo.filter(ImageFilter.GaussianBlur(radius=size * 0.018))
+        img = Image.alpha_composite(img, halo)
+        draw = ImageDraw.Draw(img)
+
+    draw.text((x, y), letter, font=font, fill=ink)
+    return img
+
+
+def write_watermarks(outdir: Path, letter: str = "v") -> list[Path]:
+    outdir.mkdir(parents=True, exist_ok=True)
+    made = []
+    for name, ink in (("white", "#FFFFFF"), ("lacquer", COLOURWAYS["lacquer"][0])):
+        p = outdir / f"watermark_{name}_480.png"
+        build_watermark(letter, ink).save(p)
+        made.append(p)
+    return made
 
 if __name__ == "__main__":
     raise SystemExit(main())

@@ -77,12 +77,21 @@ Finalised. Full detail in `docs/varnish-brand.md`; assets in
 ```
 Varnish
 
-The shine is the product.
+The shine is the product. Nothing expensive is priced by accident.
 
-Diamonds, gold, luxury and fakes — what they cost to make,
-what you pay, and who profits from the gap.
+Diamonds, gold, watches, handbags, art, wine — somebody built the story
+that sets the price, and somebody else got rich on it. Some of it is real.
+Some of it is a very good fake.
 
-New film every week. Every figure sourced.
+Varnish takes those apart: how the price was made, who defended it, what
+it actually cost, and who paid.
+
+Every figure comes from the public record — filings, court documents,
+trade data — and the sources are listed in every description.
+
+New film every week.
+
+Not affiliated with any brand or person featured.
 ```
 
 **Correction logged:** this document originally scoped the channel to diamonds

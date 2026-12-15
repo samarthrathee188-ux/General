@@ -1,5 +1,11 @@
 #!/usr/bin/env python3
-"""Generate the Varnish build checklist as a self-persisting artifact page."""
+"""Generate the Varnish build checklist as a self-persisting artifact page.
+
+The published page republishes itself as steps are ticked, so the live
+version holds progress this file does not. Never publish this output over a
+live page that has ticks in it - patch the live page with edit_version
+instead, or read the live state back and seed START_DONE with it.
+"""
 import html as H
 import json
 from pathlib import Path
@@ -29,11 +35,11 @@ PHASES = [
         ("Upload avatar_1024.png as the picture", "Adjust the crop so the V stays centred.", None),
         ("Upload banner_2560x1440.png as the banner", "Check the TV, desktop and mobile previews — the wordmark should be fully visible in all three.", None),
         ("Do NOT upload either _proof file", "They are proofs. YouTube's spec forbids borders and frames on the real file.", None),
-        ("Paste the channel description", None, "The shine is the product.\n\nDiamonds, gold, luxury and fakes — what they cost to make,\nwhat you pay, and who profits from the gap.\n\nNew film every week. Every figure sourced."),
+        ("Paste the channel description", None, "The shine is the product. Nothing expensive is priced by accident.\n\nDiamonds, gold, watches, handbags, art, wine — somebody built the story\nthat sets the price, and somebody else got rich on it. Some of it is real.\nSome of it is a very good fake.\n\nVarnish takes those apart: how the price was made, who defended it, what\nit actually cost, and who paid.\n\nEvery figure comes from the public record — filings, court documents,\ntrade data — and the sources are listed in every description.\n\nNew film every week.\n\nNot affiliated with any brand or person featured."),
         ("Leave links empty", "A link to nothing costs credibility.", None),
         ("Add a business contact email", "Separate from your login.", None),
         ("Click PUBLISH", "Nothing applies until you do.", None),
-        ("Upload watermark_300.png as the video watermark", "Set it to show for the entire video.", None),
+        ("Upload watermark_white_480.png as the video watermark", "The white one, not the lacquer one — it reads on both dark and pale footage. Set it to show for the entire video.", None),
     ]),
     ("Settings", "~15 min · laptop", [
         ("Set country of residence", "Settings → Channel → Basic info.", None),
