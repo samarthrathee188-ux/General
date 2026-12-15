@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Varnish build checklist</title>
+<meta name="claude:search" content="An interactive build checklist for launching a YouTube documentary channel called Varnish. Each step is a button you tap to mark done, and progress is saved and shared across devices. Ten phases run from creating the account through branding, tooling, researching and scripting the first video, to reading the retention graph after publishing. Looks like a dark workshop punch-list with a lacquer-red accent.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;900&display=swap" rel="stylesheet">
+<style>
+:root {
+  /* Varnish: lacquer red on ink. Layout: single column punch-list, phase-banded. */
+  --lacquer:#d81e28;
+  --ink:#0d0b0b;
+  --paper:#fbf8f6;
+  --rule:#e3dcd8;
+  --text:#201b1a;
+  --muted:#6d615d;
+  --code-bg:#f2ece9;
+  --done:#1c7a4a;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper:#131010; --rule:#2e2726; --text:#f2ebe8; --muted:#9b8c87;
+    --code-bg:#1d1817; --lacquer:#ff4a52; --done:#43c88a; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper:#131010; --rule:#2e2726; --text:#f2ebe8; --muted:#9b8c87;
+  --code-bg:#1d1817; --lacquer:#ff4a52; --done:#43c88a; color-scheme: dark;
+}
+* { box-sizing:border-box; }
+html, body { margin:0; }
+body {
+  background:var(--paper); color:var(--text);
+  font:400 16px/1.55 Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap { max-width:780px; margin:0 auto; padding:0 20px 96px; }
+
+header.top { padding:40px 0 20px; }
+.brandrow { display:flex; align-items:center; gap:14px; flex-wrap:wrap; }
+.vmark {
+  width:46px; height:46px; flex:0 0 auto; background:var(--lacquer);
+  display:grid; place-items:center; border-radius:3px;
+}
+.vmark span { font-weight:900; font-size:30px; line-height:1; color:#0a0a0a; }
+h1 { font-weight:900; font-size:clamp(26px,5vw,38px); letter-spacing:-.02em; margin:0; text-wrap:balance; }
+.sub { color:var(--muted); margin:10px 0 0; max-width:62ch; }
+
+.progress { margin:26px 0 8px; }
+.bar { height:10px; background:var(--rule); border-radius:999px; overflow:hidden; }
+.fill { height:100%; width:0%; background:var(--lacquer); border-radius:999px; transition:width .25s ease; }
+.pstats { display:flex; justify-content:space-between; gap:12px; margin-top:8px;
+  font-size:13px; color:var(--muted); font-variant-numeric:tabular-nums; }
+.pstats b { color:var(--text); font-weight:600; }
+.saving { font-size:12px; color:var(--muted); min-height:1.2em; margin-top:4px; }
+
+.phase { border-top:1px solid var(--rule); padding:26px 0 6px; }
+.phead { display:flex; align-items:flex-start; gap:14px; margin-bottom:14px; }
+.pnum {
+  flex:0 0 auto; width:30px; height:30px; border-radius:999px; display:grid; place-items:center;
+  background:var(--rule); color:var(--muted); font-weight:900; font-size:14px;
+  font-variant-numeric:tabular-nums;
+}
+.phase[data-complete="1"] .pnum { background:var(--done); color:#fff; }
+.ptitles { flex:1 1 auto; min-width:0; }
+.phead h2 { margin:0; font-size:19px; font-weight:900; letter-spacing:-.01em; text-wrap:balance; }
+.pmeta { margin:3px 0 0; font-size:13px; color:var(--muted); }
+.pcount { flex:0 0 auto; font-size:13px; color:var(--muted); font-variant-numeric:tabular-nums; padding-top:6px; }
+
+ul.items { list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:2px; }
+.item { padding:0 0 2px; }
+.tick {
+  display:flex; gap:12px; align-items:flex-start; width:100%; text-align:left;
+  background:none; border:0; padding:9px 8px; border-radius:7px; cursor:pointer;
+  color:inherit; font:inherit;
+}
+.tick:hover { background:var(--code-bg); }
+.tick:focus-visible { outline:3px solid var(--lacquer); outline-offset:1px; }
+.box {
+  flex:0 0 auto; width:21px; height:21px; margin-top:1px; border-radius:5px;
+  border:2px solid var(--muted); position:relative; transition:background .14s, border-color .14s;
+}
+.box::after {
+  content:""; position:absolute; left:6px; top:2px; width:5px; height:10px;
+  border:solid #fff; border-width:0 2.5px 2.5px 0; transform:rotate(42deg) scale(.5);
+  opacity:0; transition:opacity .14s, transform .14s;
+}
+.label { flex:1 1 auto; min-width:0; }
+.item[data-done="1"] .box { background:var(--done); border-color:var(--done); }
+.item[data-done="1"] .box::after { opacity:1; transform:rotate(42deg) scale(1); }
+.item[data-done="1"] .label { color:var(--muted); text-decoration:line-through; text-decoration-thickness:1px; }
+
+.note { margin:-2px 0 6px; padding-left:49px; font-size:14px; color:var(--muted); max-width:66ch; }
+.code {
+  margin:2px 0 10px 49px; padding:11px 13px; background:var(--code-bg); border-radius:7px;
+  border-left:3px solid var(--lacquer); font:400 13px/1.6 ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  overflow-x:auto; white-space:pre; color:var(--text);
+}
+
+.never { margin-top:34px; border:2px solid var(--lacquer); border-radius:10px; padding:20px 22px; }
+.never h2 { margin:0 0 10px; font-size:17px; font-weight:900; color:var(--lacquer); letter-spacing:.04em; text-transform:uppercase; }
+.never ul { margin:0; padding-left:20px; display:flex; flex-direction:column; gap:7px; }
+.never li { color:var(--text); }
+
+.miles { margin-top:30px; border-top:1px solid var(--rule); padding-top:22px; }
+.miles h2 { font-size:17px; font-weight:900; margin:0 0 12px; }
+table { border-collapse:collapse; width:100%; font-size:15px; }
+th, td { text-align:left; padding:9px 10px 9px 0; border-bottom:1px solid var(--rule); }
+th { color:var(--muted); font-weight:600; font-size:13px; }
+td b { font-weight:900; }
+.maths { margin-top:14px; color:var(--muted); font-size:14px; max-width:64ch; }
+.maths b { color:var(--text); font-variant-numeric:tabular-nums; }
+
+.reset { margin-top:30px; }
+.reset button {
+  font:600 13px Inter, sans-serif; color:var(--muted); background:none;
+  border:1px solid var(--rule); border-radius:7px; padding:8px 13px; cursor:pointer;
+}
+.reset button:hover { color:var(--lacquer); border-color:var(--lacquer); }
+.reset button:focus-visible { outline:3px solid var(--lacquer); outline-offset:1px; }
+
+@media (max-width:420px) {
+  .note, .code { padding-left:0; margin-left:0; }
+  .code { margin-left:0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  * { transition:none !important; animation:none !important; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="brandrow">
+    <div class="vmark"><span>V</span></div>
+    <h1>Varnish build checklist</h1>
+  </div>
+  <p class="sub">Phases 0–4 are setup and happen once. Phases 5–10 are the loop you repeat every video. Tap any step to mark it done — progress saves itself.</p>
+  <div class="progress">
+    <div class="bar"><div class="fill" id="fill"></div></div>
+    <div class="pstats">
+      <span><b id="ndone">0</b> of <b>83</b> steps</span>
+      <span id="phasenote">Now: Before you touch YouTube</span>
+    </div>
+    <p class="saving" id="saving"></p>
+  </div>
+</header>
+
+<section class="phase" data-phase="0"><header class="phead"><div class="pnum">0</div><div class="ptitles"><h2>Before you touch YouTube</h2><p class="pmeta">~15 min · any device</p></div><div class="pcount" data-pcount="0">0/4</div></header><ul class="items"><li class="item" data-id="p0-0" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Create a new Gmail for the channel</span></button><p class="note">Not your personal one. If this is ever sold, transferred or compromised, you want it isolated.</p></li><li class="item" data-id="p0-1" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Turn on 2-Step Verification on that account</span></button><p class="note">Before anything else. A monetised channel is a target.</p></li><li class="item" data-id="p0-2" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Save the recovery codes offline</span></button></li><li class="item" data-id="p0-3" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Decide where project files live on the laptop</span></button><pre class="code">~/varnish/</pre></li></ul></section><section class="phase" data-phase="1"><header class="phead"><div class="pnum">1</div><div class="ptitles"><h2>Create the channel</h2><p class="pmeta">~30 min · laptop</p></div><div class="pcount" data-pcount="1">0/8</div></header><ul class="items"><li class="item" data-id="p1-0" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Sign in to youtube.com with the new account</span></button></li><li class="item" data-id="p1-1" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Create a Brand Account channel</span></button><p class="note">Not the personal channel tied to your name. A Brand Account can be transferred and can have managers added. A personal channel can do neither.</p></li><li class="item" data-id="p1-2" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Set the channel name to Varnish</span></button></li><li class="item" data-id="p1-3" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Claim @varnishfilms</span></button><p class="note">First choice.</p></li><li class="item" data-id="p1-4" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">…or @varnishdoc</span></button><p class="note">If the first is taken.</p></li><li class="item" data-id="p1-5" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">…or @watchvarnish</span></button><p class="note">Last resort.</p></li><li class="item" data-id="p1-6" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Verify the account</span></button><p class="note">Studio → Settings → Channel → Feature eligibility → intermediate features → verify by phone. Custom thumbnails stay locked until you do this, and every thumbnail decision here assumes you have them.</p></li><li class="item" data-id="p1-7" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Confirm custom thumbnails now shows as enabled</span></button></li></ul></section><section class="phase" data-phase="2"><header class="phead"><div class="pnum">2</div><div class="ptitles"><h2>Brand it</h2><p class="pmeta">~20 min · laptop · files in clipkit/brand/varnish/</p></div><div class="pcount" data-pcount="2">0/9</div></header><ul class="items"><li class="item" data-id="p2-0" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Open Studio → Customization → Profile</span></button></li><li class="item" data-id="p2-1" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Upload avatar_1024.png as the picture</span></button><p class="note">Adjust the crop so the V stays centred.</p></li><li class="item" data-id="p2-2" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Upload banner_2560x1440.png as the banner</span></button><p class="note">Check the TV, desktop and mobile previews — the wordmark should be fully visible in all three.</p></li><li class="item" data-id="p2-3" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Do NOT upload either _proof file</span></button><p class="note">They are proofs. YouTube&#x27;s spec forbids borders and frames on the real file.</p></li><li class="item" data-id="p2-4" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Paste the channel description</span></button><pre class="code">The shine is the product.
+
+Diamonds, gold, luxury and fakes — what they cost to make,
+what you pay, and who profits from the gap.
+
+New film every week. Every figure sourced.</pre></li><li class="item" data-id="p2-5" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Leave links empty</span></button><p class="note">A link to nothing costs credibility.</p></li><li class="item" data-id="p2-6" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Add a business contact email</span></button><p class="note">Separate from your login.</p></li><li class="item" data-id="p2-7" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Click PUBLISH</span></button><p class="note">Nothing applies until you do.</p></li><li class="item" data-id="p2-8" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Upload watermark_300.png as the video watermark</span></button><p class="note">Set it to show for the entire video.</p></li></ul></section><section class="phase" data-phase="3"><header class="phead"><div class="pnum">3</div><div class="ptitles"><h2>Settings</h2><p class="pmeta">~15 min · laptop</p></div><div class="pcount" data-pcount="3">0/7</div></header><ul class="items"><li class="item" data-id="p3-0" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Set country of residence</span></button><p class="note">Settings → Channel → Basic info.</p></li><li class="item" data-id="p3-1" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Add a handful of accurate keywords</span></button><p class="note">diamonds, luxury, documentary, business. Do not keyword-stuff — repetitive metadata is itself a listed spam signal.</p></li><li class="item" data-id="p3-2" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Set audience: not made for kids</span></button><p class="note">Settings → Channel → Advanced settings.</p></li><li class="item" data-id="p3-3" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Set upload defaults</span></button><p class="note">Category, language, and a description template holding your standard sources block.</p></li><li class="item" data-id="p3-4" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Hold potentially inappropriate comments for review</span></button><p class="note">Settings → Community → Defaults.</p></li><li class="item" data-id="p3-5" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Confirm only you have access</span></button><p class="note">Settings → Permissions.</p></li><li class="item" data-id="p3-6" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Leave the Earn tab alone</span></button><p class="note">Nothing to do there until 1,000 subscribers.</p></li></ul></section><section class="phase" data-phase="4"><header class="phead"><div class="pnum">4</div><div class="ptitles"><h2>Tools</h2><p class="pmeta">~45 min · laptop</p></div><div class="pcount" data-pcount="4">0/7</div></header><ul class="items"><li class="item" data-id="p4-0" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Connect the channel to vidIQ</span></button><p class="note">app.vidiq.com. Unlocks retention, CTR and traffic sources — the numbers that actually teach you something.</p></li><li class="item" data-id="p4-1" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Clone the repo and install</span></button><pre class="code">cd ~/varnish
+git clone &lt;this repo&gt; . &amp;&amp; cd clipkit
+bash setup.sh
+source .venv/bin/activate
+python -m pytest tests/ -q      # expect 6 passed</pre></li><li class="item" data-id="p4-2" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Confirm ffmpeg has libass</span></button><p class="note">Without it, burned captions fail silently and raise no error at all.</p><pre class="code">ffmpeg -version | grep enable-libass</pre></li><li class="item" data-id="p4-3" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Install the voice</span></button><pre class="code">pip install piper-tts
+python -m piper.download_voices en_US-lessac-medium</pre></li><li class="item" data-id="p4-4" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Generate 60 seconds and listen on headphones</span></button><pre class="code">echo &quot;The first diamond you ever bought was priced by a company that also decided how many diamonds the world would see that year.&quot; | piper -m en_US-lessac-medium.onnx -f test.wav</pre></li><li class="item" data-id="p4-5" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Decide: does this voice carry 12 minutes?</span></button><p class="note">If not, budget £22/month for ElevenLabs Creator — 121k credits is about 7 videos. Claude cannot judge this. You have to.</p></li><li class="item" data-id="p4-6" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Run the other two test suites</span></button><pre class="code">cd ../studio  &amp;&amp; python -m pytest tests/ -q   # 12 passed
+cd ../ytscout &amp;&amp; python -m pytest tests/ -q   # 15 passed</pre></li></ul></section><section class="phase" data-phase="5"><header class="phead"><div class="pnum">5</div><div class="ptitles"><h2>Video #1 research</h2><p class="pmeta">2–3 hours · laptop · the lab-grown diamond collapse</p></div><div class="pcount" data-pcount="5">0/8</div></header><ul class="items"><li class="item" data-id="p5-0" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Create the folder structure</span></button><pre class="code">mkdir -p ~/varnish/videos/01-diamond-crash/{images,audio,out}
+cd ~/varnish/videos/01-diamond-crash
+touch sources.md script.md images/LICENCES.md</pre></li><li class="item" data-id="p5-1" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Pull rough and polished price indices</span></button><p class="note">Note the publisher and date of every figure.</p></li><li class="item" data-id="p5-2" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Pull listed miners&#x27; annual reports</span></button><p class="note">Revenue and volume.</p></li><li class="item" data-id="p5-3" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Pull Indian gem &amp; jewellery export data</span></button><p class="note">Surat volumes and employment.</p></li><li class="item" data-id="p5-4" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Pull two or three contemporaneous trade-press reports</span></button><p class="note">By outlet name and date.</p></li><li class="item" data-id="p5-5" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Record every source in sources.md</span></button><p class="note">claim → URL → author → publication date → date retrieved.</p></li><li class="item" data-id="p5-6" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Write down what only you have</span></button><p class="note">One or two specific, checkable things from your family&#x27;s side of the trade — what changed in orders, pricing or staffing, and when. Not opinion. Not an unsourceable quote. This is what makes the video unrepeatable.</p></li><li class="item" data-id="p5-7" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Count your sources</span></button><p class="note">Fewer than six independent ones means stop and keep reading.</p></li></ul></section><section class="phase" data-phase="6"><header class="phead"><div class="pnum">6</div><div class="ptitles"><h2>Script</h2><p class="pmeta">~90 min · laptop</p></div><div class="pcount" data-pcount="6">0/7</div></header><ul class="items"><li class="item" data-id="p6-0" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Write 1,600–1,900 words</span></button><p class="note">10–12 minutes. The diamond-lane winners run short, not the 23-minute business-channel median.</p></li><li class="item" data-id="p6-1" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Cold open on the hardest number, inside 25 seconds</span></button><p class="note">No intro, no logo, no &#x27;hey guys&#x27;.</p></li><li class="item" data-id="p6-2" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Use AI for synthesis, outline and draft only</span></button><p class="note">Never to source facts. It produces plausible citations that do not exist, and one fabricated figure in a fraud documentary ends the channel.</p></li><li class="item" data-id="p6-3" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Fact-check every claim against sources.md, line by line</span></button><p class="note">Delete anything you cannot source.</p></li><li class="item" data-id="p6-4" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Read it aloud once</span></button><p class="note">Cut every sentence you stumble on.</p></li><li class="item" data-id="p6-5" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Scrub every forward-looking statement</span></button><p class="note">No &#x27;will&#x27;, no &#x27;undervalued&#x27;, no &#x27;you should&#x27;. In a synthetic voice, a forward-looking financial claim puts you inside YouTube&#x27;s AI-personas rule.</p></li><li class="item" data-id="p6-6" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Rewrite for a synthetic voice</span></button><p class="note">Short sentences. Commas where you want a breath. Numbers spelled out — &#x27;thirty billion dollars&#x27;, not &#x27;$30bn&#x27;.</p></li></ul></section><section class="phase" data-phase="7"><header class="phead"><div class="pnum">7</div><div class="ptitles"><h2>Produce</h2><p class="pmeta">~1 hour · laptop</p></div><div class="pcount" data-pcount="7">0/7</div></header><ul class="items"><li class="item" data-id="p7-0" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Generate the narration</span></button><p class="note">About 40 seconds of machine time.</p><pre class="code">piper -m en_US-lessac-medium.onnx -f audio/vo.wav &lt; script.txt</pre></li><li class="item" data-id="p7-1" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Listen to the whole thing</span></button><p class="note">Fix any mangled word in the script and regenerate. It&#x27;s cheap.</p></li><li class="item" data-id="p7-2" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Source 12–20 images</span></button><p class="note">Safe, in order: public-domain archives, court and regulatory documents, charts you make yourself, properly licensed stock.</p></li><li class="item" data-id="p7-3" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">For living people, use the public record</span></button><p class="note">Filings, court documents, price charts — not press photographs. Agency photos are owned and you cannot assume fair dealing.</p></li><li class="item" data-id="p7-4" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Record a licence line for every image</span></button><p class="note">In images/LICENCES.md, as you go. Reconstructing it later is impossible, and a claim will come.</p></li><li class="item" data-id="p7-5" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Render</span></button><p class="note">About 3 minutes of machine time for a 12-minute video.</p></li><li class="item" data-id="p7-6" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Watch the whole render on your phone</span></button><p class="note">Sound off first, then on.</p></li></ul></section><section class="phase" data-phase="8"><header class="phead"><div class="pnum">8</div><div class="ptitles"><h2>Package</h2><p class="pmeta">~45 min · laptop</p></div><div class="pcount" data-pcount="8">0/6</div></header><ul class="items"><li class="item" data-id="p8-0" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Build three thumbnail variants</span></button><pre class="code">cd ~/varnish/studio
+python thumb.py ab &quot;The Diamond Crash&quot; &quot;Worth 10% Of 2022&quot; &quot;Nobody Will Say It&quot; \
+  --brand varnish --bg ../videos/01-diamond-crash/images/hero.jpg</pre></li><li class="item" data-id="p8-1" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Choose on the 168px tile only</span></button><p class="note">That is how wide a suggested video is on a phone. If you cannot read it there, it has failed, however good it looks large.</p></li><li class="item" data-id="p8-2" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Confirm contrast ≥ 4.5:1 and no warnings</span></button></li><li class="item" data-id="p8-3" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Write 3–5 title candidates</span></button><p class="note">The formula, measured from the top five videos of James Jani, MagnatesMedia and fern: &#x27;The&#x27; + an absolute or superlative claim + a specific noun, optionally split by a colon. Under ~60 characters.</p></li><li class="item" data-id="p8-4" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Score them in vidIQ and pick one</span></button><p class="note">5 credits each.</p></li><li class="item" data-id="p8-5" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Check the video delivers the title in the first minute</span></button><p class="note">If it does not, change the title. Over-promising is the malicious-clickbait line in the Spam Policy.</p></li></ul></section><section class="phase" data-phase="9"><header class="phead"><div class="pnum">9</div><div class="ptitles"><h2>Upload</h2><p class="pmeta">~30 min · laptop</p></div><div class="pcount" data-pcount="9">0/14</div></header><ul class="items"><li class="item" data-id="p9-0" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Title</span></button><p class="note">The one you chose.</p></li><li class="item" data-id="p9-1" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Description</span></button><p class="note">First two lines carry the hook — that is all that shows. Then the full source list. This is what separates you from a content farm, and reviewers read descriptions.</p></li><li class="item" data-id="p9-2" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Upload the custom thumbnail</span></button></li><li class="item" data-id="p9-3" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Create the series playlist, then add the video to it</span></button></li><li class="item" data-id="p9-4" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Audience: not made for kids</span></button></li><li class="item" data-id="p9-5" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Age restriction: none unless genuinely warranted</span></button></li><li class="item" data-id="p9-6" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Tick the altered content / AI disclosure</span></button><p class="note">You are using synthetic narration. Disclosing does not reduce monetization eligibility. Not disclosing is itself a problem.</p></li><li class="item" data-id="p9-7" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Paid promotion: only if there genuinely is one</span></button></li><li class="item" data-id="p9-8" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Tags: a handful of accurate ones</span></button><p class="note">Not a keyword dump.</p></li><li class="item" data-id="p9-9" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Category: Education, or News &amp; Politics if it fits better</span></button></li><li class="item" data-id="p9-10" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Set the language and upload a caption file</span></button><p class="note">You already have the transcript.</p></li><li class="item" data-id="p9-11" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Put chapter timestamps in the description</span></button></li><li class="item" data-id="p9-12" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">End screen: subscribe only</span></button><p class="note">Nothing else on video one.</p></li><li class="item" data-id="p9-13" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Schedule it, do not publish instantly</span></button><p class="note">Upload when you are calm, not at 1am.</p></li></ul></section><section class="phase" data-phase="10"><header class="phead"><div class="pnum">10</div><div class="ptitles"><h2>After publish</h2><p class="pmeta">ongoing</p></div><div class="pcount" data-pcount="10">0/6</div></header><ul class="items"><li class="item" data-id="p10-0" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Do not spam the link anywhere</span></button><p class="note">Off-platform traffic with no watch time is worse than no traffic.</p></li><li class="item" data-id="p10-1" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">At 48 hours: read the retention graph</span></button><p class="note">Where exactly did they leave? That timestamp is your note for the next script.</p></li><li class="item" data-id="p10-2" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Read average view duration in minutes</span></button><p class="note">This is what the 8,000-hour target is made of. Percentage is vanity. Minutes are the business.</p></li><li class="item" data-id="p10-3" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Read impressions CTR</span></button><p class="note">Low CTR with good retention means the thumbnail failed. High CTR with poor retention means the title over-promised.</p></li><li class="item" data-id="p10-4" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Read traffic source</span></button><p class="note">Browse and suggested mean the algorithm is testing you. External only means it is not.</p></li><li class="item" data-id="p10-5" data-done="0"><button class="tick" type="button" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="label">Change ONE thing on the next video</span></button><p class="note">Changing three teaches you nothing.</p></li></ul></section>
+
+<div class="never">
+  <h2>Never</h2>
+  <ul><li>Buy views, subscribers or engagement</li><li>Re-upload anyone else&#x27;s footage or finished video</li><li>Make a forward-looking financial claim in a synthetic voice</li><li>Publish an image with no licence line</li><li>Cover cartels, conflict diamonds or extremism — capped at limited ads</li><li>Publish a figure you cannot point to a source for</li></ul>
+</div>
+
+<div class="miles">
+  <h2>Milestones</h2>
+  <table>
+    <tr><th>Target</th><th>Threshold</th></tr>
+    <tr><td>Fan funding, Shopping</td><td>500 subs + 3,000 watch hours (or 3M Shorts views)</td></tr>
+    <tr><td><b>Full YPP (ads)</b></td><td><b>1,000 subs + 8,000 watch hours</b> from 1 Feb 2027</td></tr>
+  </table>
+  <p class="maths">At 12 minutes and 35% retention, 8,000 watch hours is <b>114,286 views</b> — about <b>1,900 views</b> each across 60 videos. That is the number.</p>
+</div>
+
+<div class="reset"><button type="button" id="reset">Clear all progress</button></div>
+</div>
+
+<script id="state" type="application/json">{"done": []}</script>
+<script>
+(function () {
+  "use strict";
+  var PRISTINE = document.documentElement.outerHTML;
+  var IDS = ["p0-0", "p0-1", "p0-2", "p0-3", "p1-0", "p1-1", "p1-2", "p1-3", "p1-4", "p1-5", "p1-6", "p1-7", "p2-0", "p2-1", "p2-2", "p2-3", "p2-4", "p2-5", "p2-6", "p2-7", "p2-8", "p3-0", "p3-1", "p3-2", "p3-3", "p3-4", "p3-5", "p3-6", "p4-0", "p4-1", "p4-2", "p4-3", "p4-4", "p4-5", "p4-6", "p5-0", "p5-1", "p5-2", "p5-3", "p5-4", "p5-5", "p5-6", "p5-7", "p6-0", "p6-1", "p6-2", "p6-3", "p6-4", "p6-5", "p6-6", "p7-0", "p7-1", "p7-2", "p7-3", "p7-4", "p7-5", "p7-6", "p8-0", "p8-1", "p8-2", "p8-3", "p8-4", "p8-5", "p9-0", "p9-1", "p9-2", "p9-3", "p9-4", "p9-5", "p9-6", "p9-7", "p9-8", "p9-9", "p9-10", "p9-11", "p9-12", "p9-13", "p10-0", "p10-1", "p10-2", "p10-3", "p10-4", "p10-5"];
+  var TOTAL = IDS.length;
+  var LS = "varnish-checklist-v1";
+
+  var state = { done: [] };
+  try {
+    var raw = document.getElementById("state").textContent;
+    var parsed = JSON.parse(raw);
+    if (parsed && Array.isArray(parsed.done)) state.done = parsed.done.slice();
+  } catch (err) { /* fall through to empty */ }
+
+  // A local copy makes ticks instant and keeps the page usable if the
+  // shared store is unavailable. The published HTML remains the record.
+  try {
+    var local = JSON.parse(localStorage.getItem(LS) || "null");
+    if (local && Array.isArray(local.done) && local.done.length > state.done.length) {
+      state.done = local.done.filter(function (id) { return IDS.indexOf(id) !== -1; });
+    }
+  } catch (err) { /* localStorage may be blocked; ignore */ }
+
+  var doneSet = Object.create(null);
+  state.done.forEach(function (id) { doneSet[id] = true; });
+
+  var fill = document.getElementById("fill");
+  var ndone = document.getElementById("ndone");
+  var phasenote = document.getElementById("phasenote");
+  var saving = document.getElementById("saving");
+
+  function paint() {
+    var count = 0;
+    IDS.forEach(function (id) { if (doneSet[id]) count++; });
+    ndone.textContent = String(count);
+    fill.style.width = (TOTAL ? (count / TOTAL) * 100 : 0).toFixed(1) + "%";
+
+    var firstOpen = null;
+    document.querySelectorAll(".phase").forEach(function (ph) {
+      var items = ph.querySelectorAll(".item");
+      var d = 0;
+      items.forEach(function (el) {
+        var on = !!doneSet[el.getAttribute("data-id")];
+        el.setAttribute("data-done", on ? "1" : "0");
+        el.querySelector(".tick").setAttribute("aria-pressed", on ? "true" : "false");
+        if (on) d++;
+      });
+      ph.querySelector(".pcount").textContent = d + "/" + items.length;
+      ph.setAttribute("data-complete", d === items.length ? "1" : "0");
+      if (firstOpen === null && d < items.length) {
+        firstOpen = ph.querySelector("h2").textContent;
+      }
+    });
+    phasenote.textContent = firstOpen ? "Now: " + firstOpen : "Every step complete";
+  }
+
+  function saveLocal() {
+    try { localStorage.setItem(LS, JSON.stringify({ done: Object.keys(doneSet) })); }
+    catch (err) { /* ignore */ }
+  }
+
+  function buildDoc() {
+    var out = PRISTINE;
+    var payload = JSON.stringify({ done: Object.keys(doneSet) }).split("<").join("\\u003c");
+    out = out.replace(
+      /(<script id="state" type="application\/json">)[\s\S]*?(<\/script>)/,
+      function (m, a, b) { return a + payload + b; }
+    );
+    IDS.forEach(function (id) {
+      var re = new RegExp('(data-id="' + id + '" data-done=")[01](")');
+      out = out.replace(re, "$1" + (doneSet[id] ? "1" : "0") + "$2");
+    });
+    return "<!DOCTYPE html>\n" + out;
+  }
+
+  var api = null;
+  var timer = null;
+  var pending = false;
+
+  function flush() {
+    if (!api || !pending) return;
+    pending = false;
+    saving.textContent = "Saving…";
+    api.publish(buildDoc()).then(function () {
+      saving.textContent = "Saved";
+    }).catch(function (err) {
+      var code = err && err.code ? err.code : "";
+      if (code === "conflict") { saving.textContent = ""; return; }
+      saving.textContent = "Saved on this device only";
+    });
+  }
+
+  function queue() {
+    saveLocal();
+    if (!api) { saving.textContent = "Saved on this device"; return; }
+    pending = true;
+    if (timer) clearTimeout(timer);
+    timer = setTimeout(flush, 900);
+  }
+
+  document.querySelectorAll(".item .tick").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var id = btn.closest(".item").getAttribute("data-id");
+      if (doneSet[id]) delete doneSet[id]; else doneSet[id] = true;
+      paint();
+      queue();
+    });
+  });
+
+  document.getElementById("reset").addEventListener("click", function () {
+    doneSet = Object.create(null);
+    paint();
+    queue();
+  });
+
+  paint();
+
+  if (window.claude && typeof window.claude.use === "function") {
+    window.claude.use("artifact").then(function (a) {
+      api = a;
+      if (a && pending) flush();
+    }).catch(function () { api = null; });
+  }
+})();
+</script>
+</body>
+</html>
