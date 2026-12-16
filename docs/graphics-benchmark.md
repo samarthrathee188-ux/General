@@ -4,8 +4,11 @@ Measured 2026-12-16. Settles the one unmeasured number in the motion-graphics
 spec. Reproduce: `cd studio/bench_remotion && npm install`, then
 `python studio/bench_graphics.py --seconds 5 --repeat 3`.
 
-**Machine:** a Linux VM, 4 cores (`nproc`), no GPU, Linux 6.18 (Firecracker). **Windows (the owner's machine) was not measured**, and the script is Linux-only (`/proc`, Linux font and Chromium paths), Node 22.23.5,
-Remotion 4.0.550 with `--concurrency 4` and system Chromium 1243, Pillow +
+**Machine:** a Linux VM, 4 cores (`nproc`), no GPU, Linux 6.18 (Firecracker).
+**Windows (the owner's machine) was not measured**, and the script is Linux-only
+(`/proc`, Linux font and Chromium paths).
+
+**Software:** Node 22.23.5, Remotion 4.0.550 with `--concurrency 4` and system Chromium 1243, Pillow +
 ffmpeg libx264 CRF 20.
 
 **Workload (identical for both):** a `stat` card, 1920x1080, 30 fps. Figure counts
@@ -16,8 +19,12 @@ ffprobe (codec, pix_fmt, size, fps, frame count) and a frame was inspected by ey
 
 **Format finding:** even with `--pixel-format yuv420p`, Remotion's MP4 came out as
 `yuvj420p` (full-range) with timebase 1/90000; Pillow+ffmpeg gives `yuv420p`,
-timebase 1/15360. Remotion output would not be concat-copy compatible with the
-existing parts without a re-encode. The check flags it as BAD FORMAT.
+timebase 1/15360. Remotion also renders JPEG intermediate frames by default.
+The `yuvj420p` vs `yuv420p` mismatch is expected to make Remotion's output
+incompatible with `concat -c copy` against the existing parts without a
+re-encode; this was not tested (no concat was run). The timebase difference is
+a secondary, unverified difference, not known to break anything on its own. The
+benchmark's format check flags the pix_fmt mismatch as BAD FORMAT.
 
 ## Results (5 s clip, 3 repeats), wall-clock seconds per second of output
 
