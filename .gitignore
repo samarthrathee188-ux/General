@@ -5,3 +5,7 @@ thumbs/
 
 # superpowers SDD scratch (ledger, briefs, review packages)
 .superpowers/
+node_modules/
+
+# Node dependencies (Remotion benchmark and any later graphics renderer)
+node_modules/
