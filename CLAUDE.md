@@ -1,0 +1,99 @@
+# Varnish
+
+A faceless long-form YouTube documentary channel, and the toolkit that builds it.
+This file is the handover. Read the linked docs before acting on anything here.
+
+## Where things stand
+
+- Channel is **live**: **@watchvarnish**, named Varnish. Branding uploaded,
+  settings done, tools installed, narration voice approved.
+- **Video one has not been made.** That is the current work.
+- Nothing is monetised yet. YPP needs 1,000 subscribers and 8,000 watch hours
+  (from 1 Feb 2027, up from 4,000).
+
+## The lane
+
+> **Varnish strips the shine off things that look valuable — and shows what they
+> actually are, what they cost, and who is lying about it.**
+
+Seven sub-niches, diamonds first because the owner's family works in the trade
+and studies finance. That pairing is the only edge here that the dozens of
+near-identical AI documentary channels cannot copy. Full reasoning and the
+measured data behind it: `docs/varnish-launch.md`, `docs/varnish-brand.md`.
+
+## Rules that are not style preferences
+
+1. **Never source a fact.** Use AI to synthesise the owner's research, outline
+   and draft. Never to supply figures or citations — it invents plausible ones
+   that do not exist, and one fabricated number in a fraud documentary ends the
+   channel. Every figure traces to a line in that video's `sources.md`.
+2. **Past and present tense only.** Never what anyone should buy, sell or hold.
+   A forward-looking financial claim in a synthetic voice puts the channel
+   inside YouTube's "AI personas on sensitive topics" rule.
+3. **Every image gets a licence line** in that video's `images/LICENCES.md`, as
+   it is added. Reconstructing this later is impossible and a claim will come.
+4. **No cartels, conflict diamonds, extremism or violence.** YouTube caps
+   documentary coverage of criminal organisations at limited ads regardless of
+   views. Commerce, pricing, grading and deception only.
+5. **Disclose the synthetic narration** on every upload.
+
+## Layout
+
+```
+docs/     varnish-launch.md     the lane, title formula, first twelve videos
+          varnish-brand.md      palette, asset specs, seven sub-niches
+          varnish-checklist.md  the 83-step build checklist
+          first-video-a-to-z.md research method and the measured patterns
+studio/   film.py               long-form assembler (the main tool)
+          thumb.py              thumbnails, --brand varnish
+          templates/video.film.md  the script format
+ytscout/  scout.py              channel and niche analysis, no API key needed
+clipkit/  clip.py               short vertical clips; brand/ holds the logo tools
+research/ measured channel data behind every claim in the docs
+```
+
+Working files live outside the repo, in `~/varnish/` (Windows:
+`C:\Users\<user>\varnish`): `videos/`, `assets/`, `voices/`.
+
+## Commands
+
+```bash
+# validate a script before rendering anything
+python studio/film.py check <script>.film.md
+
+# build: narration, visuals, concat, mux, SRT, chapters, description
+python studio/film.py build <script>.film.md \
+  --voice ~/varnish/voices/en_US-lessac-medium.onnx \
+  --out   ~/varnish/videos/<slug>/out/film.mp4
+
+# thumbnails - pick on the 168px tile, nothing else
+python studio/thumb.py ab "Variant A" "Variant B" --brand varnish --bg hero.jpg
+
+# niche and competitor data
+python ytscout/scout.py channel @SomeChannel --sample 60 --dates 12
+```
+
+Tests: `python -m pytest clipkit/tests studio/tests ytscout/tests -q` (53).
+
+## Measured, not estimated
+
+- Piper narration: **179 words per minute**. 20 minutes needs ~3,600 words.
+- Build: 1,940 words → **11:05 film in 4.1 min**; rebuild after an edit, 40 s.
+- Render output: 1920×1080, 30fps, **−14.4 LUFS**.
+- Winners in this lane run **8–12 minutes**, not the 23-minute median of
+  established business channels.
+
+## Settled — do not reopen without new evidence
+
+- Long-form over paid clipping. Clipping was built, costed and set aside.
+- Diamonds are one of seven sub-niches, not the whole channel.
+- Synthetic narration (Piper, free) over ElevenLabs until revenue covers it.
+- Captions come from the script, never from transcribing our own narration.
+- Channel name, handle, palette and logo are final.
+
+## Working style
+
+State what you measured, not what you assume. If a claim cannot be checked,
+say so. If something fails, show the error rather than working around it
+quietly. The owner is a student doing this alongside study — an honest "this
+will take six hours" beats an optimistic plan that collapses in week three.
