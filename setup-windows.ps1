@@ -8,17 +8,31 @@
 # narration voice, creates the working folders, runs the test suites and
 # generates a voice sample for you to listen to.
 #
-# NOTE: this script was written on Linux and has NOT been run on Windows.
-# If a step fails, the error is printed with the command that caused it;
-# send that back rather than guessing.
+# Safe to run again: every step checks before it acts.
+#
+# NOTE: written on Linux, so it has NOT been run on Windows. If a step fails,
+# the error is printed with the command that caused it; send that back rather
+# than guessing.
 
 $ErrorActionPreference = "Stop"
 $ProgressPreference = "SilentlyContinue"
 
-$Repo    = $PSScriptRoot
-$Work    = Join-Path $HOME "varnish"
-$Voice   = Join-Path $Work "voices"
-$Failed  = @()
+# PowerShell 7.3+ turns a non-zero exit from a native command into a
+# terminating error when ErrorActionPreference is Stop. That would abort the
+# whole script on the first pytest failure instead of collecting it, so turn
+# it off where the setting exists.
+if (Test-Path variable:PSNativeCommandUseErrorActionPreference) {
+    $PSNativeCommandUseErrorActionPreference = $false
+}
+
+# Text piped into a native command is encoded with this. Without UTF-8 the
+# narration sample reaches piper mangled.
+$OutputEncoding = New-Object System.Text.UTF8Encoding $false
+
+$Repo   = $PSScriptRoot
+$Work   = Join-Path $HOME "varnish"
+$Voice  = Join-Path $Work "voices"
+$Failed = @()
 
 function Step($n, $text) { Write-Host "`n[$n] $text" -ForegroundColor Cyan }
 function Ok($text)       { Write-Host "    OK  $text" -ForegroundColor Green }
@@ -62,20 +76,35 @@ foreach ($c in @("python", "python3", "py")) {
 if (-not $py) { Bad "Python 3.10+ not found. Install from python.org and tick 'Add python.exe to PATH'." }
 
 # ------------------------------------------------------- 3. virtual environment
-$pip = $null
+$vpy = $null
 if ($py) {
     Step 3 "Python environment"
     $venv = Join-Path $Repo "clipkit\.venv"
     if (-not (Test-Path $venv)) { & $py -m venv $venv }
-    $pip    = Join-Path $venv "Scripts\pip.exe"
-    $vpy    = Join-Path $venv "Scripts\python.exe"
-    if (-not (Test-Path $pip)) { Bad "venv created but pip.exe missing at $pip" }
-    else {
-        & $pip install --quiet --upgrade pip
-        & $pip install --quiet -r (Join-Path $Repo "clipkit\requirements.txt")
-        & $pip install --quiet piper-tts pillow
-        Ok "dependencies installed into clipkit\.venv"
-        Ok "av pinned below 16 - faster-whisper crashes on PyAV 16+"
+
+    $candidate = Join-Path $venv "Scripts\python.exe"
+    if (-not (Test-Path $candidate)) {
+        Bad "venv created but python.exe missing at $candidate"
+    } else {
+        $vpy = $candidate
+
+        # Every pip call goes through python.exe, never pip.exe. On Windows a
+        # running pip.exe is locked and cannot replace itself, which is why
+        # `pip install --upgrade pip` fails with "To modify pip, please run
+        # the following command".
+        & $vpy -m pip install --quiet --upgrade pip
+        if ($LASTEXITCODE -ne 0) { Warn "pip self-upgrade skipped - not required, carrying on" }
+
+        & $vpy -m pip install --quiet -r (Join-Path $Repo "clipkit\requirements.txt")
+        if ($LASTEXITCODE -ne 0) { Bad "installing clipkit\requirements.txt failed (exit $LASTEXITCODE)" }
+
+        & $vpy -m pip install --quiet piper-tts pillow pytest
+        if ($LASTEXITCODE -ne 0) { Bad "installing piper-tts / pillow / pytest failed (exit $LASTEXITCODE)" }
+
+        if ($Failed.Count -eq 0) {
+            Ok "dependencies installed into clipkit\.venv"
+            Ok "av pinned below 16 - faster-whisper crashes on PyAV 16+"
+        }
     }
 }
 
@@ -87,41 +116,46 @@ foreach ($d in @($Work, $Voice, (Join-Path $Work "videos"), (Join-Path $Work "as
 Ok "$Work  (videos, assets, voices)"
 
 # ---------------------------------------------------------------- 5. the voice
-if ($pip -and (Test-Path $pip)) {
+$onnx = Join-Path $Voice "en_US-lessac-medium.onnx"
+if ($vpy) {
     Step 5 "Narration voice"
-    $onnx = Join-Path $Voice "en_US-lessac-medium.onnx"
     if (Test-Path $onnx) { Ok "already downloaded" }
     else {
         Push-Location $Voice
         try {
-            & (Join-Path $Repo "clipkit\.venv\Scripts\python.exe") -m piper.download_voices en_US-lessac-medium
-            if (Test-Path $onnx) { Ok "en_US-lessac-medium (~63 MB)" } else { Bad "voice download produced no .onnx file" }
-        } catch { Bad "voice download failed: $_" } finally { Pop-Location }
+            & $vpy -m piper.download_voices en_US-lessac-medium
+            if (Test-Path $onnx) { Ok "en_US-lessac-medium (~63 MB)" }
+            else { Bad "voice download produced no .onnx file in $Voice" }
+        } catch {
+            Bad "voice download failed: $_"
+        } finally { Pop-Location }
     }
 }
 
 # ----------------------------------------------------------------- 6. the tests
-if ($pip -and (Test-Path $pip)) {
+if ($vpy) {
     Step 6 "Test suites"
-    $vpy = Join-Path $Repo "clipkit\.venv\Scripts\python.exe"
     foreach ($suite in @("clipkit\tests", "studio\tests", "ytscout\tests")) {
         $path = Join-Path $Repo $suite
         if (-not (Test-Path $path)) { Warn "$suite not found"; continue }
         $out = & $vpy -m pytest $path -q 2>&1 | Select-Object -Last 2
-        if ($LASTEXITCODE -eq 0) { Ok "$suite  $($out -join ' ')" } else { Bad "$suite failed: $($out -join ' ')" }
+        if ($LASTEXITCODE -eq 0) { Ok "$suite  $($out -join ' ')" }
+        else { Bad "$suite failed: $($out -join ' ')" }
     }
 }
 
 # ------------------------------------------------------------- 7. voice sample
-if ($pip -and (Test-Path (Join-Path $Voice "en_US-lessac-medium.onnx"))) {
+if ($vpy -and (Test-Path $onnx)) {
     Step 7 "Voice sample"
     $sample = Join-Path $Work "voice-test.wav"
     $line = "The first diamond you ever bought was priced by a company that also decided how many diamonds the world would see that year. This is how that worked, and why it stopped."
-    $piper = Join-Path $Repo "clipkit\.venv\Scripts\piper.exe"
-    if (Test-Path $piper) {
-        $line | & $piper -m (Join-Path $Voice "en_US-lessac-medium.onnx") -f $sample
-        if (Test-Path $sample) { Ok "wrote $sample" } else { Bad "piper produced no file" }
-    } else { Bad "piper.exe not found at $piper" }
+    try {
+        $line | & $vpy -m piper -m $onnx -f $sample
+        if (Test-Path $sample) { Ok "wrote $sample" }
+        else { Bad "piper produced no file at $sample" }
+    } catch {
+        Bad "voice sample failed: $_"
+    }
 }
 
 # -------------------------------------------------------------------- summary
