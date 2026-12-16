@@ -68,7 +68,8 @@ def render_pillow(out: str, seconds: float) -> None:
 def remotion_cmd(out: str, seconds: float) -> list[str]:
     chrome = next((c for c in CHROME_CANDIDATES if c and Path(c).exists()), None)
     cmd = ["npx", "remotion", "render", "src/index.jsx", "Stat", out,
-           "--concurrency", str(os.cpu_count() or 4), "--frames", f"0-{int(round(seconds * FPS)) - 1}"]
+           "--concurrency", str(os.cpu_count() or 4),
+           "--crf", "20", "--pixel-format", "yuv420p", "--codec", "h264", "--frames", f"0-{int(round(seconds * FPS)) - 1}"]
     if chrome:
         cmd += ["--browser-executable", chrome]
     return cmd
@@ -124,7 +125,7 @@ def measure(cmd: list[str], cwd: Path | None = None) -> tuple[float, float]:
 def probe(path: str) -> dict:
     r = subprocess.run(
         ["ffprobe", "-v", "error", "-select_streams", "v:0", "-count_frames",
-         "-show_entries", "stream=codec_name,width,height,r_frame_rate,nb_read_frames,duration",
+         "-show_entries", "stream=codec_name,profile,pix_fmt,width,height,r_frame_rate,time_base,nb_read_frames,duration",
          "-of", "json", path], capture_output=True, text=True, check=True)
     return json.loads(r.stdout)["streams"][0]
 
@@ -156,13 +157,17 @@ def main() -> None:
             else:
                 wall, rss = measure(remotion_cmd(out, a.seconds), cwd=REMOTION_DIR)
             info = probe(out)
+            # what concat -c copy needs to match: codec, pix_fmt, size, fps, timebase
             ok = (info["width"], info["height"]) == (W, H) and info["r_frame_rate"] == f"{FPS}/1" \
+                and info["codec_name"] == "h264" and info["pix_fmt"] == "yuv420p" \
                 and int(info["nb_read_frames"]) == int(round(a.seconds * FPS))
             results[name].append({"wall_s": wall, "s_per_s": wall / a.seconds, "peak_rss_mb": rss,
                                   "probe": info, "format_ok": ok})
             print(f"{name:9s} run {i + 1}: {wall:6.2f}s wall = {wall / a.seconds:5.2f}x realtime, "
                   f"peak RSS {rss:6.0f} MB, {info['width']}x{info['height']} {info['r_frame_rate']} "
-                  f"{info['nb_read_frames']} frames {'OK' if ok else 'BAD FORMAT'}")
+                  f"{info['nb_read_frames']} frames "
+                  f"{info['codec_name']}/{info['profile']}/{info['pix_fmt']} tb {info['time_base']} "
+                  f"{'OK' if ok else 'BAD FORMAT'}")
     for name, rs in results.items():
         if rs:
             v = sorted(r["s_per_s"] for r in rs)
