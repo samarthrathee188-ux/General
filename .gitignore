@@ -2,3 +2,6 @@ __pycache__/
 *.pyc
 .venv/
 thumbs/
+
+# superpowers SDD scratch (ledger, briefs, review packages)
+.superpowers/
