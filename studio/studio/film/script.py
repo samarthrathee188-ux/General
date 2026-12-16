@@ -1,0 +1,169 @@
+"""Parse a .film.md script into beats.
+
+A beat is one visual plus the narration spoken over it. The format is
+Markdown so a person and Claude can both write it without a schema:
+
+    ---
+    title: The Diamond Crash Nobody in the Trade Will Talk About
+    ---
+
+    ## Cold open
+
+    [img: images/01-rough.jpg]
+    In twenty twenty two a one carat rough stone sold for about...
+
+    [card: ROUGH DIAMOND PRICES | 2022 to 2026 | down 74 per cent]
+    That is not a correction. That is a collapse.
+
+Directives
+    [img: path]              still image, held with a slow push-in
+    [card: A | B | C]        full-frame data card, up to three lines
+    [title: TEXT | SUB]      chapter title card
+    ## Heading               chapter marker, written into the description
+
+A visual holds until the next directive, so one image can carry several
+paragraphs. Narration is everything that is not a directive or a heading.
+"""
+
+from __future__ import annotations
+
+import re
+from dataclasses import dataclass, field
+from pathlib import Path
+
+DIRECTIVE = re.compile(r"^\[(img|card|title)\s*:\s*(.+?)\]\s*$", re.I)
+HEADING = re.compile(r"^##\s+(.+?)\s*$")
+FRONT = re.compile(r"\A---\s*\n(.*?)\n---\s*\n", re.S)
+
+
+class ScriptError(ValueError):
+    pass
+
+
+@dataclass
+class Beat:
+    kind: str                 # "img" | "card" | "title"
+    value: str                # path, or the card's raw "A | B | C"
+    text: str = ""            # narration spoken over this visual
+    chapter: str | None = None
+    index: int = 0
+
+    @property
+    def lines(self) -> list[str]:
+        """Card and title text, split on the pipe."""
+        return [p.strip() for p in self.value.split("|") if p.strip()]
+
+    @property
+    def words(self) -> int:
+        return len(self.text.split())
+
+
+@dataclass
+class FilmScript:
+    title: str
+    beats: list[Beat] = field(default_factory=list)
+    meta: dict[str, str] = field(default_factory=dict)
+
+    @property
+    def words(self) -> int:
+        return sum(b.words for b in self.beats)
+
+    @property
+    def estimated_minutes(self) -> float:
+        # Measured: piper en_US-lessac-medium at default settings runs
+        # 179 wpm over a 1,940-word script. Real durations replace this as
+        # soon as the narration is generated.
+        return self.words / 179.0
+
+    def chapters(self) -> list[str]:
+        seen, out = set(), []
+        for b in self.beats:
+            if b.chapter and b.chapter not in seen:
+                seen.add(b.chapter)
+                out.append(b.chapter)
+        return out
+
+
+def parse(text: str) -> FilmScript:
+    meta: dict[str, str] = {}
+    m = FRONT.match(text)
+    if m:
+        for line in m.group(1).splitlines():
+            if ":" in line:
+                k, v = line.split(":", 1)
+                meta[k.strip().lower()] = v.strip()
+        text = text[m.end():]
+
+    beats: list[Beat] = []
+    chapter: str | None = None
+    current: Beat | None = None
+    pending: list[str] = []
+
+    def flush() -> None:
+        # Only write when there is something to write. A heading flushes the
+        # beat above it, and the next directive flushes again straight after;
+        # an unconditional assignment would blank what the first one just set.
+        if current is not None and pending:
+            current.text = " ".join(" ".join(pending).split())
+        pending.clear()
+
+    for raw in text.splitlines():
+        line = raw.strip()
+        if not line:
+            continue
+
+        h = HEADING.match(line)
+        if h:
+            flush()
+            chapter = h.group(1)
+            continue
+
+        d = DIRECTIVE.match(line)
+        if d:
+            flush()
+            current = Beat(kind=d.group(1).lower(), value=d.group(2).strip(),
+                           chapter=chapter, index=len(beats))
+            beats.append(current)
+            continue
+
+        if line.startswith(("#", ">")):
+            continue  # other Markdown furniture is not narration
+
+        if current is None:
+            raise ScriptError(
+                f"narration before any visual directive: {line[:60]!r}. "
+                "Start the script with an [img: ...] or [title: ...] line."
+            )
+        pending.append(line)
+
+    flush()
+
+    if not beats:
+        raise ScriptError("no visual directives found - the script is empty")
+
+    title = meta.get("title") or "Untitled"
+    return FilmScript(title=title, beats=beats, meta=meta)
+
+
+def load(path: str | Path) -> FilmScript:
+    return parse(Path(path).read_text(encoding="utf-8"))
+
+
+def check(script: FilmScript, root: Path) -> list[str]:
+    """Problems worth stopping for, before anything is rendered."""
+    problems: list[str] = []
+    for b in script.beats:
+        if b.kind == "img":
+            p = (root / b.value).resolve()
+            if not p.exists():
+                problems.append(f"beat {b.index}: image not found - {b.value}")
+        else:
+            if not b.lines:
+                problems.append(f"beat {b.index}: {b.kind} has no text")
+            elif len(b.lines) > 3:
+                problems.append(
+                    f"beat {b.index}: {b.kind} has {len(b.lines)} lines; three is the most that reads"
+                )
+        if b.kind == "img" and not b.text:
+            problems.append(f"beat {b.index}: image with no narration over it")
+    return problems

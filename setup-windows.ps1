@@ -149,8 +149,12 @@ if ($vpy -and (Test-Path $onnx)) {
     Step 7 "Voice sample"
     $sample = Join-Path $Work "voice-test.wav"
     $line = "The first diamond you ever bought was priced by a company that also decided how many diamonds the world would see that year. This is how that worked, and why it stopped."
+    # piper takes -i (an input file). Piping text into a native process goes
+    # through the shell's encoding and mangles anything non-ASCII on Windows.
+    $lineFile = Join-Path $Work "voice-test.txt"
+    [System.IO.File]::WriteAllText($lineFile, $line, (New-Object System.Text.UTF8Encoding $false))
     try {
-        $line | & $vpy -m piper -m $onnx -f $sample
+        & $vpy -m piper -m $onnx -i $lineFile -f $sample
         if (Test-Path $sample) { Ok "wrote $sample" }
         else { Bad "piper produced no file at $sample" }
     } catch {
