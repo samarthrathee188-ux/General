@@ -91,19 +91,39 @@ minutes; A alone depends on judgement the pipeline cannot supply.
 
 ### Shape
 
-Three layers, composited by ffmpeg:
+**A graphic is its own beat, rendered full-frame.** *(My call. The first
+draft described graphics as a transparent overlay on a running shot. A
+review caught that this contradicts the existing architecture: in
+`script.py` any directive ends the current beat, and `build.py` joins
+per-beat MP4s with `ffmpeg -f concat -c copy`. Compositing onto a running
+beat would force a re-encode of that beat and break the cheap concat the
+whole viability argument rests on. Full-frame graphic beats are purely
+additive: `timeline`, `chapter_list`, `from_script` and `build_audio` keep
+working unchanged.)*
 
 ```
-  overlay layer   transparent motion graphics (WebM, VP9 + alpha)
-  base layer      stills with Ken Burns, or flat brand backgrounds
-  audio           narration + music bed + sound design, normalised to -14 LUFS
+  beat types   img (still + Ken Burns) | card (static) | title | GFX (animated)
+  audio        narration, plus later a bed and sound design, at -14 LUFS
 ```
 
-**Only the graphic moments are rendered as animation** — roughly two to
-three minutes of a twenty-minute film. Everything else is the existing fast
-path. This is the decision that makes the whole thing viable on four cores:
-a rebuild stays in minutes because ffmpeg compositing is cheap and only
-changed graphics re-render.
+**Only the graphic beats are rendered as animation** - roughly two to three
+minutes of a twenty-minute film. Everything else stays on the existing fast
+path, and unchanged graphics are cached between builds.
+
+**This also resolves narration timing.** The house rule "the count-up lands
+before the narration says the number" needs word-level timing, which this
+project does not have and has deliberately avoided (`captions.py` apportions
+cues by character count rather than transcribing our own narration). Because
+a graphic is its own beat, it simply precedes the narration beat that
+discusses it. The rule becomes an ordering fact, not a timing problem. No
+forced alignment, no new dependency, and no author-supplied offsets, which
+would have reintroduced exactly the per-episode human tuning that anti-goal
+one forbids.
+
+The one component that genuinely needs overlay-on-a-running-shot is `lower`
+(a source caption under continuing narration). It is therefore deferred to
+phase two, where it can be built with a per-beat re-encode confined to the
+beats that use it.
 
 ### Script surface
 
@@ -170,15 +190,70 @@ guidance:
 
 | Item | Per video |
 |---|---|
-| Narration | £0 |
-| Graphics render | £0 |
-| Music and sound design | £0 after the library is built |
-| Stock stills | £0 (CC0/CC BY, licence lines recorded) |
-| **Total** | **£0** |
+| Narration | GBP 0 |
+| Graphics render | GBP 0 |
+| Music and sound design | GBP 0 after the library is built |
+| Stock stills | GBP 0 (CC0/CC BY, licence lines recorded) |
+| **Total** | **GBP 0** |
 
-Estimated build on four cores: graphics render roughly real-time per second
-of animation, so ~3 minutes of graphics is ~3–5 minutes, plus the existing
-~8 minutes for a 20-minute assembly. A script-only edit re-renders nothing.
+**Render throughput is the one number here that is not measured, and
+`CLAUDE.md` says measured, not estimated.** Remotion drives headless
+Chromium frame by frame, and alpha encoding is slow; on four cores without a
+GPU it could plausibly run three to ten times slower than realtime rather
+than at realtime. If it is five times slower, three minutes of graphics is
+twenty minutes a build and the weekly cadence goal fails.
+
+*My call: the first step of the plan is a throughput benchmark, not a
+component.* Render one representative graphic at 1080p and measure. The
+renderer choice is contingent on that number:
+
+| Measured | Decision |
+|---|---|
+| Under about 2x realtime | Remotion, as designed |
+| Over about 2x realtime | Generate frames in Python (Pillow/cairo) and encode with ffmpeg, removing the Node and Chromium toolchain entirely |
+
+Building a ten-component Remotion library and then discovering the number
+would waste the library. A script-only edit re-renders nothing either way.
+
+### Shipping set
+
+*My call:* **five components ship first** - `stat`, `ledger`, `bars`,
+`quote` and `doc`. Those are the five video one actually uses. `line`,
+`delta`, `timeline`, `kinetic` and `lower` are phase two. Ten components
+built shallowly and five built to the standard of the house motion rules are
+weeks apart, and the anti-goal about rigid templates argues for depth over
+breadth.
+
+`doc` ships with a small helper (`film.py pick-rect <image>`) that opens the
+image, takes a click-drag and prints the directive line. Hand-measuring four
+normalised coordinates per highlight in an image editor is per-video manual
+design work, which anti-goal one forbids; without the helper, `doc` is not
+shippable.
+
+### Licensing
+
+Remotion is **not** MIT. Its free tier covers individuals, non-profits and
+for-profit organisations with **up to three employees**, commercial use
+included; larger organisations need a paid company licence, counted across
+all personnel whether or not they use it. Sources:
+https://github.com/remotion-dev/remotion/blob/main/LICENSE.md
+https://www.remotion.dev/pricing
+
+A solo operator running a monetised channel qualifies for free use today.
+**If Varnish ever becomes a company of four or more people, this needs
+revisiting** - recorded here so it is not discovered late. Inter is SIL OFL
+1.1 and its terms explicitly do not extend to documents produced with it, so
+the films need no font attribution.
+
+### Verification
+
+Built and verified on Linux here, where ffmpeg, Node and Chromium are
+present. The target is a four-core Windows laptop, which this session cannot
+reach, so the benchmark above is an **owner-run step with a go/no-go on the
+renderer**. Windows ffmpeg, headless Chromium and path handling stay
+unverified until then; `preflight()` already fails loudly on a missing
+libass and will be extended the same way.
+
 
 ### What is deliberately NOT in this pipeline
 
