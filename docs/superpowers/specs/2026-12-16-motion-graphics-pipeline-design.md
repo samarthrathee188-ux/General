@@ -1,7 +1,7 @@
 # Varnish motion-graphics pipeline — design
 
 **Date:** 16 December 2026
-**Status:** awaiting approval
+**Status:** approved 16 December 2026
 
 ## Intent and why
 
@@ -51,6 +51,23 @@ watchable film.
   not cost credits to assemble, or the weekly cadence dies with the budget.
 - **Motion for its own sake.** If a graphic does not make a number clearer, it
   is decoration, and decoration on a documentary reads as cheap.
+
+## Decisions the owner made
+
+**Video one ships first, on the existing static path.** It is not held back
+for this pipeline. The script is finished and sourced; a published film and
+a real retention graph teach things no amount of tooling will. The
+components are then applied to video two, and video one can be re-rendered
+later if wanted, since its script does not change. This makes backward
+compatibility with `[card:]` **load-bearing, not a courtesy**.
+
+**Varnish films carry a music bed.** A quiet one, ducked 12 dB under
+narration, drawn from a CC0 library built once and reused. Over twenty
+minutes, silence under a synthetic voice gets wearing. This is a new
+editorial decision for the channel, recorded here because nothing previously
+settled it, and it means the measured -14.4 LUFS master has to be
+re-measured: loudnorm after sidechain ducking does not behave like loudnorm
+over bare narration.
 
 ## Constraints
 
