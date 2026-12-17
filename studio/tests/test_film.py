@@ -220,3 +220,180 @@ def test_unknown_gfx_component_is_a_check_problem():
 def test_existing_directives_are_unchanged():
     s = parse("[card: A | B]\nWords.\n[title: T | sub]\nMore.")
     assert [b.kind for b in s.beats] == ["card", "title"]
+
+
+# --- gfx wiring (Task 7) ----------------------------------------------------
+# Written first (TDD): RED before build.py/script.py knew how to render or
+# validate a gfx beat. Tests marked "after" were added once the code worked.
+
+import json  # noqa: E402
+import subprocess  # noqa: E402
+
+from studio.film import build as build_mod  # noqa: E402
+from studio.film.build import BuildError, render_beat  # noqa: E402
+from studio.film.graphics import GraphicError  # noqa: E402
+
+
+def _probe(p):
+    out = subprocess.run(
+        ["ffprobe", "-v", "error", "-select_streams", "v:0", "-count_frames",
+         "-show_entries", "stream=codec_name,pix_fmt,width,height,r_frame_rate,nb_read_frames",
+         "-of", "json", str(p)], capture_output=True, text=True, check=True).stdout
+    return json.loads(out)["streams"][0]
+
+
+def _gfx_beat(text="Some narration for the graphic."):
+    return parse(f"[gfx: stat | value=127 | label=PER CARAT]\n{text}\n").beats[0]
+
+
+def test_gfx_beat_renders_a_part_of_its_narration_length(tmp_path):
+    spec = FilmSpec()
+    tr = Track(Path("x.wav"), 3.0, 10)
+    part = render_beat(_gfx_beat(), tr, tmp_path, tmp_path, spec)
+    assert part.name == "part_000.mp4"
+    s = _probe(part)
+    assert (s["codec_name"], s["pix_fmt"], s["width"], s["height"]) == ("h264", "yuv420p", 1920, 1080)
+    assert s["r_frame_rate"] == "30/1"
+    assert int(s["nb_read_frames"]) == round((3.0 + spec.tail) * 30)
+
+
+def test_silent_gfx_beat_uses_card_hold(tmp_path):
+    s = _probe(render_beat(_gfx_beat(""), None, tmp_path, tmp_path, FilmSpec()))
+    assert int(s["nb_read_frames"]) == round(FilmSpec().card_hold * 30)
+
+
+def test_gfx_part_is_reused_when_the_directive_is_unchanged(tmp_path):
+    tr = Track(Path("x.wav"), 2.0, 10)
+    render_beat(_gfx_beat(), tr, tmp_path, tmp_path, FilmSpec())
+    cached = list(tmp_path.glob("gfx_*.mp4"))
+    assert len(cached) == 1
+    before = cached[0].stat().st_mtime_ns
+    (tmp_path / "part_000.mp4").unlink()
+    render_beat(_gfx_beat(), tr, tmp_path, tmp_path, FilmSpec())
+    assert cached[0].stat().st_mtime_ns == before
+    assert (tmp_path / "part_000.mp4").exists()      # copied back under its part name
+
+
+def test_gfx_part_rerenders_when_narration_length_changes(tmp_path):
+    render_beat(_gfx_beat(), Track(Path("x.wav"), 2.0, 10), tmp_path, tmp_path, FilmSpec())
+    render_beat(_gfx_beat(), Track(Path("x.wav"), 3.0, 10), tmp_path, tmp_path, FilmSpec())
+    assert len(list(tmp_path.glob("gfx_*.mp4"))) == 2
+
+
+def _doc_beat(page):
+    return parse(f"[gfx: doc | src={page} | highlight=0.1,0.1,0.3,0.05]\nA line.\n").beats[0]
+
+
+def test_doc_src_resolves_against_script_root_not_cwd(tmp_path, monkeypatch):
+    from PIL import Image
+    root = tmp_path / "script_dir"
+    (root / "images").mkdir(parents=True)
+    Image.new("RGB", (800, 1000), "white").save(root / "images" / "page.jpg")
+    elsewhere = tmp_path / "elsewhere"
+    elsewhere.mkdir()
+    monkeypatch.chdir(elsewhere)
+    work = tmp_path / "work"
+    work.mkdir()
+    part = render_beat(_doc_beat("images/page.jpg"), Track(Path("x.wav"), 4.0, 10),
+                       root, work, FilmSpec())
+    assert part.exists()
+
+
+def test_replacing_a_page_image_in_place_rerenders(tmp_path):
+    from PIL import Image
+    page = tmp_path / "page.jpg"
+    Image.new("RGB", (800, 1000), "white").save(page)
+    work = tmp_path / "work"
+    work.mkdir()
+    tr = Track(Path("x.wav"), 4.0, 10)
+    render_beat(_doc_beat("page.jpg"), tr, tmp_path, work, FilmSpec())
+    Image.new("RGB", (800, 1000), "black").save(page)      # same path, new content
+    render_beat(_doc_beat("page.jpg"), tr, tmp_path, work, FilmSpec())
+    assert len(list(work.glob("gfx_*.mp4"))) == 2
+
+
+def test_gfx_part_with_wrong_dimensions_fails_loudly(monkeypatch, tmp_path):
+    real = build_mod.render_graphic
+
+    def wrong(spec, out, style=None):
+        spec.width, spec.height = 1280, 720
+        return real(spec, out, style)
+
+    monkeypatch.setattr(build_mod, "render_graphic", wrong)
+    with pytest.raises(BuildError, match=r"expected .*1920x1080.* got .*1280x720"):
+        render_beat(_gfx_beat(), Track(Path("x.wav"), 2.0, 10), tmp_path, tmp_path, FilmSpec())
+    assert not list(tmp_path.glob("gfx_*.mp4"))            # a bad render is never cached
+
+
+def test_gfx_part_with_wrong_pixel_format_fails_loudly(monkeypatch, tmp_path):
+    real = build_mod.render_graphic
+
+    def full_range(spec, out, style=None):
+        real(spec, out, style)
+        bad = Path(out).with_name("bad.mp4")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(out),
+                        "-pix_fmt", "yuvj420p", str(bad)], check=True)
+        bad.replace(out)
+        return out
+
+    monkeypatch.setattr(build_mod, "render_graphic", full_range)
+    with pytest.raises(BuildError, match=r"pix_fmt.*expected yuv420p"):
+        render_beat(_gfx_beat(), Track(Path("x.wav"), 2.0, 10), tmp_path, tmp_path, FilmSpec())
+
+
+def test_unknown_beat_kind_fails_instead_of_rendering_a_card(tmp_path):
+    from studio.film.script import Beat
+    with pytest.raises(BuildError, match="beat 4: unknown beat kind 'piechart'"):
+        render_beat(Beat(kind="piechart", value="a | b", index=4), None, tmp_path, tmp_path, FilmSpec())
+
+
+def test_cards_render_refuses_an_unknown_kind(tmp_path):
+    from studio.film.cards import render
+    with pytest.raises(ValueError, match="unknown card kind 'gfx'"):
+        render("gfx", ["x"], tmp_path / "c.jpg")
+
+
+def test_check_reports_missing_gfx_argument_with_beat_number():
+    s = parse("[img: a.jpg]\nWords.\n[gfx: stat | label=X]\nSome words here.\n")
+    problems = check(s, Path("."))
+    assert any(p.startswith("beat 1:") and "value" in p for p in problems), problems
+
+
+def test_check_reports_malformed_gfx_arg():
+    s = parse("[gfx: stat | oops]\nWords.\n")
+    assert any("beat 0" in p and "expected key=value" in p for p in check(s, Path(".")))
+
+
+def test_check_flags_doc_beat_too_short_and_says_how_many_words(tmp_path):
+    from PIL import Image
+    Image.new("RGB", (200, 300), "white").save(tmp_path / "p.jpg")
+    s = parse("[gfx: doc | src=p.jpg | highlight=0.1,0.1,0.3,0.05]\nToo short.\n")
+    problems = check(s, tmp_path)
+    msg = next(p for p in problems if "beat 0" in p)
+    assert "2.4" in msg and "about 7 words" in msg and "has 2" in msg, msg
+
+
+def test_check_passes_doc_beat_with_enough_words(tmp_path):
+    from PIL import Image
+    Image.new("RGB", (200, 300), "white").save(tmp_path / "p.jpg")
+    s = parse("[gfx: doc | src=p.jpg | highlight=0.1,0.1,0.3,0.05]\n"
+              "This page shows the price the dealer wrote down.\n")
+    assert check(s, tmp_path) == []
+
+
+def test_check_passes_silent_doc_beat(tmp_path):
+    from PIL import Image
+    Image.new("RGB", (200, 300), "white").save(tmp_path / "p.jpg")
+    s = parse("[gfx: doc | src=p.jpg | highlight=0.1,0.1,0.3,0.05]\n")
+    assert check(s, tmp_path) == []
+
+
+def test_preflight_warns_when_inter_is_missing(monkeypatch):
+    monkeypatch.setattr(build_mod, "_inter_installed", lambda: False)
+    assert any("Inter" in p for p in build_mod.preflight())
+
+
+def test_one_beat_gfx_part_joins_by_concat(tmp_path):
+    part = render_beat(_gfx_beat(), Track(Path("x.wav"), 2.0, 10), tmp_path, tmp_path, FilmSpec())
+    out = build_mod._concat([part], tmp_path / "video.mp4", tmp_path, "list")
+    assert int(_probe(out)["nb_read_frames"]) == round((2.0 + 0.35) * 30)

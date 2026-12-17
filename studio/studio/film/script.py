@@ -28,6 +28,7 @@ paragraphs. Narration is everything that is not a directive or a heading.
 
 from __future__ import annotations
 
+import math
 import re
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -158,6 +159,34 @@ def load(path: str | Path) -> FilmScript:
     return parse(Path(path).read_text(encoding="utf-8"))
 
 
+WPM = 179.0       # measured Piper rate, CLAUDE.md
+TAIL = 0.35       # FilmSpec.tail
+CARD_HOLD = 3.0   # FilmSpec.card_hold
+
+
+def _check_gfx(b: Beat, root: Path) -> list[str]:
+    """Validate a graphic's arguments now, so a bad one fails here and not
+    twenty minutes into a render. No narration audio exists yet, so the beat's
+    length is estimated from its word count."""
+    from .graphics import DOC_MIN_SECONDS, GraphicError, beat_spec
+
+    est = (b.words / WPM) * 60.0 + TAIL if b.words else CARD_HOLD
+    try:
+        # Validate everything else at a length that cannot trip the duration
+        # rule, so the duration problem is reported once, in plain words.
+        beat_spec(b, root, max(est, DOC_MIN_SECONDS)).validate()
+    except GraphicError as e:
+        return [f"beat {b.index}: {e}"]
+    if b.component == "doc" and est < DOC_MIN_SECONDS:
+        need = math.ceil((DOC_MIN_SECONDS - TAIL) / 60.0 * WPM)
+        return [
+            f"beat {b.index}: doc needs at least {DOC_MIN_SECONDS:.1f} s on screen to be "
+            f"readable, but its narration has {b.words} words (about {est:.1f} s). "
+            f"Write about {need} words for it (add roughly {need - b.words} more)."
+        ]
+    return []
+
+
 def check(script: FilmScript, root: Path) -> list[str]:
     """Problems worth stopping for, before anything is rendered."""
     problems: list[str] = []
@@ -172,6 +201,8 @@ def check(script: FilmScript, root: Path) -> list[str]:
                     f"beat {b.index}: unknown graphic '{b.component}'; "
                     f"expected one of {sorted(GFX_COMPONENTS)}"
                 )
+            else:
+                problems.extend(_check_gfx(b, root))
         else:
             if not b.lines:
                 problems.append(f"beat {b.index}: {b.kind} has no text")

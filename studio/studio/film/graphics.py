@@ -742,6 +742,20 @@ def _frames_doc(spec: GraphicSpec, style: CardStyle) -> Iterator[bytes]:
 register("doc", validate=_validate_doc, frames=_frames_doc)
 
 
+# ------------------------------------------------------------ from a beat ---
+def beat_spec(beat, root: Path, seconds: float,
+              width: int = 1920, height: int = 1080, fps: int = 30) -> GraphicSpec:
+    """Build a GraphicSpec from a gfx beat. Raises GraphicError on bad args.
+
+    A `src` path is made absolute against the script's directory (as `img`
+    beats are), never the working directory."""
+    args = parse_args(beat.lines)
+    if args.get("src", "").strip():
+        args["src"] = str((Path(root) / args["src"].strip()).resolve())
+    return GraphicSpec(beat.component, args, seconds=seconds,
+                       width=width, height=height, fps=fps)
+
+
 # ---------------------------------------------------------------- render ---
 def render_graphic(spec: GraphicSpec, out: Path, style: CardStyle | None = None) -> Path:
     """Write a silent MP4 of exactly spec.seconds. Validates first."""

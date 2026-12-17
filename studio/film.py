@@ -54,10 +54,19 @@ def _load(path: str):
         raise SystemExit(f"script error: {e}")
 
 
+def _split_warnings(items):
+    """preflight lines starting 'warning:' are shown but never block a build."""
+    return ([i for i in items if not i.startswith("warning:")],
+            [i for i in items if i.startswith("warning:")])
+
+
 def cmd_check(a) -> int:
     script = _load(a.script)
     root = Path(a.script).resolve().parent
     problems = check(script, root) + preflight()
+    problems, warns = _split_warnings(problems)
+    for w in warns:
+        print(f"  ! {w}")
 
     print(f"{script.title}")
     print(f"  beats      {len(script.beats)}")
@@ -124,7 +133,9 @@ def cmd_narrate(a) -> int:
 def cmd_build(a) -> int:
     script = _load(a.script)
     root = Path(a.script).resolve().parent
-    problems = check(script, root) + preflight()
+    problems, warns = _split_warnings(check(script, root) + preflight())
+    for w in warns:
+        print(f"  ! {w}")
     if problems:
         print("Refusing to build:")
         for p in problems:
@@ -146,7 +157,7 @@ def cmd_build(a) -> int:
     t0 = time.time()
     for b, tr in zip(script.beats, tracks):
         part = work / f"part_{b.index:03d}.mp4"
-        if not part.exists() or a.fresh:
+        if not part.exists() or a.fresh or b.kind == "gfx":  # gfx has its own cache
             render_beat(b, tr, root, work, spec)
         parts.append(part)
         if not a.quiet:
