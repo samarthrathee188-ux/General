@@ -19,6 +19,7 @@ Directives
     [img: path]              still image, held with a slow push-in
     [card: A | B | C]        full-frame data card, up to three lines
     [title: TEXT | SUB]      chapter title card
+    [gfx: NAME | k=v | ...]  animated graphic (parsed and checked here; rendered later)
     ## Heading               chapter marker, written into the description
 
 A visual holds until the next directive, so one image can carry several
@@ -31,7 +32,8 @@ import re
 from dataclasses import dataclass, field
 from pathlib import Path
 
-DIRECTIVE = re.compile(r"^\[(img|card|title)\s*:\s*(.+?)\]\s*$", re.I)
+DIRECTIVE = re.compile(r"^\[(img|card|title|gfx)\s*:\s*(.+?)\]\s*$", re.I)
+GFX_COMPONENTS = frozenset({"stat", "ledger", "bars", "quote", "doc"})
 HEADING = re.compile(r"^##\s+(.+?)\s*$")
 FRONT = re.compile(r"\A---\s*\n(.*?)\n---\s*\n", re.S)
 
@@ -42,16 +44,23 @@ class ScriptError(ValueError):
 
 @dataclass
 class Beat:
-    kind: str                 # "img" | "card" | "title"
+    kind: str                 # "img" | "card" | "title" | "gfx"
     value: str                # path, or the card's raw "A | B | C"
     text: str = ""            # narration spoken over this visual
     chapter: str | None = None
     index: int = 0
 
     @property
+    def component(self) -> str:
+        """The graphic's name: the word before the first pipe. Gfx beats only."""
+        return self.value.split("|", 1)[0].strip().lower()
+
+    @property
     def lines(self) -> list[str]:
-        """Card and title text, split on the pipe."""
-        return [p.strip() for p in self.value.split("|") if p.strip()]
+        """Card and title text, split on the pipe. For a gfx beat, the parts
+        after the component name."""
+        parts = [p.strip() for p in self.value.split("|") if p.strip()]
+        return parts[1:] if self.kind == "gfx" else parts
 
     @property
     def words(self) -> int:
@@ -157,6 +166,12 @@ def check(script: FilmScript, root: Path) -> list[str]:
             p = (root / b.value).resolve()
             if not p.exists():
                 problems.append(f"beat {b.index}: image not found - {b.value}")
+        elif b.kind == "gfx":
+            if b.component not in GFX_COMPONENTS:
+                problems.append(
+                    f"beat {b.index}: unknown graphic '{b.component}'; "
+                    f"expected one of {sorted(GFX_COMPONENTS)}"
+                )
         else:
             if not b.lines:
                 problems.append(f"beat {b.index}: {b.kind} has no text")

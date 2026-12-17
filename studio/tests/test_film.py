@@ -202,3 +202,21 @@ def test_split_keeps_sentences_whole_when_they_fit():
 
 if __name__ == "__main__":
     raise SystemExit(pytest.main([__file__, "-v"]))
+
+
+def test_gfx_directive_parses_component_and_args():
+    s = parse("[gfx: stat | value=127 | label=PER CARAT]\nNarration.")
+    assert s.beats[0].kind == "gfx"
+    assert s.beats[0].component == "stat"
+    assert s.beats[0].lines == ["value=127", "label=PER CARAT"]
+
+
+def test_unknown_gfx_component_is_a_check_problem():
+    s = parse("[gfx: piechart | value=1]\nWords.")
+    problems = check(s, Path("."))
+    assert any("piechart" in p and "beat 0" in p for p in problems)
+
+
+def test_existing_directives_are_unchanged():
+    s = parse("[card: A | B]\nWords.\n[title: T | sub]\nMore.")
+    assert [b.kind for b in s.beats] == ["card", "title"]
