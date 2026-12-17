@@ -206,6 +206,133 @@ def _frames_stat(spec: GraphicSpec, style: CardStyle) -> Iterator[bytes]:
 register("stat", validate=_validate_stat, frames=_frames_stat)
 
 
+# ---------------------------------------------------------------- ledger ---
+LEDGER_TOLERANCE = 0.01
+RULE_SECONDS = 0.5       # the rule draws left to right over this
+MINUS = "\u2212"         # a true minus, not a hyphen: costs read as costs
+
+
+def _parse_rows(raw: str) -> list[tuple[str, float]]:
+    rows: list[tuple[str, float]] = []
+    for part in (p for p in raw.split(";") if p.strip()):
+        label, sep, val = part.rpartition("=")
+        if not sep or not label.strip():
+            raise GraphicError(f"ledger: bad row {part.strip()!r}; expected LABEL=NUMBER")
+        try:
+            n = _number(val.strip())
+        except ValueError:
+            raise GraphicError(
+                f"ledger: row {label.strip()!r} needs a number, got {val.strip()!r}") from None
+        if n != n or n in (float("inf"), float("-inf")):
+            raise GraphicError(f"ledger: row {label.strip()!r} must be finite, got {val.strip()!r}")
+        rows.append((label.strip(), n))
+    return rows
+
+
+def _fmt_sum(n: float) -> str:
+    return f"{n:,.2f}".rstrip("0").rstrip(".")
+
+
+def _validate_ledger(spec: GraphicSpec) -> None:
+    rows = _parse_rows(spec.args.get("rows", ""))
+    if not rows:
+        raise GraphicError("ledger: rows is required (LABEL=NUMBER;LABEL=NUMBER;...)")
+    raw = spec.args.get("total", "").strip()
+    try:
+        total = _number(raw)
+    except ValueError:
+        raise GraphicError(f"ledger: total must be a number, got {raw!r}" if raw
+                           else "ledger: total is required (a number)") from None
+    if total != total or total in (float("inf"), float("-inf")):
+        raise GraphicError(f"ledger: total must be a finite number, got {raw!r}")
+    # The guard. A ledger that animates arithmetic which does not add up
+    # publishes a false figure with full visual confidence. No bypass.
+    computed = sum(v for _, v in rows)
+    if abs(computed - total) > LEDGER_TOLERANCE:
+        raise GraphicError(
+            f"ledger: rows sum to {_fmt_sum(computed)}, but total says {_fmt_sum(total)}; "
+            f"refusing to render arithmetic that does not add up"
+        )
+
+
+def _signed(n: float, decimals: int, unit: str) -> str:
+    body = _format(abs(n), decimals, True)
+    return f"{MINUS if n < 0 else ''}{unit}{body}"
+
+
+def _decimals(raw: str) -> int:
+    return len(raw.split(".", 1)[1]) if "." in raw else 0
+
+
+def _frames_ledger(spec: GraphicSpec, style: CardStyle) -> Iterator[bytes]:
+    rows = _parse_rows(spec.args["rows"])
+    raw_vals = [p.rpartition("=")[2].strip() for p in spec.args["rows"].split(";") if p.strip()]
+    total_raw = spec.args["total"].strip()
+    total = _number(total_raw)
+    dec = max([_decimals(r) for r in raw_vals] + [_decimals(total_raw)])
+    unit = spec.args.get("unit", "").strip()
+    caption = spec.args.get("label", "").strip().upper()
+    W, H = spec.width, spec.height
+    n = len(rows)
+
+    # Fit n rows plus the total row between 12% and 86% of the frame height.
+    row_h = min(H * 0.115, (H * 0.60) / (n + 1.6))
+    fsize = int(row_h * 0.52)
+    font = _font(FONTS_BODY, fsize)
+    tfont = _font(FONTS, int(fsize * 1.45))
+    cap_font = _font(FONTS_BODY, int(H * 0.038))
+    tracking = H * 0.006
+    left, right = W * 0.22, W * 0.78
+    top = H * 0.5 - (row_h * (n + 1.6) + (H * 0.07 if caption else 0)) / 2
+    rule_y = top + row_h * n + row_h * 0.15
+    total_y = rule_y + row_h * 0.35
+    cap_y = total_y + row_h * 1.45
+
+    rule_start = (n - 1) * STAGGER + ENTRANCE          # after the last row lands
+    total_start = rule_start + RULE_SECONDS
+    total_index = round(total_start / STAGGER)         # the total's slot in the cascade
+    total_text = _signed(total, dec, unit)
+    row_text = [_signed(v, dec, unit) for _, v in rows]
+
+    n_frames = max(1, round(spec.seconds * spec.fps))
+    last_key, last_bytes = None, b""
+    for f in range(n_frames):
+        t = f / spec.fps
+        ops = [entrance(t, i) for i in range(n)]
+        rule_p = ease_out_cubic((t - rule_start) / RULE_SECONDS)
+        tot = entrance(t, total_index)
+        cap = entrance(t, total_index + 1)
+        key = (tuple((round(a, 3), round(d, 1)) for a, d in ops), round(rule_p, 3),
+               round(tot[0], 3), round(tot[1], 1), round(cap[0], 3), round(cap[1], 1))
+        if key != last_key:     # during the hold nothing changes: reuse the frame
+            img = Image.new("RGB", (W, H), style.ink)
+            d = ImageDraw.Draw(img)
+            for i, ((label, _), txt) in enumerate(zip(rows, row_text)):
+                a, dy = ops[i]
+                y = top + i * row_h + dy
+                d.text((left, y), label.upper(), font=font, fill=_mix(style.muted, style.ink, a))
+                d.text((right - d.textlength(txt, font=font), y), txt, font=font,
+                       fill=_mix(style.text, style.ink, a))
+            if rule_p > 0:
+                d.rectangle([left, rule_y, left + (right - left) * rule_p, rule_y + 3],
+                            fill=style.muted)
+            a, dy = tot
+            if a > 0:
+                d.text((left, total_y + dy), "TOTAL", font=font, fill=_mix(style.muted, style.ink, a))
+                d.text((right - d.textlength(total_text, font=tfont), total_y + dy - fsize * 0.2 ),
+                       total_text, font=tfont, fill=_mix(style.lacquer, style.ink, a))
+            a, dy = cap
+            if caption and a > 0:
+                cw = _tracked_width(d, caption, cap_font, tracking)
+                _tracked(d, ((W - cw) / 2, cap_y + dy), caption, cap_font,
+                         _mix(style.muted, style.ink, a), tracking)
+            last_key, last_bytes = key, img.tobytes()
+        yield last_bytes
+
+
+register("ledger", validate=_validate_ledger, frames=_frames_ledger)
+
+
 # ---------------------------------------------------------------- render ---
 def render_graphic(spec: GraphicSpec, out: Path, style: CardStyle | None = None) -> Path:
     """Write a silent MP4 of exactly spec.seconds. Validates first."""

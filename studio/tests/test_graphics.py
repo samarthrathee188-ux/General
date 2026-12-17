@@ -73,3 +73,22 @@ def test_ffmpeg_failure_is_a_graphic_error_carrying_stderr(tmp_path):
     spec = GraphicSpec("stat", {"value": "1"}, seconds=2.0, width=1921)
     with pytest.raises(GraphicError, match="(?i)not divisible|width"):
         render_graphic(spec, tmp_path / "bad.mp4")
+
+
+def test_ledger_renders(tmp_path):
+    spec = GraphicSpec("ledger", {
+        "rows": "REVENUE=127;UNIT COST=-86;ROYALTIES=-3;OTHER=-48",
+        "total": "-10", "unit": "$", "label": "PER CARAT, 2025"}, seconds=8.0)
+    out = render_graphic(spec, tmp_path / "l.mp4")
+    assert abs(probe_seconds(out) - 8.0) < 0.07
+    assert probe_size(out) == (1920, 1080)
+    st = probe_stream(out)
+    assert st["pix_fmt"] == "yuv420p"
+    assert st["codec_name"] == "h264"
+    assert st["r_frame_rate"] == "30/1"
+
+
+def test_ledger_refuses_rows_that_do_not_sum_to_the_total():
+    spec = GraphicSpec("ledger", {"rows": "A=10;B=5", "total": "20"}, seconds=6.0)
+    with pytest.raises(GraphicError, match="15"):
+        spec.validate()
