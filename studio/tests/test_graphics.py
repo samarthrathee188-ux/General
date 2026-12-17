@@ -100,3 +100,94 @@ def test_ledger_total_label_is_overridable(tmp_path):
         "total": "-10", "unit": "$", "total_label": "MARGIN"}, seconds=4.0)
     out = render_graphic(spec, tmp_path / "m.mp4")
     assert abs(probe_seconds(out) - 4.0) < 0.07
+
+
+REAL_ROWS = "REVENUE=127;UNIT COST=-86;ROYALTIES=-3;OTHER=-48"
+
+
+def _ledger(rows, total=None, **extra):
+    args = {"rows": rows, **extra}
+    if total is not None:
+        args["total"] = total
+    return GraphicSpec("ledger", args, seconds=6.0)
+
+
+def test_render_graphic_itself_refuses_and_writes_no_file(tmp_path):
+    out = tmp_path / "bad.mp4"
+    with pytest.raises(GraphicError, match="15"):
+        render_graphic(_ledger("A=10;B=5", "20"), out)
+    assert not out.exists()
+
+
+@pytest.mark.parametrize("rows,total", [
+    ("", "10"),                    # empty rows
+    ("A=10;B=oops", "10"),         # non-numeric row value
+    ("A=10;B=5", None),            # missing total
+    ("A=10;B=5", "fifteen"),       # non-numeric total
+    ("A=10;B=nan", "10"),          # NaN row
+    ("A=10;B=5", "inf"),           # infinite total
+])
+def test_ledger_refuses_bad_input(rows, total):
+    with pytest.raises(GraphicError):
+        _ledger(rows, total).validate()
+
+
+def test_ledger_tolerance_is_point_zero_one():
+    _ledger("A=10;B=5", "15.005").validate()       # within 0.01
+    _ledger("A=10;B=5", "15.01").validate()        # on the boundary
+    with pytest.raises(GraphicError):
+        _ledger("A=10;B=5", "15.02").validate()    # clearly past it
+
+
+def test_ledger_the_real_table_from_video_one_validates():
+    _ledger(REAL_ROWS, "-10").validate()
+    with pytest.raises(GraphicError, match="-10"):   # sign error must not slip through
+        _ledger(REAL_ROWS, "10").validate()
+
+
+def test_ledger_decimal_rows_sum_without_float_drift():
+    _ledger("A=0.1;B=0.2;C=0.3", "0.6").validate()
+    _ledger("A=1,000.10;B=-0.20", "999.90").validate()
+
+
+def _last_frame(spec):
+    from PIL import Image
+    from studio.film.graphics import _REGISTRY, CardStyle
+    spec.validate()
+    frame = b""
+    for frame in _REGISTRY[spec.component].frames(
+            spec, CardStyle(size=(spec.width, spec.height))):
+        pass
+    return Image.frombytes("RGB", (spec.width, spec.height), frame)
+
+
+def _lacquer_box(img):
+    px = img.load()
+    hits = [(x, y) for y in range(img.height) for x in range(img.width)
+            if px[x, y][0] > 180 and px[x, y][1] < 70 and px[x, y][2] < 70]
+    assert hits, "no lacquer pixels on screen at all"
+    xs, ys = zip(*hits)
+    return min(xs), min(ys), max(xs), max(ys)
+
+
+def test_ledger_lacquer_is_only_the_total():
+    spec = _ledger(REAL_ROWS, "-10", unit="$", label="PER CARAT, 2025",
+                   total_label="MARGIN")
+    img = _last_frame(spec)
+    x0, y0, x1, y1 = _lacquer_box(img)
+    # the rows and the rule sit above y=670 at 1080p; the caption sits below 850
+    assert y0 > 670 and y1 < 850
+    assert x0 > img.width // 2          # the figure, right-aligned; not the label
+    # and nothing above the rule is lacquer
+    px = img.load()
+    assert not any(px[x, y][0] > 180 and px[x, y][1] < 70 and px[x, y][2] < 70
+                   for y in range(0, 670) for x in range(img.width))
+
+
+def test_ledger_total_label_changes_what_is_drawn():
+    a = _last_frame(_ledger(REAL_ROWS, "-10", unit="$"))
+    b = _last_frame(_ledger(REAL_ROWS, "-10", unit="$", total_label="MARGIN"))
+    left = (0, 700, 960, 800)
+    assert a.crop(left).tobytes() != b.crop(left).tobytes()
+    right = (960, 0, 1920, 1080)
+    assert a.crop(right).tobytes() == b.crop(right).tobytes()
