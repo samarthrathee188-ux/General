@@ -16,7 +16,7 @@ import subprocess
 from dataclasses import dataclass, field
 from pathlib import Path
 
-from . import graphics
+from . import cards, graphics
 from .cards import FONTS
 from .cards import render as render_card
 from .graphics import GraphicError, beat_spec, render_graphic
@@ -37,6 +37,7 @@ class FilmSpec:
     zoom: float = 1.10          # push-in across a still; 1.0 disables
     card_hold: float = 3.0      # seconds a silent card holds
     tail: float = 0.35          # breath added after each beat's narration
+    wpm: float = 179.0          # measured Piper rate; check() estimates with it
     loudness: float = -14.0     # LUFS; the level the platforms normalise to
     notes: list[str] = field(default_factory=list)
 
@@ -90,8 +91,13 @@ def _gfx_key(gspec: graphics.GraphicSpec) -> str:
                          f"{gspec.seconds:.3f}", gspec.width, gspec.height, gspec.fps]).encode())
     src = gspec.args.get("src")
     if src:
-        h.update(Path(src).read_bytes())
-    h.update(Path(graphics.__file__).read_bytes())
+        try:
+            h.update(Path(src).read_bytes())
+        except OSError as e:
+            raise GraphicError(f"{gspec.component}: cannot read src {src} ({e.strerror})") from e
+    # The components draw through cards' palette and font resolver too.
+    for mod in (graphics, cards):
+        h.update(Path(mod.__file__).read_bytes())
     return h.hexdigest()
 
 

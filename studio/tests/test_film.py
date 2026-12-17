@@ -427,3 +427,45 @@ def test_one_beat_gfx_part_joins_by_concat(tmp_path):
     out = build_mod._concat([part], tmp_path / "video.mp4", tmp_path, "list")
     assert int(_probe(out)["nb_read_frames"]) == round((2.0 + 0.35) * 30)
     assert _delta(_frame(out, 0.1), _frame(out, 1.0)) > 0.05      # the joined part still animates
+
+
+def test_format_guard_runs_on_the_cache_hit_path(monkeypatch, tmp_path):
+    tr = Track(Path("x.wav"), 2.0, 10)
+    render_beat(_gfx_beat(), tr, tmp_path, tmp_path, FilmSpec())
+    cached = next(tmp_path.glob("gfx_*.mp4"))
+    # Poison the cached file: same name, wrong size.
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(cached),
+                    "-vf", "scale=1280:720", str(tmp_path / "poison.mp4")], check=True)
+    (tmp_path / "poison.mp4").replace(cached)
+    called = []
+    monkeypatch.setattr(build_mod, "render_graphic", lambda *a, **k: called.append(1))
+    with pytest.raises(BuildError, match=r"expected 1920x1080, got 1280x720"):
+        render_beat(_gfx_beat(), tr, tmp_path, tmp_path, FilmSpec())
+    assert not called                                  # it really was the hit path
+
+
+def test_cache_key_changes_with_the_palette_module(monkeypatch, tmp_path):
+    spec = build_mod.beat_spec(_gfx_beat(), tmp_path, 2.0)
+    k1 = build_mod._gfx_key(spec)
+    real = Path.read_bytes
+    cards_file = Path(build_mod.cards.__file__)
+    monkeypatch.setattr(Path, "read_bytes",
+                        lambda self: real(self) + b"#" if self == cards_file else real(self))
+    assert build_mod._gfx_key(spec) != k1
+
+
+def test_missing_src_at_build_names_the_beat(tmp_path):
+    with pytest.raises(BuildError, match=r"beat 0: .*(not found|cannot read)"):
+        render_beat(_doc_beat("nope.jpg"), Track(Path("x.wav"), 4.0, 10), tmp_path, tmp_path, FilmSpec())
+
+
+def test_check_estimate_follows_filmspec(monkeypatch, tmp_path):
+    from PIL import Image
+    Image.new("RGB", (200, 300), "white").save(tmp_path / "p.jpg")
+    s = parse("[gfx: doc | src=p.jpg | highlight=0.1,0.1,0.3,0.05]\n"
+              "This page shows the price the dealer wrote.\n")   # 8 words: ~2.9 s at 179 wpm
+    assert check(s, tmp_path) == []
+    real = build_mod.FilmSpec                                     # a much faster voice
+    monkeypatch.setattr(build_mod, "FilmSpec", lambda: real(wpm=1000.0, tail=0.0))
+    msgs = [p for p in check(s, tmp_path) if "beat 0" in p]
+    assert msgs and "2.4" in msgs[0] and "has 8 words" in msgs[0], msgs

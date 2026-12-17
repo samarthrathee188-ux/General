@@ -159,17 +159,15 @@ def load(path: str | Path) -> FilmScript:
     return parse(Path(path).read_text(encoding="utf-8"))
 
 
-WPM = 179.0       # measured Piper rate, CLAUDE.md
-TAIL = 0.35       # FilmSpec.tail
-CARD_HOLD = 3.0   # FilmSpec.card_hold
-
-
 def _check_gfx(b: Beat, root: Path) -> list[str]:
     """Validate a graphic's arguments now, so a bad one fails here and not
     twenty minutes into a render. No narration audio exists yet, so the beat's
     length is estimated from its word count."""
+    from .build import FilmSpec
     from .graphics import DOC_MIN_SECONDS, GraphicError, beat_spec
 
+    fs = FilmSpec()   # one source of truth: check can never drift from build
+    WPM, TAIL, CARD_HOLD = fs.wpm, fs.tail, fs.card_hold
     est = (b.words / WPM) * 60.0 + TAIL if b.words else CARD_HOLD
     try:
         # Validate everything else at a length that cannot trip the duration
