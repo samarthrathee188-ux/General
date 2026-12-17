@@ -161,25 +161,13 @@ def _last_frame(spec):
     return Image.frombytes("RGB", (spec.width, spec.height), frame)
 
 
-def _arr(img):
-    import numpy as np
-    return np.asarray(img, dtype=int)
-
-
-def _lacquer_mask(img):
-    a = _arr(img)
-    return (a[..., 0] > 180) & (a[..., 1] < 70) & (a[..., 2] < 70)
-
-
-def _white_mask(img):
-    return (_arr(img) > 200).all(axis=2)
-
-
 def _lacquer_box(img):
-    import numpy as np
-    ys, xs = np.nonzero(_lacquer_mask(img))
-    assert len(xs), "no lacquer pixels on screen at all"
-    return int(xs.min()), int(ys.min()), int(xs.max()), int(ys.max())
+    px = img.load()
+    hits = [(x, y) for y in range(img.height) for x in range(img.width)
+            if px[x, y][0] > 180 and px[x, y][1] < 70 and px[x, y][2] < 70]
+    assert hits, "no lacquer pixels on screen at all"
+    xs, ys = zip(*hits)
+    return min(xs), min(ys), max(xs), max(ys)
 
 
 def test_ledger_lacquer_is_only_the_total():
@@ -191,7 +179,9 @@ def test_ledger_lacquer_is_only_the_total():
     assert y0 > 670 and y1 < 850
     assert x0 > img.width // 2          # the figure, right-aligned; not the label
     # and nothing above the rule is lacquer
-    assert not _lacquer_mask(img)[0:670, :].any()
+    px = img.load()
+    assert not any(px[x, y][0] > 180 and px[x, y][1] < 70 and px[x, y][2] < 70
+                   for y in range(0, 670) for x in range(img.width))
 
 
 def test_ledger_total_label_changes_what_is_drawn():
@@ -247,28 +237,30 @@ def test_bars_lacquer_is_only_the_largest_bar():
     x0, y0, x1, y1 = _lacquer_box(img)
     assert x1 < img.width // 2          # the 2024 bar (largest) is the left one
     # the smaller bar, on the right, carries no lacquer at all
-    assert not _lacquer_mask(img)[:, img.width // 2:].any()
+    px = img.load()
+    assert not any(px[x, y][0] > 180 and px[x, y][1] < 70 and px[x, y][2] < 70
+                   for y in range(img.height) for x in range(img.width // 2, img.width))
 
 
-def _count(img, box, mask_fn):
+def _count(img, box, pred):
+    px = img.load()
     x0, y0, x1, y1 = box
-    return int(mask_fn(img)[y0:y1, x0:x1].sum())
+    return sum(1 for y in range(y0, y1) for x in range(x0, x1) if pred(px[x, y]))
 
 
-def _is_muted(img):
-    a = _arr(img)
-    return ((abs(a[..., 0] - 0x9B) < 6) & (abs(a[..., 1] - 0x8C) < 6)
-            & (abs(a[..., 2] - 0x87) < 6))
+def _is_muted(p):
+    return abs(p[0] - 0x9B) < 6 and abs(p[1] - 0x8C) < 6 and abs(p[2] - 0x87) < 6
 
 
 def test_bars_are_scaled_to_the_largest_value():
     img = _last_frame(_bar_spec())
     bx0, by0, bx1, by1 = _lacquer_box(img)          # the largest bar
+    px = img.load()
     cx = (bx0 + bx1) // 2
     # the small bar is centred one slot to the right; measure its muted column
     slot = (1920 * 0.64) / 2
     sx = int(cx + slot)
-    ys = [int(y) for y in __import__("numpy").nonzero(_is_muted(img)[:, sx])[0]]
+    ys = [y for y in range(img.height) if _is_muted(px[sx, y])]
     # muted also paints the category label under the baseline; the bar ends at by1
     small_h = by1 - min(ys)
     assert abs(small_h / (by1 - by0) - 21.7 / 24.7) < 0.02
@@ -282,10 +274,10 @@ def test_bars_hold_is_still_and_growth_is_staggered():
     # 0.2 s in (frame 6): the first bar, started 80 ms earlier, has more of
     # its colour on screen than the second, though the second is not yet empty-handed
     f = Image.frombytes("RGB", (1920, 1080), frames[6])
-    lac = _count(f, (0, 0, 960, 1080), _lacquer_mask)
+    lac = _count(f, (0, 0, 960, 1080), lambda p: p[0] > 180 and p[1] < 70 and p[2] < 70)
     mut = _count(f, (960, 0, 1920, 1080), _is_muted)
     final = Image.frombytes("RGB", (1920, 1080), frames[-1])
-    lac_final = _count(final, (0, 0, 960, 1080), _lacquer_mask)
+    lac_final = _count(final, (0, 0, 960, 1080), lambda p: p[0] > 180 and p[1] < 70 and p[2] < 70)
     assert 0 < lac < lac_final                              # mid-growth, not arrived
     assert mut < _count(final, (960, 0, 1920, 1080), _is_muted)
 
@@ -321,16 +313,20 @@ def test_quote_text_that_cannot_fit_readably_is_refused():
 def test_quote_body_stays_within_two_thirds_of_the_frame():
     img = _last_frame(_quote_spec("A PULL QUOTE LONG ENOUGH TO WRAP ONTO SEVERAL LINES "
                                   "ACROSS THE FRAME WITHOUT EVER LEAVING THE MIDDLE"))
-    xs = __import__("numpy").nonzero(_white_mask(img).any(axis=0))[0]
-    assert len(xs)
-    assert xs.max() - xs.min() <= img.width * 0.70
+    px = img.load()
+    white = [x for y in range(img.height) for x in range(img.width)
+             if px[x, y][0] > 200 and px[x, y][1] > 200 and px[x, y][2] > 200]
+    assert white
+    assert max(white) - min(white) <= img.width * 0.70
 
 
 def test_quote_lacquer_is_the_mark_only_never_the_body():
     img = _last_frame(_quote_spec())
+    px = img.load()
     lac = _lacquer_box(img)
-    white_ys = __import__("numpy").nonzero(_white_mask(img).any(axis=1))[0]
-    assert lac[3] < white_ys.min() + 5     # the mark sits above the body text
+    white_ys = [y for y in range(img.height) for x in range(0, img.width, 2)
+                if px[x, y][0] > 200 and px[x, y][1] > 200 and px[x, y][2] > 200]
+    assert lac[3] < min(white_ys) + 5     # the mark sits above the body text
 
 
 def test_quote_source_comes_in_last_and_hold_is_still():
