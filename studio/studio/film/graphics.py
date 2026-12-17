@@ -272,6 +272,7 @@ def _frames_ledger(spec: GraphicSpec, style: CardStyle) -> Iterator[bytes]:
     dec = max([_decimals(r) for r in raw_vals] + [_decimals(total_raw)])
     unit = spec.args.get("unit", "").strip()
     caption = spec.args.get("label", "").strip().upper()
+    total_label = (spec.args.get("total_label", "").strip() or "TOTAL").upper()
     W, H = spec.width, spec.height
     n = len(rows)
 
@@ -318,7 +319,7 @@ def _frames_ledger(spec: GraphicSpec, style: CardStyle) -> Iterator[bytes]:
                             fill=style.muted)
             a, dy = tot
             if a > 0:
-                d.text((left, total_y + dy), "TOTAL", font=font, fill=_mix(style.muted, style.ink, a))
+                d.text((left, total_y + dy), total_label, font=font, fill=_mix(style.muted, style.ink, a))
                 d.text((right - d.textlength(total_text, font=tfont), total_y + dy - fsize * 0.2 ),
                        total_text, font=tfont, fill=_mix(style.lacquer, style.ink, a))
             a, dy = cap

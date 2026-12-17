@@ -92,3 +92,11 @@ def test_ledger_refuses_rows_that_do_not_sum_to_the_total():
     spec = GraphicSpec("ledger", {"rows": "A=10;B=5", "total": "20"}, seconds=6.0)
     with pytest.raises(GraphicError, match="15"):
         spec.validate()
+
+
+def test_ledger_total_label_is_overridable(tmp_path):
+    spec = GraphicSpec("ledger", {
+        "rows": "REALISED PRICE=127;UNIT COST=-86;ROYALTIES=-3;OTHER COSTS=-48",
+        "total": "-10", "unit": "$", "total_label": "MARGIN"}, seconds=4.0)
+    out = render_graphic(spec, tmp_path / "m.mp4")
+    assert abs(probe_seconds(out) - 4.0) < 0.07
