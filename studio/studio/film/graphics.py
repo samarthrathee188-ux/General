@@ -334,6 +334,203 @@ def _frames_ledger(spec: GraphicSpec, style: CardStyle) -> Iterator[bytes]:
 register("ledger", validate=_validate_ledger, frames=_frames_ledger)
 
 
+# ------------------------------------------------------------------ bars ---
+MAX_BARS = 5
+BAR_GROW = 0.9           # a bar grows from zero over this, ease-out
+
+
+def _parse_series(raw: str) -> list[tuple[str, str, float]]:
+    """'2024=24.7;2025=21.7' -> [(label, raw_value, number)]."""
+    out: list[tuple[str, str, float]] = []
+    for part in (p for p in raw.split(";") if p.strip()):
+        label, sep, val = part.rpartition("=")
+        if not sep or not label.strip():
+            raise GraphicError(f"bars: bad series entry {part.strip()!r}; expected LABEL=NUMBER")
+        try:
+            n = _number(val.strip())
+        except ValueError:
+            raise GraphicError(
+                f"bars: {label.strip()!r} needs a number, got {val.strip()!r}") from None
+        if n != n or n in (float("inf"), float("-inf")):
+            raise GraphicError(f"bars: {label.strip()!r} must be finite, got {val.strip()!r}")
+        if n < 0:
+            raise GraphicError(f"bars: {label.strip()!r} is negative ({val.strip()}); "
+                               f"bars start at zero and cannot show it")
+        out.append((label.strip(), val.strip(), n))
+    return out
+
+
+def _validate_bars(spec: GraphicSpec) -> None:
+    series = _parse_series(spec.args.get("series", ""))
+    if len(series) < 2:
+        raise GraphicError("bars: series needs at least two entries (LABEL=NUMBER;LABEL=NUMBER)")
+    if len(series) > MAX_BARS:
+        raise GraphicError(f"bars: at most five series, got {len(series)}")
+    if max(v for _, _, v in series) <= 0:
+        raise GraphicError("bars: every value is zero; nothing to scale against")
+
+
+def _frames_bars(spec: GraphicSpec, style: CardStyle) -> Iterator[bytes]:
+    series = _parse_series(spec.args["series"])
+    n = len(series)
+    unit = spec.args.get("unit", "").strip()
+    caption = spec.args.get("label", "").strip().upper()
+    W, H = spec.width, spec.height
+    peak = max(v for _, _, v in series)
+    dec = max(_decimals(raw) for _, raw, _ in series)
+    commas = any("," in raw for _, raw, _ in series)
+    texts = [(_format(v, dec, commas) + (f" {unit}" if unit else "")) for _, _, v in series]
+
+    slot = (W * 0.64) / n
+    bar_w = min(slot * 0.58, W * 0.14)
+    left = W * 0.18
+    base_y = H * 0.70
+    max_h = H * 0.44
+    val_font = _font(FONTS, int(H * 0.055))
+    lab_font = _font(FONTS_BODY, int(H * 0.042))
+    cap_font = _font(FONTS_BODY, int(H * 0.038))
+    tracking = H * 0.006
+    cap_y = base_y + H * 0.12
+    top_i = next(i for i, (_, _, v) in enumerate(series) if v == peak)   # the first largest
+
+    n_frames = max(1, round(spec.seconds * spec.fps))
+    last_key, last_bytes = None, b""
+    for f in range(n_frames):
+        t = f / spec.fps
+        grow = [ease_out_cubic((t - i * STAGGER) / BAR_GROW) for i in range(n)]
+        cap = entrance(t, n)
+        key = (tuple(round(g, 4) for g in grow), round(cap[0], 3), round(cap[1], 1))
+        if key != last_key:     # during the hold nothing changes: reuse the frame
+            img = Image.new("RGB", (W, H), style.ink)
+            d = ImageDraw.Draw(img)
+            for i, ((label, _, v), txt) in enumerate(zip(series, texts)):
+                cx = left + slot * (i + 0.5)
+                h = max_h * (v / peak) * grow[i]
+                color = style.lacquer if i == top_i else style.muted
+                if h >= 1:
+                    d.rectangle([cx - bar_w / 2, base_y - h, cx + bar_w / 2, base_y], fill=color)
+                a = grow[i]
+                if a > 0:   # the value rides the bar's top and fades with its growth
+                    vw = d.textlength(txt, font=val_font)
+                    d.text((cx - vw / 2, base_y - h - H * 0.095), txt, font=val_font,
+                           fill=_mix(style.text, style.ink, a))
+                    lw = d.textlength(label.upper(), font=lab_font)
+                    d.text((cx - lw / 2, base_y + H * 0.025), label.upper(), font=lab_font,
+                           fill=_mix(style.muted, style.ink, a))
+            a, dy = cap
+            if caption and a > 0:
+                cw = _tracked_width(d, caption, cap_font, tracking)
+                _tracked(d, ((W - cw) / 2, cap_y + dy), caption, cap_font,
+                         _mix(style.muted, style.ink, a), tracking)
+            last_key, last_bytes = key, img.tobytes()
+        yield last_bytes
+
+
+register("bars", validate=_validate_bars, frames=_frames_bars)
+
+
+# ----------------------------------------------------------------- quote ---
+QUOTE_WIDTH = 2 / 3      # the body is set within this share of the frame width
+QUOTE_MAX_SIZE = 0.15    # of frame height: the largest the body is ever set
+QUOTE_MIN_SIZE = 0.045   # below this it is not readable on a phone: refuse
+QUOTE_MAX_BLOCK = 0.46   # of frame height: the most vertical room the body may take
+
+
+def _wrap(draw, text: str, font, max_w: float) -> list[str] | None:
+    """Greedy word wrap; None if a single word is wider than max_w."""
+    lines: list[str] = []
+    cur = ""
+    for word in text.split():
+        trial = f"{cur} {word}".strip()
+        if draw.textlength(trial, font=font) <= max_w:
+            cur = trial
+        elif not cur:
+            return None
+        else:
+            lines.append(cur)
+            cur = word
+            if draw.textlength(cur, font=font) > max_w:
+                return None
+    if cur:
+        lines.append(cur)
+    return lines
+
+
+def _fit_quote(text: str, W: int, H: int):
+    """Largest size (stepping down) whose wrapped body fits two thirds of the
+    width and the vertical budget. Returns (font, size, lines) or None."""
+    probe = ImageDraw.Draw(Image.new("RGB", (8, 8)))
+    size = int(H * QUOTE_MAX_SIZE)
+    while size >= int(H * QUOTE_MIN_SIZE):
+        font = _font(FONTS, size)
+        lines = _wrap(probe, text, font, W * QUOTE_WIDTH)
+        if lines is not None and len(lines) * size * 1.18 <= H * QUOTE_MAX_BLOCK:
+            return font, size, lines
+        size -= 4
+    return None
+
+
+def _validate_quote(spec: GraphicSpec) -> None:
+    text = " ".join(spec.args.get("text", "").split())
+    if not text:
+        raise GraphicError("quote: text is required")
+    if _fit_quote(text, spec.width, spec.height) is None:
+        raise GraphicError(
+            f"quote: text is too long to set readably in two thirds of the frame "
+            f"({len(text)} characters); shorten it or split it across two quotes")
+
+
+def _frames_quote(spec: GraphicSpec, style: CardStyle) -> Iterator[bytes]:
+    text = " ".join(spec.args["text"].split())
+    source = spec.args.get("source", "").strip().upper()
+    W, H = spec.width, spec.height
+    font, size, lines = _fit_quote(text, W, H)
+    line_h = size * 1.18
+    mark_font = _font(FONTS, int(H * 0.22))
+    src_font = _font(FONTS_BODY, int(H * 0.036))
+    tracking = H * 0.006
+
+    mark_h = H * 0.10                      # room the mark takes (its glyph sits high)
+    block_h = len(lines) * line_h
+    src_h = H * 0.05 if source else 0
+    gap = H * 0.05
+    total = mark_h + gap + block_h + (gap + src_h if source else 0)
+    mark_y = (H - total) / 2 - H * 0.075   # shift up: the glyph's box is taller than it looks
+    text_y = (H - total) / 2 + mark_h + gap
+    src_y = text_y + block_h + gap
+
+    n_frames = max(1, round(spec.seconds * spec.fps))
+    last_key, last_bytes = None, b""
+    for f in range(n_frames):
+        t = f / spec.fps
+        mk, body, src = entrance(t, 0), entrance(t, 1), entrance(t, 2)
+        key = tuple((round(a, 3), round(d, 1)) for a, d in (mk, body, src))
+        if key != last_key:     # during the hold nothing changes: reuse the frame
+            img = Image.new("RGB", (W, H), style.ink)
+            d = ImageDraw.Draw(img)
+            a, dy = mk
+            if a > 0:               # the mark takes the accent; the words never do
+                mw = d.textlength("\u201c", font=mark_font)
+                d.text(((W - mw) / 2, mark_y + dy), "\u201c", font=mark_font,
+                       fill=_mix(style.lacquer, style.ink, a))
+            a, dy = body
+            if a > 0:
+                for i, line in enumerate(lines):
+                    lw = d.textlength(line, font=font)
+                    d.text(((W - lw) / 2, text_y + i * line_h + dy), line, font=font,
+                           fill=_mix(style.text, style.ink, a))
+            a, dy = src
+            if source and a > 0:
+                sw = _tracked_width(d, source, src_font, tracking)
+                _tracked(d, ((W - sw) / 2, src_y + dy), source, src_font,
+                         _mix(style.muted, style.ink, a), tracking)
+            last_key, last_bytes = key, img.tobytes()
+        yield last_bytes
+
+
+register("quote", validate=_validate_quote, frames=_frames_quote)
+
+
 # ---------------------------------------------------------------- render ---
 def render_graphic(spec: GraphicSpec, out: Path, style: CardStyle | None = None) -> Path:
     """Write a silent MP4 of exactly spec.seconds. Validates first."""

@@ -191,3 +191,146 @@ def test_ledger_total_label_changes_what_is_drawn():
     assert a.crop(left).tobytes() != b.crop(left).tobytes()
     right = (960, 0, 1920, 1080)
     assert a.crop(right).tobytes() == b.crop(right).tobytes()
+
+
+# ------------------------------------------------------------ bars, quote ---
+def test_bars_renders_two_series(tmp_path):
+    spec = GraphicSpec("bars", {"series": "2024=24.7;2025=21.7", "unit": "Mct",
+                                "label": "PRODUCTION"}, seconds=6.0)
+    out = render_graphic(spec, tmp_path / "b.mp4")
+    assert out.exists()
+    assert abs(probe_seconds(out) - 6.0) < 0.07
+    st = probe_stream(out)
+    assert (st["width"], st["height"]) == ("1920", "1080")
+    assert st["pix_fmt"] == "yuv420p"
+    assert st["codec_name"] == "h264"
+    assert st["r_frame_rate"] == "30/1"
+
+
+def test_bars_rejects_more_than_five_series():
+    with pytest.raises(GraphicError, match="five"):
+        GraphicSpec("bars", {"series": "a=1;b=2;c=3;d=4;e=5;f=6"}, seconds=6.0).validate()
+
+
+@pytest.mark.parametrize("series", [
+    "", "a=1", "a=1;b=oops", "a=1;b=-2", "a=0;b=0", "a=1;b=nan", "a=1;b",
+])
+def test_bars_refuses_bad_series(series):
+    with pytest.raises(GraphicError):
+        GraphicSpec("bars", {"series": series}, seconds=6.0).validate()
+
+
+def _bar_spec(**extra):
+    return GraphicSpec("bars", {"series": "2024=24.7;2025=21.7", "unit": "Mct", **extra},
+                       seconds=6.0)
+
+
+def test_bars_lacquer_is_only_the_largest_bar():
+    img = _last_frame(_bar_spec(label="PRODUCTION"))
+    x0, y0, x1, y1 = _lacquer_box(img)
+    assert x1 < img.width // 2          # the 2024 bar (largest) is the left one
+    # the smaller bar, on the right, carries no lacquer at all
+    px = img.load()
+    assert not any(px[x, y][0] > 180 and px[x, y][1] < 70 and px[x, y][2] < 70
+                   for y in range(img.height) for x in range(img.width // 2, img.width))
+
+
+def _count(img, box, pred):
+    px = img.load()
+    x0, y0, x1, y1 = box
+    return sum(1 for y in range(y0, y1) for x in range(x0, x1) if pred(px[x, y]))
+
+
+def _is_muted(p):
+    return abs(p[0] - 0x9B) < 6 and abs(p[1] - 0x8C) < 6 and abs(p[2] - 0x87) < 6
+
+
+def test_bars_are_scaled_to_the_largest_value():
+    img = _last_frame(_bar_spec())
+    bx0, by0, bx1, by1 = _lacquer_box(img)          # the largest bar
+    px = img.load()
+    cx = (bx0 + bx1) // 2
+    # the small bar is centred one slot to the right; measure its muted column
+    slot = (1920 * 0.64) / 2
+    sx = int(cx + slot)
+    ys = [y for y in range(img.height) if _is_muted(px[sx, y])]
+    # muted also paints the category label under the baseline; the bar ends at by1
+    small_h = by1 - min(ys)
+    assert abs(small_h / (by1 - by0) - 21.7 / 24.7) < 0.02
+
+
+def test_bars_hold_is_still_and_growth_is_staggered():
+    from studio.film.graphics import _REGISTRY, CardStyle
+    from PIL import Image
+    frames = list(_REGISTRY["bars"].frames(_bar_spec(), CardStyle(size=(1920, 1080))))
+    assert frames[-1] == frames[-2] == frames[-30]          # nothing moves in the hold
+    # 0.2 s in (frame 6): the first bar, started 80 ms earlier, has more of
+    # its colour on screen than the second, though the second is not yet empty-handed
+    f = Image.frombytes("RGB", (1920, 1080), frames[6])
+    lac = _count(f, (0, 0, 960, 1080), lambda p: p[0] > 180 and p[1] < 70 and p[2] < 70)
+    mut = _count(f, (960, 0, 1920, 1080), _is_muted)
+    final = Image.frombytes("RGB", (1920, 1080), frames[-1])
+    lac_final = _count(final, (0, 0, 960, 1080), lambda p: p[0] > 180 and p[1] < 70 and p[2] < 70)
+    assert 0 < lac < lac_final                              # mid-growth, not arrived
+    assert mut < _count(final, (960, 0, 1920, 1080), _is_muted)
+
+
+def test_quote_renders_with_a_source_line(tmp_path):
+    spec = GraphicSpec("quote", {"text": "DE BEERS BUILDS CONSUMER DEMAND",
+                                 "source": "De Beers, Our History"}, seconds=6.0)
+    out = render_graphic(spec, tmp_path / "q.mp4")
+    assert out.exists()
+    assert abs(probe_seconds(out) - 6.0) < 0.07
+    st = probe_stream(out)
+    assert (st["width"], st["height"]) == ("1920", "1080")
+    assert st["pix_fmt"] == "yuv420p"
+    assert st["codec_name"] == "h264"
+    assert st["r_frame_rate"] == "30/1"
+
+
+def _quote_spec(text="DE BEERS BUILDS CONSUMER DEMAND", **extra):
+    return GraphicSpec("quote", {"text": text, "source": "De Beers, Our History", **extra},
+                       seconds=6.0)
+
+
+def test_quote_requires_text():
+    with pytest.raises(GraphicError, match="text"):
+        GraphicSpec("quote", {"source": "x"}, seconds=6.0).validate()
+
+
+def test_quote_text_that_cannot_fit_readably_is_refused():
+    with pytest.raises(GraphicError, match="(?i)too long"):
+        _quote_spec("WORD " * 200).validate()
+
+
+def test_quote_body_stays_within_two_thirds_of_the_frame():
+    img = _last_frame(_quote_spec("A PULL QUOTE LONG ENOUGH TO WRAP ONTO SEVERAL LINES "
+                                  "ACROSS THE FRAME WITHOUT EVER LEAVING THE MIDDLE"))
+    px = img.load()
+    white = [x for y in range(img.height) for x in range(img.width)
+             if px[x, y][0] > 200 and px[x, y][1] > 200 and px[x, y][2] > 200]
+    assert white
+    assert max(white) - min(white) <= img.width * 0.70
+
+
+def test_quote_lacquer_is_the_mark_only_never_the_body():
+    img = _last_frame(_quote_spec())
+    px = img.load()
+    lac = _lacquer_box(img)
+    white_ys = [y for y in range(img.height) for x in range(0, img.width, 2)
+                if px[x, y][0] > 200 and px[x, y][1] > 200 and px[x, y][2] > 200]
+    assert lac[3] < min(white_ys) + 5     # the mark sits above the body text
+
+
+def test_quote_source_comes_in_last_and_hold_is_still():
+    from studio.film.graphics import _REGISTRY, CardStyle
+    frames = list(_REGISTRY["quote"].frames(_quote_spec(), CardStyle(size=(1920, 1080))))
+    assert frames[-1] == frames[-2] == frames[-30]
+    final = frames[-1]
+    # a frame early in the entrance has no muted source line yet; the final one does
+    from PIL import Image
+    def muted_count(b):
+        im = Image.frombytes("RGB", (1920, 1080), b)
+        return _count(im, (0, 0, 1920, 1080), _is_muted)
+    assert muted_count(frames[3]) == 0
+    assert muted_count(final) > 200
