@@ -13,7 +13,8 @@ House motion rules, as code:
   * one entrance per element: a fade plus a slide, never also a scale
   * 80 ms stagger between elements of a group
   * the count-up eases out over 1.2 s, then holds; nothing moves in the hold
-  * lacquer red is the payoff value only
+  * lacquer red is spent sparingly: a stat's unit takes it as an accent so the
+    ledger's total can be the full payoff
 """
 
 from __future__ import annotations
@@ -188,11 +189,11 @@ def _frames_stat(spec: GraphicSpec, style: CardStyle) -> Iterator[bytes]:
             img = Image.new("RGB", (W, H), style.ink)
             d = ImageDraw.Draw(img)
             a, dy = ops[0]
-            d.text((x0, fig_y + dy), text, font=big, fill=_mix(style.lacquer, style.ink, a))
+            d.text((x0, fig_y + dy), text, font=big, fill=_mix(style.text, style.ink, a))
             if unit:
                 a, dy = ops[1]
                 d.text((x0 + fw + gap, unit_y + dy), unit, font=mid,
-                       fill=_mix(style.text, style.ink, a))
+                       fill=_mix(style.lacquer, style.ink, a))
             if label:
                 a, dy = ops[2]
                 lw = _tracked_width(d, label, lab_font, tracking)

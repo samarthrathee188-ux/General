@@ -4,6 +4,10 @@ Measured 2026-12-16. Settles the one unmeasured number in the motion-graphics
 spec. Reproduce: `cd studio/bench_remotion && npm install`, then
 `python studio/bench_graphics.py --seconds 5 --repeat 3`.
 
+**Note (Task 3):** the Remotion harness (`studio/bench_remotion/`) was removed once the
+decision was made, so the `npm install` reproduce command above no longer works as
+written. `studio/bench_graphics.py` retains the Pillow path.
+
 **Machine:** a Linux VM, 4 cores (`nproc`), no GPU, Linux 6.18 (Firecracker).
 **Windows (the owner's machine) was not measured**, and the script is Linux-only
 (`/proc`, Linux font and Chromium paths).
