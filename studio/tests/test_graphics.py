@@ -71,5 +71,5 @@ def test_stat_requires_a_numeric_value():
 def test_ffmpeg_failure_is_a_graphic_error_carrying_stderr(tmp_path):
     # yuv420p cannot encode an odd width, so ffmpeg exits early mid-pipe
     spec = GraphicSpec("stat", {"value": "1"}, seconds=2.0, width=1921)
-    with pytest.raises(GraphicError, match="ffmpeg failed"):
+    with pytest.raises(GraphicError, match="(?i)not divisible|width"):
         render_graphic(spec, tmp_path / "bad.mp4")

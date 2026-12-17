@@ -221,19 +221,31 @@ def render_graphic(spec: GraphicSpec, out: Path, style: CardStyle | None = None)
         "-pix_fmt", "yuv420p", "-g", str(spec.fps * 2), "-an", str(out),
     ]
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, stderr=subprocess.PIPE)
+    broken = False
     try:
         try:
             for frame in _REGISTRY[spec.component].frames(spec, st):
-                proc.stdin.write(frame)
-            proc.stdin.close()
-        except BrokenPipeError:
-            pass    # ffmpeg died early; its stderr below says why
+                try:
+                    proc.stdin.write(frame)
+                except BrokenPipeError:   # only the write: ffmpeg died early
+                    broken = True
+                    break
+        finally:
+            try:   # always send EOF, or ffmpeg waits and stderr.read() hangs
+                proc.stdin.close()
+            except BrokenPipeError:
+                broken = True
         err = proc.stderr.read().decode(errors="replace")
         rc = proc.wait()
     except BaseException:
         proc.kill()
         proc.wait()
         raise
+    if rc == 0 and broken:
+        raise GraphicError(
+            f"ffmpeg closed its input early while rendering {spec.component} "
+            f"but exited 0; output would be truncated: {err[-1500:]}"
+        )
     if rc != 0:
         raise GraphicError(f"ffmpeg failed rendering {spec.component}: {err[-1500:]}")
     return out
