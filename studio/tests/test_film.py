@@ -242,6 +242,32 @@ def _probe(p):
     return json.loads(out)["streams"][0]
 
 
+def _frame(p, t):
+    """Raw RGB bytes of the frame at t seconds."""
+    return subprocess.run(
+        ["ffmpeg", "-v", "error", "-ss", f"{t}", "-i", str(p), "-frames:v", "1",
+         "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+        capture_output=True, check=True).stdout
+
+
+def _delta(a: bytes, b: bytes) -> float:
+    """Mean absolute pixel difference, 0-255."""
+    import numpy as np
+    return float(np.abs(np.frombuffer(a, np.uint8).astype(int)
+                        - np.frombuffer(b, np.uint8).astype(int)).mean())
+
+
+def _assert_animates(part):
+    """A data card is a still. A stat counts up over 1.2 s, then holds. Lossy
+    h264 makes 'identical' frames differ by noise, so compare magnitudes:
+    motion is far above noise, the hold is at noise level."""
+    early, mid, late1, late2 = (_frame(part, t) for t in (0.1, 0.5, 2.0, 2.5))
+    assert len(early) == 1920 * 1080 * 3
+    assert _delta(early, mid) > 0.05, "no motion during the count-up: a still, not a graphic"
+    assert _delta(mid, late1) > 0.05, "count-up did not progress"
+    assert _delta(late1, late2) < 0.01, "graphic should hold still once the count-up is done"
+
+
 def _gfx_beat(text="Some narration for the graphic."):
     return parse(f"[gfx: stat | value=127 | label=PER CARAT]\n{text}\n").beats[0]
 
@@ -255,11 +281,14 @@ def test_gfx_beat_renders_a_part_of_its_narration_length(tmp_path):
     assert (s["codec_name"], s["pix_fmt"], s["width"], s["height"]) == ("h264", "yuv420p", 1920, 1080)
     assert s["r_frame_rate"] == "30/1"
     assert int(s["nb_read_frames"]) == round((3.0 + spec.tail) * 30)
+    _assert_animates(part)                       # a card fallback cannot pass this
+    assert len(list(tmp_path.glob("gfx_*.mp4"))) == 1
 
 
 def test_silent_gfx_beat_uses_card_hold(tmp_path):
-    s = _probe(render_beat(_gfx_beat(""), None, tmp_path, tmp_path, FilmSpec()))
-    assert int(s["nb_read_frames"]) == round(FilmSpec().card_hold * 30)
+    part = render_beat(_gfx_beat(""), None, tmp_path, tmp_path, FilmSpec())
+    assert int(_probe(part)["nb_read_frames"]) == round(FilmSpec().card_hold * 30)
+    _assert_animates(part)
 
 
 def test_gfx_part_is_reused_when_the_directive_is_unchanged(tmp_path):
@@ -397,3 +426,4 @@ def test_one_beat_gfx_part_joins_by_concat(tmp_path):
     part = render_beat(_gfx_beat(), Track(Path("x.wav"), 2.0, 10), tmp_path, tmp_path, FilmSpec())
     out = build_mod._concat([part], tmp_path / "video.mp4", tmp_path, "list")
     assert int(_probe(out)["nb_read_frames"]) == round((2.0 + 0.35) * 30)
+    assert _delta(_frame(out, 0.1), _frame(out, 1.0)) > 0.05      # the joined part still animates
