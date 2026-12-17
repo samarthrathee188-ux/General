@@ -609,26 +609,47 @@ def _bordered_page(path, size):
     im.save(path)
 
 
-def _has(img, pred):
-    px = img.load()
-    return any(pred(px[x, y]) for y in range(0, img.height, 2) for x in range(0, img.width, 2))
+def _run(values, pred):
+    """Longest run of consecutive values satisfying pred."""
+    best = cur = 0
+    for v in values:
+        cur = cur + 1 if pred(v) else 0
+        best = max(best, cur)
+    return best
 
 
 @pytest.mark.parametrize("size", [(1600, 900), (3000, 1000)])
 @pytest.mark.parametrize("rect", ["0.84,0.88,0.14,0.08", "0.02,0.02,0.10,0.05"])
 @pytest.mark.parametrize("label", [None, "SOURCE"])
 def test_doc_push_in_never_crops_or_covers_the_page(tmp_path, size, rect, label):
+    """Every edge band must be on screen at its FULL thickness (a 12 px band at
+    the contain-fit scale or more), not merely present as a sliver."""
     p = tmp_path / "p.png"
     _bordered_page(p, size)
     extra = {"label": label} if label else {}
     img = _last_frame(_doc(p, rect, seconds=7.0, **extra))
-    assert _has(img, lambda v: v[1] > 60 and v[0] < 40 and v[2] < 40), "top edge cropped"
-    assert _has(img, lambda v: v[2] > 60 and v[0] < 40 and v[1] < 40), "bottom edge cropped or covered"
-    assert _has(img, lambda v: v[0] > 60 and v[1] > 60 and v[2] < 40), "left edge cropped"
-    assert _has(img, lambda v: v[1] > 60 and v[2] > 60 and v[0] < 40), "right edge cropped"
+    s = min(1920 * 0.94 / size[0], 1080 * 0.86 / size[1])
+    need = int(12 * s) - 1            # band thickness on screen, minus rounding slack
+    px = img.load()
+    col = [px[960, y] for y in range(img.height)]
+    row = [px[x, 540] for x in range(img.width)]
+    green = lambda v: v[1] > 60 and v[0] < 40 and v[2] < 40
+    blue = lambda v: v[2] > 60 and v[0] < 40 and v[1] < 40
+    yellow = lambda v: v[0] > 60 and v[1] > 60 and v[2] < 40
+    cyan = lambda v: v[1] > 60 and v[2] > 60 and v[0] < 40
+    assert _run(col, green) >= need, "top edge cropped"
+    assert _run(col, blue) >= need, "bottom edge cropped or covered"
+    assert _run(row, yellow) >= need, "left edge cropped"
+    assert _run(row, cyan) >= need, "right edge cropped"
 
 
 def test_pickrect_refuses_a_label_that_would_break_the_parser():
     from studio.film.pickrect import format_directive
     with pytest.raises(GraphicError, match="label"):
         format_directive("a.jpg", (0.1, 0.1, 0.2, 0.2), label="SLIDE [39]")
+
+
+def test_pickrect_refuses_a_pipe_in_the_label():
+    from studio.film.pickrect import format_directive
+    with pytest.raises(GraphicError, match="label"):
+        format_directive("a.jpg", (0.1, 0.1, 0.2, 0.2), label="A | B")
