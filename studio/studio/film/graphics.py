@@ -436,45 +436,99 @@ QUOTE_MIN_SIZE = 0.045   # below this it is not readable on a phone: refuse
 QUOTE_MAX_BLOCK = 0.46   # of frame height: the most vertical room the body may take
 
 
-def _wrap(draw, text: str, font, max_w: float) -> list[str] | None:
-    """Greedy word wrap; None if a single word is wider than max_w."""
-    lines: list[str] = []
-    cur = ""
-    for word in text.split():
-        trial = f"{cur} {word}".strip()
-        if draw.textlength(trial, font=font) <= max_w:
-            cur = trial
-        elif not cur:
-            return None
-        else:
-            lines.append(cur)
-            cur = word
-            if draw.textlength(cur, font=font) > max_w:
-                return None
-    if cur:
-        lines.append(cur)
-    return lines
+DEFAULT_MAX_LINES = 2
 
 
-def _fit_quote(text: str, W: int, H: int):
-    """Largest size (stepping down) whose wrapped body fits two thirds of the
-    width and the vertical budget. Returns (font, size, lines) or None."""
+def _max_lines(args: dict[str, str]) -> int:
+    raw = args.get("max_lines", "").strip()
+    if not raw:
+        return DEFAULT_MAX_LINES
+    try:
+        n = int(raw)
+    except ValueError:
+        n = 0
+    if n < 1:
+        raise GraphicError(f"quote: max_lines must be a whole number of 1 or more, got {raw!r}")
+    return n
+
+
+def _balanced(draw, words: list[str], font, max_w: float, n: int,
+              memo: dict | None = None) -> list[str] | None:
+    """Split words into exactly n lines, each within max_w, minimising the widest
+    line, so the lines come out of similar length instead of greedy-then-stub."""
+    if len(words) < n:
+        return None
+    memo = {} if memo is None else memo
+
+    def w(i: int, j: int) -> float:
+        if (i, j) not in memo:
+            memo[(i, j)] = draw.textlength(" ".join(words[i:j]), font=font)
+        return memo[(i, j)]
+    INF = float("inf")
+    # best[k][j] = smallest possible widest line splitting words[:j] into k lines
+    best = [[INF] * (len(words) + 1) for _ in range(n + 1)]
+    cut = [[0] * (len(words) + 1) for _ in range(n + 1)]
+    best[0][0] = 0.0
+    for k in range(1, n + 1):
+        for j in range(k, len(words) + 1):
+            for i in range(k - 1, j):
+                width = w(i, j)
+                if width > max_w or best[k - 1][i] == INF:
+                    continue
+                cand = max(best[k - 1][i], width)
+                if cand < best[k][j]:
+                    best[k][j], cut[k][j] = cand, i
+    if best[n][len(words)] == INF:
+        return None
+    lines, j = [], len(words)
+    for k in range(n, 0, -1):
+        i = cut[k][j]
+        lines.append(" ".join(words[i:j]))
+        j = i
+    return lines[::-1]
+
+
+def _set_at(text, W, H, limit):
     probe = ImageDraw.Draw(Image.new("RGB", (8, 8)))
+    words = text.split()
     size = int(H * QUOTE_MAX_SIZE)
     while size >= int(H * QUOTE_MIN_SIZE):
         font = _font(FONTS, size)
-        lines = _wrap(probe, text, font, W * QUOTE_WIDTH)
-        if lines is not None and len(lines) * size * 1.18 <= H * QUOTE_MAX_BLOCK:
-            return font, size, lines
+        memo: dict = {}
+        total = probe.textlength(text, font=font)
+        space = probe.textlength(" ", font=font)
+        for n in range(1, min(limit, len(words)) + 1):
+            if n * (W * QUOTE_WIDTH + space) < total:
+                continue        # cannot possibly fit in n lines at this size
+            lines = _balanced(probe, words, font, W * QUOTE_WIDTH, n, memo)
+            if lines is not None:
+                if len(lines) * size * 1.18 <= H * QUOTE_MAX_BLOCK:
+                    return font, size, lines
+                break           # more lines only get taller at this size
         size -= 4
     return None
+
+
+def _overflow_lines(H: int) -> int:
+    """Most lines the vertical budget can hold even at the smallest size."""
+    return max(1, int(H * QUOTE_MAX_BLOCK / (H * QUOTE_MIN_SIZE * 1.18)))
+
+
+def _fit_quote(text: str, W: int, H: int, max_lines: int = DEFAULT_MAX_LINES):
+    """Largest size whose balanced lines fit two thirds of the width, in at most
+    max_lines. A pull quote is a designed object: two balanced lines beat three
+    greedy ones, so size gives way before the line count does. If it cannot be
+    set readably within max_lines, overflow is allowed rather than illegibility.
+    Returns (font, size, lines) or None."""
+    return _set_at(text, W, H, max_lines) or _set_at(text, W, H, _overflow_lines(H))
 
 
 def _validate_quote(spec: GraphicSpec) -> None:
     text = " ".join(spec.args.get("text", "").split())
     if not text:
         raise GraphicError("quote: text is required")
-    if _fit_quote(text, spec.width, spec.height) is None:
+    limit = _max_lines(spec.args)
+    if _fit_quote(text, spec.width, spec.height, limit) is None:
         raise GraphicError(
             f"quote: text is too long to set readably in two thirds of the frame "
             f"({len(text)} characters); shorten it or split it across two quotes")
@@ -484,7 +538,7 @@ def _frames_quote(spec: GraphicSpec, style: CardStyle) -> Iterator[bytes]:
     text = " ".join(spec.args["text"].split())
     source = spec.args.get("source", "").strip().upper()
     W, H = spec.width, spec.height
-    font, size, lines = _fit_quote(text, W, H)
+    font, size, lines = _fit_quote(text, W, H, _max_lines(spec.args))
     line_h = size * 1.18
     mark_font = _font(FONTS, int(H * 0.22))
     src_font = _font(FONTS_BODY, int(H * 0.036))

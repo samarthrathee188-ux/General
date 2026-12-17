@@ -212,12 +212,19 @@ def test_bars_rejects_more_than_five_series():
         GraphicSpec("bars", {"series": "a=1;b=2;c=3;d=4;e=5;f=6"}, seconds=6.0).validate()
 
 
-@pytest.mark.parametrize("series", [
-    "", "a=1", "a=1;b=oops", "a=1;b=-2", "a=0;b=0", "a=1;b=nan", "a=1;b",
+@pytest.mark.parametrize("series,message", [
+    ("", "at least two"),
+    ("a=1", "at least two"),
+    ("a=1;b=oops", "oops"),
+    ("a=1;b=-2", "negative"),
+    ("a=0;b=0", "zero"),
+    ("a=1;b=nan", "finite"),
+    ("a=1;b", "bad series entry"),
 ])
-def test_bars_refuses_bad_series(series):
-    with pytest.raises(GraphicError):
+def test_bars_refuses_bad_series(series, message):
+    with pytest.raises(GraphicError, match=message) as exc:
         GraphicSpec("bars", {"series": series}, seconds=6.0).validate()
+    assert "unknown graphic" not in str(exc.value)   # it is registered; this is its own rule
 
 
 def _bar_spec(**extra):
@@ -334,3 +341,36 @@ def test_quote_source_comes_in_last_and_hold_is_still():
         return _count(im, (0, 0, 1920, 1080), _is_muted)
     assert muted_count(frames[3]) == 0
     assert muted_count(final) > 200
+
+
+def _lines(text, **extra):
+    from studio.film.graphics import _fit_quote, _max_lines
+    return _fit_quote(" ".join(text.split()), 1920, 1080, _max_lines(extra))[2]
+
+
+def test_quote_video_one_breaks_into_two_lines():
+    lines = _lines("DE BEERS BUILDS CONSUMER DEMAND")
+    assert len(lines) == 2
+
+
+def test_quote_lines_are_balanced_not_greedy():
+    from PIL import Image, ImageDraw
+    from studio.film.graphics import FONTS, _font
+    font, size, lines = __import__("studio.film.graphics", fromlist=["x"])._fit_quote(
+        "ONE TWO THREE FOUR FIVE SIX SEVEN EIGHT", 1920, 1080, 2)
+    d = ImageDraw.Draw(Image.new("RGB", (8, 8)))
+    w = [d.textlength(l, font=font) for l in lines]
+    assert len(lines) == 2 and min(w) / max(w) > 0.6      # greedy would leave a stub
+
+
+def test_quote_max_lines_defaults_to_two_and_is_overridable():
+    long = "A QUOTE WITH ENOUGH WORDS THAT IT WILL NEED MORE THAN TWO LINES AT ANY SIZE " \
+           "WORTH READING ON A PHONE SCREEN"
+    assert len(_lines(long)) >= 3            # cannot honour 2 readably: overflow is allowed
+    assert len(_lines("DE BEERS BUILDS CONSUMER DEMAND", max_lines="1")) == 1
+
+
+@pytest.mark.parametrize("bad", ["0", "x", "-1"])
+def test_quote_refuses_a_bad_max_lines(bad):
+    with pytest.raises(GraphicError, match="max_lines"):
+        _quote_spec(max_lines=bad).validate()
