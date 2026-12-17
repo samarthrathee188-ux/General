@@ -383,3 +383,212 @@ def test_quote_pathological_input_completes_quickly():
     t0 = time.perf_counter()
     assert _fit_quote(text, 1920, 1080, 1000) is None
     assert time.perf_counter() - t0 < 1.0
+
+
+# ------------------------------------------------------------------- doc ---
+# Written first (TDD). RED before studio/film/graphics.py knew "doc".
+REAL_SLIDE = Path(__file__).resolve().parents[2] / "scripts/01-de-beers/images/10-appendix-slide39.jpg"
+
+
+@pytest.fixture
+def a_document_image(tmp_path):
+    """A plain white 1600x900 'page': the slide size the real sources come in,
+    and white so a dimmed pixel is unambiguous."""
+    from PIL import Image
+    p = tmp_path / "page.png"
+    Image.new("RGB", (1600, 900), "#FFFFFF").save(p)
+    return p
+
+
+def _doc(src, rect="0.41,0.62,0.30,0.05", seconds=6.0, **extra):
+    return GraphicSpec("doc", {"src": str(src), "highlight": rect, **extra}, seconds=seconds)
+
+
+def test_doc_renders_with_a_highlight(tmp_path, a_document_image):
+    spec = GraphicSpec("doc", {"src": str(a_document_image),
+                               "highlight": "0.41,0.62,0.30,0.05"}, seconds=6.0)
+    out = render_graphic(spec, tmp_path / "d.mp4")
+    assert out.exists()
+    assert abs(probe_seconds(out) - 6.0) < 0.07
+    assert probe_size(out) == (1920, 1080)
+    st = probe_stream(out)
+    assert st["codec_name"] == "h264"
+    assert st["pix_fmt"] == "yuv420p"
+    assert st["r_frame_rate"] == "30/1"
+
+
+@pytest.mark.parametrize("rect", ["1.2,0.1,0.2,0.1", "0.1,0.1,0,0.1", "0.1,0.1,0.2,-0.3"])
+def test_doc_rejects_a_bad_highlight_rect(rect):
+    with pytest.raises(GraphicError, match="highlight"):
+        GraphicSpec("doc", {"src": "x.jpg", "highlight": rect}, seconds=6.0).validate()
+
+
+@pytest.mark.parametrize("rect,fragment", [
+    ("1.2,0.1,0.2,0.1", "between 0 and 1"),
+    ("0.1,0.1,0,0.1", "wider and taller than 0.005"),
+    ("0.1,0.1,0.2,-0.3", "between 0 and 1"),
+    ("0.1,0.1,0.004,0.1", "wider and taller than 0.005"),
+    ("0.9,0.1,0.2,0.1", "runs off the page"),
+    ("0.1,0.2,0.3", "four numbers"),
+    ("a,b,c,d", "four numbers"),
+    ("nan,0.1,0.2,0.1", "between 0 and 1"),
+    ("", "highlight is required"),
+])
+def test_doc_highlight_messages_are_specific(rect, fragment, a_document_image):
+    with pytest.raises(GraphicError, match=fragment):
+        _doc(a_document_image, rect).validate()
+
+
+def test_doc_missing_src_is_caught_at_validate_not_at_render(tmp_path):
+    with pytest.raises(GraphicError, match="doc: src not found"):
+        _doc(tmp_path / "nope.jpg").validate()
+
+
+def test_doc_src_that_is_not_an_image_is_refused(tmp_path):
+    bad = tmp_path / "x.jpg"
+    bad.write_text("not an image")
+    with pytest.raises(GraphicError, match="doc: src is not a readable image"):
+        _doc(bad).validate()
+
+
+def test_doc_needs_time_for_the_sweep_to_finish(a_document_image):
+    with pytest.raises(GraphicError, match="at least"):
+        _doc(a_document_image, seconds=1.0).validate()
+
+
+def test_doc_dims_outside_the_rect_to_35_percent_and_stays_neutral(a_document_image):
+    img = _last_frame(_doc(a_document_image))
+    # the zoom is anchored on the rect's centre, so that point does not move
+    cx = round(1920 * (0.41 + 0.15))
+    # a column through the rect: bright inside it, ~35% above and below
+    px = img.load()
+    bright = [y for y in range(1080) if px[cx, y][0] > 240]
+    assert bright, "nothing at full brightness: the rect was dimmed too"
+    outside = [y for y in range(1080) if 60 < px[cx, y][0] < 120]
+    assert outside, "nothing at ~35%: the surround was not dimmed"
+    v = px[cx, outside[0]]
+    assert 80 <= v[0] <= 100, v
+    assert v[0] == v[1] == v[2], f"dimming must be neutral, not tinted: {v}"
+
+
+def test_doc_lacquer_is_only_the_underline(a_document_image):
+    img = _last_frame(_doc(a_document_image))
+    x0, y0, x1, y1 = _lacquer_box(img)
+    assert y1 - y0 <= 12, f"lacquer is more than a line: {(x0, y0, x1, y1)}"
+    assert x1 - x0 > 400, "the sweep did not reach across the rect by the end"
+
+
+def test_doc_underline_sweeps_left_to_right(a_document_image):
+    from PIL import Image
+    from studio.film.graphics import _REGISTRY, CardStyle
+    spec = _doc(a_document_image)
+    spec.validate()
+    st = CardStyle(size=(1920, 1080))
+    frames = list(_REGISTRY["doc"].frames(spec, st))
+    widths = []
+    for f in (45, 55, 70, 179):   # 1.5 s, 1.83 s, 2.33 s, end
+        img = Image.frombytes("RGB", (1920, 1080), frames[f])
+        try:
+            x0, _, x1, _ = _lacquer_box(img)
+            widths.append(x1 - x0)
+        except AssertionError:
+            widths.append(0)
+    assert widths == sorted(widths) and widths[0] < widths[-1], widths
+
+
+def test_doc_hold_is_still_and_push_in_is_not(a_document_image):
+    from studio.film.graphics import _REGISTRY, CardStyle
+    spec = _doc(a_document_image, seconds=9.0)
+    spec.validate()
+    frames = list(_REGISTRY["doc"].frames(spec, CardStyle(size=(1920, 1080))))
+    assert len(frames) == 270
+    assert frames[270 - 60] == frames[-1], "something moves in the last two seconds"
+    assert frames[30] != frames[60], "no push-in"
+
+
+def test_doc_fits_a_page_that_is_not_16_9_without_cropping_it(tmp_path):
+    """A tall page is contained: ink either side, never stretched or cropped."""
+    from PIL import Image
+    p = tmp_path / "tall.png"
+    Image.new("RGB", (800, 1200), "#FFFFFF").save(p)
+    img = _last_frame(_doc(p, "0.3,0.3,0.4,0.05", seconds=3.0))
+    assert max(img.getpixel((20, 540))) < 20           # left margin is ink (dimmed with the rest)
+    assert img.getpixel((960, 400))[0] > 60            # the page itself is there
+
+
+def test_doc_label_is_drawn_when_given(a_document_image):
+    a = _last_frame(_doc(a_document_image))
+    b = _last_frame(_doc(a_document_image, label="SLIDE 39"))
+    assert a.tobytes() != b.tobytes()
+
+
+def test_doc_renders_the_real_slide_39(tmp_path):
+    assert REAL_SLIDE.exists()
+    out = render_graphic(_doc(REAL_SLIDE, "0.05,0.5,0.9,0.06", seconds=6.0,
+                              label="ANGLO AMERICAN, 2025 RESULTS"), tmp_path / "r.mp4")
+    assert probe_size(out) == (1920, 1080)
+
+
+# -------------------------------------------------------------- pick-rect ---
+def test_pickrect_normalises_against_the_image_size():
+    from studio.film.pickrect import normalise_rect
+    assert normalise_rect((400, 450), (1200, 540), 1600, 900) == (0.25, 0.5, 0.5, 0.1)
+
+
+def test_pickrect_accepts_a_drag_in_any_direction():
+    from studio.film.pickrect import normalise_rect
+    assert normalise_rect((1200, 540), (400, 450), 1600, 900) == (0.25, 0.5, 0.5, 0.1)
+
+
+def test_pickrect_clamps_a_drag_that_leaves_the_image():
+    from studio.film.pickrect import normalise_rect
+    assert normalise_rect((-50, 450), (1700, 540), 1600, 900) == (0.0, 0.5, 1.0, 0.1)
+
+
+@pytest.mark.parametrize("a,b", [((100, 100), (100, 400)), ((100, 100), (400, 102)),
+                                 ((100, 100), (100, 100))])
+def test_pickrect_rejects_a_drag_with_no_area(a, b):
+    from studio.film.pickrect import normalise_rect
+    with pytest.raises(GraphicError, match="too small"):
+        normalise_rect(a, b, 1600, 900)
+
+
+def test_pickrect_rejects_a_drag_wholly_outside_the_image():
+    from studio.film.pickrect import normalise_rect
+    with pytest.raises(GraphicError, match="too small"):
+        normalise_rect((1700, 100), (1800, 400), 1600, 900)
+
+
+def test_pickrect_directive_is_ready_to_paste():
+    from studio.film.pickrect import format_directive
+    line = format_directive("images/10-appendix-slide39.jpg", (0.25, 0.5, 0.5, 0.1))
+    assert line == "[gfx: doc | src=images/10-appendix-slide39.jpg | highlight=0.25,0.5,0.5,0.1]"
+
+
+def test_pickrect_directive_with_label_and_windows_path():
+    from studio.film.pickrect import format_directive
+    line = format_directive("images\\slide.jpg", (0.1, 0.2, 0.3, 0.4), label="SLIDE 39")
+    assert line == "[gfx: doc | src=images/slide.jpg | highlight=0.1,0.2,0.3,0.4 | label=SLIDE 39]"
+
+
+def test_pickrect_rounding_cannot_push_the_rect_off_the_page():
+    from studio.film.pickrect import normalise_rect
+    x, y, w, h = normalise_rect((0, 0), (1600, 900), 1600, 900)
+    assert x + w <= 1.0 and y + h <= 1.0
+    x, y, w, h = normalise_rect((1, 1), (1599, 899), 1600, 900)
+    assert round(x + w, 4) <= 1.0 and round(y + h, 4) <= 1.0
+
+
+def test_pickrect_output_round_trips_through_doc_validation(a_document_image):
+    """Whatever the picker prints, `check` must accept."""
+    from studio.film.pickrect import format_directive, normalise_rect
+    rect = normalise_rect((333, 417), (1111, 563), 1600, 900)
+    line = format_directive(str(a_document_image), rect)
+    hl = line.split("highlight=")[1].rstrip("]")
+    _doc(a_document_image, hl).validate()
+
+
+def test_pickrect_refuses_a_directive_that_would_break_the_parser():
+    from studio.film.pickrect import format_directive
+    with pytest.raises(GraphicError, match="src"):
+        format_directive("a|b.jpg", (0.1, 0.1, 0.2, 0.2))

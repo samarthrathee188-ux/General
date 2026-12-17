@@ -589,6 +589,142 @@ def _frames_quote(spec: GraphicSpec, style: CardStyle) -> Iterator[bytes]:
 register("quote", validate=_validate_quote, frames=_frames_quote)
 
 
+# ------------------------------------------------------------------- doc ---
+# The source document itself, on screen: pushed in slowly, everything outside
+# the relevant line dimmed once, a lacquer underline swept across that line.
+# Lacquer is the underline only; the dimming is neutral so red keeps escalating
+# toward the ledger's total.
+MIN_RECT = 0.005         # a highlight narrower or shorter than this is invisible
+DIM_TO = 0.35            # brightness left outside the rect
+DIM_START = 0.50         # s: the dim comes in once, after the page has settled
+SWEEP_START = 1.10       # s: underline starts once the dim has finished
+SWEEP_SECONDS = 0.80
+PUSH_SECONDS = 5.0       # push-in eases out over this, then the frame is still
+PUSH_ZOOM = 0.10         # +10% by the end of the push
+PAGE_BOX = (0.94, 0.86)  # fraction of the frame a page may occupy (contain-fit)
+PAD_PX = 8               # clear margin around the rect so glyphs are not clipped
+UNDERLINE_PX = 6
+DOC_MIN_SECONDS = SWEEP_START + SWEEP_SECONDS + 0.5
+
+
+def parse_highlight(raw: str) -> tuple[float, float, float, float]:
+    """'x,y,w,h' normalised 0..1 -> floats, or GraphicError. Shared by doc's
+    validate and by pick-rect, so the picker can never print what check refuses."""
+    raw = (raw or "").strip()
+    if not raw:
+        raise GraphicError("doc: highlight is required, as x,y,w,h each 0..1")
+    try:
+        parts = [float(p) for p in raw.split(",")]
+    except ValueError:
+        parts = []
+    if len(parts) != 4:
+        raise GraphicError(f"doc: highlight must be four numbers x,y,w,h, got {raw!r}")
+    x, y, w, h = parts
+    if not all(0.0 <= v <= 1.0 for v in parts):   # NaN fails this too
+        raise GraphicError(f"doc: highlight values must each be between 0 and 1, got {raw!r}")
+    if not (w > MIN_RECT and h > MIN_RECT):
+        raise GraphicError(
+            f"doc: highlight must be wider and taller than {MIN_RECT}, got w={w} h={h}")
+    if x + w > 1.0 + 1e-9 or y + h > 1.0 + 1e-9:
+        raise GraphicError(f"doc: highlight runs off the page (x+w={x + w:g}, y+h={y + h:g})")
+    return x, y, w, h
+
+
+def _validate_doc(spec: GraphicSpec) -> None:
+    parse_highlight(spec.args.get("highlight", ""))   # rect first: no file needed
+    src = spec.args.get("src", "").strip()
+    if not src:
+        raise GraphicError("doc: src is required (path to the page image)")
+    p = Path(src)
+    if not p.is_file():
+        raise GraphicError(f"doc: src not found - {src}")
+    try:
+        with Image.open(p) as im:
+            im.verify()
+    except Exception:
+        raise GraphicError(f"doc: src is not a readable image - {src}") from None
+    if spec.seconds < DOC_MIN_SECONDS:
+        raise GraphicError(
+            f"doc: needs at least {DOC_MIN_SECONDS:.1f} s for the dim and the sweep, "
+            f"got {spec.seconds}")
+
+
+def _frames_doc(spec: GraphicSpec, style: CardStyle) -> Iterator[bytes]:
+    W, H = spec.width, spec.height
+    rx, ry, rw, rh = parse_highlight(spec.args["highlight"])
+    label = spec.args.get("label", "").strip().upper()
+    with Image.open(spec.args["src"]) as im:
+        page = im.convert("RGB")
+
+    # Contain-fit: scale to the largest size inside the box, centred, never
+    # cropped or stretched. A page of another aspect ratio gets ink either side.
+    bw, bh = W * PAGE_BOX[0], H * PAGE_BOX[1]
+    s = min(bw / page.width, bh / page.height)
+    pw, ph = round(page.width * s), round(page.height * s)
+    px0, py0 = round((W - pw) / 2), round(H * 0.47 - ph / 2)
+    base = Image.new("RGB", (W, H), style.ink)
+    base.paste(page.resize((pw, ph), Image.LANCZOS), (px0, py0))
+    dimmed = base.point(lambda v: round(v * DIM_TO))
+
+    # rect in canvas pixels, padded, as a mask: 255 inside
+    L, T = px0 + rx * pw - PAD_PX, py0 + ry * ph - PAD_PX
+    R, B = px0 + (rx + rw) * pw + PAD_PX, py0 + (ry + rh) * ph + PAD_PX
+    keep = Image.new("L", (W, H), 0)
+    ImageDraw.Draw(keep).rectangle([L, T, R, B], fill=255)
+    cx, cy = (L + R) / 2, (T + B) / 2          # zoom anchor: the rect's centre
+    ul_y = B + 2                                # underline sits just below the rect
+    ul_x0, ul_x1 = px0 + rx * pw, px0 + (rx + rw) * pw
+
+    lab_font = _font(FONTS_BODY, int(H * 0.036))
+    tracking = H * 0.006
+    push_t = min(spec.seconds, PUSH_SECONDS)
+
+    def dim_level(a: float) -> Image.Image:
+        return Image.composite(base, Image.blend(base, dimmed, a), keep)
+
+    n_frames = max(1, round(spec.seconds * spec.fps))
+    last_key, last_bytes = None, b""
+    lit_cache: dict[float, Image.Image] = {}
+    for f in range(n_frames):
+        t = f / spec.fps
+        a = ease_out_cubic((t - DIM_START) / ENTRANCE)
+        z = 1.0 + PUSH_ZOOM * ease_out_cubic(t / push_t)
+        sweep = ease_out_cubic((t - SWEEP_START) / SWEEP_SECONDS)
+        lab_a, lab_dy = entrance(t - SWEEP_START, 0)
+        key = (round(a, 4), round(z, 5), round(sweep, 4), round(lab_a, 3))
+        if key == last_key:               # hold: nothing changes, reuse the frame
+            yield last_bytes
+            continue
+        lit = lit_cache.get(round(a, 4))
+        if lit is None:
+            lit = lit_cache[round(a, 4)] = dim_level(a)
+        if z == 1.0:
+            img = lit.copy()
+        else:   # out = anchor + (p - anchor) * z: crop a 1/z box around the anchor and
+                # scale it up. resize(box=) takes float edges (smooth sub-pixel push)
+                # and is ~3x faster than a bicubic affine transform (measured).
+            left, top = cx - cx / z, cy - cy / z
+            img = lit.resize((W, H), Image.BICUBIC,
+                             box=(left, top, left + W / z, top + H / z))
+        d = ImageDraw.Draw(img)
+        if sweep > 0:
+            zx = lambda x: cx + (x - cx) * z
+            y = cy + (ul_y - cy) * z
+            d.rectangle([zx(ul_x0), y, zx(ul_x0) + (zx(ul_x1) - zx(ul_x0)) * sweep,
+                         y + UNDERLINE_PX - 1], fill=style.lacquer)
+        if label and lab_a > 0:
+            strip = int(H * 0.095)
+            d.rectangle([0, H - strip, W, H], fill=style.ink)
+            lw = _tracked_width(d, label, lab_font, tracking)
+            _tracked(d, ((W - lw) / 2, H - strip * 0.72 + lab_dy), label, lab_font,
+                     _mix(style.muted, style.ink, lab_a), tracking)
+        last_key, last_bytes = key, img.tobytes()
+        yield last_bytes
+
+
+register("doc", validate=_validate_doc, frames=_frames_doc)
+
+
 # ---------------------------------------------------------------- render ---
 def render_graphic(spec: GraphicSpec, out: Path, style: CardStyle | None = None) -> Path:
     """Write a silent MP4 of exactly spec.seconds. Validates first."""

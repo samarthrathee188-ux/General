@@ -183,6 +183,18 @@ def cmd_build(a) -> int:
     return 0
 
 
+def cmd_pick_rect(a) -> int:
+    from studio.film.pickrect import run_picker
+    if not Path(a.image).is_file():
+        print(f"X image not found - {a.image}")
+        return 1
+    try:
+        return run_picker(a.image, a.label)
+    except Exception as e:   # no display, or tkinter missing
+        print(f"X could not open the picker: {e}")
+        return 1
+
+
 def main(argv=None) -> int:
     p = argparse.ArgumentParser(prog="film", description=__doc__,
                                 formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -214,6 +226,12 @@ def main(argv=None) -> int:
     s.add_argument("--no-srt", action="store_true")
     s.add_argument("--quiet", action="store_true")
     s.set_defaults(func=cmd_build)
+
+    s = sub.add_parser("pick-rect",
+                       help="drag a rectangle on a page image; prints a ready [gfx: doc] line")
+    s.add_argument("image")
+    s.add_argument("--label", default=None)
+    s.set_defaults(func=cmd_pick_rect)
 
     a = p.parse_args(argv)
     return a.func(a)
