@@ -222,9 +222,12 @@ def render_graphic(spec: GraphicSpec, out: Path, style: CardStyle | None = None)
     ]
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, stderr=subprocess.PIPE)
     try:
-        for frame in _REGISTRY[spec.component].frames(spec, st):
-            proc.stdin.write(frame)
-        proc.stdin.close()
+        try:
+            for frame in _REGISTRY[spec.component].frames(spec, st):
+                proc.stdin.write(frame)
+            proc.stdin.close()
+        except BrokenPipeError:
+            pass    # ffmpeg died early; its stderr below says why
         err = proc.stderr.read().decode(errors="replace")
         rc = proc.wait()
     except BaseException:

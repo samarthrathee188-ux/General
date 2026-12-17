@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 import subprocess
 import sys
 from pathlib import Path
@@ -35,6 +36,16 @@ def probe_size(path: Path) -> tuple[int, int]:
     return int(w), int(h)
 
 
+def probe_stream(path: Path) -> dict[str, str]:
+    """First video stream's codec_name, pix_fmt, r_frame_rate, width, height."""
+    keys = ["codec_name", "width", "height", "pix_fmt", "r_frame_rate"]
+    r = subprocess.run(
+        ["ffprobe", "-v", "error", "-select_streams", "v:0",
+         "-show_entries", "stream=" + ",".join(keys), "-of", "json", str(path)],
+        capture_output=True, text=True, check=True)
+    return {k: str(v) for k, v in json.loads(r.stdout)["streams"][0].items()}
+
+
 def test_parse_args_splits_key_values():
     assert parse_args(["value=127", "label=PER CARAT"]) == {"value": "127", "label": "PER CARAT"}
 
@@ -45,8 +56,20 @@ def test_stat_renders_an_mp4_of_the_right_length_and_size(tmp_path):
     assert out.exists()
     assert abs(probe_seconds(out) - 4.0) < 0.07      # within two frames
     assert probe_size(out) == (1920, 1080)
+    # what `concat -c copy` needs to match against FilmSpec's parts
+    st = probe_stream(out)
+    assert st["pix_fmt"] == "yuv420p"
+    assert st["codec_name"] == "h264"
+    assert st["r_frame_rate"] == "30/1"
 
 
 def test_stat_requires_a_numeric_value():
     with pytest.raises(GraphicError, match="value"):
         GraphicSpec("stat", {"label": "NO NUMBER"}, seconds=4.0).validate()
+
+
+def test_ffmpeg_failure_is_a_graphic_error_carrying_stderr(tmp_path):
+    # yuv420p cannot encode an odd width, so ffmpeg exits early mid-pipe
+    spec = GraphicSpec("stat", {"value": "1"}, seconds=2.0, width=1921)
+    with pytest.raises(GraphicError, match="ffmpeg failed"):
+        render_graphic(spec, tmp_path / "bad.mp4")
