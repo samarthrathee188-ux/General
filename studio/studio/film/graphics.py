@@ -679,6 +679,23 @@ def _frames_doc(spec: GraphicSpec, style: CardStyle) -> Iterator[bytes]:
     tracking = H * 0.006
     push_t = min(spec.seconds, PUSH_SECONDS)
 
+    # The push-in must never lose part of the document it is citing. Cap the
+    # zoom so the whole page still fits the visible window (and, with a label,
+    # stays above the label strip), then clamp the crop window to the page.
+    strip = int(H * 0.095) if label else 0
+    avail_h = H - strip
+    z_max = min(1.0 + PUSH_ZOOM, W / pw, avail_h / ph)
+    pb = py0 + ph
+
+    def window(z: float) -> tuple[float, float]:
+        """Top-left of the crop box: centred so the rect's centre stays put as
+        far as the clamp allows; always containing the whole page."""
+        left, top = cx - cx / z, cy - cy / z
+        lo_x, hi_x = max(px0 + pw - W / z, 0.0), min(float(px0), W - W / z)
+        lo_y, hi_y = max(pb - avail_h / z, 0.0), min(float(py0), H - H / z)
+        return (min(max(left, lo_x), max(lo_x, hi_x)),
+                min(max(top, lo_y), max(lo_y, hi_y)))
+
     def dim_level(a: float) -> Image.Image:
         return Image.composite(base, Image.blend(base, dimmed, a), keep)
 
@@ -688,7 +705,7 @@ def _frames_doc(spec: GraphicSpec, style: CardStyle) -> Iterator[bytes]:
     for f in range(n_frames):
         t = f / spec.fps
         a = ease_out_cubic((t - DIM_START) / ENTRANCE)
-        z = 1.0 + PUSH_ZOOM * ease_out_cubic(t / push_t)
+        z = 1.0 + (z_max - 1.0) * ease_out_cubic(t / push_t)
         sweep = ease_out_cubic((t - SWEEP_START) / SWEEP_SECONDS)
         lab_a, lab_dy = entrance(t - SWEEP_START, 0)
         key = (round(a, 4), round(z, 5), round(sweep, 4), round(lab_a, 3))
@@ -703,17 +720,17 @@ def _frames_doc(spec: GraphicSpec, style: CardStyle) -> Iterator[bytes]:
         else:   # out = anchor + (p - anchor) * z: crop a 1/z box around the anchor and
                 # scale it up. resize(box=) takes float edges (smooth sub-pixel push)
                 # and is ~3x faster than a bicubic affine transform (measured).
-            left, top = cx - cx / z, cy - cy / z
+            left, top = window(z)
             img = lit.resize((W, H), Image.BICUBIC,
                              box=(left, top, left + W / z, top + H / z))
         d = ImageDraw.Draw(img)
+        wl, wt = window(z)
         if sweep > 0:
-            zx = lambda x: cx + (x - cx) * z
-            y = cy + (ul_y - cy) * z
-            d.rectangle([zx(ul_x0), y, zx(ul_x0) + (zx(ul_x1) - zx(ul_x0)) * sweep,
+            x0 = (ul_x0 - wl) * z
+            y = (ul_y - wt) * z
+            d.rectangle([x0, y, x0 + (ul_x1 - ul_x0) * z * sweep,
                          y + UNDERLINE_PX - 1], fill=style.lacquer)
         if label and lab_a > 0:
-            strip = int(H * 0.095)
             d.rectangle([0, H - strip, W, H], fill=style.ink)
             lw = _tracked_width(d, label, lab_font, tracking)
             _tracked(d, ((W - lw) / 2, H - strip * 0.72 + lab_dy), label, lab_font,

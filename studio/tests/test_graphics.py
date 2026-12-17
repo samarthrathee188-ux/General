@@ -592,3 +592,43 @@ def test_pickrect_refuses_a_directive_that_would_break_the_parser():
     from studio.film.pickrect import format_directive
     with pytest.raises(GraphicError, match="src"):
         format_directive("a|b.jpg", (0.1, 0.1, 0.2, 0.2))
+
+
+# --- the push-in may not crop or cover the document (review finding) ---
+def _bordered_page(path, size):
+    """A white page with a 12 px edge band per side: top green, bottom blue,
+    left yellow, right cyan. If a band is on screen, that edge is."""
+    from PIL import Image, ImageDraw
+    im = Image.new("RGB", size, "#FFFFFF")
+    d = ImageDraw.Draw(im)
+    w, h = size
+    d.rectangle([0, 0, w, 11], fill=(0, 255, 0))
+    d.rectangle([0, h - 12, w, h], fill=(0, 0, 255))
+    d.rectangle([0, 0, 11, h], fill=(255, 255, 0))
+    d.rectangle([w - 12, 0, w, h], fill=(0, 255, 255))
+    im.save(path)
+
+
+def _has(img, pred):
+    px = img.load()
+    return any(pred(px[x, y]) for y in range(0, img.height, 2) for x in range(0, img.width, 2))
+
+
+@pytest.mark.parametrize("size", [(1600, 900), (3000, 1000)])
+@pytest.mark.parametrize("rect", ["0.84,0.88,0.14,0.08", "0.02,0.02,0.10,0.05"])
+@pytest.mark.parametrize("label", [None, "SOURCE"])
+def test_doc_push_in_never_crops_or_covers_the_page(tmp_path, size, rect, label):
+    p = tmp_path / "p.png"
+    _bordered_page(p, size)
+    extra = {"label": label} if label else {}
+    img = _last_frame(_doc(p, rect, seconds=7.0, **extra))
+    assert _has(img, lambda v: v[1] > 60 and v[0] < 40 and v[2] < 40), "top edge cropped"
+    assert _has(img, lambda v: v[2] > 60 and v[0] < 40 and v[1] < 40), "bottom edge cropped or covered"
+    assert _has(img, lambda v: v[0] > 60 and v[1] > 60 and v[2] < 40), "left edge cropped"
+    assert _has(img, lambda v: v[1] > 60 and v[2] > 60 and v[0] < 40), "right edge cropped"
+
+
+def test_pickrect_refuses_a_label_that_would_break_the_parser():
+    from studio.film.pickrect import format_directive
+    with pytest.raises(GraphicError, match="label"):
+        format_directive("a.jpg", (0.1, 0.1, 0.2, 0.2), label="SLIDE [39]")

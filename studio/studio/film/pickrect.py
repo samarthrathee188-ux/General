@@ -32,6 +32,8 @@ def format_directive(src: str, rect: tuple[float, float, float, float],
     src = src.replace("\\", "/")
     if "|" in src or "]" in src:
         raise GraphicError(f"src {src!r} contains '|' or ']', which the script cannot hold")
+    if label and ("|" in label or "]" in label):
+        raise GraphicError(f"label {label!r} contains '|' or ']', which the script cannot hold")
     hl = ",".join(f"{v:g}" for v in rect)
     parse_highlight(hl)   # the picker may never print what `check` would refuse
     parts = ["gfx: doc", f"src={src}", f"highlight={hl}"]
