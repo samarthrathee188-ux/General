@@ -494,6 +494,9 @@ def _set_at(text, W, H, limit):
     size = int(H * QUOTE_MAX_SIZE)
     while size >= int(H * QUOTE_MIN_SIZE):
         font = _font(FONTS, size)
+        if max(probe.textlength(wd, font=font) for wd in words) > W * QUOTE_WIDTH:
+            size -= 4           # a single word too wide: no line count can fix it
+            continue
         memo: dict = {}
         total = probe.textlength(text, font=font)
         space = probe.textlength(" ", font=font)
@@ -520,7 +523,8 @@ def _fit_quote(text: str, W: int, H: int, max_lines: int = DEFAULT_MAX_LINES):
     greedy ones, so size gives way before the line count does. If it cannot be
     set readably within max_lines, overflow is allowed rather than illegibility.
     Returns (font, size, lines) or None."""
-    return _set_at(text, W, H, max_lines) or _set_at(text, W, H, _overflow_lines(H))
+    cap = _overflow_lines(H)      # more lines than the frame can hold are never feasible
+    return _set_at(text, W, H, min(max_lines, cap)) or _set_at(text, W, H, cap)
 
 
 def _validate_quote(spec: GraphicSpec) -> None:
