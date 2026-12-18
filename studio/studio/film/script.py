@@ -19,6 +19,7 @@ Directives
     [img: path]              still image, held with a slow push-in
     [card: A | B | C]        full-frame data card, up to three lines
     [title: TEXT | SUB]      chapter title card
+    [gfx: NAME | k=v | ...]  animated graphic (parsed and checked here; rendered later)
     ## Heading               chapter marker, written into the description
 
 A visual holds until the next directive, so one image can carry several
@@ -27,11 +28,13 @@ paragraphs. Narration is everything that is not a directive or a heading.
 
 from __future__ import annotations
 
+import math
 import re
 from dataclasses import dataclass, field
 from pathlib import Path
 
-DIRECTIVE = re.compile(r"^\[(img|card|title)\s*:\s*(.+?)\]\s*$", re.I)
+DIRECTIVE = re.compile(r"^\[(img|card|title|gfx)\s*:\s*(.+?)\]\s*$", re.I)
+GFX_COMPONENTS = frozenset({"stat", "ledger", "bars", "quote", "doc"})
 HEADING = re.compile(r"^##\s+(.+?)\s*$")
 FRONT = re.compile(r"\A---\s*\n(.*?)\n---\s*\n", re.S)
 
@@ -42,16 +45,23 @@ class ScriptError(ValueError):
 
 @dataclass
 class Beat:
-    kind: str                 # "img" | "card" | "title"
+    kind: str                 # "img" | "card" | "title" | "gfx"
     value: str                # path, or the card's raw "A | B | C"
     text: str = ""            # narration spoken over this visual
     chapter: str | None = None
     index: int = 0
 
     @property
+    def component(self) -> str:
+        """The graphic's name: the word before the first pipe. Gfx beats only."""
+        return self.value.split("|", 1)[0].strip().lower()
+
+    @property
     def lines(self) -> list[str]:
-        """Card and title text, split on the pipe."""
-        return [p.strip() for p in self.value.split("|") if p.strip()]
+        """Card and title text, split on the pipe. For a gfx beat, the parts
+        after the component name."""
+        parts = [p.strip() for p in self.value.split("|") if p.strip()]
+        return parts[1:] if self.kind == "gfx" else parts
 
     @property
     def words(self) -> int:
@@ -149,6 +159,32 @@ def load(path: str | Path) -> FilmScript:
     return parse(Path(path).read_text(encoding="utf-8"))
 
 
+def _check_gfx(b: Beat, root: Path) -> list[str]:
+    """Validate a graphic's arguments now, so a bad one fails here and not
+    twenty minutes into a render. No narration audio exists yet, so the beat's
+    length is estimated from its word count."""
+    from .build import FilmSpec
+    from .graphics import DOC_MIN_SECONDS, GraphicError, beat_spec
+
+    fs = FilmSpec()   # one source of truth: check can never drift from build
+    WPM, TAIL, CARD_HOLD = fs.wpm, fs.tail, fs.card_hold
+    est = (b.words / WPM) * 60.0 + TAIL if b.words else CARD_HOLD
+    try:
+        # Validate everything else at a length that cannot trip the duration
+        # rule, so the duration problem is reported once, in plain words.
+        beat_spec(b, root, max(est, DOC_MIN_SECONDS)).validate()
+    except GraphicError as e:
+        return [f"beat {b.index}: {e}"]
+    if b.component == "doc" and est < DOC_MIN_SECONDS:
+        need = math.ceil((DOC_MIN_SECONDS - TAIL) / 60.0 * WPM)
+        return [
+            f"beat {b.index}: doc needs at least {DOC_MIN_SECONDS:.1f} s on screen to be "
+            f"readable, but its narration has {b.words} words (about {est:.1f} s). "
+            f"Write about {need} words for it (add roughly {need - b.words} more)."
+        ]
+    return []
+
+
 def check(script: FilmScript, root: Path) -> list[str]:
     """Problems worth stopping for, before anything is rendered."""
     problems: list[str] = []
@@ -157,6 +193,14 @@ def check(script: FilmScript, root: Path) -> list[str]:
             p = (root / b.value).resolve()
             if not p.exists():
                 problems.append(f"beat {b.index}: image not found - {b.value}")
+        elif b.kind == "gfx":
+            if b.component not in GFX_COMPONENTS:
+                problems.append(
+                    f"beat {b.index}: unknown graphic '{b.component}'; "
+                    f"expected one of {sorted(GFX_COMPONENTS)}"
+                )
+            else:
+                problems.extend(_check_gfx(b, root))
         else:
             if not b.lines:
                 problems.append(f"beat {b.index}: {b.kind} has no text")

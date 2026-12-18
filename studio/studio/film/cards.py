@@ -125,6 +125,8 @@ def title_card(lines: list[str], style: CardStyle | None = None) -> Image.Image:
 
 
 def render(kind: str, lines: list[str], out: Path, style: CardStyle | None = None) -> Path:
+    if kind not in ("card", "title"):
+        raise ValueError(f"unknown card kind '{kind}'; expected 'card' or 'title'")
     out.parent.mkdir(parents=True, exist_ok=True)
     img = title_card(lines, style) if kind == "title" else data_card(lines, style)
     img.save(out, quality=95)

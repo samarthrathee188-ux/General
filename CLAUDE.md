@@ -42,7 +42,7 @@ measured data behind it: `docs/varnish-launch.md`, `docs/varnish-brand.md`.
 ```
 docs/     varnish-launch.md     the lane, title formula, first twelve videos
           varnish-brand.md      palette, asset specs, seven sub-niches
-          varnish-checklist.md  the 83-step build checklist
+          varnish-checklist.md  the 84-step build checklist
           first-video-a-to-z.md research method and the measured patterns
 studio/   film.py               long-form assembler (the main tool)
           thumb.py              thumbnails, --brand varnish
@@ -73,13 +73,32 @@ python studio/thumb.py ab "Variant A" "Variant B" --brand varnish --bg hero.jpg
 python ytscout/scout.py channel @SomeChannel --sample 60 --dates 12
 ```
 
-Tests: `python -m pytest clipkit/tests studio/tests ytscout/tests -q` (53).
+Tests: `python -m pytest clipkit/tests studio/tests ytscout/tests -q` (181).
 
 ## Measured, not estimated
 
-- Piper narration: **179 words per minute**. 20 minutes needs ~3,600 words.
-- Build: 1,940 words → **11:05 film in 4.1 min**; rebuild after an edit, 40 s.
-- Render output: 1920×1080, 30fps, **−14.4 LUFS**.
+- Piper narration: **173 words per minute**, measured on real Piper
+  (`en_US-lessac-medium`) over all 3,584 words of video one: 1,242 s of
+  speech. With the 0.35 s breath after each beat and the section cards, the
+  full film comes to **21:17**, not 20. (Earlier figure of 179 was too fast.
+  `FilmSpec.wpm` and `check` still use 179, so `check` under-reports length by
+  about 3%.) Per-beat rates run 144-222 wpm; number-heavy beats are faster.
+  Piper's output length varies by 1-2% between runs of the same text.
+- Build, on real Piper, cold: the 4:08 graphics excerpt (687 words, 5 graphics)
+  built in **77-83 s** (about 19 s per minute of film; narration 14 s, visuals
+  50 s, assemble and mix 15 s). Graphics render at 0.19-0.30 s per output
+  second, the `doc` at 0.49. Rebuild with nothing changed: **15 s** (the
+  fixed cost of concat, mix and mux). After a one-word edit: **26 s** in a
+  still beat, **35 s** in a ledger beat.
+- Render output: 1920x1080, 30fps. Master loudness, measured on the muxed MP4
+  with `ebur128` on real Piper narration (bare narration -17.0 LUFS):
+  **-14.3 LUFS with no music, -14.1 LUFS with a ducked bed**; true peak
+  -1.4 and -1.2 dBFS. With a bed, `loudnorm` runs after the mix as one static
+  gain (the one-pass dynamic mode distorted a requested 12 dB duck into 24 dB).
+  Real speech ducks the bed by a median **13.8 dB** (10th-90th percentile
+  8.7-17.9), not a flat 12: deeper on loud passages. The bed used was a
+  synthesised drone; no real track is sourced, see `docs/music-library.md`.
+  Music: `film.py build --music <file>`.
 - Winners in this lane run **8–12 minutes**, not the 23-minute median of
   established business channels.
 

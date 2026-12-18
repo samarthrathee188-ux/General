@@ -4,6 +4,7 @@ from .build import (
     BuildError,
     FilmSpec,
     beat_duration,
+    apply_music,
     build_audio,
     chapter_list,
     mux,
@@ -19,7 +20,7 @@ from .script import Beat, FilmScript, ScriptError, check, load, parse
 __all__ = [
     "Beat", "BuildError", "CardStyle", "FilmScript", "FilmSpec",
     "NarrationError", "ScriptError", "Track",
-    "beat_duration", "build_audio", "chapter_list", "check", "data_card",
+    "apply_music", "beat_duration", "build_audio", "chapter_list", "check", "data_card",
     "load", "mux", "parse", "preflight", "render_beat", "speak", "speak_all",
     "timeline", "title_card", "wav_seconds", "write_sidecars",
 ]

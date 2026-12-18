@@ -9,13 +9,18 @@ render. Per-beat parts also mean a re-run only redoes what changed.
 
 from __future__ import annotations
 
+import hashlib
 import json
 import shutil
 import subprocess
 from dataclasses import dataclass, field
 from pathlib import Path
 
+from . import cards, graphics
+from .cards import FONTS
 from .cards import render as render_card
+from .graphics import GraphicError, beat_spec, render_graphic
+from .music import bed
 from .narrate import Track, wav_seconds
 
 
@@ -33,7 +38,9 @@ class FilmSpec:
     zoom: float = 1.10          # push-in across a still; 1.0 disables
     card_hold: float = 3.0      # seconds a silent card holds
     tail: float = 0.35          # breath added after each beat's narration
+    wpm: float = 179.0          # measured Piper rate; check() estimates with it
     loudness: float = -14.0     # LUFS; the level the platforms normalise to
+    music: Path | None = None   # a bed under the narration; None = untouched audio
     notes: list[str] = field(default_factory=list)
 
 
@@ -49,6 +56,81 @@ def beat_duration(track: Track | None, spec: FilmSpec) -> float:
     return round(track.seconds + spec.tail, 3)
 
 
+def _probe_video(path: Path) -> dict:
+    res = subprocess.run(
+        ["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
+         "stream=codec_name,pix_fmt,width,height,r_frame_rate", "-of", "json", str(path)],
+        capture_output=True, text=True)
+    if res.returncode != 0:
+        raise BuildError(f"could not probe {path.name}: {res.stderr[-500:]}")
+    streams = json.loads(res.stdout).get("streams") or []
+    if not streams:
+        raise BuildError(f"{path.name} has no video stream")
+    return streams[0]
+
+
+def _verify_part(path: Path, spec: FilmSpec, index: int) -> None:
+    """A part that differs from the film's format breaks `concat -c copy`
+    much later and cryptically. Fail here, naming expected and actual."""
+    got = _probe_video(path)
+    want = {"codec_name": "h264", "pix_fmt": "yuv420p",
+            "size": f"{spec.width}x{spec.height}", "fps": f"{spec.fps}/1"}
+    have = {"codec_name": got.get("codec_name"), "pix_fmt": got.get("pix_fmt"),
+            "size": f"{got.get('width')}x{got.get('height')}",
+            "fps": got.get("r_frame_rate")}
+    bad = [f"{k}: expected {want[k]}, got {have[k]}" for k in want if want[k] != have[k]]
+    if bad:
+        raise BuildError(f"beat {index}: graphic part does not match the film format - "
+                         + "; ".join(bad))
+
+
+def _gfx_key(gspec: graphics.GraphicSpec) -> str:
+    """Everything that changes the picture: the directive, the contents of any
+    image it reads (by path AND bytes, so replacing a page in place is seen),
+    the exact length, the frame format, and the renderer's own source."""
+    h = hashlib.sha1()
+    h.update(json.dumps([gspec.component, sorted(gspec.args.items()),
+                         f"{gspec.seconds:.3f}", gspec.width, gspec.height, gspec.fps]).encode())
+    src = gspec.args.get("src")
+    if src:
+        try:
+            h.update(Path(src).read_bytes())
+        except OSError as e:
+            raise GraphicError(f"{gspec.component}: cannot read src {src} ({e.strerror})") from e
+    # The components draw through cards' palette and font resolver too.
+    for mod in (graphics, cards):
+        h.update(Path(mod.__file__).read_bytes())
+    return h.hexdigest()
+
+
+def _render_gfx(beat, track, root: Path, work: Path, spec: FilmSpec, out: Path) -> Path:
+    try:
+        gspec = beat_spec(beat, root, beat_duration(track, spec),
+                          spec.width, spec.height, spec.fps)
+        gspec.validate()
+        key = _gfx_key(gspec)
+    except GraphicError as e:
+        raise BuildError(f"beat {beat.index}: {e}") from e
+    cached = work / f"gfx_{key}.mp4"
+    if not cached.exists():
+        tmp = work / f"gfx_{key}.partial.mp4"
+        try:
+            render_graphic(gspec, tmp)
+            _verify_part(tmp, spec, beat.index)
+        except GraphicError as e:
+            tmp.unlink(missing_ok=True)
+            raise BuildError(f"beat {beat.index}: {e}") from e
+        except BuildError:
+            tmp.unlink(missing_ok=True)
+            raise
+        tmp.replace(cached)
+    else:
+        _verify_part(cached, spec, beat.index)
+    # _concat lists part_NNN.mp4 by name; any other name would be skipped.
+    shutil.copyfile(cached, out)
+    return out
+
+
 def render_beat(
     beat, track: Track | None, root: Path, work: Path, spec: FilmSpec
 ) -> Path:
@@ -56,12 +138,16 @@ def render_beat(
     out = work / f"part_{beat.index:03d}.mp4"
     dur = beat_duration(track, spec)
 
+    if beat.kind == "gfx":
+        return _render_gfx(beat, track, root, work, spec, out)
     if beat.kind == "img":
         still = (root / beat.value).resolve()
         if not still.exists():
             raise BuildError(f"beat {beat.index}: image not found - {beat.value}")
-    else:
+    elif beat.kind in ("card", "title"):
         still = render_card(beat.kind, beat.lines, work / f"card_{beat.index:03d}.jpg")
+    else:
+        raise BuildError(f"beat {beat.index}: unknown beat kind '{beat.kind}'")
 
     w, h, fps = spec.width, spec.height, spec.fps
     frames = max(1, int(round(dur * fps)))
@@ -127,12 +213,29 @@ def build_audio(tracks: list[Track | None], work: Path, spec: FilmSpec) -> Path:
     return _concat(parts, work / "narration.wav", work, "audio_list")
 
 
-def mux(video: Path, audio: Path, out: Path, spec: FilmSpec) -> Path:
+def apply_music(narration: Path, spec: FilmSpec, work: Path,
+                gfx_offsets: list[float]) -> tuple[Path, bool]:
+    """Returns (audio to mux, whether mux still has to normalise it).
+
+    Without music this returns the narration untouched and True: the audio
+    path is exactly what it was before music existed. With music the bed has
+    already been loudness-normalised after the mix, so mux must not do it
+    again."""
+    if spec.music is None:
+        return narration, True
+    return bed(narration, Path(spec.music), work / "mixed.wav", spec,
+               transients=gfx_offsets), False
+
+
+def mux(video: Path, audio: Path, out: Path, spec: FilmSpec,
+        normalise: bool = True) -> Path:
     out.parent.mkdir(parents=True, exist_ok=True)
+    af = ["-af", f"loudnorm=I={spec.loudness}:TP=-1.5:LRA=11,aresample=48000"] \
+        if normalise else []
     _run([
         "ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
         "-i", str(video), "-i", str(audio),
-        "-af", f"loudnorm=I={spec.loudness}:TP=-1.5:LRA=11,aresample=48000",
+        *af,
         "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ac", "2",
         "-shortest", "-movflags", "+faststart", str(out),
     ], "mux")
@@ -185,8 +288,17 @@ def write_sidecars(script, rows: list[dict], outdir: Path, total: float) -> dict
     return {"chapters": chapters, "minutes": round(total / 60.0, 2)}
 
 
+def _inter_installed() -> bool:
+    return Path(FONTS[0]).exists() or Path(FONTS[1]).exists()
+
+
 def preflight() -> list[str]:
     problems = []
+    if not _inter_installed():
+        problems.append(
+            "warning: Inter is not installed - cards and graphics fall back to DejaVu, "
+            "and the film will look subtly wrong. Install Inter (see docs) first."
+        )
     if not shutil.which("ffmpeg"):
         problems.append("ffmpeg not found on PATH")
     else:

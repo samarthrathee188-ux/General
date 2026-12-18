@@ -17,6 +17,7 @@ a changed paragraph costs one beat, not the whole film. --fresh ignores them.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import shutil
 import sys
 import time
@@ -27,6 +28,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from studio.film import (  # noqa: E402
     FilmSpec,
     ScriptError,
+    apply_music,
     beat_duration,
     build_audio,
     check,
@@ -54,10 +56,19 @@ def _load(path: str):
         raise SystemExit(f"script error: {e}")
 
 
+def _split_warnings(items):
+    """preflight lines starting 'warning:' are shown but never block a build."""
+    return ([i for i in items if not i.startswith("warning:")],
+            [i for i in items if i.startswith("warning:")])
+
+
 def cmd_check(a) -> int:
     script = _load(a.script)
     root = Path(a.script).resolve().parent
     problems = check(script, root) + preflight()
+    problems, warns = _split_warnings(problems)
+    for w in warns:
+        print(f"  ! {w}")
 
     print(f"{script.title}")
     print(f"  beats      {len(script.beats)}")
@@ -83,6 +94,22 @@ def cmd_check(a) -> int:
     return 0
 
 
+def _part_sig(b, tr, root: Path, spec) -> str:
+    """What a rendered still part depends on. Keyed by content so an edited
+    card, a replaced image or a changed narration length re-renders that beat
+    and nothing else; the part file alone only says a beat with this number
+    was once rendered."""
+    h = hashlib.sha1()
+    h.update(repr((b.kind, b.value, round(beat_duration(tr, spec), 3), spec.width,
+                   spec.height, spec.fps, spec.zoom, spec.crf, spec.preset)).encode())
+    if b.kind == "img":
+        f = (root / b.value)
+        if f.exists():
+            st = f.stat()
+            h.update(f"{st.st_size}:{st.st_mtime_ns}".encode())
+    return h.hexdigest()
+
+
 def _narrate(script, root: Path, work: Path, voice: str, python: str | None,
              fresh: bool, quiet: bool) -> list[Track | None]:
     tracks: list[Track | None] = []
@@ -92,7 +119,12 @@ def _narrate(script, root: Path, work: Path, voice: str, python: str | None,
             tracks.append(None)
             continue
         wav = work / f"vo_{b.index:03d}.wav"
-        if wav.exists() and not fresh:
+        # Reuse only if the text that made this file is the text now: the cache
+        # is keyed by beat number, so an edit or an inserted beat would
+        # otherwise be narrated with the old words, silently.
+        said = wav.with_suffix(".txt")
+        same = said.exists() and said.read_text(encoding="utf-8") == " ".join(b.text.split())
+        if wav.exists() and same and not fresh:
             tracks.append(Track(path=wav, seconds=wav_seconds(wav), words=b.words))
         else:
             tracks.append(speak(b.text, wav, voice, python=python))
@@ -124,7 +156,9 @@ def cmd_narrate(a) -> int:
 def cmd_build(a) -> int:
     script = _load(a.script)
     root = Path(a.script).resolve().parent
-    problems = check(script, root) + preflight()
+    problems, warns = _split_warnings(check(script, root) + preflight())
+    for w in warns:
+        print(f"  ! {w}")
     if problems:
         print("Refusing to build:")
         for p in problems:
@@ -135,7 +169,8 @@ def cmd_build(a) -> int:
     if a.fresh and work.exists():
         shutil.rmtree(work)
     work.mkdir(parents=True, exist_ok=True)
-    spec = FilmSpec(zoom=a.zoom, crf=a.crf, preset=a.preset)
+    spec = FilmSpec(zoom=a.zoom, crf=a.crf, preset=a.preset,
+                    music=Path(a.music).expanduser() if a.music else None)
     started = time.time()
 
     print(f"{script.title}\n\n[1/5] narration")
@@ -146,8 +181,12 @@ def cmd_build(a) -> int:
     t0 = time.time()
     for b, tr in zip(script.beats, tracks):
         part = work / f"part_{b.index:03d}.mp4"
-        if not part.exists() or a.fresh:
+        sig_file = part.with_suffix(".sig")
+        sig = _part_sig(b, tr, root, spec)
+        if (not part.exists() or a.fresh or b.kind == "gfx"   # gfx has its own cache
+                or not sig_file.exists() or sig_file.read_text() != sig):
             render_beat(b, tr, root, work, spec)
+            sig_file.write_text(sig)
         parts.append(part)
         if not a.quiet:
             print(f"  [{b.index:3d}] {beat_duration(tr, spec):6.1f}s  {b.kind}")
@@ -159,7 +198,9 @@ def cmd_build(a) -> int:
     video = _concat(parts, work / "video.mp4", work, "video_list")
     audio = build_audio(tracks, work, spec)
     out = Path(a.out or root / "out" / "film.mp4")
-    mux(video, audio, out, spec)
+    gfx_at = [r["start"] for r in rows if r["kind"] == "gfx"]
+    audio, normalise = apply_music(audio, spec, work, gfx_at)
+    mux(video, audio, out, spec, normalise=normalise)
     size = out.stat().st_size / 1e6
     total = sum(r["duration"] for r in rows)
     print(f"  {out}  {_mmss(total)}  {size:.0f} MB")
@@ -181,6 +222,18 @@ def cmd_build(a) -> int:
     print(f"  description  {out.parent / 'description.txt'}")
     print("\nWatch it on a phone before you upload. Sound off, then on.")
     return 0
+
+
+def cmd_pick_rect(a) -> int:
+    from studio.film.pickrect import run_picker
+    if not Path(a.image).is_file():
+        print(f"X image not found - {a.image}")
+        return 1
+    try:
+        return run_picker(a.image, a.label)
+    except Exception as e:   # no display, or tkinter missing
+        print(f"X could not open the picker: {e}")
+        return 1
 
 
 def main(argv=None) -> int:
@@ -212,8 +265,16 @@ def main(argv=None) -> int:
     s.add_argument("--crf", type=int, default=20)
     s.add_argument("--preset", default="veryfast")
     s.add_argument("--no-srt", action="store_true")
+    s.add_argument("--music", default=None,
+                   help="a music bed (looped, ducked under the narration); omit for none")
     s.add_argument("--quiet", action="store_true")
     s.set_defaults(func=cmd_build)
+
+    s = sub.add_parser("pick-rect",
+                       help="drag a rectangle on a page image; prints a ready [gfx: doc] line")
+    s.add_argument("image")
+    s.add_argument("--label", default=None)
+    s.set_defaults(func=cmd_pick_rect)
 
     a = p.parse_args(argv)
     return a.func(a)
