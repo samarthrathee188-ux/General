@@ -122,6 +122,24 @@ def test_bars_emphasis_paints_only_the_named_bar_not_the_tallest():
     assert all(abs((i * 160 + 80) - third_cx) < 200 for i in xs)
 
 
+def test_stat_unit_is_muted_not_lacquer():
+    """Lacquer is the payoff and nothing else (Task 11): a stat recurs many
+    times in a film and must not spend the colour."""
+    spec = GraphicSpec("stat", {"value": "127", "unit": "$", "label": "PER CARAT"}, seconds=4.0)
+    img = collect(spec, [], None)[-1]
+    assert lacquer_count(img) == 0
+    # the unit is still drawn, in muted: find its muted pixels right of the figure
+    muted = sum(1 for y in range(0, H, 2) for x in range(0, W, 2)
+                if abs(img.getpixel((x, y))[0] - 0x9B) < 6 and abs(img.getpixel((x, y))[1] - 0x8C) < 6
+                and abs(img.getpixel((x, y))[2] - 0x87) < 6)
+    no_unit = collect(GraphicSpec("stat", {"value": "127", "label": "PER CARAT"}, seconds=4.0),
+                      [], None)[-1]
+    muted0 = sum(1 for y in range(0, H, 2) for x in range(0, W, 2)
+                 if abs(no_unit.getpixel((x, y))[0] - 0x9B) < 6 and abs(no_unit.getpixel((x, y))[1] - 0x8C) < 6
+                 and abs(no_unit.getpixel((x, y))[2] - 0x87) < 6)
+    assert muted > muted0 + 200, (muted, muted0)
+
+
 def test_bars_emphasis_must_name_a_series_label():
     with pytest.raises(GraphicError, match=r"emphasis 'nope' is not one of the series labels"):
         bars(emphasis="nope").validate()
@@ -320,13 +338,31 @@ def test_sound_lands_on_the_ledger_totals_contact_frame():
     assert err(fr[k - 12]) > 100
 
 
-def test_sound_lands_on_each_bar_top():
+def test_bars_make_one_sound_not_one_per_bar():
+    """Three to ten sounds per eight seconds; pile-ups are noise. Added with
+    the thinning (Task 11): before it, a bars beat reported one hit per bar."""
+    assert len(G.sound_at(bars())) == 1
+    five = GraphicSpec("bars", {"series": "a=5;b=4;c=3;d=2;e=1"}, seconds=6.0)
+    assert len(G.sound_at(five)) == 1
+
+
+def test_bars_sound_is_on_the_emphasis_bar_else_the_last_to_land():
+    spec = bars()
+    all_tops = [G._first_frame(spec, lambda t, i=i, h=h: G.has_landed(
+        t, i * G.STAGGER + G.BAR_GROW, dist=h, dur=G.BAR_GROW))
+        for i, h in enumerate(G._bar_heights(G._parse_series(spec.args["series"]), H * 0.44))]
+    assert G.sound_at(spec) == [max(all_tops)]
+    assert G.sound_at(bars(emphasis="2023")) == [all_tops[0]]
+    assert G.sound_at(bars(emphasis="2024")) == [all_tops[1]]
+
+
+def test_sound_lands_on_the_top_of_the_last_bar_to_land():
     spec = bars()
     ts = G.sound_at(spec)
-    assert len(ts) == 3
+    assert len(ts) == 1
     base_y, max_h = H * 0.70, H * 0.44
     target = [max_h * v / 25.1 for v in (25.1, 24.7, 21.7)]
-    for i, t in enumerate(ts):
+    for i, t in [(2, ts[0])]:
         k = round(t * FPS)
         cx = int(W * 0.18 + (W * 0.64 / 3) * (i + 0.5))
         fr = collect(spec, [k, k - 4], (cx - 5, 0, cx + 5, H))

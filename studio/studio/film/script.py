@@ -19,6 +19,8 @@ Directives
     [img: path]              still image, held with a slow push-in
     [card: A | B | C]        full-frame data card, up to three lines
     [title: TEXT | SUB]      chapter title card
+    [clip: path]             pre-rendered silent shot (1920x1080 h264 30fps), trimmed
+                             or held on its last frame to the narration's length
     [gfx: NAME | k=v | ...]  animated graphic (parsed and checked here; rendered later)
     ## Heading               chapter marker, written into the description
 
@@ -33,7 +35,7 @@ import re
 from dataclasses import dataclass, field
 from pathlib import Path
 
-DIRECTIVE = re.compile(r"^\[(img|card|title|gfx)\s*:\s*(.+?)\]\s*$", re.I)
+DIRECTIVE = re.compile(r"^\[(img|card|title|gfx|clip)\s*:\s*(.+?)\]\s*$", re.I)
 MEASURED_WPM = 173.1   # Piper en_US-lessac-medium over the full 3,584-word video-one script
 
 
@@ -51,7 +53,7 @@ class ScriptError(ValueError):
 
 @dataclass
 class Beat:
-    kind: str                 # "img" | "card" | "title" | "gfx"
+    kind: str                 # "img" | "card" | "title" | "gfx" | "clip"
     value: str                # path, or the card's raw "A | B | C"
     text: str = ""            # narration spoken over this visual
     chapter: str | None = None
@@ -191,6 +193,18 @@ def _check_gfx(b: Beat, root: Path) -> list[str]:
     return []
 
 
+def _check_clip(b: Beat, root: Path) -> list[str]:
+    from .build import BuildError, FilmSpec, verify_clip
+    p = (root / b.value).resolve()
+    if not p.exists():
+        return [f"beat {b.index}: clip not found - {b.value}"]
+    try:
+        verify_clip(p, FilmSpec(), b.index)
+    except BuildError as e:
+        return [str(e)]
+    return []
+
+
 def check(script: FilmScript, root: Path) -> list[str]:
     """Problems worth stopping for, before anything is rendered."""
     problems: list[str] = []
@@ -199,6 +213,8 @@ def check(script: FilmScript, root: Path) -> list[str]:
             p = (root / b.value).resolve()
             if not p.exists():
                 problems.append(f"beat {b.index}: image not found - {b.value}")
+        elif b.kind == "clip":
+            problems.extend(_check_clip(b, root))
         elif b.kind == "gfx":
             known = _gfx_components()
             if b.component not in known:

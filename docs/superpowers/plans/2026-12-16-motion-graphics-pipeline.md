@@ -160,7 +160,7 @@ Expected: FAIL — module not found.
 
 - [ ] **Step 3: Implement `graphics.py` and the `stat` component**
 
-`render_graphic` dispatches on `spec.component` and delegates frame production to the backend chosen in Task 1. `stat` draws one hero figure that counts from 0 to `value` easing out over 1.2 s, then holds; `unit` sits beside it at roughly half the figure's size in lacquer; `label` sits beneath in muted caps. Nothing moves after the count lands.
+`render_graphic` dispatches on `spec.component` and delegates frame production to the backend chosen in Task 1. `stat` draws one hero figure that counts from 0 to `value` easing out over 1.2 s, then holds; `unit` sits beside it at roughly half the figure's size in muted (lacquer is the payoff and nothing else); `label` sits beneath in muted caps. Nothing moves after the count lands.
 
 - [ ] **Step 4: Run the tests**
 

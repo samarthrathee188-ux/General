@@ -70,7 +70,7 @@ def _probe_video(path: Path) -> dict:
     return streams[0]
 
 
-def _verify_part(path: Path, spec: FilmSpec, index: int) -> None:
+def _verify_part(path: Path, spec: FilmSpec, index: int, what: str = "graphic part") -> None:
     """A part that differs from the film's format breaks `concat -c copy`
     much later and cryptically. Fail here, naming expected and actual."""
     got = _probe_video(path)
@@ -81,8 +81,14 @@ def _verify_part(path: Path, spec: FilmSpec, index: int) -> None:
             "fps": got.get("r_frame_rate")}
     bad = [f"{k}: expected {want[k]}, got {have[k]}" for k in want if want[k] != have[k]]
     if bad:
-        raise BuildError(f"beat {index}: graphic part does not match the film format - "
+        raise BuildError(f"beat {index}: {what} does not match the film format - "
                          + "; ".join(bad))
+
+
+def verify_clip(path: Path, spec: FilmSpec, index: int) -> None:
+    """A supplied shot must already be in the film's format; it is the only
+    input the build cannot make conform by construction."""
+    _verify_part(path, spec, index, what=f"clip {path.name}")
 
 
 def _gfx_key(gspec: graphics.GraphicSpec) -> str:
@@ -132,6 +138,44 @@ def _render_gfx(beat, track, root: Path, work: Path, spec: FilmSpec, out: Path) 
     return out
 
 
+def _render_clip(beat, track, root: Path, work: Path, spec: FilmSpec, out: Path) -> Path:
+    """A supplied shot, trimmed from its start or held on its last frame to
+    exactly the beat's length. Never looped. Cached on the resolved path and
+    the file's content, so replacing a shot in place re-renders."""
+    src = (root / beat.value).resolve()
+    if not src.exists():
+        raise BuildError(f"beat {beat.index}: clip not found - {beat.value}")
+    verify_clip(src, spec, beat.index)
+    dur = beat_duration(track, spec)
+    frames = max(1, int(round(dur * spec.fps)))
+    h = hashlib.sha1()
+    h.update(json.dumps([str(src), frames, spec.width, spec.height, spec.fps,
+                         spec.crf, spec.preset]).encode())
+    h.update(src.read_bytes())
+    cached = work / f"clip_{h.hexdigest()}.mp4"
+    if not cached.exists():
+        tmp = work / f"clip_{h.hexdigest()}.partial.mp4"
+        # tpad clones the final frame for longer than the beat could need;
+        # -frames:v then cuts to the exact count, so a long clip is trimmed
+        # from its start and a short one is held, never looped.
+        _run([
+            "ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-i", str(src),
+            "-vf", f"tpad=stop_mode=clone:stop_duration={dur + 1:.3f},fps={spec.fps},"
+                   f"setsar=1,format=yuv420p",
+            "-frames:v", str(frames), "-c:v", "libx264", "-preset", spec.preset,
+            "-crf", str(spec.crf), "-pix_fmt", "yuv420p", "-g", str(spec.fps * 2),
+            "-an", "-f", "mp4", str(tmp),
+        ], f"beat {beat.index} clip")
+        try:
+            _verify_part(tmp, spec, beat.index, what="clip render")
+        except BuildError:
+            tmp.unlink(missing_ok=True)
+            raise
+        tmp.replace(cached)
+    shutil.copyfile(cached, out)
+    return out
+
+
 def render_beat(
     beat, track: Track | None, root: Path, work: Path, spec: FilmSpec
 ) -> Path:
@@ -141,6 +185,8 @@ def render_beat(
 
     if beat.kind == "gfx":
         return _render_gfx(beat, track, root, work, spec, out)
+    if beat.kind == "clip":
+        return _render_clip(beat, track, root, work, spec, out)
     if beat.kind == "img":
         still = (root / beat.value).resolve()
         if not still.exists():

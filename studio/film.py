@@ -183,7 +183,7 @@ def cmd_build(a) -> int:
         part = work / f"part_{b.index:03d}.mp4"
         sig_file = part.with_suffix(".sig")
         sig = _part_sig(b, tr, root, spec)
-        if (not part.exists() or a.fresh or b.kind == "gfx"   # gfx has its own cache
+        if (not part.exists() or a.fresh or b.kind in ("gfx", "clip")   # these have their own caches
                 or not sig_file.exists() or sig_file.read_text() != sig):
             render_beat(b, tr, root, work, spec)
             sig_file.write_text(sig)

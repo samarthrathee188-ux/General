@@ -470,3 +470,125 @@ def test_check_estimate_follows_filmspec(monkeypatch, tmp_path):
     monkeypatch.setattr(build_mod, "FilmSpec", lambda: real(wpm=1000.0, tail=0.0))
     msgs = [p for p in check(s, tmp_path) if "beat 0" in p]
     assert msgs and "2.4" in msgs[0] and "has 8 words" in msgs[0], msgs
+
+
+# --- clip directive (Task 11) -----------------------------------------------
+# Written test-first: RED before `clip` existed.
+
+def _make_clip(path, seconds, size="1920x1080", fps=30, color="0x335577", pix="yuv420p"):
+    subprocess.run(
+        ["ffmpeg", "-y", "-v", "error", "-f", "lavfi",
+         "-i", f"testsrc=size={size}:rate={fps}:duration={seconds}",
+         "-c:v", "libx264", "-pix_fmt", pix, "-an", str(path)],
+        check=True)
+    return path
+
+
+def _clip_beat(value="shot.mp4", text="Some narration for the shot."):
+    from studio.film.script import parse
+    return parse(f"[clip: {value}]\n{text}\n").beats[0]
+
+
+def _track(seconds):
+    return Track(Path("x.wav"), seconds, 10)
+
+
+def test_clip_directive_parses():
+    b = _clip_beat("shots/a.mp4")
+    assert (b.kind, b.value) == ("clip", "shots/a.mp4")
+
+
+def test_clip_longer_than_beat_is_trimmed_to_exact_frames(tmp_path):
+    _make_clip(tmp_path / "shot.mp4", 4)                  # 120 frames
+    spec = FilmSpec(tail=0.0)
+    part = render_beat(_clip_beat(), _track(2.0), tmp_path, tmp_path, spec)
+    st = _probe(part)
+    assert int(st["nb_read_frames"]) == 60
+    assert (st["width"], st["height"], st["codec_name"], st["pix_fmt"],
+            st["r_frame_rate"]) == (1920, 1080, "h264", "yuv420p", "30/1")
+    # trimmed from the START: the first frame is the clip's first frame
+    src_first = _frame(tmp_path / "shot.mp4", 0)
+    assert _delta(_frame(part, 0), src_first) < 6
+
+
+def test_clip_shorter_than_beat_holds_last_frame_and_does_not_loop(tmp_path):
+    _make_clip(tmp_path / "shot.mp4", 1)                  # 30 frames
+    spec = FilmSpec(tail=0.0)
+    part = render_beat(_clip_beat(), _track(3.0), tmp_path, tmp_path, spec)
+    assert int(_probe(part)["nb_read_frames"]) == 90
+    clip_end = _frame(part, 29 / 30)
+    # frames well past the clip's end equal the final frame: a hold, not motion
+    assert _delta(_frame(part, 1.5), clip_end) < 6
+    assert _delta(_frame(part, 2.9), clip_end) < 6
+    # and it is not a loop: the time the loop would restart is not the first frame
+    assert _delta(_frame(part, 2.0), _frame(part, 0)) > 6
+
+
+def test_clip_duration_comes_from_narration_plus_tail(tmp_path):
+    _make_clip(tmp_path / "shot.mp4", 1)
+    spec = FilmSpec()                                     # tail 0.35
+    part = render_beat(_clip_beat(), _track(2.0), tmp_path, tmp_path, spec)
+    assert int(_probe(part)["nb_read_frames"]) == round(2.35 * 30)
+
+
+def test_clip_resolves_against_the_script_directory_not_cwd(tmp_path, monkeypatch):
+    (tmp_path / "s").mkdir()
+    (tmp_path / "elsewhere").mkdir()
+    _make_clip(tmp_path / "s" / "shot.mp4", 1)
+    monkeypatch.chdir(tmp_path / "elsewhere")
+    work = tmp_path / "w"
+    work.mkdir()
+    part = render_beat(_clip_beat(), _track(1.0), tmp_path / "s", work, FilmSpec(tail=0.0))
+    assert int(_probe(part)["nb_read_frames"]) == 30
+
+
+def test_nonconforming_clip_fails_naming_expected_and_actual(tmp_path):
+    _make_clip(tmp_path / "shot.mp4", 1, size="1280x720")
+    with pytest.raises(BuildError) as e:
+        render_beat(_clip_beat(), _track(1.0), tmp_path, tmp_path, FilmSpec())
+    msg = str(e.value)
+    assert "beat 0" in msg and "size: expected 1920x1080, got 1280x720" in msg
+
+
+def test_wrong_fps_clip_fails_naming_expected_and_actual(tmp_path):
+    _make_clip(tmp_path / "shot.mp4", 1, fps=24)
+    with pytest.raises(BuildError, match="fps: expected 30/1, got 24/1"):
+        render_beat(_clip_beat(), _track(1.0), tmp_path, tmp_path, FilmSpec())
+
+
+def test_check_reports_missing_clip_with_beat_number(tmp_path):
+    from studio.film.script import parse
+    s = parse("[card: A]\n[clip: gone.mp4]\nNarration here.\n")
+    assert check(s, tmp_path) == ["beat 1: clip not found - gone.mp4"]
+
+
+def test_check_reports_nonconforming_clip_with_beat_number(tmp_path):
+    from studio.film.script import parse
+    _make_clip(tmp_path / "bad.mp4", 1, size="1280x720")
+    s = parse("[card: A]\n[clip: bad.mp4]\nNarration here.\n")
+    (p,) = check(s, tmp_path)
+    assert p.startswith("beat 1: ") and "size: expected 1920x1080, got 1280x720" in p
+
+
+def test_check_passes_a_conforming_clip(tmp_path):
+    from studio.film.script import parse
+    _make_clip(tmp_path / "ok.mp4", 1)
+    s = parse("[clip: ok.mp4]\nNarration here.\n")
+    assert check(s, tmp_path) == []
+
+
+def test_clip_cache_follows_content_not_just_path(tmp_path):
+    """Replacing a shot in place must not serve the old render."""
+    spec = FilmSpec(tail=0.0)
+    work = tmp_path / "w"
+    work.mkdir()
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i",
+                    "color=c=red:size=1920x1080:rate=30:duration=1", "-c:v", "libx264",
+                    "-pix_fmt", "yuv420p", str(tmp_path / "shot.mp4")], check=True)
+    part = render_beat(_clip_beat(), _track(1.0), tmp_path, work, spec)
+    first = _frame(part, 0.5)
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i",
+                    "color=c=blue:size=1920x1080:rate=30:duration=1", "-c:v", "libx264",
+                    "-pix_fmt", "yuv420p", str(tmp_path / "shot.mp4")], check=True)
+    part = render_beat(_clip_beat(), _track(1.0), tmp_path, work, spec)
+    assert _delta(_frame(part, 0.5), first) > 50

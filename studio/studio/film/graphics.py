@@ -13,9 +13,10 @@ House motion rules, as code:
   * one entrance per element: a fade plus a slide, never also a scale
   * 80 ms stagger between elements of a group
   * the count-up eases out over 1.2 s, then holds; nothing moves in the hold
-  * lacquer red is spent sparingly: a stat's unit takes it as an accent so the
-    ledger's total can be the full payoff; bars, timelines and deltas take it
-    only when the script names the point (emphasis= / land= / payoff=yes)
+  * lacquer red is spent sparingly, on the payoff and nothing else: a stat's
+    unit is muted, so the ledger's total can be the full payoff; bars,
+    timelines and deltas take it only when the script names the point
+    (emphasis= / land= / payoff=yes)
 
 Craft rules (docs/varnish-craft.md), as code:
   * anticipation: `arrive()` winds back 12% of the distance over the first third
@@ -420,7 +421,7 @@ def _frames_stat(spec: GraphicSpec, style: CardStyle) -> Iterator[bytes]:
             if unit:
                 a, dy = ops[1]
                 d.text((x0 + fw + gap, unit_y + dy), unit, font=mid,
-                       fill=_mix(style.lacquer, style.ink, a))
+                       fill=_mix(style.muted, style.ink, a))
             if label:
                 a, dy = ops[2]
                 lw = _tracked_width(d, label, lab_font, tracking)
@@ -684,12 +685,16 @@ def _bar_heights(series, max_h: float) -> list[float]:
 
 
 def _sounds_bars(spec: GraphicSpec) -> list[float]:
-    """One hit per bar top, on the first frame the top is within half a pixel
-    of its height."""
+    """One hit, on the bar that matters: the emphasised bar if the script names
+    one, otherwise the last to land. A hit per bar rattles (craft: three to ten
+    sounds per eight seconds; pile-ups are noise). Each is the first frame the
+    top is within half a pixel of its height."""
     series = _parse_series(spec.args["series"])
     hs = _bar_heights(series, spec.height * 0.44)
-    return [_first_frame(spec, lambda t, i=i, h=h: has_landed(
+    tops = [_first_frame(spec, lambda t, i=i, h=h: has_landed(
         t, i * STAGGER + BAR_GROW, dist=h, dur=BAR_GROW)) for i, h in enumerate(hs)]
+    pick = _emphasis_index(spec, series)
+    return [tops[pick] if pick is not None else max(tops)]
 
 
 def _frames_bars(spec: GraphicSpec, style: CardStyle) -> Iterator[bytes]:
