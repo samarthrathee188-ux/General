@@ -103,6 +103,7 @@ https://www.debeersgroup.com/news-insights/reports-and-results/the-diamond-repor
 | B2.4 | US 2025 Diamond Acquisition Study — 18,500 respondents, women aged 18–74 |
 | B2.5 | Chief Economist: "natural diamond marketing is critical to rebuilding demand" |
 | B2.6 | Chief Economist: "current retail margins for synthetic lab-grown diamonds are likely to come under pressure as competition increases" |
+| B2.7 | Chief Economist: "Differentiation: clearly differentiating natural diamonds and synthetic lab-grown diamonds is key to building consumer confidence" — one of the four dynamics listed under "THE KEY FORCES SHAPING A POSITIVE FUTURE FOR NATURAL DIAMONDS" |
 
 ---
 
