@@ -29,6 +29,9 @@ TRANSIENT_FILE_DB = -20.0
 # Ratio used by the compressor; the threshold is placed so the reduction at
 # the narration's level is duck_db: reduction = (level - threshold) * (1 - 1/ratio)
 RATIO = 20.0
+# Crossfade at the loop seam (linear: flat for correlated material, a mild
+# 3 dB mid-seam dip for uncorrelated; far better than a tick).
+LOOP_CROSSFADE_S = 2.0
 # ebur128's floor: anything at or under this is silence, not a level.
 SILENCE_LUFS = -69.0
 # True-peak ceiling the master is limited to.
@@ -90,7 +93,7 @@ def transient(kind: str, out: Path) -> Path:
 
 
 def bed(narration: Path, track: Path, out: Path, spec,
-        duck_db: float = 12.0, fade_ms: int = 400,
+        duck_db: float = 12.0, attack_ms: float = 20.0, release_ms: float = 400.0,
         transients: list[float] | None = None,
         transient_kind: str = "tick") -> Path:
     """Mix `track` under `narration`, ducked, loudness-normalised to
@@ -104,8 +107,9 @@ def bed(narration: Path, track: Path, out: Path, spec,
         raise BuildError(f"music track not found: {track}")
     if duck_db <= 0 or duck_db > 40:
         raise MusicError(f"duck_db must be between 0 and 40, got {duck_db}")
-    if not 0.01 <= fade_ms <= 2000:
-        raise MusicError(f"fade_ms must be between 0.01 and 2000, got {fade_ms}")
+    for name, v in (("attack_ms", attack_ms), ("release_ms", release_ms)):
+        if not 0.01 <= v <= 2000:
+            raise MusicError(f"{name} must be between 0.01 and 2000, got {v}")
 
     dur = seconds(narration)
     n_track = int(seconds(track) * SR)
@@ -126,16 +130,24 @@ def bed(narration: Path, track: Path, out: Path, spec,
     thr_db = max(key_db - duck_db / (1.0 - 1.0 / RATIO), -60.0)
     thr = 10 ** (thr_db / 20.0)
 
-    ins = ["-i", str(narration), "-i", str(track)]
+    # the track is opened twice: asplit+atrim into acrossfade yields an empty stream
+    ins = ["-i", str(narration), "-i", str(track), "-i", str(track)]
     offsets = sorted(transients or [])
     chains = []
-    # edge fades keep the loop point from clicking; loop at the exact length
-    fade = 0.02
+    # Seamless loop: crossfade the track's tail into its head and loop that.
+    # unit = acrossfade(tail, body) is len - xf long and its last sample runs
+    # straight into its first, so the wrap has no dip and no click.
+    track_s = n_track / SR
+    xf = min(LOOP_CROSSFADE_S, track_s / 4.0)
+    n_unit = n_track - int(round(xf * SR))
     chains.append(
         f"[1:a]aresample={SR},aformat=channel_layouts=stereo,"
-        f"afade=t=in:d={fade},afade=t=out:st={n_track / SR - fade:.4f}:d={fade},"
-        f"aloop=loop=-1:size={n_track},atrim=duration={dur:.4f},asetpts=PTS-STARTPTS,"
-        f"volume={bed_gain:.3f}dB[bed]")
+        f"atrim=start={track_s - xf:.4f},asetpts=PTS-STARTPTS[tl];"
+        f"[2:a]aresample={SR},aformat=channel_layouts=stereo,"
+        f"atrim=end={track_s - xf:.4f},asetpts=PTS-STARTPTS[bd];"
+        f"[tl][bd]acrossfade=d={xf:.4f}:c1=tri:c2=tri[unit];"
+        f"[unit]aloop=loop=-1:size={n_unit},atrim=duration={dur:.4f},"
+        f"asetpts=PTS-STARTPTS,volume={bed_gain:.3f}dB[bed]")
     mix = "[bed]"
     if offsets:
         tfile = out.with_name(out.stem + f".{transient_kind}.wav")
@@ -144,7 +156,7 @@ def bed(narration: Path, track: Path, out: Path, spec,
         gain = bed_target - TRANSIENT_BELOW_BED_DB - TRANSIENT_FILE_DB
         k = len(offsets)
         labels = "".join(f"[t{i}]" for i in range(k))
-        chains.append(f"[2:a]aresample={SR},volume={gain:.3f}dB,"
+        chains.append(f"[3:a]aresample={SR},volume={gain:.3f}dB,"
                       + (f"asplit={k}{labels}" if k > 1 else "anull[t0]"))
         for i, off in enumerate(offsets):
             ms = int(round(off * 1000))
@@ -154,7 +166,7 @@ def bed(narration: Path, track: Path, out: Path, spec,
         mix = "[bedx]"
     chains.append(f"[0:a]aresample={SR},aformat=channel_layouts=stereo,asplit=2[key][voice]")
     chains.append(f"{mix}[key]sidechaincompress=threshold={thr:.6f}:ratio={RATIO:g}"
-                  f":attack={fade_ms}:release={fade_ms}:makeup=1[ducked]")
+                  f":attack={attack_ms:g}:release={release_ms:g}:makeup=1[ducked]")
     chains.append(f"[ducked][voice]amix=inputs=2:normalize=0:duration=first,"
                   f"aresample={SR},atrim=duration={dur:.4f}[mixed]")
 

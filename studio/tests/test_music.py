@@ -28,7 +28,7 @@ def ff(*args: str) -> None:
                    check=True)
 
 
-def tone(path: Path, freq: int, dur: float, amp_db: float = -20.0) -> Path:
+def tone(path: Path, freq: float, dur: float, amp_db: float = -20.0) -> Path:
     ff("-f", "lavfi", "-i", f"sine=f={freq}:r={SR}:d={dur}",
        "-af", f"volume={amp_db}dB", "-ac", "2", str(path))
     return path
@@ -98,7 +98,7 @@ def test_bed_output_is_minus_14_lufs(tmp_path, spec):
 def test_bed_ducks_under_narration_by_about_duck_db(tmp_path, spec):
     narr = speech(tmp_path / "n.wav", 30, [(5, 15)])
     track = tone(tmp_path / "b.wav", 1000, 30)
-    out = bed(narr, track, tmp_path / "o.wav", spec, duck_db=12.0, fade_ms=400)
+    out = bed(narr, track, tmp_path / "o.wav", spec, duck_db=12.0, attack_ms=20, release_ms=400)
     gap = level_at(out, 1000, 1.0, 4.0)
     ducked = level_at(out, 1000, 8.0, 13.0)       # well past the attack
     depth = gap - ducked
@@ -108,15 +108,92 @@ def test_bed_ducks_under_narration_by_about_duck_db(tmp_path, spec):
     assert abs(back - gap) < 1.0, f"bed did not recover: {gap:.1f} vs {back:.1f}"
 
 
-def test_ducking_ramps_rather_than_steps(tmp_path, spec):
-    """fade_ms is an attack, not a gate: no 400 ms-scale step at voice onset."""
+def test_duck_lands_with_the_voice_onset(tmp_path, spec):
+    """A fast attack: the first ~100 ms of a passage is already ducked, not
+    riding over a full bed."""
     narr = speech(tmp_path / "n.wav", 20, [(5, 15)])
     track = tone(tmp_path / "b.wav", 1000, 20)
-    out = bed(narr, track, tmp_path / "o.wav", spec, fade_ms=400)
-    # Bed level in successive 50 ms windows around onset: no jump over 6 dB.
-    lv = [level_at(out, 1000, 5.0 + i * 0.05, 5.05 + i * 0.05) for i in range(-2, 16)]
+    out = bed(narr, track, tmp_path / "o.wav", spec)
+    gap = level_at(out, 1000, 2.0, 4.0)
+    first100 = level_at(out, 1000, 5.02, 5.12)
+    settled = level_at(out, 1000, 8.0, 13.0)
+    assert gap - first100 > 0.7 * (gap - settled), (
+        f"first 100 ms ducked {gap - first100:.1f} dB of {gap - settled:.1f}")
+
+
+def test_release_is_slow_so_it_does_not_pump(tmp_path, spec):
+    narr = speech(tmp_path / "n.wav", 20, [(5, 15)])
+    track = tone(tmp_path / "b.wav", 1000, 20)
+    out = bed(narr, track, tmp_path / "o.wav", spec, release_ms=400)
+    lv = [level_at(out, 1000, 15.0 + i * 0.05, 15.05 + i * 0.05) for i in range(0, 24)]
     steps = np.abs(np.diff(lv))
-    assert steps.max() < 6.0, f"ducking stepped {steps.max():.1f} dB in 50 ms"
+    assert steps.max() < 6.0, f"release stepped {steps.max():.1f} dB in 50 ms"
+    assert lv[-1] - lv[0] > 8, "bed did not come back after the voice stopped"
+
+
+def test_loop_seam_has_no_dip(tmp_path, spec):
+    narr = speech(tmp_path / "n.wav", 40, [])           # bed alone
+    # 997.125 Hz: a whole number of cycles in 8 s but not in 10 s, so a hard
+    # wrap would jump in phase (a click) while the crossfade seam is smooth.
+    track = tone(tmp_path / "b.wav", 997.125, 10)
+    out = bed(narr, track, tmp_path / "o.wav", spec)
+    # seams fall at multiples of (10 s - 2 s crossfade) = 8, 16, 24, 32
+    base = level_at(out, 997, 4.0, 4.2)
+    x = samples(out, 0, 40)
+    d2 = np.abs(np.diff(x, 2))
+    typical = d2[int(3 * SR):int(5 * SR)].max()
+    # anywhere in the film, not just where the seams are expected
+    assert d2[int(0.1 * SR):].max() < 1.5 * typical, (
+        f"click at {(np.argmax(d2[int(0.1 * SR):]) + int(0.1 * SR)) / SR:.2f}s")
+    for seam in (8.0, 16.0, 24.0, 32.0):
+        near = d2[int((seam - 0.02) * SR):int((seam + 0.02) * SR)].max()
+        assert near < 1.5 * typical, (
+            f"click at {seam}s: curvature {near:.5f} vs {typical:.5f} elsewhere")
+        for i in range(-6, 7):
+            lv = level_at(out, 997, seam + i * 0.05, seam + i * 0.05 + 0.05)
+            assert abs(lv - base) < 1.0, (
+                f"seam at {seam}s: {lv - base:+.2f} dB at offset {i * 50} ms")
+
+
+def test_music_flag_runs_a_real_build(tmp_path, monkeypatch):
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    import importlib.util
+    spec_ = importlib.util.spec_from_file_location(
+        "film_cli", Path(__file__).resolve().parents[1] / "film.py")
+    cli = importlib.util.module_from_spec(spec_)
+    spec_.loader.exec_module(cli)
+
+    ff("-f", "lavfi", "-i", "color=c=0x224466:s=640x360", "-frames:v", "1",
+       str(tmp_path / "a.jpg"))
+    (tmp_path / "script.film.md").write_text(
+        "---\ntitle: Tiny\n---\n\n## One\n\n[img: a.jpg]\n"
+        "Some narration words for the one beat.\n")
+    work = tmp_path / ".film"
+    work.mkdir()
+    speech(work / "vo_000.wav", 4, [(0.2, 3.5)])        # skips piper via the cache
+    track = tone(tmp_path / "bed.wav", 1000, 3)
+    calls = []
+    real = build_mod.bed
+    monkeypatch.setattr(build_mod, "bed",
+                        lambda *a, **k: calls.append(1) or real(*a, **k))
+
+    def run(extra, name):
+        out = tmp_path / name / "film.mp4"
+        rc = cli.main(["build", str(tmp_path / "script.film.md"), "--voice", "x",
+                       "--work", str(work), "--out", str(out), "--quiet",
+                       "--preset", "ultrafast", "--no-srt", *extra])
+        assert rc == 0
+        return out
+
+    plain = run([], "plain")
+    assert calls == [], "bed() ran without --music"
+    music = run(["--music", str(track)], "music")
+    assert calls == [1], "bed() did not run with --music"
+
+    def bed_level(p):          # the 1 kHz bed lives in the gap after the voice
+        return level_at(p, 1000, 3.7, 4.2)
+    assert bed_level(music) > bed_level(plain) + 30, "no bed audible in the film"
+    assert abs(duration(music) - duration(plain)) < 0.1
 
 
 def test_transients_are_present_but_quiet(tmp_path, spec):
