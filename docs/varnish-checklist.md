@@ -220,6 +220,19 @@ piper -m en_US-lessac-medium.onnx -f audio/vo.wav < script.txt
       go. Reconstructing this later is impossible, and a claim will come.
 - [ ] Render (~3 min of machine time for a 12-minute video).
 - [ ] Watch the whole render **on your phone**, sound off, then sound on.
+- [ ] If the script has `[gfx:]` graphics, check and re-render. Add
+      `[gfx: stat|ledger|bars|quote|doc | ...]` beats where a figure needs to
+      land (worked example: `scripts/01-de-beers/script.gfx.film.md`). For a `doc`, run `film.py pick-rect` on the
+      page image and paste the line it prints. A `ledger` refuses rows that do
+      not sum to its total. Watch for: nothing moves while a number is read, and
+      red only on the payoff. (Last in the phase so existing ticks keep their
+      place.)
+
+```bash
+python studio/film.py check <script>.film.md
+python studio/film.py pick-rect <page>.jpg --label "SLIDE 39"
+python studio/film.py build <script>.film.md --voice ~/varnish/voices/en_US-lessac-medium.onnx
+```
 
 ---
 

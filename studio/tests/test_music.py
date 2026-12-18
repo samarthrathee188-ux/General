@@ -171,6 +171,7 @@ def test_music_flag_runs_a_real_build(tmp_path, monkeypatch):
     work = tmp_path / ".film"
     work.mkdir()
     speech(work / "vo_000.wav", 4, [(0.2, 3.5)])        # skips piper via the cache
+    (work / "vo_000.txt").write_text("Some narration words for the one beat.")
     track = tone(tmp_path / "bed.wav", 1000, 3)
     calls = []
     real = build_mod.bed
@@ -259,3 +260,43 @@ def test_music_path_does_not_normalise_twice(tmp_path, spec):
     audio, normalise = apply_music(narr, spec, tmp_path, [])
     assert normalise is False
     assert audio != narr and audio.exists()
+
+
+def _cli():
+    import importlib.util
+    spec_ = importlib.util.spec_from_file_location(
+        "film_cli", Path(__file__).resolve().parents[1] / "film.py")
+    cli = importlib.util.module_from_spec(spec_)
+    spec_.loader.exec_module(cli)
+    return cli
+
+
+def test_narration_cache_is_keyed_by_text_not_beat_number(tmp_path, monkeypatch):
+    """Found on the real film: edit a paragraph, rebuild, and the cache served
+    the OLD audio (keyed by beat number only). Same text reuses; changed text
+    and a shifted beat must re-narrate."""
+    cli = _cli()
+    from studio.film import script as script_mod
+    sc = script_mod.parse("[img: a.jpg]\nFirst words here.\n[img: b.jpg]\nSecond words there.\n")
+    work = tmp_path
+    spoken = []
+
+    def fake_speak(text, out, voice, python=None):
+        spoken.append(text)
+        speech(out, 2, [])
+        out.with_suffix(".txt").write_text(" ".join(text.split()), encoding="utf-8")
+        return cli.Track(path=out, seconds=2.0, words=len(text.split()))
+
+    monkeypatch.setattr(cli, "speak", fake_speak)
+    run = lambda s: cli._narrate(s, tmp_path, work, "v", None, False, quiet=True)
+    run(sc)
+    assert len(spoken) == 2
+    run(sc)
+    assert len(spoken) == 2, "unchanged text was re-narrated"
+    edited = script_mod.parse("[img: a.jpg]\nFirst words here.\n[img: b.jpg]\nSecond words changed.\n")
+    run(edited)
+    assert spoken[-1] == "Second words changed." and len(spoken) == 3
+    inserted = script_mod.parse("[img: z.jpg]\nBrand new beat.\n" + "[img: a.jpg]\nFirst words here.\n"
+                                "[img: b.jpg]\nSecond words changed.\n")
+    run(inserted)
+    assert len(spoken) == 3 + 3, "inserting a beat served stale audio to shifted beats"

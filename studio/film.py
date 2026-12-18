@@ -17,6 +17,7 @@ a changed paragraph costs one beat, not the whole film. --fresh ignores them.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import shutil
 import sys
 import time
@@ -93,6 +94,22 @@ def cmd_check(a) -> int:
     return 0
 
 
+def _part_sig(b, tr, root: Path, spec) -> str:
+    """What a rendered still part depends on. Keyed by content so an edited
+    card, a replaced image or a changed narration length re-renders that beat
+    and nothing else; the part file alone only says a beat with this number
+    was once rendered."""
+    h = hashlib.sha1()
+    h.update(repr((b.kind, b.value, round(beat_duration(tr, spec), 3), spec.width,
+                   spec.height, spec.fps, spec.zoom, spec.crf, spec.preset)).encode())
+    if b.kind == "img":
+        f = (root / b.value)
+        if f.exists():
+            st = f.stat()
+            h.update(f"{st.st_size}:{st.st_mtime_ns}".encode())
+    return h.hexdigest()
+
+
 def _narrate(script, root: Path, work: Path, voice: str, python: str | None,
              fresh: bool, quiet: bool) -> list[Track | None]:
     tracks: list[Track | None] = []
@@ -102,7 +119,12 @@ def _narrate(script, root: Path, work: Path, voice: str, python: str | None,
             tracks.append(None)
             continue
         wav = work / f"vo_{b.index:03d}.wav"
-        if wav.exists() and not fresh:
+        # Reuse only if the text that made this file is the text now: the cache
+        # is keyed by beat number, so an edit or an inserted beat would
+        # otherwise be narrated with the old words, silently.
+        said = wav.with_suffix(".txt")
+        same = said.exists() and said.read_text(encoding="utf-8") == " ".join(b.text.split())
+        if wav.exists() and same and not fresh:
             tracks.append(Track(path=wav, seconds=wav_seconds(wav), words=b.words))
         else:
             tracks.append(speak(b.text, wav, voice, python=python))
@@ -159,8 +181,12 @@ def cmd_build(a) -> int:
     t0 = time.time()
     for b, tr in zip(script.beats, tracks):
         part = work / f"part_{b.index:03d}.mp4"
-        if not part.exists() or a.fresh or b.kind == "gfx":  # gfx has its own cache
+        sig_file = part.with_suffix(".sig")
+        sig = _part_sig(b, tr, root, spec)
+        if (not part.exists() or a.fresh or b.kind == "gfx"   # gfx has its own cache
+                or not sig_file.exists() or sig_file.read_text() != sig):
             render_beat(b, tr, root, work, spec)
+            sig_file.write_text(sig)
         parts.append(part)
         if not a.quiet:
             print(f"  [{b.index:3d}] {beat_duration(tr, spec):6.1f}s  {b.kind}")

@@ -86,6 +86,7 @@ PHASES = [
         ("Record a licence line for every image", "In images/LICENCES.md, as you go. Reconstructing it later is impossible, and a claim will come.", None),
         ("Render", "About 3 minutes of machine time for a 12-minute video.", None),
         ("Watch the whole render on your phone", "Sound off first, then on.", None),
+        ("If the script has [gfx:] graphics: check, then re-render", "Add [gfx: stat|ledger|bars|quote|doc | ...] beats where a figure needs to land (worked example: scripts/01-de-beers/script.gfx.film.md). For a doc, run pick-rect on the page image and paste the line it prints. A ledger refuses rows that do not sum to its total. Re-render, then watch: nothing moves while a number is read, red only on the payoff. Added at the end of this phase so existing ticks keep their place.", "python studio/film.py check <script>.film.md\npython studio/film.py pick-rect <page>.jpg --label \"SLIDE 39\"\npython studio/film.py build <script>.film.md --voice ~/varnish/voices/en_US-lessac-medium.onnx"),
     ]),
     ("Package", "~45 min · laptop", [
         ("Build three thumbnail variants", None, 'cd ~/varnish/studio\npython thumb.py ab "The Diamond Crash" "Worth 10% Of 2022" "Nobody Will Say It" \\\n  --brand varnish --bg ../videos/01-diamond-crash/images/hero.jpg'),

@@ -653,3 +653,13 @@ def test_pickrect_refuses_a_pipe_in_the_label():
     from studio.film.pickrect import format_directive
     with pytest.raises(GraphicError, match="label"):
         format_directive("a.jpg", (0.1, 0.1, 0.2, 0.2), label="A | B")
+
+
+def test_bars_refuses_labels_that_would_overprint():
+    """Real film: four bars labelled '2024 PRODUCTION' printed over each other."""
+    spec = GraphicSpec("bars", {"series": "2024 PRODUCTION=24.7;2025 PRODUCTION=21.7;"
+                                          "2024 SALES=17.9;2025 SALES=20.9"})
+    with pytest.raises(GraphicError, match="over its neighbour"):
+        spec.validate()
+    GraphicSpec("bars", {"series": "2024 MINED=24.7;2025 MINED=21.7;"
+                                   "2024 SOLD=17.9;2025 SOLD=20.9"}).validate()

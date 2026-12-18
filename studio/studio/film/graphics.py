@@ -368,6 +368,17 @@ def _validate_bars(spec: GraphicSpec) -> None:
         raise GraphicError(f"bars: at most five series, got {len(series)}")
     if max(v for _, _, v in series) <= 0:
         raise GraphicError("bars: every value is zero; nothing to scale against")
+    # Labels that are wider than their slot are drawn over their neighbours:
+    # found on the real film ("2024 PRODUCTION" over "2025 PRODUCTION").
+    probe = ImageDraw.Draw(Image.new("RGB", (8, 8)))
+    lab_font = _font(FONTS_BODY, int(spec.height * 0.042))
+    slot = (spec.width * 0.64) / len(series)
+    for label, _, _ in series:
+        w = probe.textlength(label.upper(), font=lab_font)
+        if w > slot * 0.95:
+            raise GraphicError(
+                f"bars: label {label!r} is {w:.0f}px wide but each bar has {slot:.0f}px; "
+                f"it would print over its neighbour. Shorten it, or use fewer bars")
 
 
 def _frames_bars(spec: GraphicSpec, style: CardStyle) -> Iterator[bytes]:
