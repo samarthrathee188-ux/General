@@ -79,7 +79,14 @@ Tests: `python -m pytest clipkit/tests studio/tests ytscout/tests -q` (53).
 
 - Piper narration: **179 words per minute**. 20 minutes needs ~3,600 words.
 - Build: 1,940 words → **11:05 film in 4.1 min**; rebuild after an edit, 40 s.
-- Render output: 1920×1080, 30fps, **−14.4 LUFS**.
+- Render output: 1920×1080, 30fps. Master loudness, measured on the muxed MP4
+  with `ebur128` (stand-in espeak-ng narration, 366 s, since Piper is not in
+  the build container; bare narration was −21.1 LUFS): **−14.7 LUFS with no
+  music, −14.5 LUFS with a ducked bed**. With a bed, `loudnorm` runs after the
+  mix as one static gain (the one-pass dynamic mode flattened a 12 dB duck to
+  24 dB). Re-measure on a real Piper film before trusting the third digit.
+  Music: `film.py build --music <file>`; no CC0 tracks are sourced yet, see
+  `docs/music-library.md`.
 - Winners in this lane run **8–12 minutes**, not the 23-minute median of
   established business channels.
 

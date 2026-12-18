@@ -20,6 +20,7 @@ from . import cards, graphics
 from .cards import FONTS
 from .cards import render as render_card
 from .graphics import GraphicError, beat_spec, render_graphic
+from .music import bed
 from .narrate import Track, wav_seconds
 
 
@@ -39,6 +40,7 @@ class FilmSpec:
     tail: float = 0.35          # breath added after each beat's narration
     wpm: float = 179.0          # measured Piper rate; check() estimates with it
     loudness: float = -14.0     # LUFS; the level the platforms normalise to
+    music: Path | None = None   # a bed under the narration; None = untouched audio
     notes: list[str] = field(default_factory=list)
 
 
@@ -211,12 +213,29 @@ def build_audio(tracks: list[Track | None], work: Path, spec: FilmSpec) -> Path:
     return _concat(parts, work / "narration.wav", work, "audio_list")
 
 
-def mux(video: Path, audio: Path, out: Path, spec: FilmSpec) -> Path:
+def apply_music(narration: Path, spec: FilmSpec, work: Path,
+                gfx_offsets: list[float]) -> tuple[Path, bool]:
+    """Returns (audio to mux, whether mux still has to normalise it).
+
+    Without music this returns the narration untouched and True: the audio
+    path is exactly what it was before music existed. With music the bed has
+    already been loudness-normalised after the mix, so mux must not do it
+    again."""
+    if spec.music is None:
+        return narration, True
+    return bed(narration, Path(spec.music), work / "mixed.wav", spec,
+               transients=gfx_offsets), False
+
+
+def mux(video: Path, audio: Path, out: Path, spec: FilmSpec,
+        normalise: bool = True) -> Path:
     out.parent.mkdir(parents=True, exist_ok=True)
+    af = ["-af", f"loudnorm=I={spec.loudness}:TP=-1.5:LRA=11,aresample=48000"] \
+        if normalise else []
     _run([
         "ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
         "-i", str(video), "-i", str(audio),
-        "-af", f"loudnorm=I={spec.loudness}:TP=-1.5:LRA=11,aresample=48000",
+        *af,
         "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ac", "2",
         "-shortest", "-movflags", "+faststart", str(out),
     ], "mux")

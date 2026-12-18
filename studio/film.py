@@ -27,6 +27,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from studio.film import (  # noqa: E402
     FilmSpec,
     ScriptError,
+    apply_music,
     beat_duration,
     build_audio,
     check,
@@ -146,7 +147,8 @@ def cmd_build(a) -> int:
     if a.fresh and work.exists():
         shutil.rmtree(work)
     work.mkdir(parents=True, exist_ok=True)
-    spec = FilmSpec(zoom=a.zoom, crf=a.crf, preset=a.preset)
+    spec = FilmSpec(zoom=a.zoom, crf=a.crf, preset=a.preset,
+                    music=Path(a.music).expanduser() if a.music else None)
     started = time.time()
 
     print(f"{script.title}\n\n[1/5] narration")
@@ -170,7 +172,9 @@ def cmd_build(a) -> int:
     video = _concat(parts, work / "video.mp4", work, "video_list")
     audio = build_audio(tracks, work, spec)
     out = Path(a.out or root / "out" / "film.mp4")
-    mux(video, audio, out, spec)
+    gfx_at = [r["start"] for r in rows if r["kind"] == "gfx"]
+    audio, normalise = apply_music(audio, spec, work, gfx_at)
+    mux(video, audio, out, spec, normalise=normalise)
     size = out.stat().st_size / 1e6
     total = sum(r["duration"] for r in rows)
     print(f"  {out}  {_mmss(total)}  {size:.0f} MB")
@@ -235,6 +239,8 @@ def main(argv=None) -> int:
     s.add_argument("--crf", type=int, default=20)
     s.add_argument("--preset", default="veryfast")
     s.add_argument("--no-srt", action="store_true")
+    s.add_argument("--music", default=None,
+                   help="a music bed (looped, ducked under the narration); omit for none")
     s.add_argument("--quiet", action="store_true")
     s.set_defaults(func=cmd_build)
 
