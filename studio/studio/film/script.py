@@ -34,7 +34,13 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 DIRECTIVE = re.compile(r"^\[(img|card|title|gfx)\s*:\s*(.+?)\]\s*$", re.I)
-GFX_COMPONENTS = frozenset({"stat", "ledger", "bars", "quote", "doc"})
+MEASURED_WPM = 173.1   # Piper en_US-lessac-medium over the full 3,584-word video-one script
+
+
+def _gfx_components() -> frozenset:
+    """Whatever graphics.register() has been given: no list to keep in step."""
+    from .graphics import components
+    return frozenset(components())
 HEADING = re.compile(r"^##\s+(.+?)\s*$")
 FRONT = re.compile(r"\A---\s*\n(.*?)\n---\s*\n", re.S)
 
@@ -81,9 +87,9 @@ class FilmScript:
     @property
     def estimated_minutes(self) -> float:
         # Measured: piper en_US-lessac-medium at default settings runs
-        # 179 wpm over a 1,940-word script. Real durations replace this as
-        # soon as the narration is generated.
-        return self.words / 179.0
+        # 173.1 wpm, measured over the full 3,584-word video-one script.
+        # Real durations replace this as soon as the narration is generated.
+        return self.words / MEASURED_WPM
 
     def chapters(self) -> list[str]:
         seen, out = set(), []
@@ -194,10 +200,11 @@ def check(script: FilmScript, root: Path) -> list[str]:
             if not p.exists():
                 problems.append(f"beat {b.index}: image not found - {b.value}")
         elif b.kind == "gfx":
-            if b.component not in GFX_COMPONENTS:
+            known = _gfx_components()
+            if b.component not in known:
                 problems.append(
                     f"beat {b.index}: unknown graphic '{b.component}'; "
-                    f"expected one of {sorted(GFX_COMPONENTS)}"
+                    f"expected one of {sorted(known)}"
                 )
             else:
                 problems.extend(_check_gfx(b, root))

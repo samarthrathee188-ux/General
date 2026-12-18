@@ -73,16 +73,15 @@ python studio/thumb.py ab "Variant A" "Variant B" --brand varnish --bg hero.jpg
 python ytscout/scout.py channel @SomeChannel --sample 60 --dates 12
 ```
 
-Tests: `python -m pytest clipkit/tests studio/tests ytscout/tests -q` (181).
+Tests: `python -m pytest clipkit/tests studio/tests ytscout/tests -q` (247).
 
 ## Measured, not estimated
 
-- Piper narration: **173 words per minute**, measured on real Piper
-  (`en_US-lessac-medium`) over all 3,584 words of video one: 1,242 s of
+- Piper narration: **173.1 words per minute**, measured on real Piper
+  (`en_US-lessac-medium`) over the full video-one script: 3,584 words, 1,242 s of
   speech. With the 0.35 s breath after each beat and the section cards, the
-  full film comes to **21:17**, not 20. (Earlier figure of 179 was too fast.
-  `FilmSpec.wpm` and `check` still use 179, so `check` under-reports length by
-  about 3%.) Per-beat rates run 144-222 wpm; number-heavy beats are faster.
+  full film comes to **21:17**, not 20. (Earlier figure of 179 was too fast;
+  `FilmSpec.wpm` and `check` now use 173.1.) Per-beat rates run 144-222 wpm; number-heavy beats are faster.
   Piper's output length varies by 1-2% between runs of the same text.
 - Build, on real Piper, cold: the 4:08 graphics excerpt (687 words, 5 graphics)
   built in **77-83 s** (about 19 s per minute of film; narration 14 s, visuals

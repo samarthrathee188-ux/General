@@ -22,6 +22,7 @@ from .cards import render as render_card
 from .graphics import GraphicError, beat_spec, render_graphic
 from .music import bed
 from .narrate import Track, wav_seconds
+from .script import MEASURED_WPM
 
 
 class BuildError(RuntimeError):
@@ -38,7 +39,7 @@ class FilmSpec:
     zoom: float = 1.10          # push-in across a still; 1.0 disables
     card_hold: float = 3.0      # seconds a silent card holds
     tail: float = 0.35          # breath added after each beat's narration
-    wpm: float = 179.0          # measured Piper rate; check() estimates with it
+    wpm: float = MEASURED_WPM   # measured Piper rate; check() estimates with it
     loudness: float = -14.0     # LUFS; the level the platforms normalise to
     music: Path | None = None   # a bed under the narration; None = untouched audio
     notes: list[str] = field(default_factory=list)
@@ -253,6 +254,24 @@ def timeline(beats, tracks: list[Track | None], spec: FilmSpec) -> list[dict]:
         })
         t += d
     return rows
+
+
+def gfx_sound_times(beats, rows: list[dict], root: Path, spec: FilmSpec) -> list[float]:
+    """Where the mix places a transient for each graphic: the frame-exact
+    contacts the component reports (the ledger total's landing, each bar top,
+    the underline's arrival), offset to the beat's start in the film. A
+    component that reports none keeps one transient at its start, as before."""
+    out: list[float] = []
+    for b, r in zip(beats, rows):
+        if r["kind"] != "gfx":
+            continue
+        try:
+            hits = graphics.sound_at(
+                beat_spec(b, root, r["duration"], spec.width, spec.height, spec.fps))
+        except GraphicError as e:
+            raise BuildError(f"beat {b.index}: {e}") from e
+        out.extend(round(r["start"] + h, 3) for h in (hits or [0.0]))
+    return out
 
 
 def _stamp(seconds: float) -> str:

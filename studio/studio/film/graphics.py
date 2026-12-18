@@ -14,17 +14,30 @@ House motion rules, as code:
   * 80 ms stagger between elements of a group
   * the count-up eases out over 1.2 s, then holds; nothing moves in the hold
   * lacquer red is spent sparingly: a stat's unit takes it as an accent so the
-    ledger's total can be the full payoff
+    ledger's total can be the full payoff; bars, timelines and deltas take it
+    only when the script names the point (emphasis= / land= / payoff=yes)
+
+Craft rules (docs/varnish-craft.md), as code:
+  * anticipation: `arrive()` winds back 12% of the distance over the first third
+  * follow-through: `settle()` runs a little past the end and returns
+  * light: `_stage()` gives every frame a radial falloff on the subject, a
+    vignette and a trace of (static, so holds stay byte-identical) grain
+  * sound: `sound_at(spec)` lists the frame-exact time of every contact
+  * a long beat's payoff arrives near its end: ledgers, timelines and deltas
+    schedule against a fraction of the beat, not a fixed number of seconds
 """
 
 from __future__ import annotations
 
+import math
 import subprocess
+from functools import lru_cache
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Callable, Iterator
 
-from PIL import Image, ImageDraw, ImageFont
+import numpy as np
+from PIL import Image, ImageChops, ImageDraw, ImageFont
 
 from .cards import FONTS, FONTS_BODY, CardStyle, _font
 
@@ -68,6 +81,7 @@ class GraphicSpec:
 class _Component:
     validate: Callable[[GraphicSpec], None]
     frames: Callable[[GraphicSpec, CardStyle], Iterator[bytes]]
+    sounds: Callable[[GraphicSpec], list[float]] | None = None
 
 
 _REGISTRY: dict[str, _Component] = {}
@@ -77,9 +91,43 @@ def register(
     name: str,
     validate: Callable[[GraphicSpec], None],
     frames: Callable[[GraphicSpec, CardStyle], Iterator[bytes]],
+    sounds: Callable[[GraphicSpec], list[float]] | None = None,
 ) -> None:
-    """Plug a component in. `frames` yields one RGB24 frame (bytes) per frame."""
-    _REGISTRY[name] = _Component(validate, frames)
+    """Plug a component in. `frames` yields one RGB24 frame (bytes) per frame.
+    `sounds` returns the times (seconds from the start) of its contacts."""
+    _REGISTRY[name] = _Component(validate, frames, sounds)
+
+
+def components() -> list[str]:
+    """Every registered component name; the one place scripts are checked against."""
+    return sorted(_REGISTRY)
+
+
+def sound_at(spec: GraphicSpec) -> list[float]:
+    """Seconds from the start of the beat at which a hit belongs: the exact
+    frame on which each significant arrival makes contact. Sorted, and every
+    value is a whole number of frames, so the mix can place a transient on
+    the frame and not near it. Validates first; [] for a component with none."""
+    spec.validate()
+    fn = _REGISTRY[spec.component].sounds
+    if fn is None:
+        return []
+    return sorted(_on_frame(t, spec.fps) for t in fn(spec) if 0 <= t <= spec.seconds)
+
+
+def _on_frame(t: float, fps: int) -> float:
+    return math.ceil(t * fps - 1e-6) / fps
+
+
+def _first_frame(spec: GraphicSpec, pred: Callable[[float], bool]) -> float:
+    """Time of the first frame whose time satisfies pred; the last frame if none.
+    Scans the same frame times the renderer draws, so a contact can never fall
+    between frames."""
+    n = max(1, round(spec.seconds * spec.fps))
+    for f in range(n):
+        if pred(f / spec.fps):
+            return f / spec.fps
+    return (n - 1) / spec.fps
 
 
 def parse_args(lines: list[str]) -> dict[str, str]:
@@ -109,6 +157,117 @@ def entrance(t: float, index: int) -> tuple[float, float]:
     return p, (1 - p) * SLIDE_PX
 
 
+def ease_in_out_cubic(t: float) -> float:
+    t = min(max(t, 0.0), 1.0)
+    return 4 * t ** 3 if t < 0.5 else 1 - (-2 * t + 2) ** 3 / 2
+
+
+ANTICIPATION = 0.12      # wind-back, as a share of the distance (craft: 10-15%)
+WIND_SHARE = 1 / 3       # of the entrance's time spent winding back
+HERO_ENTRANCE = 0.60     # a hero arrival is given longer than an ordinary entrance
+HERO_SLIDE = 90          # px a hero travels (a 12% wind-back is then 11 px, visible)
+LANDED_PX = 0.5          # within half a pixel of home the body has stopped
+
+
+def arrive(p: float, windback: float = ANTICIPATION) -> float:
+    """Progress along the distance (0 = start, 1 = home) for an arrival with
+    anticipation. Over the first third it pulls back *against* the move to
+    -windback; then it travels the whole way, easing out. p is time, 0..1."""
+    p = min(max(p, 0.0), 1.0)
+    if p < WIND_SHARE:
+        return -windback * ease_in_out_cubic(p / WIND_SHARE)
+    q = (p - WIND_SHARE) / (1 - WIND_SHARE)
+    return -windback + (1 + windback) * ease_out_cubic(q)
+
+
+def hero(t: float, land: float, dist: float = HERO_SLIDE,
+         dur: float = HERO_ENTRANCE) -> tuple[float, float]:
+    """(opacity, y-offset px) of an element that makes contact at time `land`.
+    It is already visible while it winds back, so the wind-back reads."""
+    p = (t - (land - dur)) / dur
+    return ease_out_cubic(min(p, 1.0) * 1.5), (1 - arrive(p)) * dist
+
+
+def has_landed(t: float, land: float, dist: float = HERO_SLIDE,
+               dur: float = HERO_ENTRANCE) -> bool:
+    """True from the first frame at which the body is within half a pixel of home."""
+    p = (t - (land - dur)) / dur
+    return p > WIND_SHARE and abs((1 - arrive(p)) * dist) < LANDED_PX
+
+
+def settle(p: float, over: float) -> float:
+    """0 -> 1 with follow-through: runs past home by `over` (a share of the
+    length), then comes back and rests exactly on 1."""
+    p = min(max(p, 0.0), 1.0)
+    if p < 0.7:
+        return (1 + over) * ease_out_cubic(p / 0.7)
+    return 1 + over - over * ease_in_out_cubic((p - 0.7) / 0.3)
+
+
+def reaches(p_of_t: Callable[[float], float], at: float = 1.0) -> Callable[[float], bool]:
+    return lambda t: p_of_t(t) >= at - 1e-9
+
+
+# ----------------------------------------------------------------- light ---
+LIGHT_LIFT = 26          # levels added to ink at the focus: the one bright spot
+LIGHT_SIGMA = 0.30       # of frame height: how far the pool of light reaches
+VIGNETTE_FLOOR = 0.55    # brightness multiplier in the corners
+GRAIN_SIGMA = 1.1        # levels; static, so a hold is still byte-identical
+
+
+@lru_cache(maxsize=4)
+def _grain(W: int, H: int) -> np.ndarray:
+    return np.random.default_rng(1888).normal(0.0, GRAIN_SIGMA, (H, W, 1)).astype(np.float32)
+
+
+@lru_cache(maxsize=48)
+def _stage_bytes(W: int, H: int, ink: str, fx: float, fy: float) -> bytes:
+    ys = ((np.arange(H, dtype=np.float32) + 0.5) / H)[:, None]
+    xs = ((np.arange(W, dtype=np.float32) + 0.5) / W)[None, :]
+    aspect = W / H
+    d2 = ((xs - fx) * aspect) ** 2 + (ys - fy) ** 2
+    glow = np.exp(-d2 / (2 * LIGHT_SIGMA ** 2))
+    vd = np.sqrt(((xs - 0.5) * aspect) ** 2 + (ys - 0.5) ** 2) / (0.5 * math.sqrt(aspect ** 2 + 1))
+    vig = 1.0 - (1.0 - VIGNETTE_FLOOR) * np.clip(vd, 0, 1) ** 2
+    base = np.array([int(ink[i:i + 2], 16) for i in (1, 3, 5)], dtype=np.float32)
+    rgb = (base[None, None, :] + LIGHT_LIFT * glow[..., None]) * vig[..., None] + _grain(W, H)
+    return np.clip(np.rint(rgb), 0, 255).astype(np.uint8).tobytes()
+
+
+@lru_cache(maxsize=4)
+def _vignette_bytes(W: int, H: int) -> bytes:
+    ys = ((np.arange(H, dtype=np.float32) + 0.5) / H)[:, None]
+    xs = ((np.arange(W, dtype=np.float32) + 0.5) / W)[None, :]
+    aspect = W / H
+    vd = np.sqrt(((xs - 0.5) * aspect) ** 2 + (ys - 0.5) ** 2) / (0.5 * math.sqrt(aspect ** 2 + 1))
+    vig = 1.0 - (1.0 - VIGNETTE_FLOOR) * np.clip(vd, 0, 1) ** 2
+    return np.repeat(np.rint(vig * 255).astype(np.uint8)[..., None], 3, axis=2).tobytes()
+
+
+def _vignette(W: int, H: int) -> Image.Image:
+    """A multiply mask: 255 at the centre, falling to the corner floor."""
+    return Image.frombytes("RGB", (W, H), _vignette_bytes(W, H))
+
+
+def _stage(style: CardStyle, W: int, H: int, focus: tuple[float, float] = (0.5, 0.5)) -> Image.Image:
+    """The lit empty frame: a radial falloff centred on `focus` (fractions of
+    the frame), a vignette and a trace of grain. Returns a fresh image."""
+    return Image.frombytes("RGB", (W, H),
+                           _stage_bytes(W, H, style.ink, round(focus[0], 3), round(focus[1], 3)))
+
+
+def _lit(style: CardStyle, W: int, H: int, a: tuple[float, float],
+         b: tuple[float, float] | None = None, m: float = 0.0) -> Image.Image:
+    """The stage with its light part-way from focus `a` to focus `b`: the
+    brightest point travels to the next subject before the story does."""
+    m = round(min(max(m, 0.0), 1.0), 2)
+    if b is None or m == 0.0:
+        return _stage(style, W, H, a)
+    if m == 1.0:
+        return _stage(style, W, H, b)
+    return Image.blend(_stage(style, W, H, a), _stage(style, W, H, b), m)
+
+
 def _tracked(draw, xy, text, font, fill, tracking):
     x, y = xy
     for ch in text:
@@ -120,10 +279,54 @@ def _tracked_width(draw, text, font, tracking):
     return sum(draw.textlength(c, font=font) + tracking for c in text) - tracking
 
 
-def _mix(fg: str, bg: str, a: float) -> tuple[int, int, int]:
-    f = [int(fg[i:i + 2], 16) for i in (1, 3, 5)]
-    b = [int(bg[i:i + 2], 16) for i in (1, 3, 5)]
-    return tuple(round(b[i] + (f[i] - b[i]) * a) for i in range(3))  # type: ignore[return-value]
+class Fade(tuple):
+    """An RGB colour that carries an opacity. Drawn through `_Draw`, it is
+    composited over whatever is behind it: fading toward the *backdrop*, not
+    toward flat ink, which on a lit frame would leave a dark ghost of the text."""
+    alpha: float = 1.0
+
+
+def _mix(fg: str, bg: str, a: float) -> Fade:
+    """`fg` at opacity `a`. (`bg` is accepted for the old call shape; the
+    backdrop is whatever the frame actually holds.)"""
+    f = Fade(int(fg[i:i + 2], 16) for i in (1, 3, 5))
+    f.alpha = min(max(a, 0.0), 1.0)
+    return f
+
+
+class _Draw(ImageDraw.ImageDraw):
+    """ImageDraw whose text and ellipses honour a Fade's opacity."""
+
+    def __init__(self, im: Image.Image):
+        super().__init__(im)
+        self._target = im
+
+    def _faded(self, fill, box, paint) -> bool:
+        a = getattr(fill, "alpha", 1.0)
+        if a >= 0.999:
+            return False
+        if a > 0.002:
+            ix, iy = math.floor(box[0]) - 3, math.floor(box[1]) - 3
+            w, h = math.ceil(box[2] - box[0]) + 8, math.ceil(box[3] - box[1]) + 8
+            mask = Image.new("L", (w, h), 0)
+            paint(ImageDraw.Draw(mask), ix, iy)
+            self._target.paste(tuple(fill), (ix, iy), mask.point(lambda v: round(v * a)))
+        return True
+
+    def text(self, xy, text, fill=None, font=None, **kw):
+        x, y = xy
+        l, t, r, b = font.getbbox(text)
+        if self._faded(fill, (x + l, y + t, x + r, y + b),
+                       lambda m, ix, iy: m.text((x - ix, y - iy), text, font=font, fill=255)):
+            return
+        super().text(xy, text, fill=fill, font=font, **kw)
+
+    def ellipse(self, xy, fill=None, **kw):
+        x0, y0, x1, y1 = xy
+        if self._faded(fill, (x0, y0, x1, y1),
+                       lambda m, ix, iy: m.ellipse([x0 - ix, y0 - iy, x1 - ix, y1 - iy], fill=255)):
+            return
+        super().ellipse(xy, fill=fill, **kw)
 
 
 # ------------------------------------------------------------------ stat ---
@@ -146,16 +349,14 @@ def _format(n: float, decimals: int, commas: bool) -> str:
     return f"{n:,.{decimals}f}" if commas else f"{n:.{decimals}f}"
 
 
-def _frames_stat(spec: GraphicSpec, style: CardStyle) -> Iterator[bytes]:
+def _stat_layout(spec: GraphicSpec):
     raw = spec.args["value"].strip()
     target = _number(raw)
     decimals = len(raw.split(".", 1)[1]) if "." in raw else 0
     commas = "," in raw
     unit = spec.args.get("unit", "").strip()
-    label = spec.args.get("label", "").strip().upper()
     W, H = spec.width, spec.height
     final = _format(target, decimals, commas)
-
     # Size the figure so the final string plus unit fits; layout is fixed
     # from the final width so nothing shifts while the digits change.
     probe = ImageDraw.Draw(Image.new("RGB", (8, 8)))
@@ -169,6 +370,30 @@ def _frames_stat(spec: GraphicSpec, style: CardStyle) -> Iterator[bytes]:
         if fw + gap + uw <= W * 0.8 or size <= 40:
             break
         size -= 8
+    return target, decimals, commas, unit, final, big, mid, fw, uw, gap, size
+
+
+STAT_LAND = HERO_ENTRANCE    # the hero figure makes contact here
+
+
+def _stat_text(spec: GraphicSpec, t: float) -> str:
+    raw = spec.args["value"].strip()
+    decimals = len(raw.split(".", 1)[1]) if "." in raw else 0
+    return _format(_number(raw) * ease_out_cubic(t / COUNT_SECONDS), decimals, "," in raw)
+
+
+def _sounds_stat(spec: GraphicSpec) -> list[float]:
+    """The tick lands on the first frame that shows the final figure, once the
+    figure itself has stopped moving."""
+    final = _stat_text(spec, COUNT_SECONDS)
+    return [_first_frame(spec, lambda t: _stat_text(spec, t) == final
+                         and has_landed(t, STAT_LAND))]
+
+
+def _frames_stat(spec: GraphicSpec, style: CardStyle) -> Iterator[bytes]:
+    (target, decimals, commas, unit, final, big, mid, fw, uw, gap, size) = _stat_layout(spec)
+    label = spec.args.get("label", "").strip().upper()
+    W, H = spec.width, spec.height
     lab_font = _font(FONTS_BODY, int(H * 0.058))
     tracking = H * 0.012
     total_w = fw + gap + uw
@@ -176,6 +401,7 @@ def _frames_stat(spec: GraphicSpec, style: CardStyle) -> Iterator[bytes]:
     fig_y = H * 0.50 - size * 0.62
     unit_y = fig_y + size * 0.14
     lab_y = H * 0.50 + size * 0.46
+    bg = _stage(style, W, H, (0.5, 0.47))
 
     n_frames = max(1, round(spec.seconds * spec.fps))
     last_key, last_bytes = None, b""
@@ -183,11 +409,12 @@ def _frames_stat(spec: GraphicSpec, style: CardStyle) -> Iterator[bytes]:
         t = f / spec.fps
         shown = target * ease_out_cubic(t / COUNT_SECONDS)
         text = _format(shown, decimals, commas)
-        ops = [entrance(t, i) for i in range(3)]
+        fig = hero(t, STAT_LAND)
+        ops = [fig, entrance(t, 1), entrance(t, 2)]
         key = (text, tuple(round(a, 3) for a, _ in ops), tuple(round(d, 1) for _, d in ops))
         if key != last_key:   # during the hold nothing changes: reuse the frame
-            img = Image.new("RGB", (W, H), style.ink)
-            d = ImageDraw.Draw(img)
+            img = bg.copy()
+            d = _Draw(img)
             a, dy = ops[0]
             d.text((x0, fig_y + dy), text, font=big, fill=_mix(style.text, style.ink, a))
             if unit:
@@ -203,12 +430,11 @@ def _frames_stat(spec: GraphicSpec, style: CardStyle) -> Iterator[bytes]:
         yield last_bytes
 
 
-register("stat", validate=_validate_stat, frames=_frames_stat)
+register("stat", validate=_validate_stat, frames=_frames_stat, sounds=_sounds_stat)
 
 
 # ---------------------------------------------------------------- ledger ---
 LEDGER_TOLERANCE = 0.01
-RULE_SECONDS = 0.5       # the rule draws left to right over this
 MINUS = "\u2212"         # a true minus, not a hyphen: costs read as costs
 
 
@@ -233,6 +459,35 @@ def _fmt_sum(n: float) -> str:
     return f"{n:,.2f}".rstrip("0").rstrip(".")
 
 
+LEDGER_MIN_SECONDS = 2.5   # craft: a ledger assembling takes at least 2 s, plus its caption
+ROWS_DONE = 0.55           # the rows occupy the first 55% of the beat
+RULE_AT = 0.55             # the rule draws from here ...
+RULE_DONE = 0.65           # ... to here
+TOTAL_LANDS = 0.80         # the total makes contact at 80% of the beat
+RULE_OVER = 0.03           # the rule runs 3% past its end, then settles
+
+
+def _slot(t: float, start: float, dur: float = ENTRANCE, dist: float = SLIDE_PX):
+    """(opacity, y-offset) of an ordinary entrance that begins at `start`."""
+    p = ease_out_cubic((t - start) / dur)
+    return p, (1 - p) * dist
+
+
+def _ledger_times(spec: GraphicSpec, n: int) -> dict:
+    """Every moment in a ledger, as a fraction of the beat. The narration of a
+    ledger runs the whole beat, so the payoff must not be on screen until the
+    narrator reaches it."""
+    D = spec.seconds
+    gap = (ROWS_DONE * D - ENTRANCE) / (n - 1) if n > 1 else 0.0
+    return {
+        "row_gap": gap,
+        "rule_start": RULE_AT * D,
+        "rule_dur": max(0.25, (RULE_DONE - RULE_AT) * D),
+        "land": TOTAL_LANDS * D,
+        "cap_start": TOTAL_LANDS * D + STAGGER,
+    }
+
+
 def _validate_ledger(spec: GraphicSpec) -> None:
     rows = _parse_rows(spec.args.get("rows", ""))
     if not rows:
@@ -253,6 +508,15 @@ def _validate_ledger(spec: GraphicSpec) -> None:
             f"ledger: rows sum to {_fmt_sum(computed)}, but total says {_fmt_sum(total)}; "
             f"refusing to render arithmetic that does not add up"
         )
+    if spec.seconds < LEDGER_MIN_SECONDS:
+        raise GraphicError(
+            f"ledger: needs at least {LEDGER_MIN_SECONDS} s to assemble and land its total, "
+            f"got {spec.seconds}")
+    if len(rows) > 1 and _ledger_times(spec, len(rows))["row_gap"] < STAGGER:
+        need = (ENTRANCE + STAGGER * (len(rows) - 1)) / ROWS_DONE
+        raise GraphicError(
+            f"ledger: {len(rows)} rows need at least {need:.1f} s so each row can start "
+            f"{int(STAGGER * 1000)} ms after the last, got {spec.seconds}")
 
 
 def _signed(n: float, decimals: int, unit: str) -> str:
@@ -262,6 +526,23 @@ def _signed(n: float, decimals: int, unit: str) -> str:
 
 def _decimals(raw: str) -> int:
     return len(raw.split(".", 1)[1]) if "." in raw else 0
+
+
+def _ledger_geometry(spec: GraphicSpec, n: int, caption: str):
+    W, H = spec.width, spec.height
+    row_h = min(H * 0.115, (H * 0.60) / (n + 1.6))
+    top = H * 0.5 - (row_h * (n + 1.6) + (H * 0.07 if caption else 0)) / 2
+    rule_y = top + row_h * n + row_h * 0.15
+    total_y = rule_y + row_h * 0.35
+    return row_h, top, rule_y, total_y
+
+
+def _sounds_ledger(spec: GraphicSpec) -> list[float]:
+    n = len(_parse_rows(spec.args["rows"]))
+    tm = _ledger_times(spec, n)
+    rule = _first_frame(spec, lambda t: settle((t - tm["rule_start"]) / tm["rule_dur"], RULE_OVER) >= 1.0)
+    total = _first_frame(spec, lambda t: has_landed(t, tm["land"]))
+    return [rule, total]
 
 
 def _frames_ledger(spec: GraphicSpec, style: CardStyle) -> Iterator[bytes]:
@@ -277,37 +558,39 @@ def _frames_ledger(spec: GraphicSpec, style: CardStyle) -> Iterator[bytes]:
     n = len(rows)
 
     # Fit n rows plus the total row between 12% and 86% of the frame height.
-    row_h = min(H * 0.115, (H * 0.60) / (n + 1.6))
+    row_h, top, rule_y, total_y = _ledger_geometry(spec, n, caption)
     fsize = int(row_h * 0.52)
     font = _font(FONTS_BODY, fsize)
     tfont = _font(FONTS, int(fsize * 1.45))
     cap_font = _font(FONTS_BODY, int(H * 0.038))
     tracking = H * 0.006
     left, right = W * 0.22, W * 0.78
-    top = H * 0.5 - (row_h * (n + 1.6) + (H * 0.07 if caption else 0)) / 2
-    rule_y = top + row_h * n + row_h * 0.15
-    total_y = rule_y + row_h * 0.35
     cap_y = total_y + row_h * 1.45
 
-    rule_start = (n - 1) * STAGGER + ENTRANCE          # after the last row lands
-    total_start = rule_start + RULE_SECONDS
-    total_index = round(total_start / STAGGER)         # the total's slot in the cascade
+    tm = _ledger_times(spec, n)
     total_text = _signed(total, dec, unit)
     row_text = [_signed(v, dec, unit) for _, v in rows]
+
+    # The light starts on the rows and is on the total before the total moves.
+    focus_rows = (0.5, (top + row_h * n / 2) / H)
+    focus_total = (0.5, (total_y + row_h * 0.45) / H)
+    light_from = tm["land"] - HERO_ENTRANCE - 0.9
+    light_len = 0.65
 
     n_frames = max(1, round(spec.seconds * spec.fps))
     last_key, last_bytes = None, b""
     for f in range(n_frames):
         t = f / spec.fps
-        ops = [entrance(t, i) for i in range(n)]
-        rule_p = ease_out_cubic((t - rule_start) / RULE_SECONDS)
-        tot = entrance(t, total_index)
-        cap = entrance(t, total_index + 1)
+        ops = [_slot(t, i * tm["row_gap"]) for i in range(n)]
+        rule_p = settle((t - tm["rule_start"]) / tm["rule_dur"], RULE_OVER)
+        tot = hero(t, tm["land"])
+        cap = _slot(t, tm["cap_start"])
+        lm = round(ease_in_out_cubic((t - light_from) / light_len), 2)
         key = (tuple((round(a, 3), round(d, 1)) for a, d in ops), round(rule_p, 3),
-               round(tot[0], 3), round(tot[1], 1), round(cap[0], 3), round(cap[1], 1))
+               round(tot[0], 3), round(tot[1], 1), round(cap[0], 3), round(cap[1], 1), lm)
         if key != last_key:     # during the hold nothing changes: reuse the frame
-            img = Image.new("RGB", (W, H), style.ink)
-            d = ImageDraw.Draw(img)
+            img = _lit(style, W, H, focus_rows, focus_total, lm)
+            d = _Draw(img)
             for i, ((label, _), txt) in enumerate(zip(rows, row_text)):
                 a, dy = ops[i]
                 y = top + i * row_h + dy
@@ -331,7 +614,7 @@ def _frames_ledger(spec: GraphicSpec, style: CardStyle) -> Iterator[bytes]:
         yield last_bytes
 
 
-register("ledger", validate=_validate_ledger, frames=_frames_ledger)
+register("ledger", validate=_validate_ledger, frames=_frames_ledger, sounds=_sounds_ledger)
 
 
 # ------------------------------------------------------------------ bars ---
@@ -360,6 +643,19 @@ def _parse_series(raw: str) -> list[tuple[str, str, float]]:
     return out
 
 
+def _emphasis_index(spec: GraphicSpec, series) -> int | None:
+    """Which bar is the point. None unless the script names one: lacquer is the
+    payoff, and the tallest bar is not automatically the point."""
+    raw = spec.args.get("emphasis", "").strip()
+    if not raw:
+        return None
+    for i, (label, _, _) in enumerate(series):
+        if label.strip().lower() == raw.lower():
+            return i
+    raise GraphicError(
+        f"bars: emphasis {raw!r} is not one of the series labels {[l for l, _, _ in series]}")
+
+
 def _validate_bars(spec: GraphicSpec) -> None:
     series = _parse_series(spec.args.get("series", ""))
     if len(series) < 2:
@@ -368,6 +664,7 @@ def _validate_bars(spec: GraphicSpec) -> None:
         raise GraphicError(f"bars: at most five series, got {len(series)}")
     if max(v for _, _, v in series) <= 0:
         raise GraphicError("bars: every value is zero; nothing to scale against")
+    _emphasis_index(spec, series)
     # Labels that are wider than their slot are drawn over their neighbours:
     # found on the real film ("2024 PRODUCTION" over "2025 PRODUCTION").
     probe = ImageDraw.Draw(Image.new("RGB", (8, 8)))
@@ -381,13 +678,26 @@ def _validate_bars(spec: GraphicSpec) -> None:
                 f"it would print over its neighbour. Shorten it, or use fewer bars")
 
 
+def _bar_heights(series, max_h: float) -> list[float]:
+    peak = max(v for _, _, v in series)
+    return [max_h * (v / peak) for _, _, v in series]
+
+
+def _sounds_bars(spec: GraphicSpec) -> list[float]:
+    """One hit per bar top, on the first frame the top is within half a pixel
+    of its height."""
+    series = _parse_series(spec.args["series"])
+    hs = _bar_heights(series, spec.height * 0.44)
+    return [_first_frame(spec, lambda t, i=i, h=h: has_landed(
+        t, i * STAGGER + BAR_GROW, dist=h, dur=BAR_GROW)) for i, h in enumerate(hs)]
+
+
 def _frames_bars(spec: GraphicSpec, style: CardStyle) -> Iterator[bytes]:
     series = _parse_series(spec.args["series"])
     n = len(series)
     unit = spec.args.get("unit", "").strip()
     caption = spec.args.get("label", "").strip().upper()
     W, H = spec.width, spec.height
-    peak = max(v for _, _, v in series)
     dec = max(_decimals(raw) for _, raw, _ in series)
     commas = any("," in raw for _, raw, _ in series)
     texts = [(_format(v, dec, commas) + (f" {unit}" if unit else "")) for _, _, v in series]
@@ -397,33 +707,40 @@ def _frames_bars(spec: GraphicSpec, style: CardStyle) -> Iterator[bytes]:
     left = W * 0.18
     base_y = H * 0.70
     max_h = H * 0.44
+    heights = _bar_heights(series, max_h)
     val_font = _font(FONTS, int(H * 0.055))
     lab_font = _font(FONTS_BODY, int(H * 0.042))
     cap_font = _font(FONTS_BODY, int(H * 0.038))
     tracking = H * 0.006
     cap_y = base_y + H * 0.12
-    top_i = next(i for i, (_, _, v) in enumerate(series) if v == peak)   # the first largest
+    point = _emphasis_index(spec, series)     # None: every bar muted
+    bg = _stage(style, W, H, (0.5, 0.55))
 
     n_frames = max(1, round(spec.seconds * spec.fps))
     last_key, last_bytes = None, b""
     for f in range(n_frames):
         t = f / spec.fps
-        grow = [ease_out_cubic((t - i * STAGGER) / BAR_GROW) for i in range(n)]
+        prog = [arrive((t - i * STAGGER) / BAR_GROW) for i in range(n)]   # <0: wound back
         cap = entrance(t, n)
-        key = (tuple(round(g, 4) for g in grow), round(cap[0], 3), round(cap[1], 1))
+        key = (tuple(round(g, 4) for g in prog), round(cap[0], 3), round(cap[1], 1))
         if key != last_key:     # during the hold nothing changes: reuse the frame
-            img = Image.new("RGB", (W, H), style.ink)
-            d = ImageDraw.Draw(img)
+            img = bg.copy()
+            d = _Draw(img)
+            d.rectangle([left, base_y, left + W * 0.64, base_y + 1], fill=style.muted)
             for i, ((label, _, v), txt) in enumerate(zip(series, texts)):
                 cx = left + slot * (i + 0.5)
-                h = max_h * (v / peak) * grow[i]
-                color = style.lacquer if i == top_i else style.muted
+                h = heights[i] * prog[i]
+                color = style.lacquer if i == point else style.muted
                 if h >= 1:
                     d.rectangle([cx - bar_w / 2, base_y - h, cx + bar_w / 2, base_y], fill=color)
-                a = grow[i]
+                elif h <= -1:   # anticipation: the bar's top sinks under the baseline first
+                    d.rectangle([cx - bar_w / 2, base_y + 2, cx + bar_w / 2, base_y + 1 - h],
+                                fill=color)
+                a = ease_out_cubic((t - i * STAGGER) / BAR_GROW)
                 if a > 0:   # the value rides the bar's top and fades with its growth
+                    top = max(h, 0.0)
                     vw = d.textlength(txt, font=val_font)
-                    d.text((cx - vw / 2, base_y - h - H * 0.095), txt, font=val_font,
+                    d.text((cx - vw / 2, base_y - top - H * 0.095), txt, font=val_font,
                            fill=_mix(style.text, style.ink, a))
                     lw = d.textlength(label.upper(), font=lab_font)
                     d.text((cx - lw / 2, base_y + H * 0.025), label.upper(), font=lab_font,
@@ -437,7 +754,7 @@ def _frames_bars(spec: GraphicSpec, style: CardStyle) -> Iterator[bytes]:
         yield last_bytes
 
 
-register("bars", validate=_validate_bars, frames=_frames_bars)
+register("bars", validate=_validate_bars, frames=_frames_bars, sounds=_sounds_bars)
 
 
 # ----------------------------------------------------------------- quote ---
@@ -567,6 +884,7 @@ def _frames_quote(spec: GraphicSpec, style: CardStyle) -> Iterator[bytes]:
     mark_y = (H - total) / 2 - H * 0.075   # shift up: the glyph's box is taller than it looks
     text_y = (H - total) / 2 + mark_h + gap
     src_y = text_y + block_h + gap
+    bg = _stage(style, W, H, (0.5, (text_y + block_h / 2) / H))
 
     n_frames = max(1, round(spec.seconds * spec.fps))
     last_key, last_bytes = None, b""
@@ -575,13 +893,13 @@ def _frames_quote(spec: GraphicSpec, style: CardStyle) -> Iterator[bytes]:
         mk, body, src = entrance(t, 0), entrance(t, 1), entrance(t, 2)
         key = tuple((round(a, 3), round(d, 1)) for a, d in (mk, body, src))
         if key != last_key:     # during the hold nothing changes: reuse the frame
-            img = Image.new("RGB", (W, H), style.ink)
-            d = ImageDraw.Draw(img)
+            img = bg.copy()
+            d = _Draw(img)
             a, dy = mk
-            if a > 0:               # the mark takes the accent; the words never do
+            if a > 0:               # the mark is muted: lacquer is the payoff, not punctuation
                 mw = d.textlength("\u201c", font=mark_font)
                 d.text(((W - mw) / 2, mark_y + dy), "\u201c", font=mark_font,
-                       fill=_mix(style.lacquer, style.ink, a))
+                       fill=_mix(style.muted, style.ink, a))
             a, dy = body
             if a > 0:
                 for i, line in enumerate(lines):
@@ -597,7 +915,11 @@ def _frames_quote(spec: GraphicSpec, style: CardStyle) -> Iterator[bytes]:
         yield last_bytes
 
 
-register("quote", validate=_validate_quote, frames=_frames_quote)
+def _sounds_quote(spec: GraphicSpec) -> list[float]:
+    return [_first_frame(spec, lambda t: entrance(t, 1)[0] >= 0.999)]
+
+
+register("quote", validate=_validate_quote, frames=_frames_quote, sounds=_sounds_quote)
 
 
 # ------------------------------------------------------------------- doc ---
@@ -615,6 +937,7 @@ PUSH_ZOOM = 0.10         # +10% by the end of the push
 PAGE_BOX = (0.94, 0.86)  # fraction of the frame a page may occupy (contain-fit)
 PAD_PX = 8               # clear margin around the rect so glyphs are not clipped
 UNDERLINE_PX = 6
+UNDERLINE_OVER_PX = 16   # follow-through: the underline runs this far past, then returns
 DOC_MIN_SECONDS = SWEEP_START + SWEEP_SECONDS + 0.5
 
 
@@ -673,8 +996,13 @@ def _frames_doc(spec: GraphicSpec, style: CardStyle) -> Iterator[bytes]:
     s = min(bw / page.width, bh / page.height)
     pw, ph = round(page.width * s), round(page.height * s)
     px0, py0 = round((W - pw) / 2), round(H * 0.47 - ph / 2)
-    base = Image.new("RGB", (W, H), style.ink)
-    base.paste(page.resize((pw, ph), Image.LANCZOS), (px0, py0))
+    backdrop = _stage(style, W, H, (0.5, 0.47))
+    base = backdrop.copy()
+    sheet = Image.new("RGB", (W, H), (0, 0, 0))
+    sheet.paste(page.resize((pw, ph), Image.LANCZOS), (px0, py0))
+    sheet = ImageChops.multiply(sheet, _vignette(W, H))      # the page is lit like everything else
+    box = (max(px0, 0), max(py0, 0), min(px0 + pw, W), min(py0 + ph, H))
+    base.paste(sheet.crop(box), box[:2])
     dimmed = base.point(lambda v: round(v * DIM_TO))
 
     # rect in canvas pixels, padded, as a mask: 255 inside
@@ -685,6 +1013,7 @@ def _frames_doc(spec: GraphicSpec, style: CardStyle) -> Iterator[bytes]:
     cx, cy = (L + R) / 2, (T + B) / 2          # zoom anchor: the rect's centre
     ul_y = B + 2                                # underline sits just below the rect
     ul_x0, ul_x1 = px0 + rx * pw, px0 + (rx + rw) * pw
+    ul_over = UNDERLINE_OVER_PX / (ul_x1 - ul_x0)    # follow-through, as a share of its length
 
     lab_font = _font(FONTS_BODY, int(H * 0.036))
     tracking = H * 0.006
@@ -717,7 +1046,7 @@ def _frames_doc(spec: GraphicSpec, style: CardStyle) -> Iterator[bytes]:
         t = f / spec.fps
         a = ease_out_cubic((t - DIM_START) / ENTRANCE)
         z = 1.0 + (z_max - 1.0) * ease_out_cubic(t / push_t)
-        sweep = ease_out_cubic((t - SWEEP_START) / SWEEP_SECONDS)
+        sweep = settle((t - SWEEP_START) / SWEEP_SECONDS, ul_over)
         lab_a, lab_dy = entrance(t - SWEEP_START, 0)
         key = (round(a, 4), round(z, 5), round(sweep, 4), round(lab_a, 3))
         if key == last_key:               # hold: nothing changes, reuse the frame
@@ -734,7 +1063,7 @@ def _frames_doc(spec: GraphicSpec, style: CardStyle) -> Iterator[bytes]:
             left, top = window(z)
             img = lit.resize((W, H), Image.BICUBIC,
                              box=(left, top, left + W / z, top + H / z))
-        d = ImageDraw.Draw(img)
+        d = _Draw(img)
         wl, wt = window(z)
         if sweep > 0:
             x0 = (ul_x0 - wl) * z
@@ -742,7 +1071,7 @@ def _frames_doc(spec: GraphicSpec, style: CardStyle) -> Iterator[bytes]:
             d.rectangle([x0, y, x0 + (ul_x1 - ul_x0) * z * sweep,
                          y + UNDERLINE_PX - 1], fill=style.lacquer)
         if label and lab_a > 0:
-            d.rectangle([0, H - strip, W, H], fill=style.ink)
+            img.paste(backdrop.crop((0, H - strip, W, H)), (0, H - strip))
             lw = _tracked_width(d, label, lab_font, tracking)
             _tracked(d, ((W - lw) / 2, H - strip * 0.72 + lab_dy), label, lab_font,
                      _mix(style.muted, style.ink, lab_a), tracking)
@@ -750,7 +1079,410 @@ def _frames_doc(spec: GraphicSpec, style: CardStyle) -> Iterator[bytes]:
         yield last_bytes
 
 
-register("doc", validate=_validate_doc, frames=_frames_doc)
+def _sounds_doc(spec: GraphicSpec) -> list[float]:
+    """The underline's arrival: the first frame it reaches the end of the line."""
+    rx, ry, rw, rh = parse_highlight(spec.args["highlight"])
+    with Image.open(spec.args["src"]) as im:
+        iw, ih = im.size
+    scale = min(spec.width * PAGE_BOX[0] / iw, spec.height * PAGE_BOX[1] / ih)
+    over = UNDERLINE_OVER_PX / (rw * iw * scale)
+    return [_first_frame(spec, lambda t: settle((t - SWEEP_START) / SWEEP_SECONDS, over) >= 1.0)]
+
+
+register("doc", validate=_validate_doc, frames=_frames_doc, sounds=_sounds_doc)
+
+
+# ------------------------------------------------------------- statement ---
+# A full-frame typographic line, for the scene-setting prose a film that has no
+# photographs still has to say. Set large; one entrance per line, 80 ms apart.
+STATEMENT_WIDTH = 0.78       # share of the frame width a line may take
+STATEMENT_MAX_SIZE = 0.17    # of frame height
+STATEMENT_MIN_SIZE = 0.06    # smaller than this is not "set large": refuse
+STATEMENT_MAX_LINES = 3
+STATEMENT_MAX_BLOCK = 0.60   # of frame height
+SUB_SIZE = 0.045
+
+
+def _fit_statement(text: str, W: int, H: int):
+    probe = ImageDraw.Draw(Image.new("RGB", (8, 8)))
+    words = text.split()
+    size = int(H * STATEMENT_MAX_SIZE)
+    while size >= int(H * STATEMENT_MIN_SIZE):
+        font = _font(FONTS, size)
+        if max(probe.textlength(w, font=font) for w in words) <= W * STATEMENT_WIDTH:
+            memo: dict = {}
+            for n in range(1, min(STATEMENT_MAX_LINES, len(words)) + 1):
+                lines = _balanced(probe, words, font, W * STATEMENT_WIDTH, n, memo)
+                if lines is not None:
+                    if len(lines) * size * 1.15 <= H * STATEMENT_MAX_BLOCK:
+                        return font, size, lines
+                    break
+        size -= 4
+    return None
+
+
+def _validate_statement(spec: GraphicSpec) -> None:
+    text = " ".join(spec.args.get("text", "").split())
+    if not text:
+        raise GraphicError("statement: text is required")
+    if _fit_statement(text, spec.width, spec.height) is None:
+        raise GraphicError(
+            f"statement: text is too long to set large ({len(text)} characters); "
+            f"shorten it or split it across two statements")
+    sub = " ".join(spec.args.get("sub", "").split())
+    if sub:
+        probe = ImageDraw.Draw(Image.new("RGB", (8, 8)))
+        w = probe.textlength(sub, font=_font(FONTS_BODY, int(spec.height * SUB_SIZE)))
+        if w > spec.width * STATEMENT_WIDTH:
+            raise GraphicError(
+                f"statement: sub is {w:.0f}px wide but the frame allows "
+                f"{spec.width * STATEMENT_WIDTH:.0f}px; shorten it")
+
+
+def _sounds_statement(spec: GraphicSpec) -> list[float]:
+    text = " ".join(spec.args["text"].split())
+    n = len(_fit_statement(text, spec.width, spec.height)[2])
+    return [_first_frame(spec, lambda t: entrance(t, n - 1)[1] < LANDED_PX)]
+
+
+def _frames_statement(spec: GraphicSpec, style: CardStyle) -> Iterator[bytes]:
+    text = " ".join(spec.args["text"].split())
+    sub = " ".join(spec.args.get("sub", "").split())
+    W, H = spec.width, spec.height
+    font, size, lines = _fit_statement(text, W, H)
+    line_h = size * 1.15
+    sub_font = _font(FONTS_BODY, int(H * SUB_SIZE))
+    gap = H * 0.05
+    block = len(lines) * line_h + (gap + H * SUB_SIZE if sub else 0)
+    y0 = (H - block) / 2
+    bg = _stage(style, W, H, (0.5, (y0 + len(lines) * line_h / 2) / H))
+
+    n_frames = max(1, round(spec.seconds * spec.fps))
+    last_key, last_bytes = None, b""
+    for f in range(n_frames):
+        t = f / spec.fps
+        ops = [entrance(t, i) for i in range(len(lines) + 1)]
+        key = tuple((round(a, 3), round(d, 1)) for a, d in ops)
+        if key != last_key:     # during the hold nothing changes: reuse the frame
+            img = bg.copy()
+            d = _Draw(img)
+            for i, line in enumerate(lines):
+                a, dy = ops[i]
+                if a > 0:
+                    lw = d.textlength(line, font=font)
+                    d.text(((W - lw) / 2, y0 + i * line_h + dy), line, font=font,
+                           fill=_mix(style.text, style.ink, a))
+            a, dy = ops[len(lines)]
+            if sub and a > 0:
+                sw = d.textlength(sub, font=sub_font)
+                d.text(((W - sw) / 2, y0 + len(lines) * line_h + gap + dy), sub, font=sub_font,
+                       fill=_mix(style.muted, style.ink, a))
+            last_key, last_bytes = key, img.tobytes()
+        yield last_bytes
+
+
+register("statement", validate=_validate_statement, frames=_frames_statement,
+         sounds=_sounds_statement)
+
+
+# -------------------------------------------------------------- timeline ---
+# Dates marching across one axis, one of them the point. The landing date is
+# the only thing on the screen that takes lacquer, and it arrives at 80% of the
+# beat like every other payoff.
+TIMELINE_MIN_SECONDS = 4.0
+TIMELINE_MAX_DATES = 6
+TL_LABEL_SIZE = 0.026   # of frame height
+TL_TRACKING = 0.0035
+TL_FIRST = 0.15          # the first date lands here, as a share of the beat
+TL_LAST = 0.80           # the last lands here
+
+
+def _parse_dates(raw: str) -> list[tuple[int, str]]:
+    parts = [p for p in raw.split(";") if p.strip()]
+    if not parts:
+        raise GraphicError("timeline: dates is required (YEAR=LABEL;YEAR=LABEL;...)")
+    out: list[tuple[int, str]] = []
+    for part in parts:
+        year, sep, label = part.partition("=")
+        if not sep or not year.strip() or not label.strip():
+            raise GraphicError(f"timeline: bad entry {part.strip()!r}; expected YEAR=LABEL")
+        try:
+            y = int(year.strip())
+        except ValueError:
+            raise GraphicError(f"timeline: {year.strip()!r} is not a year") from None
+        if out and y <= out[-1][0]:
+            raise GraphicError(
+                f"timeline: dates must run in order, but {y} follows {out[-1][0]}")
+        out.append((y, label.strip()))
+    return out
+
+
+def _validate_timeline(spec: GraphicSpec) -> None:
+    dates = _parse_dates(spec.args.get("dates", ""))
+    if len(dates) < 2:
+        raise GraphicError("timeline: dates needs at least two entries (YEAR=LABEL;YEAR=LABEL)")
+    if len(dates) > TIMELINE_MAX_DATES:
+        raise GraphicError(f"timeline: at most six dates, got {len(dates)}")
+    land = spec.args.get("land", "").strip()
+    if land and land not in [str(y) for y, _ in dates]:
+        raise GraphicError(
+            f"timeline: land {land!r} is not one of the years {[y for y, _ in dates]}")
+    probe = ImageDraw.Draw(Image.new("RGB", (8, 8)))
+    lab = _font(FONTS_BODY, int(spec.height * TL_LABEL_SIZE))
+    slot = spec.width * 0.64 / len(dates)
+    for _, label in dates:
+        w = _tracked_width(probe, label.upper(), lab, spec.height * TL_TRACKING)
+        if w > slot * 0.90:      # tracked caps need air between neighbours, not just no overlap
+            raise GraphicError(
+                f"timeline: label {label!r} is {w:.0f}px wide but each date has {slot:.0f}px; "
+                f"it would print over its neighbour. Shorten it, or use fewer dates")
+    if spec.seconds < TIMELINE_MIN_SECONDS:
+        raise GraphicError(
+            f"timeline: needs at least {TIMELINE_MIN_SECONDS} s for the dates to march, "
+            f"got {spec.seconds}")
+
+
+def _tl_lands(spec: GraphicSpec, n: int) -> list[float]:
+    D = spec.seconds
+    return [D * (TL_FIRST + (TL_LAST - TL_FIRST) * k / (n - 1)) for k in range(n)]
+
+
+def _tl_point(spec: GraphicSpec, dates) -> int | None:
+    land = spec.args.get("land", "").strip()
+    for i, (y, _) in enumerate(dates):
+        if land and str(y) == land:
+            return i
+    return None
+
+
+def _sounds_timeline(spec: GraphicSpec) -> list[float]:
+    dates = _parse_dates(spec.args["dates"])
+    lands = _tl_lands(spec, len(dates))
+    point = _tl_point(spec, dates)
+    out = []
+    for k, L in enumerate(lands):
+        if k == point:
+            out.append(_first_frame(spec, lambda t, L=L: has_landed(t, L)))
+        else:
+            out.append(_first_frame(spec, lambda t, L=L: _slot(t, L - ENTRANCE)[1] < LANDED_PX))
+    return out
+
+
+def _frames_timeline(spec: GraphicSpec, style: CardStyle) -> Iterator[bytes]:
+    dates = _parse_dates(spec.args["dates"])
+    n = len(dates)
+    point = _tl_point(spec, dates)
+    W, H = spec.width, spec.height
+    lands = _tl_lands(spec, n)
+    slot = W * 0.64 / n
+    xs = [W * 0.18 + slot * (i + 0.5) for i in range(n)]
+    axis_y = H * 0.56
+    year_font = _font(FONTS, int(H * 0.13))
+    lab_font = _font(FONTS_BODY, int(H * TL_LABEL_SIZE))
+    tracking = H * TL_TRACKING
+    start_x, end_x = xs[0], xs[-1]
+    line_t0 = lands[0] - ENTRANCE
+    line_t1 = lands[-1]
+    focus_a, focus_b = (xs[0] / W, 0.5), (xs[point if point is not None else -1] / W, 0.5)
+    pl = lands[point] if point is not None else lands[-1]
+    light_from = pl - HERO_ENTRANCE - 0.9
+
+    n_frames = max(1, round(spec.seconds * spec.fps))
+    last_key, last_bytes = None, b""
+    for f in range(n_frames):
+        t = f / spec.fps
+        line_p = ease_out_cubic((t - line_t0) / (line_t1 - line_t0))
+        ops = []
+        for k, L in enumerate(lands):
+            yr = hero(t, L) if k == point else _slot(t, L - ENTRANCE)
+            ops.append((yr, _slot(t, L - ENTRANCE + STAGGER)))
+        lm = round(ease_in_out_cubic((t - light_from) / 0.65), 2)
+        key = (round(line_p, 4), lm,
+               tuple((round(y[0], 3), round(y[1], 1), round(l[0], 3), round(l[1], 1)) for y, l in ops))
+        if key != last_key:     # during the hold nothing changes: reuse the frame
+            img = _lit(style, W, H, focus_a, focus_b, lm)
+            d = _Draw(img)
+            if line_p > 0:
+                d.rectangle([start_x, axis_y, start_x + (end_x - start_x) * line_p, axis_y + 2],
+                            fill=style.muted)
+            for k, ((year, label), x) in enumerate(zip(dates, xs)):
+                (ya, ydy), (la, ldy) = ops[k]
+                is_point = k == point
+                if ya > 0:
+                    r = 13 if is_point else 8
+                    cy = axis_y + 1 + (ydy if is_point else 0) * 0
+                    d.ellipse([x - r, cy - r, x + r, cy + r],
+                              fill=_mix(style.lacquer if is_point else style.text, style.ink, ya))
+                    txt = str(year)
+                    yw = d.textlength(txt, font=year_font)
+                    d.text((x - yw / 2, axis_y - H * 0.04 - H * 0.13 * 1.1 + ydy), txt, font=year_font,
+                           fill=_mix(style.lacquer if is_point else style.text, style.ink, ya))
+                if la > 0:
+                    lab = label.upper()
+                    lw = _tracked_width(d, lab, lab_font, tracking)
+                    _tracked(d, (x - lw / 2, axis_y + H * 0.05 + ldy), lab, lab_font,
+                             _mix(style.muted, style.ink, la), tracking)
+            last_key, last_bytes = key, img.tobytes()
+        yield last_bytes
+
+
+register("timeline", validate=_validate_timeline, frames=_frames_timeline,
+         sounds=_sounds_timeline)
+
+
+# ----------------------------------------------------------------- delta ---
+# Two figures and the change between them. The figure it ends on arrives last,
+# at 80% of the beat; it takes lacquer only if the script says it is the payoff.
+DELTA_MIN_SECONDS = 3.0
+PCT_TOLERANCE = 1.0      # percentage points: reported figures are rounded
+DELTA_FROM_AT = 0.25     # the first figure lands here, as a share of the beat
+ARROW_AT = 0.45          # the change draws from here ...
+ARROW_OVER = 0.04        # ... running 4% past, then settling
+PCT_AT = 0.66            # the percentage lands here
+TO_AT = 0.80             # the closing figure lands here
+
+
+def _delta_number(args: dict[str, str], key: str) -> tuple[str, float]:
+    raw = args.get(key, "").strip()
+    if not raw:
+        raise GraphicError(f"delta: {key} is required (a number)")
+    try:
+        n = _number(raw)
+    except ValueError:
+        raise GraphicError(f"delta: {key} must be a number, got {raw!r}") from None
+    if n != n or n in (float("inf"), float("-inf")):
+        raise GraphicError(f"delta: {key} must be a finite number, got {raw!r}")
+    return raw, n
+
+
+def _validate_delta(spec: GraphicSpec) -> None:
+    a = spec.args
+    fraw, f = _delta_number(a, "from")
+    traw, t = _delta_number(a, "to")
+    praw = a.get("pct", "").strip()
+    if praw:
+        try:
+            p = _number(praw)
+        except ValueError:
+            raise GraphicError(f"delta: pct must be a number, got {praw!r}") from None
+        if p != p or p in (float("inf"), float("-inf")):
+            raise GraphicError(f"delta: pct must be a finite number, got {praw!r}")
+        if f == 0:
+            raise GraphicError("delta: pct is undefined when from is 0")
+        actual = (t - f) / abs(f) * 100
+        if abs(actual - p) > PCT_TOLERANCE:
+            raise GraphicError(
+                f"delta: pct says {praw} but {fraw} to {traw} is {actual:.1f}%; "
+                f"refusing a change that does not match its figures")
+    payoff = a.get("payoff", "").strip().lower()
+    if payoff not in ("", "yes", "no"):
+        raise GraphicError(f"delta: payoff must be yes or no, got {a.get('payoff', '').strip()!r}")
+    if spec.seconds < DELTA_MIN_SECONDS:
+        raise GraphicError(
+            f"delta: needs at least {DELTA_MIN_SECONDS} s for both figures and the change, "
+            f"got {spec.seconds}")
+
+
+def _arrow_dur(spec: GraphicSpec) -> float:
+    return max(0.3, 0.12 * spec.seconds)
+
+
+def _sounds_delta(spec: GraphicSpec) -> list[float]:
+    D, dur = spec.seconds, _arrow_dur(spec)
+    arrow = _first_frame(spec, lambda t: settle((t - ARROW_AT * D) / dur, ARROW_OVER) >= 1.0)
+    to = _first_frame(spec, lambda t: has_landed(t, TO_AT * D))
+    return [arrow, to]
+
+
+def _frames_delta(spec: GraphicSpec, style: CardStyle) -> Iterator[bytes]:
+    a = spec.args
+    fraw, f = _delta_number(a, "from")
+    traw, t_ = _delta_number(a, "to")
+    dec = max(_decimals(fraw), _decimals(traw))
+    unit = a.get("unit", "").strip()
+    label = a.get("label", "").strip().upper()
+    praw = a.get("pct", "").strip()
+    payoff = a.get("payoff", "").strip().lower() == "yes"
+    W, H = spec.width, spec.height
+    D, dur = spec.seconds, _arrow_dur(spec)
+    ftxt, ttxt = _signed(f, dec, ""), _signed(t_, dec, "")
+
+    probe = ImageDraw.Draw(Image.new("RGB", (8, 8)))
+    size = int(H * 0.21)
+    while True:
+        big, mid = _font(FONTS, size), _font(FONTS, size // 2)
+        gap = size * 0.06 if unit else 0
+        widths = [probe.textlength(x, font=big) + gap
+                  + (probe.textlength(unit, font=mid) if unit else 0) for x in (ftxt, ttxt)]
+        if max(widths) <= W * 0.31 or size <= 40:
+            break
+        size -= 8
+    cx_from, cx_to = W * 0.24, W * 0.76
+    fig_y = H * 0.5 - size * 0.62
+    unit_y = fig_y + size * 0.14
+    lab_y = H * 0.5 + size * 0.46
+    arrow_y = H * 0.5
+    ax0, ax1 = W * 0.43, W * 0.57
+    pct_font = _font(FONTS, int(H * 0.06))
+    lab_font = _font(FONTS_BODY, int(H * 0.04))
+    tracking = H * 0.006
+    if praw:
+        pv = _number(praw)
+        sign = "+" if pv > 0 else (MINUS if pv < 0 else "")
+        ptxt = f"{sign}{_format(abs(pv), _decimals(praw), False)}%"
+    else:
+        ptxt = ""
+    light_from = TO_AT * D - HERO_ENTRANCE - 0.9
+
+    def figure(d, txt, cx, w, dy, fill, ufill, alpha):
+        x = cx - w / 2
+        d.text((x, fig_y + dy), txt, font=big, fill=fill)
+        if unit:
+            d.text((x + d.textlength(txt, font=big) + gap, unit_y + dy), unit, font=mid, fill=ufill)
+
+    n_frames = max(1, round(spec.seconds * spec.fps))
+    last_key, last_bytes = None, b""
+    for fr in range(n_frames):
+        t = fr / spec.fps
+        fa, fdy = _slot(t, DELTA_FROM_AT * D - ENTRANCE)
+        arrow_p = settle((t - ARROW_AT * D) / dur, ARROW_OVER)
+        pa, pdy = _slot(t, PCT_AT * D - ENTRANCE)
+        ta, tdy = hero(t, TO_AT * D)
+        la, ldy = _slot(t, TO_AT * D + STAGGER)
+        lm = round(ease_in_out_cubic((t - light_from) / 0.65), 2)
+        key = (round(fa, 3), round(fdy, 1), round(arrow_p, 4), round(pa, 3), round(pdy, 1),
+               round(ta, 3), round(tdy, 1), round(la, 3), round(ldy, 1), lm)
+        if key != last_key:     # during the hold nothing changes: reuse the frame
+            img = _lit(style, W, H, (0.24, 0.5), (0.76, 0.5), lm)
+            d = _Draw(img)
+            if fa > 0:
+                w = d.textlength(ftxt, font=big) + gap + (d.textlength(unit, font=mid) if unit else 0)
+                figure(d, ftxt, cx_from, w, fdy, _mix(style.muted, style.ink, fa),
+                       _mix(style.muted, style.ink, fa), fa)
+            if arrow_p > 0:
+                x1 = ax0 + (ax1 - ax0) * arrow_p
+                d.rectangle([ax0, arrow_y - 2, x1, arrow_y + 2], fill=style.muted)
+                if arrow_p >= 0.12:
+                    d.polygon([(x1 + 18, arrow_y), (x1 - 8, arrow_y - 16), (x1 - 8, arrow_y + 16)],
+                              fill=style.muted)
+            if ptxt and pa > 0:
+                pw = d.textlength(ptxt, font=pct_font)
+                d.text(((ax0 + ax1) / 2 - pw / 2, arrow_y - H * 0.11 + pdy), ptxt, font=pct_font,
+                       fill=_mix(style.text, style.ink, pa))
+            if ta > 0:
+                w = d.textlength(ttxt, font=big) + gap + (d.textlength(unit, font=mid) if unit else 0)
+                figure(d, ttxt, cx_to, w, tdy,
+                       _mix(style.lacquer if payoff else style.text, style.ink, ta),
+                       _mix(style.muted, style.ink, ta), ta)
+            if label and la > 0:
+                lw = _tracked_width(d, label, lab_font, tracking)
+                _tracked(d, ((W - lw) / 2, lab_y + ldy), label, lab_font,
+                         _mix(style.muted, style.ink, la), tracking)
+            last_key, last_bytes = key, img.tobytes()
+        yield last_bytes
+
+
+register("delta", validate=_validate_delta, frames=_frames_delta, sounds=_sounds_delta)
 
 
 # ------------------------------------------------------------ from a beat ---

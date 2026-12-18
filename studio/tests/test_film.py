@@ -399,7 +399,8 @@ def test_check_flags_doc_beat_too_short_and_says_how_many_words(tmp_path):
     s = parse("[gfx: doc | src=p.jpg | highlight=0.1,0.1,0.3,0.05]\nToo short.\n")
     problems = check(s, tmp_path)
     msg = next(p for p in problems if "beat 0" in p)
-    assert "2.4" in msg and "about 7 words" in msg and "has 2" in msg, msg
+    # (2.4 s - 0.35 s tail) at the measured 173.1 wpm is 5.9 words: 6. At the old 179 it was 7.
+    assert "2.4" in msg and "about 6 words" in msg and "has 2" in msg, msg
 
 
 def test_check_passes_doc_beat_with_enough_words(tmp_path):

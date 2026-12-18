@@ -232,10 +232,12 @@ def _bar_spec(**extra):
                        seconds=6.0)
 
 
-def test_bars_lacquer_is_only_the_largest_bar():
-    img = _last_frame(_bar_spec(label="PRODUCTION"))
+def test_bars_lacquer_is_only_the_emphasised_bar():
+    # Was "only the largest bar"; the craft rule is that lacquer is the point, and
+    # the point is named by the script (emphasis=), not inferred from height.
+    img = _last_frame(_bar_spec(label="PRODUCTION", emphasis="2024"))
     x0, y0, x1, y1 = _lacquer_box(img)
-    assert x1 < img.width // 2          # the 2024 bar (largest) is the left one
+    assert x1 < img.width // 2          # the 2024 bar is the left one
     # the smaller bar, on the right, carries no lacquer at all
     px = img.load()
     assert not any(px[x, y][0] > 180 and px[x, y][1] < 70 and px[x, y][2] < 70
@@ -253,7 +255,7 @@ def _is_muted(p):
 
 
 def test_bars_are_scaled_to_the_largest_value():
-    img = _last_frame(_bar_spec())
+    img = _last_frame(_bar_spec(emphasis="2024"))
     bx0, by0, bx1, by1 = _lacquer_box(img)          # the largest bar
     px = img.load()
     cx = (bx0 + bx1) // 2
@@ -269,7 +271,7 @@ def test_bars_are_scaled_to_the_largest_value():
 def test_bars_hold_is_still_and_growth_is_staggered():
     from studio.film.graphics import _REGISTRY, CardStyle
     from PIL import Image
-    frames = list(_REGISTRY["bars"].frames(_bar_spec(), CardStyle(size=(1920, 1080))))
+    frames = list(_REGISTRY["bars"].frames(_bar_spec(emphasis="2024"), CardStyle(size=(1920, 1080))))
     assert frames[-1] == frames[-2] == frames[-30]          # nothing moves in the hold
     # 0.2 s in (frame 6): the first bar, started 80 ms earlier, has more of
     # its colour on screen than the second, though the second is not yet empty-handed
@@ -320,13 +322,12 @@ def test_quote_body_stays_within_two_thirds_of_the_frame():
     assert max(white) - min(white) <= img.width * 0.70
 
 
-def test_quote_lacquer_is_the_mark_only_never_the_body():
+def test_quote_has_no_lacquer_at_all():
+    # The mark used to take it; lacquer is the payoff, and punctuation is not one.
     img = _last_frame(_quote_spec())
     px = img.load()
-    lac = _lacquer_box(img)
-    white_ys = [y for y in range(img.height) for x in range(0, img.width, 2)
-                if px[x, y][0] > 200 and px[x, y][1] > 200 and px[x, y][2] > 200]
-    assert lac[3] < min(white_ys) + 5     # the mark sits above the body text
+    assert not any(px[x, y][0] > 180 and px[x, y][1] < 70 and px[x, y][2] < 70
+                   for y in range(img.height) for x in range(0, img.width, 2))
 
 
 def test_quote_source_comes_in_last_and_hold_is_still():
@@ -467,7 +468,8 @@ def test_doc_dims_outside_the_rect_to_35_percent_and_stays_neutral(a_document_im
     outside = [y for y in range(1080) if 60 < px[cx, y][0] < 120]
     assert outside, "nothing at ~35%: the surround was not dimmed"
     v = px[cx, outside[0]]
-    assert 80 <= v[0] <= 100, v
+    # 35% of a white page, which the vignette now lights at 85-100% here: 76-98, not exactly 89
+    assert 74 <= v[0] <= 100, v
     assert v[0] == v[1] == v[2], f"dimming must be neutral, not tinted: {v}"
 
 

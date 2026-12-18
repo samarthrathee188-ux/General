@@ -40,7 +40,7 @@ from studio.film import (  # noqa: E402
     timeline,
     write_sidecars,
 )
-from studio.film.build import _concat  # noqa: E402
+from studio.film.build import _concat, gfx_sound_times  # noqa: E402
 from studio.film.captions import from_script  # noqa: E402
 from studio.film.narrate import Track, wav_seconds  # noqa: E402
 
@@ -73,7 +73,7 @@ def cmd_check(a) -> int:
     print(f"{script.title}")
     print(f"  beats      {len(script.beats)}")
     print(f"  words      {script.words:,}")
-    print(f"  estimate   ~{script.estimated_minutes:.1f} min at 179 wpm (measured)")
+    print(f"  estimate   ~{script.estimated_minutes:.1f} min at {FilmSpec().wpm:g} wpm (measured)")
     print(f"  chapters   {len(script.chapters())}")
     for c in script.chapters():
         print(f"             - {c}")
@@ -198,7 +198,7 @@ def cmd_build(a) -> int:
     video = _concat(parts, work / "video.mp4", work, "video_list")
     audio = build_audio(tracks, work, spec)
     out = Path(a.out or root / "out" / "film.mp4")
-    gfx_at = [r["start"] for r in rows if r["kind"] == "gfx"]
+    gfx_at = gfx_sound_times(script.beats, rows, root, spec)
     audio, normalise = apply_music(audio, spec, work, gfx_at)
     mux(video, audio, out, spec, normalise=normalise)
     size = out.stat().st_size / 1e6
