@@ -177,7 +177,7 @@ def bed(narration: Path, track: Path, out: Path, spec,
 
     # Normalise AFTER the mix, with one static gain. ffmpeg's one-pass
     # loudnorm is dynamic: it rides the gain up in the gaps and down under the
-    # voice, which flattens the very ducking just built (measured: a 12 dB
+    # voice, which distorts the very ducking just built (measured: a 12 dB
     # duck came out at 24 dB). A single measured gain keeps the mix as mixed.
     gain = spec.loudness - measure_lufs(pre)
     _ffmpeg(["-i", str(pre), "-af",

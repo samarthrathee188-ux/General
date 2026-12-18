@@ -73,7 +73,7 @@ python studio/thumb.py ab "Variant A" "Variant B" --brand varnish --bg hero.jpg
 python ytscout/scout.py channel @SomeChannel --sample 60 --dates 12
 ```
 
-Tests: `python -m pytest clipkit/tests studio/tests ytscout/tests -q` (53).
+Tests: `python -m pytest clipkit/tests studio/tests ytscout/tests -q` (179).
 
 ## Measured, not estimated
 
@@ -83,7 +83,7 @@ Tests: `python -m pytest clipkit/tests studio/tests ytscout/tests -q` (53).
   with `ebur128` (stand-in espeak-ng narration, 366 s, since Piper is not in
   the build container; bare narration was −21.1 LUFS): **−14.7 LUFS with no
   music, −14.5 LUFS with a ducked bed**. With a bed, `loudnorm` runs after the
-  mix as one static gain (the one-pass dynamic mode flattened a 12 dB duck to
+  mix as one static gain (the one-pass dynamic mode distorted a requested 12 dB duck into
   24 dB). Re-measure on a real Piper film before trusting the third digit.
   Music: `film.py build --music <file>`; no CC0 tracks are sourced yet, see
   `docs/music-library.md`.
