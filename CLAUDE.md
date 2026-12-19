@@ -106,6 +106,14 @@ Tests: `python -m pytest clipkit/tests studio/tests ytscout/tests -q` (247).
 - Long-form over paid clipping. Clipping was built, costed and set aside.
 - Diamonds are one of seven sub-niches, not the whole channel.
 - Synthetic narration (Piper, free) over ElevenLabs until revenue covers it.
+- **Narrator: `en_US-ryan-high`** — male, the only Piper English voice at `high`
+  quality. Chosen by ear from four male candidates on 19 Dec 2026, replacing
+  `en_US-lessac-medium`. Re-rendering a finished film to change voice costs an
+  hour, so this is settled.
+- VoiceStudio (debpalash/VoiceStudio, 130k stars) is **not** usable: its default
+  OmniVoice weights are CC-BY-NC per its own README, and a monetised channel is
+  commercial use. The AGPL code is not the constraint; the model weights are.
+  Revisit only if the Model Manager offers a commercially-licensed voice.
 - Captions come from the script, never from transcribing our own narration.
 - Channel name, handle, palette and logo are final.
 
