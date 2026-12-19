@@ -9,3 +9,13 @@ node_modules/
 
 # Node dependencies (Remotion benchmark and any later graphics renderer)
 node_modules/
+
+# Film build outputs and hero-shot renders: reproducible from source.
+# `film.js` + DIRECTION.md regenerate a shot via the director skill;
+# `.film/` is the per-script render cache.
+scripts/**/.film/
+scripts/**/shots/**/*.mp4
+scripts/**/shots/**/*.wav
+scripts/**/shots/**/*.html
+scripts/**/shots/**/check/
+scripts/**/shots/**/*.log
