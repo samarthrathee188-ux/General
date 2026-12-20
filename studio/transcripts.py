@@ -1,0 +1,207 @@
+#!/usr/bin/env python3
+"""Pull competitor transcripts, so scripts are written against evidence.
+
+YouTube refuses transcript requests from datacentre addresses, so this runs on
+a home connection, not in the cloud session. It uses yt-dlp, writes one JSON
+file per video into research/transcripts/, and never overwrites a file it has
+already fetched.
+
+    pip install -U yt-dlp
+    python studio/transcripts.py channels                 # the default list
+    python studio/transcripts.py channels --per 6         # more per channel
+    python studio/transcripts.py one <video-url-or-id>
+    python studio/transcripts.py report                   # what is on disk
+
+Each file holds the video's id, title, channel, view count, duration, upload
+date, and the transcript as timed segments. That is enough to measure where a
+hook lands, how long a curiosity gap is held, and how fast the words go.
+"""
+from __future__ import annotations
+import argparse, json, re, subprocess, sys, tempfile
+from datetime import datetime
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / "research" / "transcripts"
+
+# The channels the films are measured against. Handles, not names, so the
+# lookup cannot drift onto a copycat channel with a similar title.
+CHANNELS = [
+    "@MagnatesMedia", "@FernTV", "@Jamesjani", "@ColdFusion",
+    "@BusinessCasual", "@LogicallyAnswered", "@TheInfographicsShow",
+    "@NewMoney", "@ModernMBA", "@HowMoneyWorks",
+]
+
+
+class TranscriptError(Exception):
+    """Something stopped a fetch that the caller should see, not swallow."""
+
+
+def _ytdlp(args: list[str], *, timeout=300) -> subprocess.CompletedProcess:
+    exe = "yt-dlp"
+    try:
+        return subprocess.run([exe, *args], capture_output=True, text=True,
+                              timeout=timeout)
+    except FileNotFoundError:
+        raise TranscriptError(
+            "yt-dlp is not installed. Run:  pip install -U yt-dlp") from None
+    except subprocess.TimeoutExpired:
+        raise TranscriptError(f"yt-dlp timed out after {timeout}s") from None
+
+
+def top_videos(handle: str, n: int) -> list[dict]:
+    """The channel's most-viewed videos, longest-form first.
+
+    Asks for more than n because Shorts and live replays get filtered out.
+    """
+    url = f"https://www.youtube.com/{handle}/videos"
+    r = _ytdlp(["--flat-playlist", "-J", "--playlist-end", str(max(n * 6, 40)),
+                "--no-warnings", url], timeout=420)
+    if r.returncode != 0:
+        raise TranscriptError(f"{handle}: {r.stderr.strip().splitlines()[-1] if r.stderr.strip() else 'lookup failed'}")
+    try:
+        data = json.loads(r.stdout)
+    except json.JSONDecodeError:
+        raise TranscriptError(f"{handle}: yt-dlp returned no usable JSON") from None
+    rows = []
+    for e in data.get("entries") or []:
+        dur = e.get("duration") or 0
+        if dur < 300:          # under five minutes is a Short or a trailer
+            continue
+        rows.append({"id": e.get("id"), "title": e.get("title") or "",
+                     "views": e.get("view_count") or 0, "seconds": dur})
+    rows.sort(key=lambda r: r["views"], reverse=True)
+    return rows[:n]
+
+
+def fetch(video_id: str, *, force=False) -> Path | None:
+    """Write one transcript file. Returns the path, or None if it was there."""
+    OUT.mkdir(parents=True, exist_ok=True)
+    dest = OUT / f"{video_id}.json"
+    if dest.exists() and not force:
+        return None
+    with tempfile.TemporaryDirectory() as td:
+        r = _ytdlp(["--skip-download", "--write-auto-sub", "--write-sub",
+                    "--sub-lang", "en.*", "--sub-format", "json3",
+                    "--write-info-json", "--no-warnings",
+                    "-o", str(Path(td) / "%(id)s.%(ext)s"),
+                    f"https://www.youtube.com/watch?v={video_id}"], timeout=300)
+        files = list(Path(td).iterdir())
+        info = next((p for p in files if p.name.endswith(".info.json")), None)
+        subs = [p for p in files if p.suffix == ".json3"]
+        if info is None:
+            tail = (r.stderr or "").strip().splitlines()
+            raise TranscriptError(f"{video_id}: {tail[-1] if tail else 'no metadata returned'}")
+        meta = json.loads(info.read_text(encoding="utf-8"))
+        segments = []
+        if subs:
+            j = json.loads(subs[0].read_text(encoding="utf-8"))
+            for ev in j.get("events", []):
+                txt = "".join(s.get("utf8", "") for s in ev.get("segs", []))
+                txt = re.sub(r"\s+", " ", txt).strip()
+                if txt:
+                    segments.append({"t": round(ev.get("tStartMs", 0) / 1000.0, 2),
+                                     "text": txt})
+        out = {
+            "id": video_id,
+            "title": meta.get("title", ""),
+            "channel": meta.get("uploader", ""),
+            "channel_id": meta.get("channel_id", ""),
+            "views": meta.get("view_count"),
+            "seconds": meta.get("duration"),
+            "upload_date": meta.get("upload_date", ""),
+            "fetched": datetime.now().astimezone().isoformat(timespec="seconds"),
+            "has_captions": bool(segments),
+            "words": sum(len(s["text"].split()) for s in segments),
+            "segments": segments,
+        }
+        dest.write_text(json.dumps(out, ensure_ascii=False, indent=1),
+                        encoding="utf-8")
+    return dest
+
+
+def cmd_channels(a) -> int:
+    handles = a.handles or CHANNELS
+    wrote = skipped = failed = 0
+    for h in handles:
+        print(f"\n{h}")
+        try:
+            vids = top_videos(h, a.per)
+        except TranscriptError as e:
+            print(f"  ! {e}"); failed += 1; continue
+        if not vids:
+            print("  ! no long-form videos found"); failed += 1; continue
+        for v in vids:
+            try:
+                p = fetch(v["id"], force=a.force)
+            except TranscriptError as e:
+                print(f"  ! {e}"); failed += 1; continue
+            if p is None:
+                print(f"  - have   {v['views']:>12,}  {v['title'][:62]}")
+                skipped += 1
+            else:
+                print(f"  + got    {v['views']:>12,}  {v['title'][:62]}")
+                wrote += 1
+    print(f"\n{wrote} fetched, {skipped} already here, {failed} failed")
+    print(f"written to {OUT}")
+    return 0 if wrote or skipped else 1
+
+
+def cmd_one(a) -> int:
+    vid = a.video.strip()
+    m = re.search(r"(?:v=|youtu\.be/|shorts/)([A-Za-z0-9_-]{11})", vid)
+    vid = m.group(1) if m else vid
+    try:
+        p = fetch(vid, force=a.force)
+    except TranscriptError as e:
+        print(f"transcripts: {e}", file=sys.stderr); return 1
+    print("already here" if p is None else f"written to {p}")
+    return 0
+
+
+def cmd_report(a) -> int:
+    files = sorted(OUT.glob("*.json")) if OUT.is_dir() else []
+    if not files:
+        print("no transcripts yet; run:  python studio/transcripts.py channels")
+        return 1
+    by_channel: dict[str, list[dict]] = {}
+    for f in files:
+        d = json.loads(f.read_text(encoding="utf-8"))
+        by_channel.setdefault(d.get("channel", "?"), []).append(d)
+    total_words = 0
+    for ch in sorted(by_channel):
+        rows = sorted(by_channel[ch], key=lambda d: d.get("views") or 0, reverse=True)
+        print(f"\n{ch}  ({len(rows)})")
+        for d in rows:
+            total_words += d.get("words") or 0
+            wpm = (d["words"] / (d["seconds"] / 60)) if d.get("seconds") else 0
+            flag = "" if d.get("has_captions") else "   NO CAPTIONS"
+            print(f"  {(d.get('views') or 0):>12,}  {(d.get('seconds') or 0)//60:>3}m  "
+                  f"{wpm:>5.0f} wpm  {d.get('title','')[:58]}{flag}")
+    print(f"\n{len(files)} videos, {total_words:,} words of transcript")
+    return 0
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser(description=__doc__,
+                                 formatter_class=argparse.RawDescriptionHelpFormatter)
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    c = sub.add_parser("channels", help="top videos of each channel")
+    c.add_argument("handles", nargs="*", help="@handles; default is the measured list")
+    c.add_argument("--per", type=int, default=5, help="videos per channel (default 5)")
+    c.add_argument("--force", action="store_true", help="refetch files already here")
+    c.set_defaults(fn=cmd_channels)
+    o = sub.add_parser("one", help="a single video")
+    o.add_argument("video"); o.add_argument("--force", action="store_true")
+    o.set_defaults(fn=cmd_one)
+    r = sub.add_parser("report", help="what is on disk")
+    r.set_defaults(fn=cmd_report)
+    a = ap.parse_args(argv)
+    try:
+        return a.fn(a)
+    except TranscriptError as e:
+        print(f"transcripts: {e}", file=sys.stderr); return 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

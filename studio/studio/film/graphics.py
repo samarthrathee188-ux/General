@@ -1547,3 +1547,243 @@ def render_graphic(spec: GraphicSpec, out: Path, style: CardStyle | None = None)
     if rc != 0:
         raise GraphicError(f"ffmpeg failed rendering {spec.component}: {err[-1500:]}")
     return out
+
+
+# ------------------------------------------------------------- scene ---------
+# The component that answers the slideshow finding.
+#
+# bang-motion (MIT) states the failure plainly: "One image and one sentence per
+# scene, changing each scene, is still a slideshow even if the camera moves."
+# Its remedy is three things at once - a world that persists, three to five
+# elements that enter across the beat rather than at its start, and a camera
+# that moves through that world. Every other component here does one of those
+# at best. `scene` does all three in one beat.
+#
+#   [gfx: scene | src=images/canyon.jpg | move=arc
+#               | e1=0.08 FIGURE $150,000
+#               | e2=0.38 LINE Valued in New York
+#               | e3=0.70 NOTE Nobody asked where it came from]
+#
+# Each element is "<fraction of the beat> <KIND> <text>". Fractions must rise,
+# so the scene builds. FIGURE is the display face, LINE a sentence, NOTE a
+# small muted aside, RULE a drawn line with no text.
+
+SCENE_KINDS = ("FIGURE", "LINE", "NOTE", "RULE")
+SCENE_MOVES = ("push", "arc", "dolly", "still")
+SCENE_MIN_ELEMENTS = 2
+SCENE_MAX_ELEMENTS = 5
+SCENE_LAST_AT = 0.90          # nothing may arrive in the final tenth
+SCENE_MIN_SECONDS = 4.0
+SCENE_DRIFT = 0.055           # how far the world travels, as a share of frame
+
+
+def _scene_elements(args: dict[str, str]) -> list[tuple[float, str, str]]:
+    """Parse e1..e5 into (at, kind, text), in the order they are numbered."""
+    out: list[tuple[float, str, str]] = []
+    for i in range(1, SCENE_MAX_ELEMENTS + 2):     # +1 so an e6 is caught
+        raw = args.get(f"e{i}", "").strip()
+        if not raw:
+            continue
+        parts = raw.split(None, 2)
+        if len(parts) < 2:
+            raise GraphicError(
+                f"scene: e{i} must read '<fraction> <{'|'.join(SCENE_KINDS)}> <text>', got {raw!r}")
+        try:
+            at = float(parts[0])
+        except ValueError:
+            raise GraphicError(
+                f"scene: e{i} starts with a fraction of the beat, got {parts[0]!r}") from None
+        kind = parts[1].upper()
+        if kind not in SCENE_KINDS:
+            raise GraphicError(
+                f"scene: e{i} kind {parts[1]!r} is not one of {', '.join(SCENE_KINDS)}")
+        text = parts[2].strip() if len(parts) > 2 else ""
+        if kind != "RULE" and not text:
+            raise GraphicError(f"scene: e{i} is a {kind} with no text")
+        out.append((at, kind, text))
+    return out
+
+
+def _validate_scene(spec: GraphicSpec) -> None:
+    a = spec.args
+    move = a.get("move", "push").strip().lower()
+    if move not in SCENE_MOVES:
+        raise GraphicError(f"scene: move {move!r} is not one of {', '.join(SCENE_MOVES)}")
+    els = _scene_elements(a)
+    if len(els) < SCENE_MIN_ELEMENTS:
+        raise GraphicError(
+            f"scene: needs at least {SCENE_MIN_ELEMENTS} elements (e1, e2, ...); "
+            f"one element on a picture is the slideshow this component exists to replace")
+    if len(els) > SCENE_MAX_ELEMENTS:
+        raise GraphicError(f"scene: at most {SCENE_MAX_ELEMENTS} elements, got {len(els)}")
+    last = -1.0
+    for i, (at, kind, _) in enumerate(els, 1):
+        if not 0.0 <= at <= SCENE_LAST_AT:
+            raise GraphicError(
+                f"scene: e{i} arrives at {at}, outside 0..{SCENE_LAST_AT}; "
+                f"an element in the last tenth of the beat is cut off by the next one")
+        if at <= last:
+            raise GraphicError(
+                f"scene: e{i} arrives at {at}, not after e{i-1} at {last}; "
+                f"the elements must build in order")
+        last = at
+    if sum(1 for _, k, _ in els if k == "FIGURE") > 1:
+        raise GraphicError("scene: one FIGURE a scene; two large numbers compete")
+    if spec.seconds < SCENE_MIN_SECONDS:
+        raise GraphicError(
+            f"scene: needs at least {SCENE_MIN_SECONDS} s for elements to arrive "
+            f"separately, got {spec.seconds}")
+    src = a.get("src", "").strip()
+    if src:
+        p = Path(src)
+        if not p.is_file():
+            raise GraphicError(f"scene: src not found - {src}")
+        try:
+            with Image.open(p) as im:
+                im.verify()
+        except Exception:
+            raise GraphicError(f"scene: src is not a readable image - {src}") from None
+    crop = a.get("crop", "").strip()
+    if crop and not src:
+        raise GraphicError("scene: crop is only meaningful with a src")
+    if crop:
+        parts = crop.split(",")
+        if len(parts) != 4:
+            raise GraphicError(f"scene: crop takes four numbers x,y,w,h - got {crop!r}")
+        try:
+            cx, cy, cw, ch = (float(v) for v in parts)
+        except ValueError:
+            raise GraphicError(
+                f"scene: crop takes four numbers x,y,w,h - got {crop!r}") from None
+        if not all(0.0 <= v <= 1.0 for v in (cx, cy, cw, ch)) or cw <= 0 or ch <= 0:
+            raise GraphicError("scene: crop is x,y,w,h as fractions 0..1, w and h above 0")
+        if cx + cw > 1.0 + 1e-6 or cy + ch > 1.0 + 1e-6:
+            raise GraphicError(f"scene: crop {crop} runs past the edge of the image")
+    # Every element must fit the frame before a single frame is drawn.
+    probe = ImageDraw.Draw(Image.new("RGB", (8, 8)))
+    for i, (_, kind, text) in enumerate(els, 1):
+        if kind == "RULE":
+            continue
+        f = _scene_font(kind, spec.height)
+        w = probe.textlength(text.upper() if kind == "NOTE" else text, font=f)
+        if w > spec.width * 0.82:
+            raise GraphicError(
+                f"scene: e{i} is {w:.0f}px wide but the frame allows "
+                f"{spec.width * 0.82:.0f}px; shorten it")
+
+
+def _scene_font(kind: str, H: int):
+    if kind == "FIGURE":
+        return _font(FONTS, int(H * 0.165))
+    if kind == "LINE":
+        return _font(FONTS, int(H * 0.062))
+    return _font(FONTS_BODY, int(H * 0.034))
+
+
+def _scene_world(spec: GraphicSpec, style: CardStyle) -> Image.Image:
+    """The ground the scene stands on: a lit field, or the picture itself,
+    cropped wide so the camera has somewhere to travel."""
+    W, H = spec.width, spec.height
+    src = spec.args.get("src", "").strip()
+    pad = 1.0 + SCENE_DRIFT * 2.4
+    if not src:
+        return _stage(style, round(W * pad), round(H * pad), (0.5, 0.5))
+    with Image.open(src) as im:
+        pic = im.convert("RGB")
+    crop = spec.args.get("crop", "").strip()
+    if crop:
+        cx, cy, cw, ch = (float(v) for v in crop.split(","))
+        pic = pic.crop((int(cx * pic.width), int(cy * pic.height),
+                        int((cx + cw) * pic.width), int((cy + ch) * pic.height)))
+    tw, th = round(W * pad), round(H * pad)
+    s = max(tw / pic.width, th / pic.height)
+    pic = pic.resize((round(pic.width * s), round(pic.height * s)), Image.LANCZOS)
+    left, top = (pic.width - tw) // 2, (pic.height - th) // 2
+    pic = pic.crop((left, top, left + tw, top + th))
+    pic = ImageChops.multiply(pic, _vignette(tw, th))
+    pic = Image.blend(pic, Image.new("RGB", (tw, th), style.ink), 0.42)
+    # The dark pocket the text reads out of. Without it a white word lands on
+    # whatever the photograph happens to have there, and on half the frames of
+    # a moving camera that is a light rock face.
+    scrim = Image.new("L", (tw, th), 0)
+    px = scrim.load()
+    for x in range(tw):
+        u = x / max(1, tw - 1)
+        v = int(235 * (1.0 - min(1.0, max(0.0, (u - 0.04) / 0.62)) ** 1.6))
+        for y in range(th):
+            px[x, y] = v
+    return Image.composite(Image.new("RGB", (tw, th), style.ink), pic, scrim)
+
+
+def _scene_camera(move: str, p: float, W: int, H: int) -> tuple[float, float, float]:
+    """(x offset, y offset, scale) of the world at eased progress p."""
+    k = (p - 0.5) * 2.0 * SCENE_DRIFT
+    if move == "still":
+        return 0.0, 0.0, 1.0
+    if move == "push":
+        return 0.0, 0.0, 1.0 + 0.055 * p
+    if move == "dolly":
+        return k * W, 0.0, 1.0 + 0.02 * p
+    return k * W * 0.72, k * H * 0.38, 1.0 + 0.035 * p      # arc
+
+
+def _frames_scene(spec: GraphicSpec, style: CardStyle) -> Iterator[bytes]:
+    W, H = spec.width, spec.height
+    move = spec.args.get("move", "push").strip().lower()
+    els = _scene_elements(spec.args)
+    world = _scene_world(spec, style)
+    n = max(1, round(spec.seconds * spec.fps))
+
+    # Lay the elements down the left third, in the order they arrive, so the
+    # eye reads top to bottom and the picture keeps the right of the frame.
+    rows, y = [], H * 0.30
+    for kind, text in ((k, t) for _, k, t in els):
+        f = _scene_font(kind, H) if kind != "RULE" else None
+        h = (H * 0.17 if kind == "FIGURE" else
+             H * 0.085 if kind == "LINE" else
+             H * 0.028 if kind == "RULE" else H * 0.055)
+        rows.append((kind, text, f, y))
+        y += h
+    lift = (y - H * 0.30) / 2
+    rows = [(k, t, f, yy - lift + H * 0.08) for k, t, f, yy in rows]
+
+    last_key, last_bytes = None, b""
+    for frame in range(n):
+        t = frame / spec.fps
+        p = ease_in_out_cubic(t / spec.seconds)
+        ox, oy, sc = _scene_camera(move, p, W, H)
+        states = []
+        for (at, _, _) in els:
+            a = ease_out_cubic((t - at * spec.seconds) / ENTRANCE)
+            states.append((a, (1 - a) * SLIDE_PX))
+        key = (round(ox, 1), round(oy, 1), round(sc, 4),
+               tuple((round(a, 3), round(d, 1)) for a, d in states))
+        if key != last_key:
+            cw, ch = round(world.width / sc), round(world.height / sc)
+            cx, cy = (world.width - cw) / 2 + ox, (world.height - ch) / 2 + oy
+            cx = min(max(cx, 0), world.width - cw)
+            cy = min(max(cy, 0), world.height - ch)
+            img = world.crop((round(cx), round(cy), round(cx) + cw,
+                              round(cy) + ch)).resize((W, H), Image.BILINEAR)
+            d = _Draw(img)
+            x0 = W * 0.09
+            for (kind, text, f, yy), (a, dy) in zip(rows, states):
+                if a <= 0:
+                    continue
+                if kind == "RULE":
+                    d.line([(x0, yy + dy), (x0 + W * 0.26 * a, yy + dy)],
+                           fill=_mix(style.lacquer, style.ink, a), width=max(2, H // 300))
+                    continue
+                colour = (style.text if kind in ("FIGURE", "LINE") else style.muted)
+                d.text((x0, yy + dy), text.upper() if kind == "NOTE" else text,
+                       font=f, fill=_mix(colour, style.ink, a))
+            last_key, last_bytes = key, img.tobytes()
+        yield last_bytes
+
+
+def _sounds_scene(spec: GraphicSpec) -> list[float]:
+    """One contact per arrival. A RULE draws, so it gets one too."""
+    return [at * spec.seconds for at, _, _ in _scene_elements(spec.args)]
+
+
+register("scene", validate=_validate_scene, frames=_frames_scene, sounds=_sounds_scene)
