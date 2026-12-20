@@ -1,0 +1,750 @@
+{
+ "id": "fYOQ97gyGCA",
+ "title": "Small businesses are obsessed with AI slop...",
+ "channel": "Logically Answered",
+ "channel_id": "UCZRoNJu1OszFqABP8AuJIuw",
+ "views": 732870,
+ "seconds": 895,
+ "upload_date": "20261019",
+ "fetched": "2026-12-20T16:58:56+05:30",
+ "has_captions": true,
+ "words": 2451,
+ "segments": [
+  {
+   "t": 0.0,
+   "text": "Why are small businesses obsessed with AI slop? You’ve definitely seen these around."
+  },
+  {
+   "t": 5.84,
+   "text": "Small businesses everywhere are plastering their windows, menus, social media, notice boards,"
+  },
+  {
+   "t": 11.28,
+   "text": "and pretty much everything else, with AI. And most of it looks awful."
+  },
+  {
+   "t": 17.56,
+   "text": "Honestly, I’m starting to miss the generic Canva ones."
+  },
+  {
+   "t": 21.32,
+   "text": "How did small businesses become so obsessed with AI?"
+  },
+  {
+   "t": 31.52,
+   "text": "You’ve very likely seen these around. If you live in a city, just walk downtown,"
+  },
+  {
+   "t": 36.92,
+   "text": "and you’ll see a plethora of posters with uncanny, unnatural-looking food."
+  },
+  {
+   "t": 41.84,
+   "text": "This is just, awful. It doesn’t look like food, it looks like… something else."
+  },
+  {
+   "t": 48.6,
+   "text": "It’s not just street signs. There’s window posters, mailbox flyers, they’ll be on bulletin"
+  },
+  {
+   "t": 54.08,
+   "text": "boards, you’ll see them as event posters in bars and community centers, market stalls, loyalty"
+  },
+  {
+   "t": 58.56,
+   "text": "cards, club fundraisers, local sports teams. Have you noticed a lot of it looks the same,"
+  },
+  {
+   "t": 63.52,
+   "text": "in very specific ways? It’s got big bold text,"
+  },
+  {
+   "t": 67.32,
+   "text": "on a slight angle on the left side, typically two words, one in color. A huge amount of text,"
+  },
+  {
+   "t": 73.68,
+   "text": "typically a lot of meaningless icons, and an oversaturated, somewhat uncanny AI image."
+  },
+  {
+   "t": 79.92,
+   "text": "And these posters are everywhere. After Intuit surveyed over 2,200 U.S."
+  },
+  {
+   "t": 85.0,
+   "text": "small businesses, two-thirds admitted they used AI regularly, while 28% of them used it daily."
+  },
+  {
+   "t": 90.8,
+   "text": "Even 53% of those not using AI were considering adopting it in the future."
+  },
+  {
+   "t": 96.48,
+   "text": "And the U.S. Chamber of Commerce also noticed a rise in generative AI use among business owners,"
+  },
+  {
+   "t": 101.8,
+   "text": "from 23% in 2023 to 40% in 2024 and 58% in 2025. While these self-reported surveys roll out big"
+  },
+  {
+   "t": 110.2,
+   "text": "numbers, researchers looking at something more concrete,"
+  },
+  {
+   "t": 113.52,
+   "text": "like whether businesses were actually paying for AI services, found a strange disconnect."
+  },
+  {
+   "t": 119.04,
+   "text": "JPMorganChase found that 17.7% of small firms had ever paid for an AI service by the end of 2025."
+  },
+  {
+   "t": 126.68,
+   "text": "So, many businesses were using AI, but most seemed to be using free functions."
+  },
+  {
+   "t": 132.24,
+   "text": "But what are small businesses actually doing with it in practice?"
+  },
+  {
+   "t": 136.16,
+   "text": "A 2026 report from the National Restaurant Association found that 26% of restaurant operators"
+  },
+  {
+   "t": 142.4,
+   "text": "are already using AI for everything from marketing and inventory management to employee scheduling,"
+  },
+  {
+   "t": 147.6,
+   "text": "menu optimization, and taking orders. So hence the oversaturation with AI image slop."
+  },
+  {
+   "t": 153.8,
+   "text": "It’s not even images either. Some are now using AI-generated"
+  },
+  {
+   "t": 157.16,
+   "text": "music in store, to cut down on costs. And there’s a reason marketing keeps coming up."
+  },
+  {
+   "t": 162.08,
+   "text": "The 2025 Federal Reserve Small Business Credit Survey found that 46% of employer"
+  },
+  {
+   "t": 166.72,
+   "text": "firms were using AI in some capacity. But when you look at what they were actually"
+  },
+  {
+   "t": 171.16,
+   "text": "using it for, 83% of those businesses were using AI for writing or marketing."
+  },
+  {
+   "t": 176.52,
+   "text": "That was much higher than using it for individual productivity,"
+  },
+  {
+   "t": 179.84,
+   "text": "at 61%, or planning and analysis, at 51%. So yes, AI adoption is rising. But using an"
+  },
+  {
+   "t": 187.8,
+   "text": "AI tool doesn’t necessarily mean a business has a mature AI system or a clear strategy for using it."
+  },
+  {
+   "t": 194.28,
+   "text": "Take Lisa, a freelance graphic designer in Spain. After ChatGPT launched in 2022, she noticed that"
+  },
+  {
+   "t": 200.32,
+   "text": "her usual logo and packaging jobs started disappearing, only to be replaced by clients"
+  },
+  {
+   "t": 205.28,
+   "text": "asking her to clean up AI-generated designs. By 2025, Lisa said 90% of her incoming logo"
+  },
+  {
+   "t": 211.8,
+   "text": "and packaging requests involved fixing AI-generated content,"
+  },
+  {
+   "t": 215.64,
+   "text": "and this made up 60% to 70% of her annual income. Ironically, after skipping designers for AI,"
+  },
+  {
+   "t": 222.12,
+   "text": "clients came back still expecting them to fix the mess quickly and cheaply, even when the"
+  },
+  {
+   "t": 226.56,
+   "text": "designs had to be rebuilt from scratch. Now, there isn’t anything inherently"
+  },
+  {
+   "t": 231.36,
+   "text": "bad about all these AI designs. A small business isn’t committing"
+  },
+  {
+   "t": 235.2,
+   "text": "a crime or fraud, aside from maybe a bit of false advertising with the images of food."
+  },
+  {
+   "t": 240.56,
+   "text": "And those making these aren’t bad people. In fact, the most common case does seem to"
+  },
+  {
+   "t": 245.84,
+   "text": "be small businesses, local communities, clubs, as opposed to big business."
+  },
+  {
+   "t": 250.56,
+   "text": "But, as we’re about to see, the consequences can be pretty devastating."
+  },
+  {
+   "t": 254.96,
+   "text": "So, why do this? How did we get here?"
+  },
+  {
+   "t": 264.68,
+   "text": "This video isn’t to hate on Small Businesses. I’m actually passionate about small business"
+  },
+  {
+   "t": 269.12,
+   "text": "owners doing well. They’re the backbone of their communities and the United States."
+  },
+  {
+   "t": 273.2,
+   "text": "And we’re in the best time in history to start a business,"
+  },
+  {
+   "t": 276.36,
+   "text": "and you don’t need to start a restaurant, pay a huge amount for real estate, staff, and inventory."
+  },
+  {
+   "t": 281.4,
+   "text": "You don’t need a business that forces you to work 7 days and long hours,"
+  },
+  {
+   "t": 285.08,
+   "text": "it can be whatever you envision, with Printify. Printify allows you to build your very own"
+  },
+  {
+   "t": 290.14,
+   "text": "ecommerce brand, in minutes, and with no upfront investment."
+  },
+  {
+   "t": 293.76,
+   "text": "Use it to build a passive income stream or start a business."
+  },
+  {
+   "t": 296.84,
+   "text": "But with Printify, you can really build something of your own. Your own style."
+  },
+  {
+   "t": 301.12,
+   "text": "Many are already using Printify to earn five, or even six figures a month."
+  },
+  {
+   "t": 305.52,
+   "text": "But even if you don't, it's still a great way to give you another revenue stream,"
+  },
+  {
+   "t": 309.68,
+   "text": "and build some passive income. So how does it work?"
+  },
+  {
+   "t": 312.4,
+   "text": "Choose from over 1300 high-quality products,"
+  },
+  {
+   "t": 315.0,
+   "text": "create your designs, publish them, and then make money."
+  },
+  {
+   "t": 317.76,
+   "text": "Printify takes care of fulfilment, so there's no upfront cost in production."
+  },
+  {
+   "t": 321.76,
+   "text": "Printify also integrates with the biggest platforms, including Etsy,"
+  },
+  {
+   "t": 325.48,
+   "text": "Shopify, TikTok Shop, and many more. Printify has the best prices on the market,"
+  },
+  {
+   "t": 330.36,
+   "text": "and with Premium, you get a further 20% discount on the entire catalogue."
+  },
+  {
+   "t": 334.48,
+   "text": "They've already fulfilled over 60 million orders, to over 200 countries and territories, with a"
+  },
+  {
+   "t": 339.48,
+   "text": "vast printing network across the US and Europe, meaning fewer fees and faster shipping times."
+  },
+  {
+   "t": 344.36,
+   "text": "Try Printify with no upfront cost by clicking the URL in the description and use code Logically."
+  },
+  {
+   "t": 349.88,
+   "text": "The first 100 users get 15% off their first order. Thank you to Printify for sponsoring this video."
+  },
+  {
+   "t": 356.2,
+   "text": "In San Francisco, Grind & Unwind replaced a local favorite restaurant,"
+  },
+  {
+   "t": 360.48,
+   "text": "and soon put up AI-generated menus. And yeah… this looks horrendous."
+  },
+  {
+   "t": 365.56,
+   "text": "Doesn’t make me want to eat here. It didn’t take long for people to notice."
+  },
+  {
+   "t": 369.44,
+   "text": "The menus eventually made their way to Reddit, where they were mocked,"
+  },
+  {
+   "t": 372.76,
+   "text": "with many comparing the focaccia in the images to a loofah or even a lung."
+  },
+  {
+   "t": 377.36,
+   "text": "Someone even graffitied the storefront. Within the week, the owners removed the"
+  },
+  {
+   "t": 381.64,
+   "text": "display, and estimated it cost $700 to cover up the graffiti."
+  },
+  {
+   "t": 385.48,
+   "text": "But this was meant to be a temporary fix while the owners, AJ and Lyndsey Lozano, figured out"
+  },
+  {
+   "t": 391.32,
+   "text": "how to run a restaurant for the first time, all while taking care of three children under five."
+  },
+  {
+   "t": 395.84,
+   "text": "“We kind of jumped on the opportunity when the space became available,” Lozano told SFGATE."
+  },
+  {
+   "t": 400.52,
+   "text": "“It was a very, very fast turnaround, so people were like, ‘What happened to the Citrus Club?’”"
+  },
+  {
+   "t": 406.32,
+   "text": "“Honestly, we just kinda wanna move forward and forget about the sign and hope people come try"
+  },
+  {
+   "t": 411.44,
+   "text": "our quality food and really make it a cool spot that locals can gather,” Lozano said."
+  },
+  {
+   "t": 416.12,
+   "text": "I think this gives us a better idea of what’s really happening."
+  },
+  {
+   "t": 419.96,
+   "text": "Marketing is one of the weaknesses of small businesses."
+  },
+  {
+   "t": 423.12,
+   "text": "The University of Phoenix found that marketing and advertising was the most"
+  },
+  {
+   "t": 426.72,
+   "text": "common skill owners said they lacked. Business owners also tend to avoid"
+  },
+  {
+   "t": 430.68,
+   "text": "marketing tasks… because they lack the knowledge of how to tackle them."
+  },
+  {
+   "t": 434.04,
+   "text": "People often start a business because they’re good at a skill or trade,"
+  },
+  {
+   "t": 437.68,
+   "text": "but don’t know how to market it. And there’s more to it."
+  },
+  {
+   "t": 441.44,
+   "text": "In 2024, the median full-service restaurant made just 2.8% of its sales in pre-tax income."
+  },
+  {
+   "t": 447.72,
+   "text": "For limited-service restaurants, it was about 4%, while labor alone ate up 36.5% of sales."
+  },
+  {
+   "t": 454.24,
+   "text": "So, there isn’t a ton of money, or time, for a robust, perfectly designed marketing strategy."
+  },
+  {
+   "t": 460.12,
+   "text": "In 2024, 32% of 1,385 small-business operators said they struggled with marketing because they"
+  },
+  {
+   "t": 466.72,
+   "text": "didn’t have enough time, budget, or skills. And the most time-consuming marketing task?"
+  },
+  {
+   "t": 472.48,
+   "text": "Creating content. There’s also a lot of"
+  },
+  {
+   "t": 474.64,
+   "text": "pressure today to build a social media presence, or even turn your business into content creation."
+  },
+  {
+   "t": 479.52,
+   "text": "It has to look right, be professional, but also not be too professional,"
+  },
+  {
+   "t": 484.16,
+   "text": "and you have to post a lot. And AI offers an easy way out"
+  },
+  {
+   "t": 488.76,
+   "text": "when you are running a restaurant on a 3% margin, while taking care of kids."
+  },
+  {
+   "t": 492.76,
+   "text": "And, if we look closer at AI, it makes sense why it seems like the solution."
+  },
+  {
+   "t": 497.48,
+   "text": "Adoption has become frictionless. It’s now so easy to instantly generate a graphic,"
+  },
+  {
+   "t": 502.32,
+   "text": "with all the text and imagery you want. This is the same reason small businesses"
+  },
+  {
+   "t": 506.48,
+   "text": "used to… and still do, use lots of mismatched clip art, strange fonts,"
+  },
+  {
+   "t": 511.12,
+   "text": "and Comic Sans. Most just aren’t designers. So, at a glance, AI might look professional."
+  },
+  {
+   "t": 518.0,
+   "text": "Even if it’s not. But that’s actually"
+  },
+  {
+   "t": 520.28,
+   "text": "the biggest problem, as we’ll see later. Regardless, I don’t think business owners think"
+  },
+  {
+   "t": 525.68,
+   "text": "“I got out of paying a designer!” Maybe a few do, but most probably think,"
+  },
+  {
+   "t": 530.08,
+   "text": "“Great, one less thing on my to-do list.” “The Facebook page finally"
+  },
+  {
+   "t": 534.04,
+   "text": "has content.” “I finally have a poster for the window.” “The menu is finally done.”"
+  },
+  {
+   "t": 539.2,
+   "text": "And with the economy already putting pressure on small businesses,"
+  },
+  {
+   "t": 542.84,
+   "text": "AI is becoming harder to live without. 77% of small businesses that use AI"
+  },
+  {
+   "t": 548.32,
+   "text": "say that limits on the technology would hurt their growth, operations, and bottom line."
+  },
+  {
+   "t": 552.72,
+   "text": "A common saying is “Don’t be so busy working in the business that you can’t work on the business.”"
+  },
+  {
+   "t": 558.72,
+   "text": "And I think all these AI posters and menus prove that this is exactly what happens."
+  },
+  {
+   "t": 563.44,
+   "text": "Am I telling you to go eat food at a restaurant with an AI poster…?"
+  },
+  {
+   "t": 567.24,
+   "text": "No. Over time, people will realize this doesn’t really work. We vote with our wallets, after all."
+  },
+  {
+   "t": 574.16,
+   "text": "But, also know, the people who made it probably weren’t malicious or lazy."
+  },
+  {
+   "t": 578.56,
+   "text": "The priorities just need adjusting. But the consequences can be pretty severe."
+  },
+  {
+   "t": 590.32,
+   "text": "If you’ve watched this far, you probably like our stuff,"
+  },
+  {
+   "t": 593.8,
+   "text": "so consider subscribing! It helps the channel and means you won’t miss future videos."
+  },
+  {
+   "t": 598.92,
+   "text": "Firstly, we just have the data that AI ads don’t really work. At least, the more obviously AI ones."
+  },
+  {
+   "t": 605.68,
+   "text": "NielsenIQ tested AI-generated advertisements on more than 2,000 people,"
+  },
+  {
+   "t": 610.32,
+   "text": "with around 150 participants also having their brain activity measured using EEG."
+  },
+  {
+   "t": 615.8,
+   "text": "People generally found the AI-generated ads more annoying, boring, and confusing."
+  },
+  {
+   "t": 621.08,
+   "text": "Even the higher-quality AI ads produced weaker memory activation than conventional ads."
+  },
+  {
+   "t": 625.88,
+   "text": "And when the visuals looked cheap or obviously AI-generated,"
+  },
+  {
+   "t": 629.56,
+   "text": "they required even more effort for people to process, distracting them from the actual message."
+  },
+  {
+   "t": 634.76,
+   "text": "So AI, and especially the really bad AI slop, can actually take more effort to process."
+  },
+  {
+   "t": 640.72,
+   "text": "And these businesses are about to find out why companies have entire marketing departments"
+  },
+  {
+   "t": 645.28,
+   "text": "dedicated to things that might seem trivial at first…"
+  },
+  {
+   "t": 648.2,
+   "text": "Like, what color is more likely to trigger a conversion, like a click or purchase?"
+  },
+  {
+   "t": 652.6,
+   "text": "What should the customer notice first? How do we guide the customer’s eye?"
+  },
+  {
+   "t": 656.16,
+   "text": "Advertising research has found that the easier an ad is to understand, both visually and"
+  },
+  {
+   "t": 660.68,
+   "text": "semantically, the more positively people tend to respond to the ad and the brand,"
+  },
+  {
+   "t": 665.4,
+   "text": "and the more likely they are to consider buying. This is why you can learn what a business is"
+  },
+  {
+   "t": 669.16,
+   "text": "selling from just a poster, even while you’re distracted"
+  },
+  {
+   "t": 672.04,
+   "text": "by a hundred other things, like driving. But AI, ironically, is making that harder."
+  },
+  {
+   "t": 677.24,
+   "text": "Instead of immediately understanding the message, the viewer has to spend"
+  },
+  {
+   "t": 680.72,
+   "text": "extra cognitive effort figuring out what they’re looking at in the first place."
+  },
+  {
+   "t": 684.52,
+   "text": "And this problem is huge in the food sector. When you see an image of food, you’re not"
+  },
+  {
+   "t": 689.48,
+   "text": "just judging whether the picture looks good. Your brain is also asking… is this edible,"
+  },
+  {
+   "t": 694.72,
+   "text": "familiar, or safe? Most people reach"
+  },
+  {
+   "t": 697.12,
+   "text": "a different conclusion… “uncanny.” A 2025 study published in Appetite found"
+  },
+  {
+   "t": 702.16,
+   "text": "that imperfect AI-generated food could trigger an “uncanny valley” response, with participants"
+  },
+  {
+   "t": 707.8,
+   "text": "finding these images more uncanny than both realistic and deliberately unrealistic images."
+  },
+  {
+   "t": 713.16,
+   "text": "The researchers also factored in two things that could explain this reaction:"
+  },
+  {
+   "t": 716.68,
+   "text": "food disgust and food neophobia, which is basically an aversion to unfamiliar food."
+  },
+  {
+   "t": 722.08,
+   "text": "And interestingly, food neophobia drove up this effect."
+  },
+  {
+   "t": 725.88,
+   "text": "For example, a cartoon taco doesn’t need to look real."
+  },
+  {
+   "t": 729.88,
+   "text": "But a nearly photorealistic AI taco with… impossible textures, fused ingredients,"
+  },
+  {
+   "t": 734.92,
+   "text": "or sauce that seems to defy physics is confusing. Even more so, people will assume the AI quality"
+  },
+  {
+   "t": 741.04,
+   "text": "is also a reflection of the quality of the actual product."
+  },
+  {
+   "t": 744.72,
+   "text": "Whether that’s true or not doesn’t actually matter."
+  },
+  {
+   "t": 747.44,
+   "text": "As a marketing professor once told me:"
+  },
+  {
+   "t": 749.72,
+   "text": "In marketing, perception is more important than reality."
+  },
+  {
+   "t": 753.4,
+   "text": "Ironically, marketing and branding is the last thing a lot of small business owners think about,"
+  },
+  {
+   "t": 758.6,
+   "text": "since they’re so busy actually running the place. But, it’s one of the most important things for"
+  },
+  {
+   "t": 763.56,
+   "text": "customers, because it can decide whether they even try the business, and become a returning customer."
+  },
+  {
+   "t": 768.96,
+   "text": "But one of the biggest consequences is that small businesses can sacrifice their advantage."
+  },
+  {
+   "t": 774.0,
+   "text": "And this creates another problem. Small businesses have something"
+  },
+  {
+   "t": 777.88,
+   "text": "that huge corporations spend millions trying to manufacture…personality."
+  },
+  {
+   "t": 783.0,
+   "text": "You don’t go to a small family-run Chinese restaurant because you expect"
+  },
+  {
+   "t": 786.52,
+   "text": "it to look like McDonald’s. Even if the food doesn’t"
+  },
+  {
+   "t": 789.36,
+   "text": "have the perfect photos on the menu. Those imperfections are part of the identity."
+  },
+  {
+   "t": 794.64,
+   "text": "It’s family run, and is full of personality and culture. From the decor to the chairs,"
+  },
+  {
+   "t": 798.8,
+   "text": "to the mismatched branding. You see this all over Japan too."
+  },
+  {
+   "t": 802.12,
+   "text": "Those hidden, tiny restaurants down an alley, run by one grandparent,"
+  },
+  {
+   "t": 805.68,
+   "text": "that just have an “open” sign and nothing else. But AI can start eroding that."
+  },
+  {
+   "t": 810.48,
+   "text": "Because when every restaurant uses the same glossy templates, perfect food photography, cinematic"
+  },
+  {
+   "t": 815.04,
+   "text": "lighting, and polished AI-generated graphics… Eventually, a family-run restaurant around the"
+  },
+  {
+   "t": 820.16,
+   "text": "block starts looking like every other business. A small business starts losing one of the"
+  },
+  {
+   "t": 824.6,
+   "text": "biggest things that help it compete with the giant chains in the first place."
+  },
+  {
+   "t": 829.08,
+   "text": "There is a silver lining. Some businesses have realized this, and are leaning the other way."
+  },
+  {
+   "t": 835.08,
+   "text": "Leaning into a unique, non-AI style. Embracing imperfect photos,"
+  },
+  {
+   "t": 839.6,
+   "text": "graphics that look a bit unprofessional, but ironically, there’s a good bit of charm to it!"
+  },
+  {
+   "t": 844.4,
+   "text": "This is called “strategic imperfection,” and it was around before AI was a thing."
+  },
+  {
+   "t": 849.92,
+   "text": "But people seem much more receptive to those imperfect details now."
+  },
+  {
+   "t": 854.16,
+   "text": "Of course, you can’t design all ads and posters in MS Paint… but a surprising number"
+  },
+  {
+   "t": 859.32,
+   "text": "of people would rather buy from a brand with an MS Paint sign… than an AI sign."
+  },
+  {
+   "t": 864.48,
+   "text": "One of the biggest players in AI, OpenAI, is actually in a difficult spot. They’ve made"
+  },
+  {
+   "t": 869.52,
+   "text": "about a trillion dollar in purchase commitments, but, it’s not turning out the way they expected."
+  },
+  {
+   "t": 874.96,
+   "text": "It seems OpenAI might own the least valuable part of the AI ecosystem."
+  },
+  {
+   "t": 879.68,
+   "text": "The AI landscape seems to be changing. Click here to learn the rest of the story."
+  }
+ ]
+}

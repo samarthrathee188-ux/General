@@ -1,0 +1,726 @@
+{
+ "id": "D1FFczCR6rY",
+ "title": "When AI Makes You Irrelevant Overnight...The Collapse Of Wix",
+ "channel": "Logically Answered",
+ "channel_id": "UCZRoNJu1OszFqABP8AuJIuw",
+ "views": 320145,
+ "seconds": 1046,
+ "upload_date": "20260731",
+ "fetched": "2026-12-20T16:59:25+05:30",
+ "has_captions": true,
+ "words": 2320,
+ "segments": [
+  {
+   "t": 0.08,
+   "text": "It felt like a Wix ad was on every YouTube video."
+  },
+  {
+   "t": 3.76,
+   "text": "Wix was one of the biggest website builders, so big they’ve run many superbowl ads."
+  },
+  {
+   "t": 10.16,
+   "text": "But now it’s dying. Their value is down 90%."
+  },
+  {
+   "t": 15.2,
+   "text": "From $19 billion, to about $2 billion. And now, they’re being investigated for"
+  },
+  {
+   "t": 21.28,
+   "text": "potentially misleading investors. What happened to Wix?"
+  },
+  {
+   "t": 32.48,
+   "text": "Wix has a pretty typical founder’s story. Developers Avishai Abrahami, his brother Nadav,"
+  },
+  {
+   "t": 38.24,
+   "text": "and Giora Kaplan, were actually working on a different business, when they noticed how"
+  },
+  {
+   "t": 43.6,
+   "text": "annoying and difficult it was to build a website. But where there’s problems or frustration, there’s"
+  },
+  {
+   "t": 49.76,
+   "text": "often opportunity, if you provide a solution. This sounds good, but it needs a tiny bit of"
+  },
+  {
+   "t": 56.24,
+   "text": "context. Tension"
+  },
+  {
+   "t": 57.36,
+   "text": "Wix wasn’t first to website building. Not by a mile."
+  },
+  {
+   "t": 61.28,
+   "text": "There was already Squarespace, WordPress, while GeoCities and Adobe Dreamweaver had"
+  },
+  {
+   "t": 66.4,
+   "text": "been around since the 90s. Weebly also launched about the same time as Wix."
+  },
+  {
+   "t": 71.92,
+   "text": "Though, Wix did have something going for it. Specifically, three things."
+  },
+  {
+   "t": 76.8,
+   "text": "For one, it was very customizable, which goes back to the founder’s frustration."
+  },
+  {
+   "t": 82.4,
+   "text": "Squarespace had better templates, but Wix gave you more freedom, since it was drag and drop. If you"
+  },
+  {
+   "t": 88.48,
+   "text": "had an idea in your head, you could create it. This made Wix pretty unique. Even if some other"
+  },
+  {
+   "t": 94.24,
+   "text": "platforms didn’t need coding, it was still the easiest to jump into and start building."
+  },
+  {
+   "t": 111.76,
+   "text": "But, ironically, this freedom came with a very big downside."
+  },
+  {
+   "t": 116.72,
+   "text": "It was built using Adobe Flash. Not HTML like Dreamweaver or PHP like WordPress."
+  },
+  {
+   "t": 124.0,
+   "text": "This allowed for more freedom, but boy did Flash have downsides."
+  },
+  {
+   "t": 145.36,
+   "text": "Flash had a lot of security vulnerabilities. It had notably bad SEO."
+  },
+  {
+   "t": 149.76,
+   "text": "On mobile, it drained battery, had no touch support, and was unreliable."
+  },
+  {
+   "t": 154.88,
+   "text": "It was so bad, that Steve Jobs refused to let Flash websites run on the iPhone. He"
+  },
+  {
+   "t": 160.16,
+   "text": "even published an open letter criticizing it. “Flash has been such a problem because the"
+  },
+  {
+   "t": 165.2,
+   "text": "way that it hooks into systems, it’s been a virus nightmare on Windows, even on the Mac. And when"
+  },
+  {
+   "t": 171.36,
+   "text": "we got it running on iOS, the performance was just abysmal and embarrassing and it could never get to"
+  },
+  {
+   "t": 178.08,
+   "text": "something which would be consumer value add.” From 2012, Wix adopted HTML5, but still had"
+  },
+  {
+   "t": 184.96,
+   "text": "to support Flash for years, because of preexisting users."
+  },
+  {
+   "t": 188.56,
+   "text": "Though their “drag and drop” model, was definitely a hit."
+  },
+  {
+   "t": 192.4,
+   "text": "Squarespace followed suit in 2014, adding their own drag and drop system."
+  },
+  {
+   "t": 197.6,
+   "text": "But it sure wasn’t with Flash. Wix was very much catered to your"
+  },
+  {
+   "t": 202.16,
+   "text": "small business owners, or individuals who just wanted a website quickly. No coding background,"
+  },
+  {
+   "t": 207.52,
+   "text": "and little interest in it. The drag and drop, naturally seems quite appealing."
+  },
+  {
+   "t": 212.32,
+   "text": "Wix was freemium, so they preferred having lots and lots of free users, with limited features,"
+  },
+  {
+   "t": 218.72,
+   "text": "who might upgrade to all the premium features: Ecommerce, custom domains,"
+  },
+  {
+   "t": 223.44,
+   "text": "a business email, booking, more storage. Wix was also pretty early to this trend."
+  },
+  {
+   "t": 228.56,
+   "text": "And, they were very concerned with “wowing” customers."
+  },
+  {
+   "t": 231.84,
+   "text": "Wix catered to those who wanted something quick,"
+  },
+  {
+   "t": 234.48,
+   "text": "easy, and, most importantly: cheap. “my SO is a freelance web design/build person The"
+  },
+  {
+   "t": 237.04,
+   "text": "types of clients she loses to Wix or Squarespace are the worst clients. They want her to do a site"
+  },
+  {
+   "t": 237.14,
+   "text": "for $200, or for \"the exposure... I'll let you put your name on it!\" They are the least profitable"
+  },
+  {
+   "t": 237.24,
+   "text": "and most fussy. Then she's got clients like the local high-end interior decorator who is totally"
+  },
+  {
+   "t": 237.34,
+   "text": "fine paying $5k for a really nice, customized site and then paying hourly for upkeep and updates.”"
+  },
+  {
+   "t": 237.44,
+   "text": "It feels like the best LLM to use changes every month."
+  },
+  {
+   "t": 241.36,
+   "text": "But even just a few AI plans can add up very quickly, especially with tokens."
+  },
+  {
+   "t": 246.8,
+   "text": "So… why not have them all for one $10 subscription?"
+  },
+  {
+   "t": 250.96,
+   "text": "This is Mammouth which gives you access to most of the latest, cutting edge AI models."
+  },
+  {
+   "t": 256.0,
+   "text": "All for $10 a month. Mammouth is based in Paris,"
+  },
+  {
+   "t": 259.68,
+   "text": "with their servers hosted in Germany, which means they are fully GDPR compliant"
+  },
+  {
+   "t": 264.0,
+   "text": "They keep absolutely no training data. But Mammouth is also the best way to use LLMs."
+  },
+  {
+   "t": 269.84,
+   "text": "Their \"re-prompting\" feature lets you compare models' responses in one click."
+  },
+  {
+   "t": 273.76,
+   "text": "Click “reprompt”, and compare responses between GPT, Claude,"
+  },
+  {
+   "t": 277.36,
+   "text": "Gemini, Grok, or any other. Every LLM has its own strengths,"
+  },
+  {
+   "t": 281.52,
+   "text": "and Mammouth gives you the best of all of them. It also comes with specialty AI features,"
+  },
+  {
+   "t": 286.24,
+   "text": "like Perplexity Deep research, image and document analysis, or voice dictation from GPT."
+  },
+  {
+   "t": 291.6,
+   "text": "But with Mammouth.AI, you don’t need a giant pile of subscriptions."
+  },
+  {
+   "t": 296.4,
+   "text": "One of my favorite features are their custom mammoths."
+  },
+  {
+   "t": 299.28,
+   "text": "Create different mammoths with their own instructions, but also their own icons."
+  },
+  {
+   "t": 303.68,
+   "text": "This plan also gives you access to Mammouth API, which allows you to integrate models into"
+  },
+  {
+   "t": 308.48,
+   "text": "your own automation tools. Or if you’re a developer,"
+  },
+  {
+   "t": 311.76,
+   "text": "put Mammouth code directly in your coding console, like Windows Powershell, VS Code, Cursor, or more."
+  },
+  {
+   "t": 317.84,
+   "text": "Mammouth equips over 400 companies and public administrations with its dedicated plan."
+  },
+  {
+   "t": 322.72,
+   "text": "It has great plans for both individuals and companies."
+  },
+  {
+   "t": 326.32,
+   "text": "Stay at the cutting edge of AI without the lock in, and less of the cost."
+  },
+  {
+   "t": 330.96,
+   "text": "Click the url in the description and try Mammouth today."
+  },
+  {
+   "t": 334.16,
+   "text": "Thank you to Mammouth for sponsoring our videos."
+  },
+  {
+   "t": 365.2,
+   "text": "For now, Wix was growing fast. In early 2010, they had 3.5 million users,"
+  },
+  {
+   "t": 371.84,
+   "text": "by around the same time in 2011, that had jumped to 8.5 million."
+  },
+  {
+   "t": 376.4,
+   "text": "And with that came funding. $10 million in 2010, $40 million in 2011,"
+  },
+  {
+   "t": 381.92,
+   "text": "an IPO in 2013, raising another $127 million. This website builder, now had a lot of cash."
+  },
+  {
+   "t": 389.92,
+   "text": "And that meant, a lot of money for ads. Though, some were much weirder than others."
+  },
+  {
+   "t": 423.84,
+   "text": "This was Wix’s ad for the 2015 Super Bowl. But they weren’t the only website brand there."
+  },
+  {
+   "t": 441.68,
+   "text": "Each of these ads, 30-second spots, cost $4.5 million."
+  },
+  {
+   "t": 445.68,
+   "text": "These website builders were becoming more than just SaaS tools. They were becoming"
+  },
+  {
+   "t": 450.0,
+   "text": "huge brands, with huge marketing budgets. [Eric Mason, Wix, Director of US Marketing,"
+  },
+  {
+   "t": 452.63,
+   "text": "2015]: \"We want people to understand who we are as a household name and as a major brand\""
+  },
+  {
+   "t": 458.08,
+   "text": "Squarespace had the same idea: [Anthony Casalena, Founder,"
+  },
+  {
+   "t": 460.3,
+   "text": "CEO of Squarespace]: the same year: \"We want people to have heard of us.\""
+  },
+  {
+   "t": 463.6,
+   "text": "And weirdly, a bit of an arms race began between these two."
+  },
+  {
+   "t": 467.68,
+   "text": "Wix did the same again in 2016, and even partnered with DreamWorks."
+  },
+  {
+   "t": 486.24,
+   "text": "I can’t imagine how much this would’ve cost. Then they did another in 2017, this one over"
+  },
+  {
+   "t": 493.44,
+   "text": "a minute, featuring Jason Statham. It was working though."
+  },
+  {
+   "t": 497.68,
+   "text": "This company was everywhere. It felt like it was advertised on every YouTube video."
+  },
+  {
+   "t": 503.92,
+   "text": "But not all of their marketing campaigns were hits. Some, were huge misses,"
+  },
+  {
+   "t": 508.72,
+   "text": "and got them into a lot of drama. But first we need some context."
+  },
+  {
+   "t": 514.32,
+   "text": "Around this time, Wix ran into a bit of a problem. In October 2016, Matt Mullenweg, co-founder of"
+  },
+  {
+   "t": 521.92,
+   "text": "the open source software WordPress, publishes an open letter to Wix."
+  },
+  {
+   "t": 526.62,
+   "text": "[Matt Mullenweg]: “Wix copied WordPress without attribution, credit, or following the license. The"
+  },
+  {
+   "t": 531.84,
+   "text": "custom icons, the class names, even the bugs. You can see the forked repositories on GitHub complete"
+  },
+  {
+   "t": 537.84,
+   "text": "with original commits from Alex and Maxime, two developers on Automattic’s mobile team."
+  },
+  {
+   "t": 543.04,
+   "text": "This blatant rip-off and code theft is beyond anything I’ve seen before from a competitor.”"
+  },
+  {
+   "t": 548.48,
+   "text": "Wix’s CEO Abrahami, responds. “Wow, dude I did not even know we"
+  },
+  {
+   "t": 553.36,
+   "text": "were fighting.” He argues the code isn’t stolen. “ Here is a list of 224 projects on our public"
+  },
+  {
+   "t": 560.4,
+   "text": "GitHub page, and as you can see they are all dated before your post. Yes, we did use the"
+  },
+  {
+   "t": 568.0,
+   "text": "WordPress open source library for a minor part of the application (that is the concept of open"
+  },
+  {
+   "t": 573.68,
+   "text": "source right?), and everything we improved there or modified, we submitted back as open source”"
+  },
+  {
+   "t": 580.08,
+   "text": "But Mullenweg wasn’t satisfied. [Matt Mullenweg]:“Releasing other"
+  },
+  {
+   "t": 583.52,
+   "text": "open source projects doesn’t mean that you can violate the license of the editor"
+  },
+  {
+   "t": 587.52,
+   "text": "code you distributed in your mobile apps.” Ultimately, these two resolved this in private,"
+  },
+  {
+   "t": 593.6,
+   "text": "in person. So why does this matter? Because, what makes this especially"
+  },
+  {
+   "t": 598.88,
+   "text": "weird… is that this wouldn’t be the last feud Wix would have with WordPress."
+  },
+  {
+   "t": 603.76,
+   "text": "In late 2020, Wix sent out a bunch of Bose headphones to notable WordPress users."
+  },
+  {
+   "t": 609.2,
+   "text": "But inside, was a QR code, signed from WordPress, which linked to a video."
+  },
+  {
+   "t": 614.4,
+   "text": "Unfortunately, I can’t find the video,"
+  },
+  {
+   "t": 617.44,
+   "text": "But it essentially had a “top secret” video featuring a caricature of WordPress,"
+  },
+  {
+   "t": 622.4,
+   "text": "and potentially Mullenweg, acting like a toxic, over-possessive ex."
+  },
+  {
+   "t": 627.44,
+   "text": "Yeah, this didn’t go down well. Not only was it in bad taste,"
+  },
+  {
+   "t": 632.48,
+   "text": "but it was also confusing. Some people thought it was actually from WordPress."
+  },
+  {
+   "t": 638.4,
+   "text": "Developers started to make fun of Wix. “Wix is flushing money down the drain"
+  },
+  {
+   "t": 643.12,
+   "text": "with that Bose campaign. Such a waste of money. They'll make a nice regift though.”"
+  },
+  {
+   "t": 649.12,
+   "text": "And some even made fun of their broken web design on the video page."
+  },
+  {
+   "t": 653.52,
+   "text": "Then Mullenweg got onboard, and oh boy did it get so much worse,"
+  },
+  {
+   "t": 658.8,
+   "text": "when he pointed out Wix’s other problems, like Wix’s lock-in."
+  },
+  {
+   "t": 662.64,
+   "text": "“They’re like a roach motel where you can check in but never check out."
+  },
+  {
+   "t": 667.68,
+   "text": "Once you buy into their proprietary stack you’re locked in, which even their support documentation"
+  },
+  {
+   "t": 673.36,
+   "text": "admits. So if we’re comparing website builders to abusive relationships, Wix is one that locks you"
+  },
+  {
+   "t": 680.16,
+   "text": "in the basement and doesn’t let you leave. I’m surprised consumer protection agencies"
+  },
+  {
+   "t": 684.8,
+   "text": "haven’t gone after them.” He’s right though."
+  },
+  {
+   "t": 687.92,
+   "text": "Wix very much wanted you to use only Wix, even if they didn’t have what you needed."
+  },
+  {
+   "t": 716.0,
+   "text": "But, it was about to get a whole lot worse."
+  },
+  {
+   "t": 724.8,
+   "text": "If you’ve watched this far, consider subscribing!"
+  },
+  {
+   "t": 727.92,
+   "text": "You probably enjoy our stuff, and it helps the channel too! Thanks."
+  },
+  {
+   "t": 732.48,
+   "text": "Around this time, something else was happening. The pandemic."
+  },
+  {
+   "t": 737.68,
+   "text": "From January 2020 to August 2021, Wix shares shot up 144%, peaking on February 19,"
+  },
+  {
+   "t": 745.6,
+   "text": "2021 at a $20B valuation. But you can probably guess what’s coming."
+  },
+  {
+   "t": 752.64,
+   "text": "The surge of pandemic growth, eventually evaporated."
+  },
+  {
+   "t": 756.16,
+   "text": "Q2 2021 was a $37.6M profit, but Q2 2022,"
+  },
+  {
+   "t": 761.76,
+   "text": "was a $111.2M net loss. But it gets worse."
+  },
+  {
+   "t": 767.6,
+   "text": "Remember Wix’s freemium model? They had a lot of users. 222 million using their"
+  },
+  {
+   "t": 773.68,
+   "text": "tools. But, only 6 million were premium customers. A conversion rate of 2.7%."
+  },
+  {
+   "t": 781.04,
+   "text": "Wix’s stock was collapsing, in late 2022 it was down 79% from peak, and down 54% that year."
+  },
+  {
+   "t": 789.84,
+   "text": "So, they laid out a plan. 25% free cash flow margin by 2025."
+  },
+  {
+   "t": 795.6,
+   "text": "To do so, they announced $150 million a year in cost cutting."
+  },
+  {
+   "t": 799.92,
+   "text": "It was around this time that activist investors had moved in."
+  },
+  {
+   "t": 803.92,
+   "text": "But, surprisingly, this turnaround did work. Wix was soon profitable. By 2024, the stock"
+  },
+  {
+   "t": 811.68,
+   "text": "had recovered, and a lot at that, though not quite to pandemic peaks."
+  },
+  {
+   "t": 817.28,
+   "text": "Their free cash flow margin in 2024 was 28%. “Nearly double in 2024 compared to previous year”"
+  },
+  {
+   "t": 824.48,
+   "text": "Earlier than expected, and above the original goal."
+  },
+  {
+   "t": 828.08,
+   "text": "Q4 revenue was $460 million, up 14% as well. This was great."
+  },
+  {
+   "t": 834.64,
+   "text": "But soon after, the stock began to crash. Why? Well Wix had a new problem. Perhaps the biggest"
+  },
+  {
+   "t": 843.6,
+   "text": "they had ever faced. AI."
+  },
+  {
+   "t": 846.96,
+   "text": "AI was, and still is, rapidly changing the website industry."
+  },
+  {
+   "t": 851.84,
+   "text": "Why pay for Wix to build a website, when you can do it with the many AI tools? And,"
+  },
+  {
+   "t": 856.64,
+   "text": "do it faster with more customization. The already saturated website maker market,"
+  },
+  {
+   "t": 861.84,
+   "text": "got a whole lot more competitive. Wix needed to respond."
+  },
+  {
+   "t": 865.84,
+   "text": "They bought Base44, a 6 month old, vibe coding platform."
+  },
+  {
+   "t": 870.0,
+   "text": "For $80 million. Wix also promised some “transformative"
+  },
+  {
+   "t": 874.4,
+   "text": "products”, for spring and early fall 2025. Wixel, an AI design platform to compete with"
+  },
+  {
+   "t": 880.88,
+   "text": "Canva and Adobe Express. But more importantly:"
+  },
+  {
+   "t": 884.96,
+   "text": "Wix Harmony, an AI website builder. But, Harmony was delayed. And,"
+  },
+  {
+   "t": 890.32,
+   "text": "when it finally did release, customers found it was slow, and was missing features."
+  },
+  {
+   "t": 895.6,
+   "text": "Product updates were also delayed. The Wix Harmony ad in the Super Bowl wasn’t really"
+  },
+  {
+   "t": 900.88,
+   "text": "landing well. But not because it dealt with AI. “This ad feels like it arrived a year late-maybe"
+  },
+  {
+   "t": 908.56,
+   "text": "two. The idea that AI can help you build a website faster, easier, and with fewer technical skills"
+  },
+  {
+   "t": 914.32,
+   "text": "was compelling in 2024, still serviceable in 2025, but in 2026, it feels table stakes.”"
+  },
+  {
+   "t": 921.76,
+   "text": "Especially bad, since Squarespace also had a Super Bowl ad, which was basically a cinematic,"
+  },
+  {
+   "t": 927.52,
+   "text": "horror short film, starring Emma Stone. A very creative ad."
+  },
+  {
+   "t": 931.44,
+   "text": "Wix, felt like it was falling behind, on the race it had bet on."
+  },
+  {
+   "t": 935.36,
+   "text": "Then, came the 2025 financial results, which were… A bit concerning."
+  },
+  {
+   "t": 940.96,
+   "text": "Their earnings and revenue were also below expectations, and operating margins had declined."
+  },
+  {
+   "t": 946.72,
+   "text": "Operating expenses had jumped 46%. They also said “Expect free cash"
+  },
+  {
+   "t": 951.92,
+   "text": "flow margin in the low-to-mid-20% range in 2026”. A decent step down."
+  },
+  {
+   "t": 957.52,
+   "text": "Wix’s stock dropped another 27%, and shortly after, came the investigations."
+  },
+  {
+   "t": 963.36,
+   "text": "BFA is investigating whether Wix made false and misleading statements to investors regarding"
+  },
+  {
+   "t": 968.64,
+   "text": "demand from professional designers, AI competition, and its ability to deliver"
+  },
+  {
+   "t": 972.88,
+   "text": "new products and innovation to sustain growth. “There had been delays in delivering product"
+  },
+  {
+   "t": 977.28,
+   "text": "updates and innovation to professional developer customers, and as a result"
+  },
+  {
+   "t": 981.76,
+   "text": "the Company had fallen behind \"the workflow and the needs of\" professional developers.”"
+  },
+  {
+   "t": 986.48,
+   "text": "Wix then announced major layoffs. 20% of their total workforce, over 1,000 people."
+  },
+  {
+   "t": 993.52,
+   "text": "Abrahami said this was due to “ fast evolution of AI capabilities”, but, I’m not so sure about that."
+  },
+  {
+   "t": 1001.2,
+   "text": "I think the company is struggling, trying to cut back costs, and is hiding it under “AI”"
+  },
+  {
+   "t": 1006.08,
+   "text": "to make it seem as if they’re “putting more money towards AI”, like other companies are."
+  },
+  {
+   "t": 1010.48,
+   "text": "Either way, the future looks rough for Wix. Their market cap is down about 90%,"
+  },
+  {
+   "t": 1016.56,
+   "text": "their business model is crumbling, and to top it off, they also have a ton of debt."
+  },
+  {
+   "t": 1022.72,
+   "text": "Wix isn’t the only one feeling this pressure. Another SaaS company that was all over YouTube,"
+  },
+  {
+   "t": 1028.16,
+   "text": "and is now struggling, is Monday.com. And like Wix, they may have"
+  },
+  {
+   "t": 1032.8,
+   "text": "hidden the problems from investors… Click here to learn the rest of the story."
+  }
+ ]
+}

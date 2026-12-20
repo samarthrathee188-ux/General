@@ -1,0 +1,946 @@
+{
+ "id": "2zsPXbWKMwE",
+ "title": "It Turns Out Layoffs Have Consequences",
+ "channel": "How Money Works",
+ "channel_id": "UCkCGANrihzExmu9QiqZpPlQ",
+ "views": 2817741,
+ "seconds": 1159,
+ "upload_date": "20261211",
+ "fetched": "2026-12-20T17:01:03+05:30",
+ "has_captions": true,
+ "words": 3883,
+ "segments": [
+  {
+   "t": 0.0,
+   "text": "All right. So, late last month, following the global outage of Microsoft Teams, Outlook 365,"
+  },
+  {
+   "t": 4.8,
+   "text": "and C-Pilot, the company reportedly declared a code red overhaul to how they would deal"
+  },
+  {
+   "t": 9.12,
+   "text": "with severe disruptions in the future, while simultaneously ensuring their customers that"
+  },
+  {
+   "t": 13.04,
+   "text": "it would never happen again. That declaration was initially just made internally amongst Microsoft"
+  },
+  {
+   "t": 18.16,
+   "text": "staff in the rules that would be responsible for this kind of stuff, but perhaps unsurprisingly,"
+  },
+  {
+   "t": 22.48,
+   "text": "it basically got immediately leaked to the press. Now, of course, a company can't just say code red"
+  },
+  {
+   "t": 27.52,
+   "text": "and expect anything to happen, which is why they declared it uh alongside a list of expectations"
+  },
+  {
+   "t": 33.04,
+   "text": "for staff in these rules for the future with the main takeaway being the goal of resolving"
+  },
+  {
+   "t": 37.36,
+   "text": "all future global incidents in under an hour by deploying more AI agents into the QA process. Now,"
+  },
+  {
+   "t": 43.68,
+   "text": "obviously, as far as reading the room goes, this is not great, but accidents do happen, right?"
+  },
+  {
+   "t": 50.0,
+   "text": "Well, the problem for Microsoft, though, is that in the months leading up to this widespread"
+  },
+  {
+   "t": 53.92,
+   "text": "outage, they had been systematically laying off the very same people that were responsible for"
+  },
+  {
+   "t": 58.56,
+   "text": "avoiding these accidents in the first place and fixing them when they did occur. This is also not"
+  },
+  {
+   "t": 63.44,
+   "text": "the first time this has happened. Within just the last year alone, the company has been plagued by"
+  },
+  {
+   "t": 68.24,
+   "text": "major outages to essential services, with what happened 3 weeks ago just being the latest and"
+  },
+  {
+   "t": 73.12,
+   "text": "largest of these incidents. Over that same time though, the company cut 4,800 workers in July and"
+  },
+  {
+   "t": 78.88,
+   "text": "then offered a further 60,000 workers voluntary redundancies less than a month before this major"
+  },
+  {
+   "t": 84.16,
+   "text": "crisis. Now, I'm not saying me, but a critic might argue that this means as much as a quarter of the"
+  },
+  {
+   "t": 89.92,
+   "text": "company's staff are now just putting in their hours waiting for the redundancy packages to"
+  },
+  {
+   "t": 94.0,
+   "text": "come through later this month. Even if you wanted to be really generous, it's probably not unfair"
+  },
+  {
+   "t": 98.48,
+   "text": "to ask if the company should be getting rid of this many people when it barely seems to"
+  },
+  {
+   "t": 102.16,
+   "text": "be able to keep things operating as is. And while Microsoft is certainly not alone in the business"
+  },
+  {
+   "t": 107.12,
+   "text": "of publicly shooting themselves in the foot, there are however a few important differences between"
+  },
+  {
+   "t": 111.68,
+   "text": "it and the other big tech companies, which means it might be the first to learn that continually"
+  },
+  {
+   "t": 117.04,
+   "text": "laying off the employees that run the company in the first place might eventually have some"
+  },
+  {
+   "t": 121.28,
+   "text": "consequences. Microsoft Outlook suffered a global outage on Thursday that's so severe it has left"
+  },
+  {
+   "t": 129.12,
+   "text": "millions of people without their email. The tech company now offering buyouts to 60,000 workers."
+  },
+  {
+   "t": 135.92,
+   "text": "That's more than one quarter of its workforce, including people who work on everything from"
+  },
+  {
+   "t": 139.92,
+   "text": "the Xbox to Windows. Oracle became the latest tech company to issue mass layoffs. The cloud"
+  },
+  {
+   "t": 145.44,
+   "text": "computing company notified 30,000 employees via email today that they are out of a job,"
+  },
+  {
+   "t": 150.8,
+   "text": "saying that AI's capabilities had exponentially grown and growth may be nearing the point where"
+  },
+  {
+   "t": 156.24,
+   "text": "current cyber security standards will be outdated and companies could be more vulnerable to hacks."
+  },
+  {
+   "t": 162.0,
+   "text": "How about the Microsoft portion of that? Yeah. Can we kill it? Fine. And just do Google."
+  },
+  {
+   "t": 169.84,
+   "text": "Microsoft right now is really a tale of two cities. In many ways, it's the best of times,"
+  },
+  {
+   "t": 174.72,
+   "text": "and in other ways, it's the worst of times. And if we want to be really pretentious about it,"
+  },
+  {
+   "t": 179.36,
+   "text": "just like the tale of two cities, it's a pretty accurate allegory for what's going on in the"
+  },
+  {
+   "t": 183.76,
+   "text": "wider economy. There are a lot of parts of the Microsoft business that are, to put it kindly,"
+  },
+  {
+   "t": 189.04,
+   "text": "not doing particularly well. Xbox is in a complete nose dive in a period that should be the golden"
+  },
+  {
+   "t": 194.48,
+   "text": "age of gaming. Again, we already made a whole video about that, as well as another great one"
+  },
+  {
+   "t": 198.64,
+   "text": "made by Cold Fusion. The Office suite is being chipped away at by better specialized online"
+  },
+  {
+   "t": 203.52,
+   "text": "tools that don't require an annual subscription. And perhaps most importantly of all, the share"
+  },
+  {
+   "t": 208.24,
+   "text": "of personal computing being done on Windows is clearly shrinking as people are moving over to"
+  },
+  {
+   "t": 212.4,
+   "text": "Mac and Linux to get away from whatever the hell this is. All of these little details are important"
+  },
+  {
+   "t": 218.0,
+   "text": "individually, but collectively these trends have the ability to snowball on one another because"
+  },
+  {
+   "t": 222.8,
+   "text": "they are all highly habit forming. People get used to playing on a certain console and once"
+  },
+  {
+   "t": 227.2,
+   "text": "they have picked a lane, it's harder to get them out of their chosen ecosystem, especially as game"
+  },
+  {
+   "t": 231.6,
+   "text": "offerings get more homogenized. When those same people go to work, yeah, sure, a majority of big"
+  },
+  {
+   "t": 237.28,
+   "text": "business is still done using the office suite. But that's just because it's what the current crop of"
+  },
+  {
+   "t": 242.16,
+   "text": "executives grew up using. Today, most young people just use the online Google alternatives to perform"
+  },
+  {
+   "t": 247.44,
+   "text": "basically exactly the same functions. So in 10 years when they are managing their own teams"
+  },
+  {
+   "t": 252.0,
+   "text": "or have had time to build their own businesses, they are probably going to keep using what they"
+  },
+  {
+   "t": 256.16,
+   "text": "know. And of course on a much bigger scale, the same goes for an operating system. The layman"
+  },
+  {
+   "t": 261.52,
+   "text": "non-technical summary here is that Windows has become incredibly [ __ ] What's more is that"
+  },
+  {
+   "t": 267.12,
+   "text": "this shitification has happened at the same time that much more compelling options from Apple have"
+  },
+  {
+   "t": 271.76,
+   "text": "entered the market and even Linux has become a lot more userfriendly for normies like well me. I know"
+  },
+  {
+   "t": 277.6,
+   "text": "it's a bit of a personal anecdote, but just a few years ago, I couldn't imagine using anything other"
+  },
+  {
+   "t": 282.32,
+   "text": "than a Windows machine because it had the apps I wanted and it was much better for gaming. Today,"
+  },
+  {
+   "t": 287.36,
+   "text": "after going through three separate Windows laptops, I do my work on a MacBook Pro and even"
+  },
+  {
+   "t": 291.92,
+   "text": "my regular PC runs on Linux. Incumbency advantage is massive, especially in industries like this"
+  },
+  {
+   "t": 297.92,
+   "text": "where an increasingly lucrative ecosystem can be built around a solid core product. But losing that"
+  },
+  {
+   "t": 303.04,
+   "text": "incumbency is both really hard to get back and also a sign that despite all of their advantages,"
+  },
+  {
+   "t": 308.4,
+   "text": "they are still somehow managing to [ __ ] it up anyway. So yeah, that's the worst of times,"
+  },
+  {
+   "t": 314.16,
+   "text": "which I am sure most of you probably already knew deep down, even if you didn't know the exact"
+  },
+  {
+   "t": 318.88,
+   "text": "specifics. But the thing is, again, as something of a reflection of the wider economy, these mass"
+  },
+  {
+   "t": 324.16,
+   "text": "market products targeted towards regular people just don't really matter in the grand scheme"
+  },
+  {
+   "t": 328.32,
+   "text": "of things anymore. So yeah, the best of times has largely come from their infrastructure and"
+  },
+  {
+   "t": 333.76,
+   "text": "software services to other big businesses. Before Jensen's uh graceful return to Nvidia, Microsoft"
+  },
+  {
+   "t": 340.24,
+   "text": "held the record for the single largest daily gain in market cap of any company in history."
+  },
+  {
+   "t": 344.96,
+   "text": "On the 30th of July of this year, Microsoft stocks jumped 15.5% adding roughly $450 billion in market"
+  },
+  {
+   "t": 352.08,
+   "text": "cap after its quarterly financials were released based almost entirely on the performance of its"
+  },
+  {
+   "t": 356.72,
+   "text": "cloud business. In between then and now, they have really leaned into this by splitting their"
+  },
+  {
+   "t": 361.76,
+   "text": "reporting in two. On one side is all of the big business services for other big businesses and on"
+  },
+  {
+   "t": 367.04,
+   "text": "the other side are all the little products they make for regular consumers. In many ways, for"
+  },
+  {
+   "t": 371.52,
+   "text": "reporting clarity, it almost sounds sensible. But remember this for later because it gets important."
+  },
+  {
+   "t": 377.2,
+   "text": "Again, we have already made an entire video on it, so I am not going to waste your time going over it"
+  },
+  {
+   "t": 382.08,
+   "text": "again. But this is also a big part of the reason why their company headcount hasn't really shrunk"
+  },
+  {
+   "t": 386.88,
+   "text": "despite pretty consistent layoffs over the last 5 years. They had 221,000 employees in the middle of"
+  },
+  {
+   "t": 392.96,
+   "text": "2022 when they really started consistent layoffs in earnings. And after tens of thousands of people"
+  },
+  {
+   "t": 398.16,
+   "text": "lost their job with a business, they are now down to uh 223,000 employees. At least as of the most"
+  },
+  {
+   "t": 404.72,
+   "text": "recent report before the latest round of layoffs and voluntary redundancies. They got rid of the"
+  },
+  {
+   "t": 409.6,
+   "text": "people from this pile and added a whole bunch to this side instead. Now again, it could be argued"
+  },
+  {
+   "t": 414.72,
+   "text": "that even though retraining might have been a less scummy way of doing this, a business pivoting"
+  },
+  {
+   "t": 419.28,
+   "text": "into or simply just prioritizing a more lucrative market kind of makes sense, right? Yes. Naturally,"
+  },
+  {
+   "t": 425.12,
+   "text": "to use some kind of corpo buzzwords, this realignment of strategic priorities is going to"
+  },
+  {
+   "t": 429.84,
+   "text": "require some tough decisions, but surely it would be worth it for the company itself, right? Well,"
+  },
+  {
+   "t": 435.36,
+   "text": "yes, maybe. But outside of that little jump, the market doesn't seem to think so. And there are a"
+  },
+  {
+   "t": 441.04,
+   "text": "few reasons why. The first is that if you want to be a serious business doing serious business"
+  },
+  {
+   "t": 446.56,
+   "text": "operations with other serious businesses, there is just naturally going to be less tolerance"
+  },
+  {
+   "t": 451.04,
+   "text": "of being a wacky little tech company going after the next big thing. If the Zuckzuk wants to blow"
+  },
+  {
+   "t": 456.64,
+   "text": "his financial load and corporate credibility on chasing the metaverse or perve glasses or an AI"
+  },
+  {
+   "t": 461.12,
+   "text": "Teletubby by pulling staff and resources away from his core business, you know what it is what it is."
+  },
+  {
+   "t": 466.88,
+   "text": "If Instagram ships a slightly less radicalizing update or Facebook goes offline for a day,"
+  },
+  {
+   "t": 472.0,
+   "text": "honestly, there is a pretty good argument that the world would be better off and actually more"
+  },
+  {
+   "t": 476.32,
+   "text": "productive without them. The core offerings from Microsoft, though, not so much. The outage last"
+  },
+  {
+   "t": 482.08,
+   "text": "month was estimated by the Anderson Economic Group to cost the global economy $7 billion"
+  },
+  {
+   "t": 486.96,
+   "text": "in lost productivity conservatively. Beyond just the lost shareholder value, there were"
+  },
+  {
+   "t": 492.16,
+   "text": "also essential services that relied on all of this being a system that just worked. Police"
+  },
+  {
+   "t": 497.04,
+   "text": "in the UK couldn't take crime reports online, and a judge in Manchester had to hold a trial"
+  },
+  {
+   "t": 501.44,
+   "text": "and send the jury home. According to the company itself, this one outage basically used up a decade"
+  },
+  {
+   "t": 507.04,
+   "text": "worth of allowable downtime, which is not great. Now, most of their clients aren't going to switch"
+  },
+  {
+   "t": 512.08,
+   "text": "providers over one outage. But at the very least, it has given a few IT departments, not to mention"
+  },
+  {
+   "t": 518.08,
+   "text": "entire national governments, a bit of an incentive to re-evaluate just how dependent they really want"
+  },
+  {
+   "t": 523.76,
+   "text": "to be on this one foreign tech giant, especially one that is very publicly repprioritizing the"
+  },
+  {
+   "t": 528.96,
+   "text": "people that should have seen this coming in the first place. So, it's time to learn how money"
+  },
+  {
+   "t": 532.88,
+   "text": "works to find out if actions have consequences at this scale. This video is sponsored by Monarch."
+  },
+  {
+   "t": 537.68,
+   "text": "December is an expensive month and the usual plan is to find out how expensive in January. Monarch"
+  },
+  {
+   "t": 543.44,
+   "text": "is a personal finance platform that syncs your accounts, cards, loans, and investments"
+  },
+  {
+   "t": 547.6,
+   "text": "from more than 13,000 institutions into one clean dashboard so you can see it while it is"
+  },
+  {
+   "t": 552.56,
+   "text": "happening. That one view covers your accounts, spendings, net worth, debt payoff progress,"
+  },
+  {
+   "t": 557.6,
+   "text": "and recurring bills. And it is available on both web and mobile. When something changes, like a"
+  },
+  {
+   "t": 562.88,
+   "text": "spending spike or a dip in your net worth, it explains what happened in plain English, and you"
+  },
+  {
+   "t": 567.52,
+   "text": "can ask it questions about your own money. If the plan for next year is to pay off a card or build"
+  },
+  {
+   "t": 572.16,
+   "text": "an emergency fund, you set it up as a goal tied to your real accounts and get a payoff timeline,"
+  },
+  {
+   "t": 577.12,
+   "text": "so you know early whether the plan is working. My partner and I look at the same dashboard, and you"
+  },
+  {
+   "t": 582.24,
+   "text": "can add a partner and a financial adviser to your account at no extra charge. It does not show you"
+  },
+  {
+   "t": 587.6,
+   "text": "third party ads, and Monarch will never sell your data. Try Monarch for yourself. Scan the QR code"
+  },
+  {
+   "t": 593.28,
+   "text": "on screen or use the link in my description to start a free trial and use code HMW50 to get 50%"
+  },
+  {
+   "t": 599.12,
+   "text": "off your first year. Okay, so even if this kind of accident would have happened without the layoffs,"
+  },
+  {
+   "t": 605.04,
+   "text": "these kinds of headlines could give Microsoft's biggest clients the nudge they might need to at"
+  },
+  {
+   "t": 609.76,
+   "text": "the very least look into some alternatives. A few days after the outage, a UK minister told"
+  },
+  {
+   "t": 615.28,
+   "text": "Parliament that 98 to 99% of the country's civil servants used Microsoft for their communications,"
+  },
+  {
+   "t": 620.72,
+   "text": "which he astutely pointed out is incredibly high. Now, as for what caused this global"
+  },
+  {
+   "t": 625.84,
+   "text": "little whoopsy daisy, the official word from the company itself was that their internal testing"
+  },
+  {
+   "t": 630.0,
+   "text": "didn't account for the slight differences in the multi-core CPUs their live servers use."
+  },
+  {
+   "t": 634.64,
+   "text": "Now, there are certainly far more qualified people than me to talk about the exact technicalities,"
+  },
+  {
+   "t": 639.12,
+   "text": "and I will leave a link to them in the description if you are interested. But from the business side,"
+  },
+  {
+   "t": 643.68,
+   "text": "though, this has put them into a bit of an awkward position. When their code red internal memo got"
+  },
+  {
+   "t": 649.04,
+   "text": "leaked, the obvious follow-up question was what the company would actually be doing to achieve"
+  },
+  {
+   "t": 653.68,
+   "text": "the new targets it had set out for its staff. Would there be better infrastructure in place"
+  },
+  {
+   "t": 658.08,
+   "text": "so that crisis response isn't handled through a disconnected web of separate chat channels? Would"
+  },
+  {
+   "t": 662.48,
+   "text": "there be more staff hired to fill in the gaps left by attrition and layoffs? Would the company give"
+  },
+  {
+   "t": 667.28,
+   "text": "existing staff more time to roll out new features given the redistributed headcount? The official"
+  },
+  {
+   "t": 672.32,
+   "text": "answer was mostly corporate buzzwords because the real answer was of course no. None of that would"
+  },
+  {
+   "t": 677.52,
+   "text": "be happening. In fact, it would basically be the opposite. One of the most severely impacted and"
+  },
+  {
+   "t": 683.28,
+   "text": "underappreciated areas of the business that had been hit by these layoffs is the account managers"
+  },
+  {
+   "t": 687.76,
+   "text": "that typically handle the back and forth between a business using Microsoft's business products"
+  },
+  {
+   "t": 691.6,
+   "text": "and Microsoft itself. It's basically exactly like how bigger channels here on YouTube will have a"
+  },
+  {
+   "t": 696.4,
+   "text": "dedicated partner manager to handle their concerns and communications while most of the rest of us"
+  },
+  {
+   "t": 700.88,
+   "text": "get a chatbot or the team YouTube Twitter account. Anyway, I'm not going off on that tangent. The"
+  },
+  {
+   "t": 706.0,
+   "text": "point is that Microsoft has basically been doing exactly the same thing. They have also been"
+  },
+  {
+   "t": 710.56,
+   "text": "rethinking how they handle client relationships. When the company cut 4,800 jobs earlier this year,"
+  },
+  {
+   "t": 715.76,
+   "text": "most of them came out of Xbox, which got a lot of attention because most of us actually know what"
+  },
+  {
+   "t": 720.24,
+   "text": "that does, but also its commercial sales teams. In the past, these were the guys that did the back"
+  },
+  {
+   "t": 724.96,
+   "text": "and forth on commercial accounts. Microsoft is reportedly moving midsize businesses with 2500 to"
+  },
+  {
+   "t": 730.96,
+   "text": "10,000 users off its enterprise agreement and into the Microsoft customer agreement bought through a"
+  },
+  {
+   "t": 736.32,
+   "text": "cloud solution provider. In plain English, everyone but the biggest businesses in the"
+  },
+  {
+   "t": 740.56,
+   "text": "world will now have their customer service handled by a third party and a chatbot. According to the"
+  },
+  {
+   "t": 745.92,
+   "text": "licensing analysts at Directions on Microsoft, the company sees these customers as too small"
+  },
+  {
+   "t": 750.16,
+   "text": "for direct account management. So many likely have no sales rep to contact. In their place,"
+  },
+  {
+   "t": 755.12,
+   "text": "they are also rolling out a new team called Frontier Company, which is supposed to cut out"
+  },
+  {
+   "t": 759.12,
+   "text": "the middleman and let Microsoft engineers work directly with their clients. Now, in theory,"
+  },
+  {
+   "t": 763.76,
+   "text": "this sounds great, but as anybody who has watched the 1999 documentary, Office Space will know,"
+  },
+  {
+   "t": 769.36,
+   "text": "you don't let the engineers talk directly to the clients. You need a people person. In all"
+  },
+  {
+   "t": 774.16,
+   "text": "seriousness though, this is pretty transparently a costcutting exercise. Talking to a chatbot or an"
+  },
+  {
+   "t": 780.32,
+   "text": "outsourced solutions rep is bad enough when it's a personal product issue. But a lot of"
+  },
+  {
+   "t": 784.56,
+   "text": "these businesses have highly complex systems in place with Microsoft which as we just saw can be"
+  },
+  {
+   "t": 789.44,
+   "text": "responsible for millions of dollars in operations or a lot of functions even more important than"
+  },
+  {
+   "t": 793.44,
+   "text": "that. Thomas Randall from the Infoch Research Group said that they expect customers to get"
+  },
+  {
+   "t": 798.16,
+   "text": "slower responses on lower priority requests as accounts are merged under fewer reps. He"
+  },
+  {
+   "t": 803.28,
+   "text": "also expects more customers to be handed off to partners in Microsoft's 2027 fiscal year"
+  },
+  {
+   "t": 808.0,
+   "text": "which started back in July. He told customers to reflect and document their Microsoft account"
+  },
+  {
+   "t": 812.48,
+   "text": "and support teams so that a new rep can pick up where the old team left off which is uh again not"
+  },
+  {
+   "t": 818.24,
+   "text": "a great sign. Now the frustrating part for a lot of these businesses is that on the other hand the"
+  },
+  {
+   "t": 823.76,
+   "text": "price they are paying for these services keeps increasing. This July at the same time that all"
+  },
+  {
+   "t": 828.08,
+   "text": "of this cost cutting was happening the list price of the standard Office 365 plan for big companies"
+  },
+  {
+   "t": 833.12,
+   "text": "went from $23 per user per month to 26. And more technical solutions have seen similar consistent"
+  },
+  {
+   "t": 838.88,
+   "text": "price bumps which does raise the question what are they actually paying for except of course"
+  },
+  {
+   "t": 843.92,
+   "text": "they know what they are paying for. They are paying for the increased spending Microsoft has"
+  },
+  {
+   "t": 848.0,
+   "text": "committed itself to in the AI space. Now I know I know y'all don't want to hear me rant about the uh"
+  },
+  {
+   "t": 854.0,
+   "text": "idiosyncrasies and the finances of the AI industry yet again. So I'll keep things specific. While"
+  },
+  {
+   "t": 859.52,
+   "text": "the major players on the extreme end of the jerkalle tend to get the most attention in these"
+  },
+  {
+   "t": 863.28,
+   "text": "discussions, Microsoft is in a really interesting position in this particular market because it is"
+  },
+  {
+   "t": 868.8,
+   "text": "kind of simultaneously both the gold digger and shovel seller at the same time. On one hand,"
+  },
+  {
+   "t": 874.08,
+   "text": "it has its own range of AI products targeted primarily at professionals already using its"
+  },
+  {
+   "t": 878.32,
+   "text": "software products through their various co-pilot integrations and it's training and running these"
+  },
+  {
+   "t": 882.24,
+   "text": "programs on its own servers. servers that it's spending around $170 billion this year in capex"
+  },
+  {
+   "t": 888.08,
+   "text": "on building. On the other hand, it's also a major investor in both Enthropic and particularly OpenAI"
+  },
+  {
+   "t": 893.6,
+   "text": "who it also rents out server infrastructure too alongside its other clients. And to service all"
+  },
+  {
+   "t": 898.56,
+   "text": "of these clients, it has turned to the Neocloud providers to pick up the load it can't deliver"
+  },
+  {
+   "t": 902.32,
+   "text": "itself, signing contracts worth up to $70 billion with the big three. Oh yeah, and OpenAI models"
+  },
+  {
+   "t": 908.0,
+   "text": "also underpin a lot of the co-pilot models that it is selling itself in the first place."
+  },
+  {
+   "t": 912.72,
+   "text": "To make matters more confusing, it bundles a lot of these AI services with its normal software"
+  },
+  {
+   "t": 917.04,
+   "text": "services. And it also bundles a lot of AI data center revenue up with its normal cloud computing"
+  },
+  {
+   "t": 922.24,
+   "text": "revenue. Because it's important to remember that most of these data centers are still being used"
+  },
+  {
+   "t": 926.24,
+   "text": "for standard run-of-the-mill business applications like delivering emails or secure internal files."
+  },
+  {
+   "t": 931.36,
+   "text": "Collectively, as of about 3 months ago, the company has just started blending up this revenue"
+  },
+  {
+   "t": 936.0,
+   "text": "smoothie into what it is now calling agents and infra. Again, corporate word salad alert."
+  },
+  {
+   "t": 941.28,
+   "text": "But according to the company, the division pairs AI apps and agents with cloud infrastructure and"
+  },
+  {
+   "t": 946.08,
+   "text": "our multimodel system grounded in rich enterprise context. In plain English, it's the whole side of"
+  },
+  {
+   "t": 951.76,
+   "text": "the business that deals with the big serious business stuff with a pinch of AI thrown in."
+  },
+  {
+   "t": 956.64,
+   "text": "And then the other half of the business, devices and consumers, gets its own financial reporting,"
+  },
+  {
+   "t": 961.28,
+   "text": "which should in theory make it easier to see how each side of the business is doing. Right?"
+  },
+  {
+   "t": 965.84,
+   "text": "The problem is that it's mixing up the whole AI thing with its already very profitable business"
+  },
+  {
+   "t": 970.48,
+   "text": "services, which is making it much more ambiguous how much the AI is actually adding. On one hand,"
+  },
+  {
+   "t": 976.08,
+   "text": "hiring a bunch of NeoCloud capacity, throwing an Azure rapper on it, and then subleting those"
+  },
+  {
+   "t": 980.24,
+   "text": "servers out to other AI companies that they may or may not be major investors in is a great way"
+  },
+  {
+   "t": 984.64,
+   "text": "of making revenue look really good, even if it's not necessarily a sustainable business model."
+  },
+  {
+   "t": 989.36,
+   "text": "On the other hand, it lets the growth of a whole collective business act as a signal"
+  },
+  {
+   "t": 993.12,
+   "text": "that their AI tools are becoming really popular with lucrative commercial users because this is"
+  },
+  {
+   "t": 997.76,
+   "text": "the side of the business that has AI stuff in it. And that side of the business is growing at"
+  },
+  {
+   "t": 1002.0,
+   "text": "25% a year. It's kind of put the whole AI thing into a corporate services financial"
+  },
+  {
+   "t": 1007.44,
+   "text": "reporting box that allows it to be in a superp position of both being a driver of massive"
+  },
+  {
+   "t": 1011.68,
+   "text": "business growth and also not at all inflating revenue statistics somehow at the same time."
+  },
+  {
+   "t": 1016.4,
+   "text": "Now, beyond the usual concerns about circular financing, Microsoft is in a uniquely difficult"
+  },
+  {
+   "t": 1020.96,
+   "text": "position here because slapping their AI onto boring reliable services again has the potential"
+  },
+  {
+   "t": 1025.68,
+   "text": "to alienate the boring paying customers that made this side of the business so profitable"
+  },
+  {
+   "t": 1029.6,
+   "text": "in the first place. In many ways, Microsoft is just doing what a lot of major tech companies"
+  },
+  {
+   "t": 1034.56,
+   "text": "have done and focus on the next big thing, potentially at the expense of what they have now."
+  },
+  {
+   "t": 1039.76,
+   "text": "The old team at Micro, not of any relation to the soft, did a great deep dive on the inevitability"
+  },
+  {
+   "t": 1044.48,
+   "text": "of inshitification earlier this month. And one of the points of the research they highlighted"
+  },
+  {
+   "t": 1048.64,
+   "text": "is that big tech companies generally know that their existing businesses have a life cycle. So,"
+  },
+  {
+   "t": 1053.04,
+   "text": "they intentionally squeeze as much as they can out of them to finance their next big jump. It's"
+  },
+  {
+   "t": 1057.84,
+   "text": "like Facebook seeing that they have effectively cornered the global market for boomer memes and"
+  },
+  {
+   "t": 1061.6,
+   "text": "made the jump to the dystopian world of Snow Crash with fewer limbs. In much the same way,"
+  },
+  {
+   "t": 1066.72,
+   "text": "whether they would like to admit it or not, Microsoft has used its ubiquity in personal"
+  },
+  {
+   "t": 1070.64,
+   "text": "computing to move into the more lucrative field of businessto business software and infrastructure."
+  },
+  {
+   "t": 1075.28,
+   "text": "And now, once again, it's trying to parlay its dominance in business services into becoming"
+  },
+  {
+   "t": 1079.52,
+   "text": "the AI provider for that same pool of customers. Now, as far as the shareholders are concerned,"
+  },
+  {
+   "t": 1084.96,
+   "text": "there is absolutely nothing wrong with the strategy. It's basically business 101. Every"
+  },
+  {
+   "t": 1090.24,
+   "text": "business is a life cycle and at the end of it, you can die or reinvest into the next thing. But"
+  },
+  {
+   "t": 1095.28,
+   "text": "even if it is eventually essential, it is still a risky step, especially if the leap over the next"
+  },
+  {
+   "t": 1100.56,
+   "text": "big thing comes at the expense of neglecting or in shitifying the foundation they are building a"
+  },
+  {
+   "t": 1105.04,
+   "text": "bridge on. Because again, what has worked for them for a very long time can easily work against them."
+  },
+  {
+   "t": 1111.6,
+   "text": "Part of the reason why so many companies use Azure is because login and management are"
+  },
+  {
+   "t": 1115.92,
+   "text": "already handled by Microsoft and most companies still use Windows machines for their rank and"
+  },
+  {
+   "t": 1120.08,
+   "text": "file Excel jockeyies because that's what most people grew up using. And yes, of course,"
+  },
+  {
+   "t": 1124.88,
+   "text": "some parts of their business are better at locking people in than others, often to the point"
+  },
+  {
+   "t": 1128.96,
+   "text": "of attracting the IRF regulators. But relying endlessly on customers sticking around because"
+  },
+  {
+   "t": 1134.0,
+   "text": "they are just the default choice is a great business model up until it's not. especially"
+  },
+  {
+   "t": 1138.88,
+   "text": "when they are giving people more and more reason to reconsider. But again, of course, actions only"
+  },
+  {
+   "t": 1143.68,
+   "text": "have consequences if we allow consequences to exist. So, on a completely unrelated note,"
+  },
+  {
+   "t": 1148.8,
+   "text": "go and watch this video next to find out why the market was actually so happy about Jensen's return"
+  },
+  {
+   "t": 1153.44,
+   "text": "late last month. And don't forget to like and subscribe to keep on learning how money works."
+  }
+ ]
+}

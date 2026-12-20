@@ -1,0 +1,942 @@
+{
+ "id": "4rmkiGMknpg",
+ "title": "Can Meta Actually Survive This?",
+ "channel": "How Money Works",
+ "channel_id": "UCkCGANrihzExmu9QiqZpPlQ",
+ "views": 1816180,
+ "seconds": 1150,
+ "upload_date": "20260827",
+ "fetched": "2026-12-20T17:01:18+05:30",
+ "has_captions": true,
+ "words": 3872,
+ "segments": [
+  {
+   "t": 0.16,
+   "text": "Facebook's parent company, Meta, has, to put it mildly, not been having a very good year."
+  },
+  {
+   "t": 5.36,
+   "text": "It has splat effectively all of its free cash flow and then some into competing in the AI race only"
+  },
+  {
+   "t": 10.4,
+   "text": "to end up coming a convincing fifth place. It has now accumulated more than half a trillion dollars"
+  },
+  {
+   "t": 16.08,
+   "text": "in offbalance sheet debt. Its other side projects have been all but abandoned, and it's been hit by"
+  },
+  {
+   "t": 20.64,
+   "text": "several lawsuits that could all potentially set up a precedent that would simply make their business"
+  },
+  {
+   "t": 24.88,
+   "text": "nonviable. Earlier this year, they were forced to pay $2.1 million in damages to a single victim for"
+  },
+  {
+   "t": 30.64,
+   "text": "the mental health damage they had caused her. Now, $2.1 million alone is barely a drop in"
+  },
+  {
+   "t": 35.52,
+   "text": "the bucket for a company like Meta, but it did set the standard for thousands of similar cases"
+  },
+  {
+   "t": 40.08,
+   "text": "that people are bringing against the platform, and that many drops can quickly add up. Also,"
+  },
+  {
+   "t": 45.2,
+   "text": "given how much attention that case got, there are now naturally even more people lining up to sue"
+  },
+  {
+   "t": 49.68,
+   "text": "these companies. In addition to this, Meta has also been forced to pay over a billion dollars"
+  },
+  {
+   "t": 54.08,
+   "text": "in two separate state cases. And just last week, it went to court again for a potential"
+  },
+  {
+   "t": 59.2,
+   "text": "$1.4 trillion case brought against them by dozens of states for platform features alleged to have"
+  },
+  {
+   "t": 64.48,
+   "text": "been specifically and unlawfully targeting users under 13 without proper parental consent. That is,"
+  },
+  {
+   "t": 69.92,
+   "text": "as of the time of making this video, more than the entire company is worth and many times more"
+  },
+  {
+   "t": 74.96,
+   "text": "than the business has in actual assets. So even in the much more likely outcome of a fractional"
+  },
+  {
+   "t": 80.08,
+   "text": "settlement in this case, that alone could still render them insolvent when considering all of"
+  },
+  {
+   "t": 84.96,
+   "text": "the other financial commitments they have tied themselves to, which of course raises the question"
+  },
+  {
+   "t": 88.96,
+   "text": "of would the government actually let that happen. Well, yeah. So about 2 hours before we posted"
+  },
+  {
+   "t": 94.96,
+   "text": "this video yesterday, we got an answer to this question. No, the government did not let this"
+  },
+  {
+   "t": 100.24,
+   "text": "happen. The company was allowed to settle for just under $17 billion. But we will get back to this"
+  },
+  {
+   "t": 105.6,
+   "text": "later on. Even if you are rightfully skeptical about this company actually being held responsible"
+  },
+  {
+   "t": 110.88,
+   "text": "here, these are still risks that are compounding on one another. Risks that the market has clearly"
+  },
+  {
+   "t": 115.52,
+   "text": "already priced in. Meta stock is down almost 25% over the last 12 months. At the same time,"
+  },
+  {
+   "t": 120.64,
+   "text": "the Magnificent 7 as a whole is up by over 30%. Now, this is normally the part of the intro where"
+  },
+  {
+   "t": 126.08,
+   "text": "I say that, well, at least they still have a very stable core business of harvesting our attention"
+  },
+  {
+   "t": 130.72,
+   "text": "and selling it to advertisers, right? But even in this most basic part of their operation,"
+  },
+  {
+   "t": 135.6,
+   "text": "there are a number of problems just under the surface that are each seriously worth addressing"
+  },
+  {
+   "t": 140.0,
+   "text": "if they are going to survive. And I guess just for a bit of fun, it's also worth asking what"
+  },
+  {
+   "t": 145.28,
+   "text": "happens if they don't. The US government and more than 40 states are suing Facebook. They're"
+  },
+  {
+   "t": 151.12,
+   "text": "accusing the social media company of using illegal tactics to squash competition and"
+  },
+  {
+   "t": 155.68,
+   "text": "eliminate rivals. Meta's AI system, Llama, has been approved for US government use."
+  },
+  {
+   "t": 160.4,
+   "text": "agencies can experiment with the free language model as the administration pushes to integrate"
+  },
+  {
+   "t": 164.88,
+   "text": "AI. And we're also kind of like on on the side of that, we're also missing the go to market for for"
+  },
+  {
+   "t": 170.08,
+   "text": "Llama. While the current spending levels and here it gets really interesting both looking at at the"
+  },
+  {
+   "t": 174.56,
+   "text": "OPEX and and capex trajectory. Meta actually runs out of cash tapping into net debt territory by"
+  },
+  {
+   "t": 179.76,
+   "text": "2027. 70% of new advertisers on Meta's platforms promote scams or poor quality products. Okay,"
+  },
+  {
+   "t": 187.68,
+   "text": "so perhaps one of the biggest overall risks to the company itself, is that unlike a lot of other big"
+  },
+  {
+   "t": 192.32,
+   "text": "tech businesses that have a clear vision of the future, however flawed it may be, Meta has kind"
+  },
+  {
+   "t": 196.88,
+   "text": "of been flip-flopping for more than a decade now, chasing whatever the hottest new trend in tech is,"
+  },
+  {
+   "t": 201.2,
+   "text": "and that's caused a few problems. The first is that it's just made a lot of questionable"
+  },
+  {
+   "t": 205.92,
+   "text": "investments. I think we have somehow all forgotten about it. But in 2019, during the third major"
+  },
+  {
+   "t": 211.2,
+   "text": "crypto boom, Facebook tried to launch the Libra token, a stable coin that was apparently going"
+  },
+  {
+   "t": 216.16,
+   "text": "to redefine digital economics. It even signed up backers like Visa and PayPal before regulators,"
+  },
+  {
+   "t": 221.36,
+   "text": "who apparently cared about this stuff back then, made it very clear the project was dead on"
+  },
+  {
+   "t": 225.44,
+   "text": "arrival. Its remains were eventually sold off to a bank for about $182 million. And that bank then"
+  },
+  {
+   "t": 231.44,
+   "text": "also collapsed. After that, it plowed billions of dollars into the metaverse and Reality Labs, which"
+  },
+  {
+   "t": 236.4,
+   "text": "are now all but deceased. Because it turned out that not many people wanted to spend their days"
+  },
+  {
+   "t": 240.32,
+   "text": "sipping virtual coffees with an amputated Zuck. Reality Labs has lost around $88 billion since"
+  },
+  {
+   "t": 245.76,
+   "text": "2020, and it is still losing more than $4 billion a quarter on less than half a billion in sales."
+  },
+  {
+   "t": 251.84,
+   "text": "But in a weird way, it potentially could have been a lot worse. There's a good argument that"
+  },
+  {
+   "t": 257.04,
+   "text": "the only reason the company didn't keep piling money into that particular furnace is because it"
+  },
+  {
+   "t": 261.68,
+   "text": "once again pivoted its focus this time to AI. Now, I know you guys are sick of hearing me say it, but"
+  },
+  {
+   "t": 268.08,
+   "text": "this AI bet has been kind of expensive for all of these companies putting themselves in this race."
+  },
+  {
+   "t": 272.96,
+   "text": "And even if they win, there is still no guarantee the rewards will justify the cost. Again, there is"
+  },
+  {
+   "t": 278.24,
+   "text": "only so many times I can say the same thing. But Meta in particular has been making some pretty"
+  },
+  {
+   "t": 283.28,
+   "text": "questionable riskreward trade-offs to get here. On one hand, it's taken on a lot of obligations in"
+  },
+  {
+   "t": 289.12,
+   "text": "so-called offbalance sheet debt. Some reporters have found hundreds of billions of dollars in"
+  },
+  {
+   "t": 293.44,
+   "text": "commitments on top of the massive spending it has actually properly reported. Meta's own filings"
+  },
+  {
+   "t": 298.32,
+   "text": "now casually disclose around $350 billion worth of data center leases that it has signed but haven't"
+  },
+  {
+   "t": 303.52,
+   "text": "even started yet. and then almost exactly that much again in purchase commitments for things"
+  },
+  {
+   "t": 308.24,
+   "text": "like servers and rented cloud capacity. Some of the biggest headline data center projects are also"
+  },
+  {
+   "t": 313.2,
+   "text": "technically owned by joint ventures that Meta only holds a minority stake in. So the tens of"
+  },
+  {
+   "t": 318.0,
+   "text": "billions of dollars in bonds that pay for them get issued by special purpose vehicle entities"
+  },
+  {
+   "t": 322.0,
+   "text": "with names like Bignette Investors and Soapia Investor. Yes, they are naming their shadow debt"
+  },
+  {
+   "t": 327.44,
+   "text": "vehicles after Fried Dough. And no, that debt does not show up on Meta's books. Now again,"
+  },
+  {
+   "t": 333.12,
+   "text": "Meta is not alone in doing the debt obligation disappearing dance. But in return for all of this,"
+  },
+  {
+   "t": 338.08,
+   "text": "it has a model that isn't really that competitive with other Frontier companies. When their flagship"
+  },
+  {
+   "t": 342.88,
+   "text": "Llama 4 launched last year, the version sent to the benchmark leaderboards turned out to be a"
+  },
+  {
+   "t": 347.2,
+   "text": "specially tuned model that wasn't what the company actually released. And when the real one was"
+  },
+  {
+   "t": 351.6,
+   "text": "tested, it came uh 32nd. Their new closed Frontier model has reportedly been delayed multiple times"
+  },
+  {
+   "t": 358.88,
+   "text": "after internal testing put it behind Google's latest releases. Apparently to the point where"
+  },
+  {
+   "t": 363.2,
+   "text": "the company discussed licensing Gemini to power its own products in the meantime. So even if the"
+  },
+  {
+   "t": 368.08,
+   "text": "AI race does pay off, it's unlikely that Meta will be the winner. Another major difference between"
+  },
+  {
+   "t": 372.72,
+   "text": "Meta and the other hyperscalers is that up until recently, Meta did not have a data center leasing"
+  },
+  {
+   "t": 377.84,
+   "text": "business like Microsoft, Google, and Amazon did. Renting excess capacity out to other companies"
+  },
+  {
+   "t": 382.72,
+   "text": "has led those firms partially derisk their massive bets. That was up until the last few months when"
+  },
+  {
+   "t": 388.4,
+   "text": "reports emerged that they were exploring selling off some of their excess compute,"
+  },
+  {
+   "t": 392.08,
+   "text": "which is both a perfectly sensible idea, but also kind of an admission that they might be building"
+  },
+  {
+   "t": 396.8,
+   "text": "more than they can use. And beyond that, even if it did have an amazing model that could outperform"
+  },
+  {
+   "t": 401.68,
+   "text": "existing competitors, there is the question of what is Meta actually going to use that for?"
+  },
+  {
+   "t": 406.96,
+   "text": "At least the other companies can talk about the possibility of existing commercial partnerships"
+  },
+  {
+   "t": 410.88,
+   "text": "paying huge subscriptions to use their software or something like Amazon potentially replacing"
+  },
+  {
+   "t": 414.96,
+   "text": "millions of warehouse workers with advanced AI enabled robots. But Meta doesn't really have the"
+  },
+  {
+   "t": 419.92,
+   "text": "same infrastructure here. Advertising still makes up about 98% of the revenue. Maybe to play devil's"
+  },
+  {
+   "t": 426.08,
+   "text": "advocate, it could help them a little bit with content moderation and algorithm enhancement,"
+  },
+  {
+   "t": 430.32,
+   "text": "but they don't really need a super intelligence to do that. And I mean honestly any kind of"
+  },
+  {
+   "t": 435.52,
+   "text": "intelligence could probably improve Facebook's algorithm, but we will get to that. The point"
+  },
+  {
+   "t": 439.92,
+   "text": "is that this constant trend of chasing might give you the impression that Meta is kind of"
+  },
+  {
+   "t": 444.0,
+   "text": "ashamed of what their core business actually is. Perhaps that they are desperately trying to find"
+  },
+  {
+   "t": 448.64,
+   "text": "the next thing to center their company around. I mean the whole reason they are now called Meta and"
+  },
+  {
+   "t": 453.2,
+   "text": "not Facebook is because they thought this would come to define them as a company. So yeah, the"
+  },
+  {
+   "t": 458.32,
+   "text": "reason it feels like that is because it do be like that. Facebook and Instagram, by far the company's"
+  },
+  {
+   "t": 464.08,
+   "text": "largest revenue sources, and the platforms that actually pay for all of this trend chasing, are"
+  },
+  {
+   "t": 468.56,
+   "text": "reaching fundamental limits. While there is still modest user growth year-over-year, almost all of"
+  },
+  {
+   "t": 473.12,
+   "text": "it is coming from lower income regions where users are simply not as commercially valuable. On the"
+  },
+  {
+   "t": 477.76,
+   "text": "other hand, growth in the markets that actually make the vast majority of the company's revenue,"
+  },
+  {
+   "t": 482.0,
+   "text": "North America and Europe, has stalled or actually reversed. In Facebook's case, audience trackers"
+  },
+  {
+   "t": 487.28,
+   "text": "at Earketer reckoned the American audience has actually started shrinking, especially"
+  },
+  {
+   "t": 491.52,
+   "text": "among anybody under 25. The last time Meadow was brave enough to publish regional numbers,"
+  },
+  {
+   "t": 496.08,
+   "text": "an American user was worth about five times the global average, which is why the vast majority of"
+  },
+  {
+   "t": 500.4,
+   "text": "the company's revenue still comes out of the US, Canada, and Europe despite actually having far"
+  },
+  {
+   "t": 504.96,
+   "text": "more users everywhere else. People also aren't spending as much time on their platform as they"
+  },
+  {
+   "t": 509.28,
+   "text": "used to, as attention gets split a lot more over competitors like Tik Tok, which actually passed"
+  },
+  {
+   "t": 513.84,
+   "text": "Facebook last year in the total minutes Americans spend on it every day, even though they still"
+  },
+  {
+   "t": 518.08,
+   "text": "only had roughly half as many users. Again, not a great sign for a company whose product is people's"
+  },
+  {
+   "t": 523.44,
+   "text": "attention. Now, there are workarounds to keep making more money even with a stagnant pool of"
+  },
+  {
+   "t": 527.68,
+   "text": "users, like leaning more heavily on monetization. But Facebook is arguably already overdoing that."
+  },
+  {
+   "t": 533.36,
+   "text": "Their platform has been squeezed so far away from its original purpose that not many young people"
+  },
+  {
+   "t": 537.92,
+   "text": "willingly scroll their Facebook feed anymore. According to Pew, the share of American teenagers"
+  },
+  {
+   "t": 542.48,
+   "text": "that use Facebook at all has fallen from over 70% a decade ago to just 31% today. Beyond alienating"
+  },
+  {
+   "t": 549.12,
+   "text": "their audience, this overmonetization has ironically even scared away a lot of advertisers,"
+  },
+  {
+   "t": 553.92,
+   "text": "but we will get to that soon. The point is that Meta could continue to collect rents on those two"
+  },
+  {
+   "t": 558.56,
+   "text": "platforms and probably return a lot more money to their shareholders. But there will eventually be"
+  },
+  {
+   "t": 563.04,
+   "text": "something that comes along and does to them what they did to MySpace, even if for no other reason"
+  },
+  {
+   "t": 567.68,
+   "text": "than young people just don't want to share their social media with their parents. And that can"
+  },
+  {
+   "t": 571.68,
+   "text": "happen fast. Not to get too optimistic here, but MySpace went from a $580 million acquisition to a"
+  },
+  {
+   "t": 577.76,
+   "text": "$35 million clearance sale in 6 years. At worst, it was losing 10 million users in a single month."
+  },
+  {
+   "t": 583.76,
+   "text": "Meta knows this and it's the reason why it's trying so hard to rebrand into whatever the"
+  },
+  {
+   "t": 587.92,
+   "text": "next big thing is because if they admit that this is it, then their long-term value as a company"
+  },
+  {
+   "t": 592.56,
+   "text": "is considerably different. Now, the one saving grace for these constant fumbles has always been"
+  },
+  {
+   "t": 597.28,
+   "text": "that yeah, these two core businesses probably won't be around forever, but at least for now,"
+  },
+  {
+   "t": 602.72,
+   "text": "they have been cash flow monsters that could finance a lot of blunders with the eventual hope"
+  },
+  {
+   "t": 607.2,
+   "text": "that something would work out. But well, it's time to learn how many works to find out why even this"
+  },
+  {
+   "t": 612.0,
+   "text": "safety net might be starting to fail. This video is sponsored by Hrefs. Every business you have"
+  },
+  {
+   "t": 617.04,
+   "text": "ever heard of is fighting an invisible war for the top of your Google results. Because winning"
+  },
+  {
+   "t": 621.52,
+   "text": "search is one of the most durable competitive advantages on the internet. The companies that"
+  },
+  {
+   "t": 625.6,
+   "text": "get traffic get customers for free forever. HF's free is a set of tools that lets you see exactly"
+  },
+  {
+   "t": 631.52,
+   "text": "how that game is played. Type in any website, a competitor, a giant retailer, even your own site,"
+  },
+  {
+   "t": 636.88,
+   "text": "and you could see roughly how much traffic it gets from Google, which pages are winning,"
+  },
+  {
+   "t": 641.04,
+   "text": "and what people actually search to find it. You can also see who links to any site,"
+  },
+  {
+   "t": 645.36,
+   "text": "which is basically how Google measures trust, and what millions of people are typing into Google,"
+  },
+  {
+   "t": 649.84,
+   "text": "YouTube, and Amazon, so you know what demand for almost anything actually looks like. What"
+  },
+  {
+   "t": 654.64,
+   "text": "I like about it is that it turns the invisible machinery of the internet into something you can"
+  },
+  {
+   "t": 658.72,
+   "text": "actually look at. If you run a website or you are thinking about starting one, this is the business"
+  },
+  {
+   "t": 663.52,
+   "text": "intelligence layer for the internet's biggest distribution channel. And it's completely free."
+  },
+  {
+   "t": 668.16,
+   "text": "No credit card, no trial, no hidden charges. Hrefs has been building this data for over 14 years. And"
+  },
+  {
+   "t": 673.92,
+   "text": "now anyone can use it. Head over to hrefs.com/free or use the link in my description and see how any"
+  },
+  {
+   "t": 679.92,
+   "text": "website wins on Google. Okay, so while it's fun to point and laugh at Meta's blenders over the years,"
+  },
+  {
+   "t": 685.12,
+   "text": "the annoying thing is that with the cash flow from their ads business on Facebook and Instagram, they"
+  },
+  {
+   "t": 689.2,
+   "text": "were never really at any risk of running out of money. And maybe eventually if they kept throwing"
+  },
+  {
+   "t": 693.52,
+   "text": "money at new trends, they could potentially get it right and fall ass backwards into another core"
+  },
+  {
+   "t": 697.84,
+   "text": "pillar to hold up their company. But even that old safe assumption might be starting to change for a"
+  },
+  {
+   "t": 703.28,
+   "text": "few reasons. The first is all of these lawsuits. Meta is currently being buried in legal challenges"
+  },
+  {
+   "t": 709.04,
+   "text": "from every direction, primarily revolving around the argument that their platform was designed to"
+  },
+  {
+   "t": 713.52,
+   "text": "be unreasonably addictive, especially to a young audience. And at the same time as grabbing and"
+  },
+  {
+   "t": 718.48,
+   "text": "holding people's attention, they had a meaningful negative impact on their mental health. Again,"
+  },
+  {
+   "t": 723.04,
+   "text": "as a bit of foreshadowing, these mental health problems were also allegedly exploited maliciously"
+  },
+  {
+   "t": 727.76,
+   "text": "or unwittingly by advertising algorithms that targeted products towards distressed users. Now, I"
+  },
+  {
+   "t": 732.88,
+   "text": "am not a lawyer, and while I did consult one while putting this video together, you are going to get"
+  },
+  {
+   "t": 737.2,
+   "text": "a much better legal insight on these issues from other sources. So, I will leave a link to those"
+  },
+  {
+   "t": 741.76,
+   "text": "below if you are interested in some light reading. Even if they win legally, though, from a business"
+  },
+  {
+   "t": 746.64,
+   "text": "perspective, this is still a major threat. The company already has major financial commitments"
+  },
+  {
+   "t": 751.28,
+   "text": "related to its AI buildout, so it's already milking its two reliable cash cows particularly"
+  },
+  {
+   "t": 755.76,
+   "text": "hard. Last quarter, its free cash flow came in at just $784 million, down 91% from the year before."
+  },
+  {
+   "t": 763.36,
+   "text": "Now, again, that $2.1 million precedent from the Los Angeles case is almost certainly going"
+  },
+  {
+   "t": 768.08,
+   "text": "to motivate a lot more people to come forward. And with an existing president, it's going to be much"
+  },
+  {
+   "t": 772.96,
+   "text": "harder to defend against. There are already more than 3,000 similar cases consolidated in federal"
+  },
+  {
+   "t": 778.16,
+   "text": "court, thousands more coordinated in California, and the next round of trials is scheduled for"
+  },
+  {
+   "t": 782.96,
+   "text": "October. I mean, honestly, if you're a young person that has used Facebook growing up, you'd"
+  },
+  {
+   "t": 787.28,
+   "text": "almost be dumb not to try and get something out of them, right? Even Meta seems to agree. Their"
+  },
+  {
+   "t": 792.48,
+   "text": "latest quarterly report warns investors about the number of youth related trials scheduled for this"
+  },
+  {
+   "t": 797.2,
+   "text": "year, which may ultimately result in a material loss. This warning was also right next to the"
+  },
+  {
+   "t": 802.32,
+   "text": "existing $2.4 billion in legal charges they booked in a single quarter. And yeah, on top of this,"
+  },
+  {
+   "t": 808.0,
+   "text": "that multi-state lawsuit for $1.4 4 trillion might sound almost comically ownorous. And to be fair,"
+  },
+  {
+   "t": 814.0,
+   "text": "even the judge overseeing the case has called that number unreasonable, with the state's own"
+  },
+  {
+   "t": 818.32,
+   "text": "lawyers conceding that something closer to $200 billion is more realistic. But uh I know it might"
+  },
+  {
+   "t": 823.92,
+   "text": "not seem like it these days, but $200 billion is still actually a lot of money. Okay, so you"
+  },
+  {
+   "t": 829.36,
+   "text": "know what isn't a lot of money for this company? $17 billion. Despite just paying out one of the"
+  },
+  {
+   "t": 835.2,
+   "text": "largest legal settlements in history, the company and its shareholders obviously still considered"
+  },
+  {
+   "t": 839.44,
+   "text": "this a win because their stock price shot up after the announcement. If this was actually enforced,"
+  },
+  {
+   "t": 844.88,
+   "text": "this would be a massive hit for a company that has already promised effectively all of its spare"
+  },
+  {
+   "t": 848.88,
+   "text": "money for the next decade to data centers. Even beyond just the money, the much more damaging"
+  },
+  {
+   "t": 853.6,
+   "text": "outcome is the potential for significant reform in how the company is allowed to operate. And we"
+  },
+  {
+   "t": 858.32,
+   "text": "don't really need to speculate too hard because it's kind of already happening over in Europe."
+  },
+  {
+   "t": 862.72,
+   "text": "The EU is kind of doing God's work, cracking down on algorithmically targeted advertising,"
+  },
+  {
+   "t": 867.2,
+   "text": "user tracking, and rules around young users. There is a logical historical parallel here with tobacco"
+  },
+  {
+   "t": 872.48,
+   "text": "companies, who also built a different type of addictive and damaging product that got a lot of"
+  },
+  {
+   "t": 876.88,
+   "text": "people hooked before science in the law eventually caught up with them. While obviously they are"
+  },
+  {
+   "t": 881.28,
+   "text": "still around today, and they are also kind of reinvesting into new technologies in their field,"
+  },
+  {
+   "t": 885.44,
+   "text": "they aren't nearly as dominant as they would be if they had been left to their own devices. Now,"
+  },
+  {
+   "t": 890.16,
+   "text": "that's partially because of the fines, but primarily because of new regulations about"
+  },
+  {
+   "t": 894.32,
+   "text": "promoting their products and the broad societal understanding that, oh yeah, this stuff ain't"
+  },
+  {
+   "t": 899.2,
+   "text": "great for you. And hey, devil's advocate again. Maybe you might be thinking this is all going"
+  },
+  {
+   "t": 904.48,
+   "text": "too far. But even for the people who are firmly in the camp of individuals should be responsible"
+  },
+  {
+   "t": 909.6,
+   "text": "for their own choices, it's worth acknowledging that beyond the legal challenges, Meta is doing"
+  },
+  {
+   "t": 913.84,
+   "text": "a pretty damn good job of undermining their platforms all by themselves. The second big"
+  },
+  {
+   "t": 918.8,
+   "text": "problem is that Facebook has been well and truly and shouldified to the point where it is genuinely"
+  },
+  {
+   "t": 923.92,
+   "text": "hard to use it to actually just keep up with your friends. According to court records from a lot of"
+  },
+  {
+   "t": 928.88,
+   "text": "these same trials, by last year, just 17% of time spent on Facebook involved content from people's"
+  },
+  {
+   "t": 934.32,
+   "text": "actual personal relationships. On Instagram, it was 7%. Zuckerberg himself testified that"
+  },
+  {
+   "t": 939.92,
+   "text": "the friend part of Facebook has gone down quite a bit. Instead, it's an endless feed of ads,"
+  },
+  {
+   "t": 945.84,
+   "text": "boomer memes, Jason Derillo, for some reason, and mostly engagementbased slop that doesn't exist"
+  },
+  {
+   "t": 951.04,
+   "text": "on any other platform with a decent algorithm. Ironically, the AI that the company is chasing"
+  },
+  {
+   "t": 955.92,
+   "text": "so wholeheartedly is making this problem worse by further sloppy their already initified platform."
+  },
+  {
+   "t": 961.68,
+   "text": "They literally launched an entire feed called uh Vibes that is nothing but AI generated video. You"
+  },
+  {
+   "t": 968.0,
+   "text": "really just can't make this [ __ ] up. Now, this is a problem everywhere, but in theory,"
+  },
+  {
+   "t": 972.72,
+   "text": "competitors like Tik Tok and YouTube maintain quality metrics that rank videos on things"
+  },
+  {
+   "t": 976.88,
+   "text": "beyond pure clickbait. At least for now, I guess advertisers have seen this, and a lot of"
+  },
+  {
+   "t": 981.92,
+   "text": "brands are now hesitant to appear on the platform, especially given the bad press it's getting around"
+  },
+  {
+   "t": 986.4,
+   "text": "all of this mental health stuff. To make matters worse, the advertisers who are thriving are mostly"
+  },
+  {
+   "t": 991.44,
+   "text": "promoting complete scams. Last November, Reuters got hold of internal documents showing that Meta"
+  },
+  {
+   "t": 997.44,
+   "text": "itself projected about 10% of its 2024 revenue, roughly $16 billion, had come from ads for scams"
+  },
+  {
+   "t": 1003.92,
+   "text": "and banned goods. Its own systems were estimated to be showing users 15 billion higher risk scam"
+  },
+  {
+   "t": 1009.28,
+   "text": "ads every single day. And internal policy was to only ban an advertiser once its systems were"
+  },
+  {
+   "t": 1014.48,
+   "text": "95% sure they were running a scam. Anybody below that threshold just got charged higher"
+  },
+  {
+   "t": 1019.36,
+   "text": "ad rates as a penalty, which was really just a reward for the company itself. The good news is"
+  },
+  {
+   "t": 1024.56,
+   "text": "that reporting won a Pulitzer Prize this year. So, that's kind of cool. The point is though,"
+  },
+  {
+   "t": 1029.36,
+   "text": "this has further scared away real advertisers who don't want to be positioned between Wish.com Iron"
+  },
+  {
+   "t": 1033.92,
+   "text": "Man suits and Tai Lopez's new 5-day seminar. For now, revenue is still good because Facebook has"
+  },
+  {
+   "t": 1039.76,
+   "text": "the unique benefit of highly identifying personal information willingly handed over by most of its"
+  },
+  {
+   "t": 1044.16,
+   "text": "users. But if there are restrictions put on that and if companies stop seeing that ROI,"
+  },
+  {
+   "t": 1049.68,
+   "text": "it could easily lose this easy safety net of money right as it needs it the most. As a small-cale"
+  },
+  {
+   "t": 1054.96,
+   "text": "little test case, when Apple simply let iPhone users opt out of tracking, Meta itself estimated"
+  },
+  {
+   "t": 1059.68,
+   "text": "the change would cost it about $10 billion in a single year. So, is it likely to collapse"
+  },
+  {
+   "t": 1064.88,
+   "text": "completely? Well, unfortunately not. But it is in an infamously turbulent corner of the tech space."
+  },
+  {
+   "t": 1071.28,
+   "text": "The network effect of social media has worked in their favor for a long time, but it can also work"
+  },
+  {
+   "t": 1076.24,
+   "text": "against them. People go where their friends go. And I mean, how many of you actually have friends"
+  },
+  {
+   "t": 1081.28,
+   "text": "that still seriously use Facebook? It's also worth noting the important little commercial detail"
+  },
+  {
+   "t": 1086.24,
+   "text": "that people just [ __ ] hate Facebook. Polling from Pew last year found that around twothirds"
+  },
+  {
+   "t": 1091.2,
+   "text": "of Americans view Zuckerberg unfavorably with majorities of both parties agreeing"
+  },
+  {
+   "t": 1095.36,
+   "text": "on it. So despite its rebrand, it has somehow managed to piss off both sides of politics,"
+  },
+  {
+   "t": 1100.48,
+   "text": "which might be the closest thing to bipartisan consensus this country has produced in a decade."
+  },
+  {
+   "t": 1104.96,
+   "text": "Leniency for the sake of maintaining a brand isn't as likely as it might be for companies that still"
+  },
+  {
+   "t": 1109.76,
+   "text": "have some supporters. There is also really nothing stopping Facebook or Instagram or WhatsApp being"
+  },
+  {
+   "t": 1114.96,
+   "text": "sold off to someone else or spun out into their own companies to cover these financial shortfalls."
+  },
+  {
+   "t": 1119.76,
+   "text": "In a 2018 email that surfaced during the antitrust trial, he wrote that there was"
+  },
+  {
+   "t": 1123.76,
+   "text": "a non-trivial chance the company would be forced to spin out Instagram within a decade anyway. So,"
+  },
+  {
+   "t": 1128.96,
+   "text": "I guess the point is Meta can probably pay its way out of most of these problems individually. The"
+  },
+  {
+   "t": 1134.24,
+   "text": "real question is whether it can afford all of them from everywhere all at once. Now, I don't want to"
+  },
+  {
+   "t": 1140.08,
+   "text": "get too caught up in wishful thinking, but go and watch this video next to try and figure out how"
+  },
+  {
+   "t": 1144.08,
+   "text": "this possibly ends well. And don't forget to like and subscribe to keep on learning how money works."
+  }
+ ]
+}

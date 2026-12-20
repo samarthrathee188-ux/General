@@ -1,0 +1,2382 @@
+{
+ "id": "zKjo8Oc2qLk",
+ "title": "The Windows 11 Crisis",
+ "channel": "ColdFusion",
+ "channel_id": "UC4QZ_LsYcvcq7qOsOhpAX4A",
+ "views": 2510872,
+ "seconds": 1308,
+ "upload_date": "20251211",
+ "fetched": "2026-12-20T16:57:44+05:30",
+ "has_captions": true,
+ "words": 3769,
+ "segments": [
+  {
+   "t": 0.4,
+   "text": "We are evolving the OS."
+  },
+  {
+   "t": 3.36,
+   "text": "Windows [music] is now your canvas for"
+  },
+  {
+   "t": 5.68,
+   "text": "AI and agents. We're innovating in three"
+  },
+  {
+   "t": 8.4,
+   "text": "key ways. First, bringing AI and agents"
+  },
+  {
+   "t": 11.36,
+   "text": "into your [music] flow and making it"
+  },
+  {
+   "t": 13.12,
+   "text": "more intuitive to use. And second,"
+  },
+  {
+   "t": 15.44,
+   "text": "making Microsoft 365 [music]"
+  },
+  {
+   "t": 17.12,
+   "text": "C-Pilot more contextually helpful on"
+  },
+  {
+   "t": 20.16,
+   "text": "Windows. And third, [music] making"
+  },
+  {
+   "t": 22.32,
+   "text": "C-Ilot Plus PCs even more powerful with"
+  },
+  {
+   "t": 25.52,
+   "text": "enhanced AI. That clip was an"
+  },
+  {
+   "t": 27.68,
+   "text": "announcement from Microsoft a few weeks"
+  },
+  {
+   "t": 29.28,
+   "text": "ago. They're making it clear that AI is"
+  },
+  {
+   "t": 32.32,
+   "text": "now at the forefront of Windows. Windows"
+  },
+  {
+   "t": 35.04,
+   "text": "11, they say, is becoming an agentic"
+  },
+  {
+   "t": 37.28,
+   "text": "operating system. Agentic, [music]"
+  },
+  {
+   "t": 39.2,
+   "text": "the latest buzzword for autonomous AI."
+  },
+  {
+   "t": 41.68,
+   "text": "Soon, your PC will make decisions on"
+  },
+  {
+   "t": 43.28,
+   "text": "your behalf with the help of a built-in"
+  },
+  {
+   "t": 45.52,
+   "text": "AI. Shortly after the event, Pavan"
+  },
+  {
+   "t": 48.88,
+   "text": "Davaluri, the president of Windows and"
+  },
+  {
+   "t": 50.88,
+   "text": "Devices, [music] tweeted the news"
+  },
+  {
+   "t": 52.24,
+   "text": "online. The response was, well, far from"
+  },
+  {
+   "t": 55.84,
+   "text": "pleasant. Some of the comments directly"
+  },
+  {
+   "t": 58.16,
+   "text": "under [music] the tweet received"
+  },
+  {
+   "t": 59.52,
+   "text": "thunderous applause in the form of"
+  },
+  {
+   "t": 61.04,
+   "text": "likes. They read as follows. It's"
+  },
+  {
+   "t": 63.44,
+   "text": "evolving into a product that's driving"
+  },
+  {
+   "t": 65.36,
+   "text": "people to Mac and Linux. Another one"
+  },
+  {
+   "t": 67.92,
+   "text": "says, \"Stop this nonsense. No one wants"
+  },
+  {
+   "t": 70.8,
+   "text": "this. You live in a Twitter bubble where"
+  },
+  {
+   "t": 72.88,
+   "text": "AI will create tons of wealth and you'll"
+  },
+  {
+   "t": 75.04,
+   "text": "perish unless you adopt it now. But your"
+  },
+  {
+   "t": 77.44,
+   "text": "users are not in this bubble. They don't"
+  },
+  {
+   "t": 79.44,
+   "text": "care about any of this.\" Sh. They chat"
+  },
+  {
+   "t": 81.44,
+   "text": "with chat GBT and that's about it. And"
+  },
+  {
+   "t": 84.08,
+   "text": "another comment, \"Nobody wants this"
+  },
+  {
+   "t": 86.24,
+   "text": "except the parties you're selling our"
+  },
+  {
+   "t": 87.68,
+   "text": "data to without permission.\" If you've"
+  },
+  {
+   "t": 90.0,
+   "text": "used a Windows PC in the last few years,"
+  },
+  {
+   "t": 92.24,
+   "text": "in [music] some sense, you may have felt"
+  },
+  {
+   "t": 93.84,
+   "text": "the same way, a little frustrated. The"
+  },
+  {
+   "t": 96.4,
+   "text": "AI push seems [music] like just the"
+  },
+  {
+   "t": 98.16,
+   "text": "latest in a string of efforts to make it"
+  },
+  {
+   "t": 100.24,
+   "text": "feel like the computer that you paid for"
+  },
+  {
+   "t": 102.48,
+   "text": "isn't really yours anymore. From forced"
+  },
+  {
+   "t": 105.2,
+   "text": "upgrades, advertisements carelessly"
+  },
+  {
+   "t": 107.44,
+   "text": "littered through the user interface,"
+  },
+  {
+   "t": 109.2,
+   "text": "online account requirements for"
+  },
+  {
+   "t": 110.72,
+   "text": "everything, and now an aggressive"
+  },
+  {
+   "t": 112.66,
+   "text": "[music] push into AI. You get the"
+  },
+  {
+   "t": 115.2,
+   "text": "picture now. Windows 11 has become one"
+  },
+  {
+   "t": 117.6,
+   "text": "of the biggest sources of user"
+  },
+  {
+   "t": 119.04,
+   "text": "frustration in recent memory. As you'll"
+  },
+  {
+   "t": 121.44,
+   "text": "later see, it's all part of the plan for"
+  },
+  {
+   "t": 123.44,
+   "text": "Microsoft [music] CEO Satin Nadella, and"
+  },
+  {
+   "t": 125.44,
+   "text": "it's all working just as it's intended"
+  },
+  {
+   "t": 127.44,
+   "text": "to. These changes have made a lot of"
+  },
+  {
+   "t": 129.44,
+   "text": "people wonder, is Windows still a tool"
+  },
+  {
+   "t": 131.28,
+   "text": "for the user, or is it a cash extraction"
+  },
+  {
+   "t": 134.0,
+   "text": "exercise for Microsoft? And hey, [music]"
+  },
+  {
+   "t": 136.64,
+   "text": "these feelings aren't unfounded. It"
+  },
+  {
+   "t": 138.56,
+   "text": "comes from years of bad decisions. But"
+  },
+  {
+   "t": 141.44,
+   "text": "here's the thing. Curiously, [music] at"
+  },
+  {
+   "t": 143.76,
+   "text": "the same time, Microsoft is now"
+  },
+  {
+   "t": 146.0,
+   "text": "currently valued at $3.8 trillion"
+  },
+  {
+   "t": 148.03,
+   "text": "[music]"
+  },
+  {
+   "t": 148.72,
+   "text": "and on track to reach 5 trillion. It's"
+  },
+  {
+   "t": 150.96,
+   "text": "one of the most powerful companies in"
+  },
+  {
+   "t": 152.64,
+   "text": "the world. So from a broad perspective,"
+  },
+  {
+   "t": 154.96,
+   "text": "these decisions are making business"
+  },
+  {
+   "t": 157.52,
+   "text": "sense. But right there, you can see it."
+  },
+  {
+   "t": 160.56,
+   "text": "A massive divergence is forming as the"
+  },
+  {
+   "t": 162.88,
+   "text": "value of the company skyrockets. [music]"
+  },
+  {
+   "t": 164.64,
+   "text": "The user experience of Windows is moving"
+  },
+  {
+   "t": 166.64,
+   "text": "in the opposite direction down the"
+  },
+  {
+   "t": 168.72,
+   "text": "toilet. Everyone can sense there's a"
+  },
+  {
+   "t": 171.04,
+   "text": "problem here. [music] But the question"
+  },
+  {
+   "t": 172.32,
+   "text": "needs to be asked, what exactly is"
+  },
+  {
+   "t": 174.48,
+   "text": "happening here? How did Windows, the"
+  },
+  {
+   "t": 176.56,
+   "text": "flagship operating system of the world,"
+  },
+  {
+   "t": 178.56,
+   "text": "now end up feeling like it no longer"
+  },
+  {
+   "t": 180.48,
+   "text": "works for the person using it? And why"
+  },
+  {
+   "t": 182.8,
+   "text": "does Microsoft keep doubling down on"
+  },
+  {
+   "t": 184.56,
+   "text": "these decisions? If you've ever wondered"
+  },
+  {
+   "t": 187.04,
+   "text": "these questions, then today [music] is"
+  },
+  {
+   "t": 189.04,
+   "text": "your lucky day because we'll answer them"
+  },
+  {
+   "t": 190.72,
+   "text": "right now in this episode."
+  },
+  {
+   "t": 193.88,
+   "text": "[music] You are watching Tool Fusion TV."
+  },
+  {
+   "t": 207.6,
+   "text": "Microsoft Windows is the operating"
+  },
+  {
+   "t": 209.28,
+   "text": "system that entire generations grew up"
+  },
+  {
+   "t": 211.12,
+   "text": "with. The one we learned to type on, the"
+  },
+  {
+   "t": 213.2,
+   "text": "one that taught many of us what a"
+  },
+  {
+   "t": 214.64,
+   "text": "desktop even was. In 2025, its presence"
+  },
+  {
+   "t": 218.4,
+   "text": "is still enormous. More than 1 billion"
+  },
+  {
+   "t": 221.12,
+   "text": "devices run Windows. It holds around 70%"
+  },
+  {
+   "t": 223.84,
+   "text": "of the desktop market with Mac OS at 13%"
+  },
+  {
+   "t": 227.12,
+   "text": "and Chrome OS under 2%. But for years"
+  },
+  {
+   "t": 230.32,
+   "text": "now, Windows has fostered a slow but"
+  },
+  {
+   "t": 232.72,
+   "text": "steady drip of annoyance from users. A"
+  },
+  {
+   "t": 235.2,
+   "text": "programmer by the name of Rob Braxman,"
+  },
+  {
+   "t": 237.04,
+   "text": "who had his software demoed on stage by"
+  },
+  {
+   "t": 238.96,
+   "text": "Bill Gates, states that he hasn't seen"
+  },
+  {
+   "t": 241.04,
+   "text": "backlash this bad since the transition"
+  },
+  {
+   "t": 242.96,
+   "text": "from DOS 3.1 to Windows 1.0 all the way"
+  },
+  {
+   "t": 246.08,
+   "text": "back in 1985. I've never encountered so"
+  },
+  {
+   "t": 248.88,
+   "text": "much resistance to moving to a newer"
+  },
+  {
+   "t": 250.72,
+   "text": "version, likely since DOSs 3.1 to"
+  },
+  {
+   "t": 254.0,
+   "text": "Windows, and that was justifiable. But"
+  },
+  {
+   "t": 256.48,
+   "text": "in recent years with the advent of"
+  },
+  {
+   "t": 258.08,
+   "text": "Windows 11, I have to say that Microsoft"
+  },
+  {
+   "t": 260.64,
+   "text": "has truly gone crazy. If the experience"
+  },
+  {
+   "t": 263.76,
+   "text": "has been getting worse for so long, why"
+  },
+  {
+   "t": 265.6,
+   "text": "does Microsoft keep making this"
+  },
+  {
+   "t": 267.04,
+   "text": "decisions? Why does Windows suck so much"
+  },
+  {
+   "t": 269.28,
+   "text": "today? To understand why Windows [music]"
+  },
+  {
+   "t": 271.52,
+   "text": "feels a bit like a money extracting"
+  },
+  {
+   "t": 272.96,
+   "text": "husk, we briefly need to look at how"
+  },
+  {
+   "t": 274.72,
+   "text": "Microsoft came to dominate and what they"
+  },
+  {
+   "t": 276.72,
+   "text": "end up doing when they find themselves"
+  },
+  {
+   "t": 278.4,
+   "text": "top dog. Back in the late 80s and '90s,"
+  },
+  {
+   "t": 281.76,
+   "text": "Bill Gates built his empire by getting"
+  },
+  {
+   "t": 283.84,
+   "text": "MS DOSs onto as many machines as"
+  },
+  {
+   "t": 285.68,
+   "text": "possible. It's a wild story that I've"
+  },
+  {
+   "t": 287.36,
+   "text": "covered previously in the piece Gary"
+  },
+  {
+   "t": 289.28,
+   "text": "Kildall, the man who should have been"
+  },
+  {
+   "t": 290.88,
+   "text": "Bill Gates. But the point was, once"
+  },
+  {
+   "t": 293.28,
+   "text": "Windows was everywhere, Microsoft could"
+  },
+  {
+   "t": 295.28,
+   "text": "dictate [music] the rules of personal"
+  },
+  {
+   "t": 296.64,
+   "text": "computing. Look no further than the"
+  },
+  {
+   "t": 298.88,
+   "text": "famous antitrust case and deposition of"
+  },
+  {
+   "t": 300.8,
+   "text": "Bill Gates in regards to forcing"
+  },
+  {
+   "t": 302.64,
+   "text": "Internet Explorer onto everyone or just"
+  },
+  {
+   "t": 304.8,
+   "text": "some of the aggressive contracts signed"
+  },
+  {
+   "t": 306.4,
+   "text": "with hardware partners. In a way, it was"
+  },
+  {
+   "t": 308.96,
+   "text": "a sign of things to come. Satya Nadella,"
+  },
+  {
+   "t": 311.76,
+   "text": "the company's current CEO, is continuing"
+  },
+  {
+   "t": 313.68,
+   "text": "the same idea of cornering the market,"
+  },
+  {
+   "t": 315.52,
+   "text": "then dictating the rules, but in a less"
+  },
+  {
+   "t": 317.68,
+   "text": "illegal way. He's capitalizing on"
+  },
+  {
+   "t": 319.52,
+   "text": "Windows legacy reach to push all users"
+  },
+  {
+   "t": 321.92,
+   "text": "into Microsoft's online ecosystem. When"
+  },
+  {
+   "t": 324.64,
+   "text": "Nadella took over in 2014, Azure, Office"
+  },
+  {
+   "t": 327.76,
+   "text": "365 and enterprise licensing became the"
+  },
+  {
+   "t": 330.56,
+   "text": "core of Microsoft and you can see the"
+  },
+  {
+   "t": 332.64,
+   "text": "effect clearly in the company's"
+  },
+  {
+   "t": 334.4,
+   "text": "valuation. This chart shows the moment"
+  },
+  {
+   "t": 336.96,
+   "text": "Nadella steps in. You can see a sharp"
+  },
+  {
+   "t": 339.6,
+   "text": "rise and continuous rise in shareholder"
+  },
+  {
+   "t": 341.76,
+   "text": "champagne popping as the company steered"
+  },
+  {
+   "t": 343.52,
+   "text": "itself towards cloud services and"
+  },
+  {
+   "t": 345.44,
+   "text": "long-term reoccurring revenue. It has"
+  },
+  {
+   "t": 348.08,
+   "text": "been a remarkably successful strategy"
+  },
+  {
+   "t": 350.0,
+   "text": "for shareholders. In fiscal year 2025,"
+  },
+  {
+   "t": 352.88,
+   "text": "Microsoft reported 252 billion in"
+  },
+  {
+   "t": 355.68,
+   "text": "revenue and over 55% of that or about"
+  },
+  {
+   "t": 359.12,
+   "text": "138 [music] billion came from cloud"
+  },
+  {
+   "t": 360.8,
+   "text": "services alone. When much of that"
+  },
+  {
+   "t": 363.2,
+   "text": "business depends on B2B or enterprise"
+  },
+  {
+   "t": 365.44,
+   "text": "clients and online services, [music] the"
+  },
+  {
+   "t": 367.2,
+   "text": "incentives behind Windows naturally"
+  },
+  {
+   "t": 368.96,
+   "text": "shift. And this context explains why the"
+  },
+  {
+   "t": 372.08,
+   "text": "operating system feels the way it does."
+  },
+  {
+   "t": 374.48,
+   "text": "In the corporate world, the grip of"
+  },
+  {
+   "t": 376.16,
+   "text": "Microsoft is virtually absolute."
+  },
+  {
+   "t": 378.16,
+   "text": "Enterprise adoption of Windows 11 has"
+  },
+  {
+   "t": 380.08,
+   "text": "passed 60% since support for Windows 10"
+  },
+  {
+   "t": 382.32,
+   "text": "ended. More on that later, and Microsoft"
+  },
+  {
+   "t": 384.8,
+   "text": "controls roughly 40% of the server"
+  },
+  {
+   "t": 386.8,
+   "text": "market. So, some of you might be"
+  },
+  {
+   "t": 388.4,
+   "text": "wondering, why do companies still use"
+  },
+  {
+   "t": 390.08,
+   "text": "Windows if there's all these problems"
+  },
+  {
+   "t": 391.68,
+   "text": "that we're going to soon talk about?"
+  },
+  {
+   "t": 393.36,
+   "text": "Well, aside from company legacy systems"
+  },
+  {
+   "t": 395.2,
+   "text": "and processes for software support,"
+  },
+  {
+   "t": 397.36,
+   "text": "Windows [music] is still king. But going"
+  },
+  {
+   "t": 399.84,
+   "text": "back to Microsoft's shift to the cloud,"
+  },
+  {
+   "t": 401.68,
+   "text": "it's insanely profitable. When almost"
+  },
+  {
+   "t": 404.0,
+   "text": "every corporation relies on Windows, who"
+  },
+  {
+   "t": 406.32,
+   "text": "cares about home users? They do very"
+  },
+  {
+   "t": 408.32,
+   "text": "little for the bottom line of Microsoft."
+  },
+  {
+   "t": 410.48,
+   "text": "Their frustration rarely affects"
+  },
+  {
+   "t": 412.08,
+   "text": "revenue, and their complaints don't"
+  },
+  {
+   "t": 414.0,
+   "text": "threaten billiond dollar contracts."
+  },
+  {
+   "t": 416.56,
+   "text": "So, it's no wonder that over time,"
+  },
+  {
+   "t": 418.56,
+   "text": "Windows began reflecting shareholder"
+  },
+  {
+   "t": 420.32,
+   "text": "priorities rather than the users. Now,"
+  },
+  {
+   "t": 422.8,
+   "text": "let's get into the juicy stuff. Just"
+  },
+  {
+   "t": 424.96,
+   "text": "some of the mind-boggling decisions that"
+  },
+  {
+   "t": 426.56,
+   "text": "Microsoft has made."
+  },
+  {
+   "t": 427.72,
+   "text": ">> [music]"
+  },
+  {
+   "t": 427.84,
+   "text": ">> It's windows slow decline into trash."
+  },
+  {
+   "t": 435.52,
+   "text": "And I I don't think it like has to"
+  },
+  {
+   "t": 437.2,
+   "text": "always be this way. I absolutely"
+  },
+  {
+   "t": 438.8,
+   "text": "definitely think there is a path to"
+  },
+  {
+   "t": 440.16,
+   "text": "redemption for Windows. I just don't"
+  },
+  {
+   "t": 441.52,
+   "text": "think they're going to take it. I don't"
+  },
+  {
+   "t": 443.12,
+   "text": "think it would take that much work to"
+  },
+  {
+   "t": 444.72,
+   "text": "make it not trash. Genuinely, the thing"
+  },
+  {
+   "t": 447.36,
+   "text": "that bothers me most is the things that"
+  },
+  {
+   "t": 449.44,
+   "text": "they actively do that actively make it"
+  },
+  {
+   "t": 452.08,
+   "text": "bad or worse. If I have purchased my"
+  },
+  {
+   "t": 455.12,
+   "text": "Windows, I don't want freaking ads. Any"
+  },
+  {
+   "t": 458.88,
+   "text": "amount. Don't just like put all this"
+  },
+  {
+   "t": 461.12,
+   "text": "junk there all the time. Don't make"
+  },
+  {
+   "t": 462.48,
+   "text": "search bad. [music]"
+  },
+  {
+   "t": 463.68,
+   "text": "Once you reach the desktop, Windows"
+  },
+  {
+   "t": 465.6,
+   "text": "keeps trying to steer you in the same"
+  },
+  {
+   "t": 467.04,
+   "text": "direction online. It's pushing you to"
+  },
+  {
+   "t": 469.44,
+   "text": "sign into account for almost everything."
+  },
+  {
+   "t": 470.95,
+   "text": "[music] It encourages you to store files"
+  },
+  {
+   "t": 472.64,
+   "text": "on one drive. It is constantly reminding"
+  },
+  {
+   "t": 475.2,
+   "text": "you to sign up for one drive so that all"
+  },
+  {
+   "t": 477.12,
+   "text": "of your [music] files and data and"
+  },
+  {
+   "t": 478.88,
+   "text": "everything can be hosted by Microsoft on"
+  },
+  {
+   "t": 480.88,
+   "text": "the one drive. Microsoft [music] Office"
+  },
+  {
+   "t": 483.2,
+   "text": "is now a subscription tied directly to"
+  },
+  {
+   "t": 485.04,
+   "text": "the same account."
+  },
+  {
+   "t": 486.16,
+   "text": ">> During the Windows 7 era and before uh"
+  },
+  {
+   "t": 488.96,
+   "text": "you would get Microsoft Office for free."
+  },
+  {
+   "t": 491.44,
+   "text": "It came with the operating system and"
+  },
+  {
+   "t": 493.04,
+   "text": "you didn't have to sign in. Now it's a"
+  },
+  {
+   "t": 494.96,
+   "text": "subscription service. Yeah. Microsoft is"
+  },
+  {
+   "t": 497.36,
+   "text": "basically just milking you for every"
+  },
+  {
+   "t": 498.8,
+   "text": "single dime."
+  },
+  {
+   "t": 499.6,
+   "text": ">> Even shutting down your computer is no"
+  },
+  {
+   "t": 501.2,
+   "text": "longer simple because Windows insists on"
+  },
+  {
+   "t": 503.68,
+   "text": "installing updates [music] first. I'm"
+  },
+  {
+   "t": 505.84,
+   "text": "sure your boss will understand when your"
+  },
+  {
+   "t": 507.76,
+   "text": "Windows PC randomly shuts down in the"
+  },
+  {
+   "t": 510.32,
+   "text": "middle of say an important meeting or"
+  },
+  {
+   "t": 512.16,
+   "text": "just before a deadline with your work"
+  },
+  {
+   "t": 513.92,
+   "text": "unsaved [music]"
+  },
+  {
+   "t": 514.96,
+   "text": "just for it to spend if you're lucky"
+  },
+  {
+   "t": 517.36,
+   "text": "minutes booting back up while it does"
+  },
+  {
+   "t": 519.52,
+   "text": "forced updates even though you said"
+  },
+  {
+   "t": 521.76,
+   "text": "whichever option was closest to not now"
+  },
+  {
+   "t": 524.16,
+   "text": "I'm busy [music]"
+  },
+  {
+   "t": 525.28,
+   "text": "or if you're really unlucky hours to do"
+  },
+  {
+   "t": 528.16,
+   "text": "those updates. Try telling your boss"
+  },
+  {
+   "t": 530.48,
+   "text": "that it's Microsoft's fault that you"
+  },
+  {
+   "t": 532.24,
+   "text": "can't finish your work. Honestly,"
+  },
+  {
+   "t": 534.24,
+   "text": "Windows 11 has hundreds of small issues"
+  },
+  {
+   "t": 536.24,
+   "text": "that users keep running into. The"
+  },
+  {
+   "t": 537.78,
+   "text": "[music] list just goes on. The OS was so"
+  },
+  {
+   "t": 541.04,
+   "text": "bogged down with junk that even the user"
+  },
+  {
+   "t": 543.52,
+   "text": "interface was measurably slower than the"
+  },
+  {
+   "t": 545.44,
+   "text": "previous version. And the crazy [music]"
+  },
+  {
+   "t": 547.04,
+   "text": "thing is Microsoft admitted that the"
+  },
+  {
+   "t": 549.36,
+   "text": "syncing to One Drive in the background"
+  },
+  {
+   "t": 551.2,
+   "text": "was slowing down the computers of users."
+  },
+  {
+   "t": 553.6,
+   "text": "But the worst was yet to come."
+  },
+  {
+   "t": 559.84,
+   "text": "This message is sponsored by Raycon."
+  },
+  {
+   "t": 562.0,
+   "text": "With the holidays coming up in"
+  },
+  {
+   "t": 563.36,
+   "text": "Australia, which by the way is summer,"
+  },
+  {
+   "t": 565.52,
+   "text": "the weather is perfect for long walks in"
+  },
+  {
+   "t": 567.28,
+   "text": "the evening, and I love having music on,"
+  },
+  {
+   "t": 569.2,
+   "text": "but it's also good to hear the world"
+  },
+  {
+   "t": 570.72,
+   "text": "around me. I've been using Raycon's"
+  },
+  {
+   "t": 572.56,
+   "text": "Essential Open earbuds, and honestly,"
+  },
+  {
+   "t": 574.8,
+   "text": "they're great. What makes these"
+  },
+  {
+   "t": 576.24,
+   "text": "different from regular earbuds is that"
+  },
+  {
+   "t": 578.0,
+   "text": "they sit just outside your ear canal, so"
+  },
+  {
+   "t": 580.32,
+   "text": "you get a clear, full sound while still"
+  },
+  {
+   "t": 582.72,
+   "text": "hearing what's happening around you."
+  },
+  {
+   "t": 584.32,
+   "text": "I've been using them pretty much every"
+  },
+  {
+   "t": 585.76,
+   "text": "day. Whether working at home, at the"
+  },
+  {
+   "t": 587.84,
+   "text": "gym, or heading out for walks. Whether"
+  },
+  {
+   "t": 590.0,
+   "text": "it's cars passing by, or just the noise"
+  },
+  {
+   "t": 592.0,
+   "text": "of the city, you can stay aware while"
+  },
+  {
+   "t": 593.92,
+   "text": "listening to music, podcasts, or taking"
+  },
+  {
+   "t": 596.32,
+   "text": "calls. They're also really light, and"
+  },
+  {
+   "t": 598.56,
+   "text": "the multi-angular rotating ear hook"
+  },
+  {
+   "t": 600.64,
+   "text": "means that they actually stay put. And"
+  },
+  {
+   "t": 602.96,
+   "text": "here's what I really appreciate. Raycon"
+  },
+  {
+   "t": 605.04,
+   "text": "sound quality is right up there with the"
+  },
+  {
+   "t": 606.56,
+   "text": "premium brands, but without the crazy"
+  },
+  {
+   "t": 608.56,
+   "text": "price tags. They've got over 3 million"
+  },
+  {
+   "t": 610.8,
+   "text": "happy customers and a 30-day happiness"
+  },
+  {
+   "t": 612.96,
+   "text": "guarantee. So, there's no risk trying"
+  },
+  {
+   "t": 614.8,
+   "text": "them out. The open ear design does give"
+  },
+  {
+   "t": 616.72,
+   "text": "a breathable fit for me. It's"
+  },
+  {
+   "t": 618.32,
+   "text": "comfortable and battery life is up to 36"
+  },
+  {
+   "t": 620.64,
+   "text": "hours, so I know they're going to last"
+  },
+  {
+   "t": 622.4,
+   "text": "with those long evening summer walks."
+  },
+  {
+   "t": 624.56,
+   "text": "And right now is the perfect time to"
+  },
+  {
+   "t": 626.08,
+   "text": "grab a pair. The Essential Open earbuds"
+  },
+  {
+   "t": 628.32,
+   "text": "are here for the holidays. And Raycon"
+  },
+  {
+   "t": 630.16,
+   "text": "audio products are up to 20% off"
+  },
+  {
+   "t": 631.92,
+   "text": "sitewide. Just click the link in the"
+  },
+  {
+   "t": 634.08,
+   "text": "description or go to"
+  },
+  {
+   "t": 635.36,
+   "text": "buyracon.com/coldfusionopen"
+  },
+  {
+   "t": 637.84,
+   "text": "to save up to 20% off during this"
+  },
+  {
+   "t": 639.84,
+   "text": "holiday season. Order by December 15th"
+  },
+  {
+   "t": 642.08,
+   "text": "to guarantee delivery by Christmas"
+  },
+  {
+   "t": 643.92,
+   "text": "because great gifts like these earbuds"
+  },
+  {
+   "t": 645.76,
+   "text": "shouldn't show up late. That's"
+  },
+  {
+   "t": 647.2,
+   "text": "byracon.com/coldfusion"
+  },
+  {
+   "t": 649.52,
+   "text": "open. The links are below in the"
+  },
+  {
+   "t": 651.12,
+   "text": "description, too. Thanks to Raycon for"
+  },
+  {
+   "t": 653.04,
+   "text": "sponsoring this video. Now, back to the"
+  },
+  {
+   "t": 654.8,
+   "text": "story. [music]"
+  },
+  {
+   "t": 656.72,
+   "text": "At the same time, without fixing the"
+  },
+  {
+   "t": 659.12,
+   "text": "basics, the company began pushing AI"
+  },
+  {
+   "t": 661.36,
+   "text": "into every part of its services,"
+  },
+  {
+   "t": 663.2,
+   "text": "including Windows itself. They invested"
+  },
+  {
+   "t": 666.16,
+   "text": "more than 13 billion into OpenAI, the"
+  },
+  {
+   "t": 668.64,
+   "text": "company behind Chat GPT. And that"
+  },
+  {
+   "t": 670.64,
+   "text": "investment was one of the largest bets"
+  },
+  {
+   "t": 672.48,
+   "text": "that Microsoft had ever made on a single"
+  },
+  {
+   "t": 674.48,
+   "text": "technology. As [music] aside, the"
+  },
+  {
+   "t": 676.96,
+   "text": "investment lost Microsoft 11.5 billion"
+  },
+  {
+   "t": 679.84,
+   "text": "in just the last quarter. [music] But"
+  },
+  {
+   "t": 682.72,
+   "text": "with that level of investment, it was to"
+  },
+  {
+   "t": 684.48,
+   "text": "no surprise that AI became central in"
+  },
+  {
+   "t": 686.72,
+   "text": "Microsoft's plans. New AI features began"
+  },
+  {
+   "t": 689.76,
+   "text": "spraying all over Word, Excel, [music]"
+  },
+  {
+   "t": 692.24,
+   "text": "Outlook, Paint, and C-Pilot. Some of"
+  },
+  {
+   "t": 695.52,
+   "text": "these features were useful, but a lot of"
+  },
+  {
+   "t": 697.36,
+   "text": "them felt like they were simply added"
+  },
+  {
+   "t": 698.96,
+   "text": "because the company could. So,"
+  },
+  {
+   "t": 700.48,
+   "text": "basically, what they want in an AI PC is"
+  },
+  {
+   "t": 702.96,
+   "text": "first, you should be able to interact"
+  },
+  {
+   "t": 704.8,
+   "text": "with it naturally in text or voice and"
+  },
+  {
+   "t": 707.2,
+   "text": "have it understand you. Second, it"
+  },
+  {
+   "t": 709.2,
+   "text": "should be able to see what you see and"
+  },
+  {
+   "t": 711.36,
+   "text": "offer guided support. So, I'm going to"
+  },
+  {
+   "t": 713.36,
+   "text": "select screen two. And now, Copilot is"
+  },
+  {
+   "t": 715.92,
+   "text": "watching everything. Can you help me"
+  },
+  {
+   "t": 717.52,
+   "text": "find a flash game on the internet known"
+  },
+  {
+   "t": 720.08,
+   "text": "as Pico School? I believe it's on"
+  },
+  {
+   "t": 722.16,
+   "text": "Newgrounds."
+  },
+  {
+   "t": 723.12,
+   "text": ">> Pico School is a [music] classic flash"
+  },
+  {
+   "t": 725.44,
+   "text": "game. Find it on their website and also"
+  },
+  {
+   "t": 728.4,
+   "text": "on the internet archive."
+  },
+  {
+   "t": 730.24,
+   "text": ">> Jesus Christ. Can you take me there?"
+  },
+  {
+   "t": 732.8,
+   "text": ">> Sure. To find Pico School on Newgrounds,"
+  },
+  {
+   "t": 735.92,
+   "text": "just open your web browser and search."
+  },
+  {
+   "t": 737.92,
+   "text": "It's a popular flash game, so it should"
+  },
+  {
+   "t": 740.0,
+   "text": "be one of the top"
+  },
+  {
+   "t": 740.96,
+   "text": ">> Can you do it for me?"
+  },
+  {
+   "t": 743.84,
+   "text": ">> Sure. I can't directly navigate websites"
+  },
+  {
+   "t": 746.24,
+   "text": "or open specific online."
+  },
+  {
+   "t": 747.92,
+   "text": ">> WHAT THE IS THE POINT? OKAY, WHAT IS THE"
+  },
+  {
+   "t": 751.12,
+   "text": "POINT?"
+  },
+  {
+   "t": 751.92,
+   "text": ">> IRONICALLY, Microsoft warned Windows"
+  },
+  {
+   "t": 754.08,
+   "text": "users not to use C-Pilot in Excel for"
+  },
+  {
+   "t": 756.56,
+   "text": "anything that quote requires accuracy,"
+  },
+  {
+   "t": 759.04,
+   "text": "i.e. [music] spreadsheets. Why? Because"
+  },
+  {
+   "t": 761.36,
+   "text": "it hallucinates too much. And that whole"
+  },
+  {
+   "t": 763.92,
+   "text": "agentic computer thing, well, C-Pilot"
+  },
+  {
+   "t": 766.08,
+   "text": "doesn't work as well as advertised yet."
+  },
+  {
+   "t": 767.67,
+   "text": "[music] Does talking to your computer"
+  },
+  {
+   "t": 769.44,
+   "text": "work like in its TV ad? Can you get me a"
+  },
+  {
+   "t": 772.24,
+   "text": "link to one that's in stock?"
+  },
+  {
+   "t": 774.08,
+   "text": ">> Here's the link to Best Buy. Link to"
+  },
+  {
+   "t": 776.56,
+   "text": "bestbuy.com/11bestby/shore"
+  },
+  {
+   "t": 780.4,
+   "text": "website. And it's for most definitely in"
+  },
+  {
+   "t": 782.72,
+   "text": "stock. And it's for most definitely in"
+  },
+  {
+   "t": 784.96,
+   "text": "stock. And it's available for pickup or"
+  },
+  {
+   "t": 787.12,
+   "text": "delivery. And it's for most definitely"
+  },
+  {
+   "t": 788.88,
+   "text": "in stock."
+  },
+  {
+   "t": 790.96,
+   "text": ">> Okay. Thanks, co-pilot."
+  },
+  {
+   "t": 793.12,
+   "text": ">> What all these changes had in common was"
+  },
+  {
+   "t": 794.88,
+   "text": "they kept people connected to"
+  },
+  {
+   "t": 796.08,
+   "text": "Microsoft's online services. And this is"
+  },
+  {
+   "t": 798.16,
+   "text": "where the bigger picture becomes"
+  },
+  {
+   "t": 799.6,
+   "text": "clearer. Windows [music] is the surface."
+  },
+  {
+   "t": 801.6,
+   "text": "The real product is the network of"
+  },
+  {
+   "t": 803.2,
+   "text": "services underneath it. And they all"
+  },
+  {
+   "t": 804.88,
+   "text": "point in one direction towards"
+  },
+  {
+   "t": 806.4,
+   "text": "benefiting Microsoft's shareholders and"
+  },
+  {
+   "t": 808.56,
+   "text": "not the [music] user. You can clearly"
+  },
+  {
+   "t": 810.96,
+   "text": "see it in the transition from Windows 10"
+  },
+  {
+   "t": 812.72,
+   "text": "to Windows 11 when Microsoft officially"
+  },
+  {
+   "t": 814.64,
+   "text": "ended support for Windows 10 in October"
+  },
+  {
+   "t": 816.48,
+   "text": "2025. Roughly 40% of its users were"
+  },
+  {
+   "t": 819.36,
+   "text": "still on it. That's 400 million people."
+  },
+  {
+   "t": 822.56,
+   "text": "The message was clear. Move to Windows"
+  },
+  {
+   "t": 824.88,
+   "text": "11 or be left behind. [music] The"
+  },
+  {
+   "t": 827.28,
+   "text": "problem though was that many users"
+  },
+  {
+   "t": 828.8,
+   "text": "couldn't even upgrade if they wanted to."
+  },
+  {
+   "t": 831.04,
+   "text": "Their computers were still modern and"
+  },
+  {
+   "t": 832.8,
+   "text": "powerful, but Windows 11 refused to"
+  },
+  {
+   "t": 834.8,
+   "text": "install [music] because of a new"
+  },
+  {
+   "t": 836.08,
+   "text": "hardware requirement called a TPM 2.0."
+  },
+  {
+   "t": 839.84,
+   "text": "So, what the heck is that? Well, a TPM"
+  },
+  {
+   "t": 842.16,
+   "text": "or [music] trusted platform module is a"
+  },
+  {
+   "t": 844.08,
+   "text": "chip that stores security keys."
+  },
+  {
+   "t": 846.96,
+   "text": "Microsoft framed it as necessary"
+  },
+  {
+   "t": 848.72,
+   "text": "protection, but to millions of users, it"
+  },
+  {
+   "t": 850.8,
+   "text": "felt like a lock added without [music]"
+  },
+  {
+   "t": 852.4,
+   "text": "consent. Devices that worked perfectly"
+  },
+  {
+   "t": 855.12,
+   "text": "well the day before were now suddenly"
+  },
+  {
+   "t": 856.75,
+   "text": "[music] considered outdated. But there"
+  },
+  {
+   "t": 858.72,
+   "text": "were more problems with the TPM chip."
+  },
+  {
+   "t": 861.76,
+   "text": "Pay attention to that. The TPM"
+  },
+  {
+   "t": 864.24,
+   "text": "endorsement key, that's the unique"
+  },
+  {
+   "t": 865.92,
+   "text": "identifier of your machine. Now it is"
+  },
+  {
+   "t": 868.24,
+   "text": "tied to your Microsoft ID [music]"
+  },
+  {
+   "t": 870.88,
+   "text": "identity. You can't change it. You can't"
+  },
+  {
+   "t": 873.28,
+   "text": "delete it. Now the device ID is"
+  },
+  {
+   "t": 876.24,
+   "text": "specifically known and is pulled [music]"
+  },
+  {
+   "t": 878.08,
+   "text": "from the TPM."
+  },
+  {
+   "t": 880.32,
+   "text": "Third parties can access this now with"
+  },
+  {
+   "t": 882.64,
+   "text": "no restriction via API. If you want to"
+  },
+  {
+   "t": 885.36,
+   "text": "know how to check your TPM status, here"
+  },
+  {
+   "t": 888.16,
+   "text": "are example commands [music] on Windows."
+  },
+  {
+   "t": 890.88,
+   "text": "By the way, you can restrict access."
+  },
+  {
+   "t": 893.52,
+   "text": "There's a deliberate purpose to all this"
+  },
+  {
+   "t": 895.6,
+   "text": "madness. And it's all tied to the AI. So"
+  },
+  {
+   "t": 898.64,
+   "text": "don't think this is some random choice"
+  },
+  {
+   "t": 900.24,
+   "text": "by Microsoft. And that was only the"
+  },
+  {
+   "t": 902.4,
+   "text": "start. The Windows 11 setup process now"
+  },
+  {
+   "t": 905.2,
+   "text": "requires a Microsoft account and an"
+  },
+  {
+   "t": 906.96,
+   "text": "internet connection. the option to"
+  },
+  {
+   "t": 908.88,
+   "text": "create a local account was removed and"
+  },
+  {
+   "t": 910.72,
+   "text": "the usual workarounds were patched out."
+  },
+  {
+   "t": 913.04,
+   "text": "Have to have a Microsoft email address"
+  },
+  {
+   "t": 916.0,
+   "text": "to use a Windows 11 PC. At least that's"
+  },
+  {
+   "t": 919.44,
+   "text": "the way that Microsoft is pushing it"
+  },
+  {
+   "t": 921.6,
+   "text": "because even the workarounds to get a"
+  },
+  {
+   "t": 924.24,
+   "text": "local account working on a new Windows"
+  },
+  {
+   "t": 926.56,
+   "text": "computer, which are slowly being broken"
+  },
+  {
+   "t": 929.28,
+   "text": "as we go, even though people keep"
+  },
+  {
+   "t": 931.2,
+   "text": "finding new ways, Microsoft keeps"
+  },
+  {
+   "t": 933.12,
+   "text": "breaking it. Now, they're going to get"
+  },
+  {
+   "t": 934.8,
+   "text": "to the point where you can't even use"
+  },
+  {
+   "t": 937.28,
+   "text": "the PC with a local account. It's all a"
+  },
+  {
+   "t": 940.24,
+   "text": "push to funnel users into cloud services"
+  },
+  {
+   "t": 942.4,
+   "text": "and extract money from them. But that"
+  },
+  {
+   "t": 944.4,
+   "text": "authoritarian approach comes [music]"
+  },
+  {
+   "t": 945.84,
+   "text": "with a cost."
+  },
+  {
+   "t": 949.92,
+   "text": "When customers are constantly thrown"
+  },
+  {
+   "t": 951.68,
+   "text": "around and beaten over the head with"
+  },
+  {
+   "t": 953.2,
+   "text": "money extracting tactics, well, what do"
+  },
+  {
+   "t": 955.2,
+   "text": "you know? They don't [music] like it."
+  },
+  {
+   "t": 957.68,
+   "text": "People who once felt at home on Windows"
+  },
+  {
+   "t": 960.0,
+   "text": "now feel like they're being watched,"
+  },
+  {
+   "t": 961.55,
+   "text": "[music] nudged, and controlled by the"
+  },
+  {
+   "t": 963.68,
+   "text": "operating system. Instead of being a"
+  },
+  {
+   "t": 965.52,
+   "text": "user, they feel like they're part of a"
+  },
+  {
+   "t": 967.12,
+   "text": "product that they never agreed to be in."
+  },
+  {
+   "t": 969.52,
+   "text": "In some cases, they completely lose"
+  },
+  {
+   "t": 971.84,
+   "text": "control of their computer. For example,"
+  },
+  {
+   "t": 974.72,
+   "text": "Rob Brman had his Linux partition wiped"
+  },
+  {
+   "t": 977.12,
+   "text": "without his consent [music] because"
+  },
+  {
+   "t": 978.4,
+   "text": "Windows 11 didn't like him running two"
+  },
+  {
+   "t": 980.16,
+   "text": "OSS on his computer. I wasn't even using"
+  },
+  {
+   "t": 982.72,
+   "text": "Bit Locker, and it still signal Windows"
+  },
+  {
+   "t": 984.72,
+   "text": "to take over the boot sequence. This is"
+  },
+  {
+   "t": 986.96,
+   "text": "not a bug. This is by design very"
+  },
+  {
+   "t": 989.6,
+   "text": "devious."
+  },
+  {
+   "t": 990.32,
+   "text": ">> Privacy erosion is also a big part of"
+  },
+  {
+   "t": 992.24,
+   "text": "this [music] shift. Windows has always"
+  },
+  {
+   "t": 994.32,
+   "text": "collected some information in the"
+  },
+  {
+   "t": 995.68,
+   "text": "background. But over the years, that"
+  },
+  {
+   "t": 998.08,
+   "text": "quiet data collection grew into"
+  },
+  {
+   "t": 999.76,
+   "text": "something that [music] people could no"
+  },
+  {
+   "t": 1000.88,
+   "text": "longer ignore. Microsoft calls it"
+  },
+  {
+   "t": 1003.12,
+   "text": "telemetry. It's meant to improve"
+  },
+  {
+   "t": 1004.8,
+   "text": "stability. [music] But investigations"
+  },
+  {
+   "t": 1006.56,
+   "text": "have shown that even on the lowest"
+  },
+  {
+   "t": 1008.32,
+   "text": "setting, Windows still gathers details"
+  },
+  {
+   "t": 1010.24,
+   "text": "about the apps you use, your hardware,"
+  },
+  {
+   "t": 1012.48,
+   "text": "and your system behavior. That"
+  },
+  {
+   "t": 1014.8,
+   "text": "information is sent back to [music]"
+  },
+  {
+   "t": 1015.92,
+   "text": "Microsoft sometimes for Microsoft to"
+  },
+  {
+   "t": 1018.08,
+   "text": "serve you better ads for their services"
+  },
+  {
+   "t": 1019.76,
+   "text": "and other times [music] to a wide"
+  },
+  {
+   "t": 1021.44,
+   "text": "network of analytics and content"
+  },
+  {
+   "t": 1023.04,
+   "text": "providers. Unless you're on an"
+  },
+  {
+   "t": 1025.2,
+   "text": "enterprise edition, there's no real way"
+  },
+  {
+   "t": 1027.06,
+   "text": "[music] to switch it off. So, when"
+  },
+  {
+   "t": 1029.36,
+   "text": "Microsoft announced Windows Recall, the"
+  },
+  {
+   "t": 1031.36,
+   "text": "reaction made sense. Recall aimed to"
+  },
+  {
+   "t": 1033.68,
+   "text": "record everything you've ever done"
+  },
+  {
+   "t": 1034.91,
+   "text": "[music] on your PC by capturing"
+  },
+  {
+   "t": 1036.4,
+   "text": "snapshots of your screen and feeding it"
+  },
+  {
+   "t": 1038.16,
+   "text": "to an AI so you can search your previous"
+  },
+  {
+   "t": 1040.16,
+   "text": "activity in natural [music] language. It"
+  },
+  {
+   "t": 1042.32,
+   "text": "was framed as a convenient tool, but to"
+  },
+  {
+   "t": 1044.24,
+   "text": "many users, it felt like confirmation"
+  },
+  {
+   "t": 1046.16,
+   "text": "that Windows was crossing a line."
+  },
+  {
+   "t": 1048.0,
+   "text": "Security researchers later found that"
+  },
+  {
+   "t": 1050.08,
+   "text": "the way recall stored data was not fully"
+  },
+  {
+   "t": 1052.32,
+   "text": "protected and could be accessed by"
+  },
+  {
+   "t": 1053.92,
+   "text": "malware or anyone with local access."
+  },
+  {
+   "t": 1056.72,
+   "text": "Their software, their malware, their"
+  },
+  {
+   "t": 1058.48,
+   "text": "virus running on your computer. Now they"
+  },
+  {
+   "t": 1062.08,
+   "text": "have a treasure trove of things to"
+  },
+  {
+   "t": 1064.39,
+   "text": "[music] pick from. They don't just have"
+  },
+  {
+   "t": 1065.68,
+   "text": "your most recent email. They have every"
+  },
+  {
+   "t": 1068.8,
+   "text": "screenshot that your computer has ever"
+  },
+  {
+   "t": 1070.8,
+   "text": "taken. They have your banking details"
+  },
+  {
+   "t": 1074.0,
+   "text": "because they don't get scrubbed when"
+  },
+  {
+   "t": 1075.52,
+   "text": "Copilot or Recall takes a photo of it"
+  },
+  {
+   "t": 1077.76,
+   "text": "every few seconds. They know everything"
+  },
+  {
+   "t": 1080.56,
+   "text": "about you and can impersonate you to a"
+  },
+  {
+   "t": 1083.52,
+   "text": "tea. And Microsoft says we shouldn't"
+  },
+  {
+   "t": 1085.76,
+   "text": "worry about this. It's all local. But"
+  },
+  {
+   "t": 1088.4,
+   "text": "here's the thing. There is no technical"
+  },
+  {
+   "t": 1090.96,
+   "text": "barrier to sending an instruction to the"
+  },
+  {
+   "t": 1093.6,
+   "text": "AI companion to examine your recall"
+  },
+  {
+   "t": 1097.04,
+   "text": "database and report findings to HQ. This"
+  },
+  {
+   "t": 1100.48,
+   "text": "can be done without any data leaving"
+  },
+  {
+   "t": 1102.48,
+   "text": "your computer. The backlash was strong"
+  },
+  {
+   "t": 1104.72,
+   "text": "enough that Microsoft eventually pulled"
+  },
+  {
+   "t": 1106.48,
+   "text": "the feature before launch. It eventually"
+  },
+  {
+   "t": 1108.88,
+   "text": "returned as an opt- out tool with"
+  },
+  {
+   "t": 1110.64,
+   "text": "encryption this time and stronger"
+  },
+  {
+   "t": 1112.08,
+   "text": "authentication. But even with these"
+  },
+  {
+   "t": 1114.0,
+   "text": "improvements, people are still very"
+  },
+  {
+   "t": 1115.76,
+   "text": "unsure about it. At this point, it's no"
+  },
+  {
+   "t": 1118.48,
+   "text": "longer about a single feature. When you"
+  },
+  {
+   "t": 1120.16,
+   "text": "combine the terrible user experience and"
+  },
+  {
+   "t": 1122.16,
+   "text": "growing privacy concerns, it's easy to"
+  },
+  {
+   "t": 1124.48,
+   "text": "see why people are exploring"
+  },
+  {
+   "t": 1125.84,
+   "text": "alternatives. Users who want more"
+  },
+  {
+   "t": 1128.24,
+   "text": "transparency and more control are"
+  },
+  {
+   "t": 1130.16,
+   "text": "choosing Linux. And those who want"
+  },
+  {
+   "t": 1132.24,
+   "text": "something just simple and stable are"
+  },
+  {
+   "t": 1133.84,
+   "text": "going to Mac OS. And don't get me wrong,"
+  },
+  {
+   "t": 1136.72,
+   "text": "Windows still dominates the consumer"
+  },
+  {
+   "t": 1138.4,
+   "text": "market, but it's slowly losing market"
+  },
+  {
+   "t": 1140.32,
+   "text": "share."
+  },
+  {
+   "t": 1143.64,
+   "text": ">> [music]"
+  },
+  {
+   "t": 1144.16,
+   "text": ">> Pavan Davaluri, president of Windows and"
+  },
+  {
+   "t": 1146.64,
+   "text": "Devices, publicly acknowledged the"
+  },
+  {
+   "t": 1148.32,
+   "text": "criticism. In a tweet, he listed"
+  },
+  {
+   "t": 1150.24,
+   "text": "reliability and performance issues and"
+  },
+  {
+   "t": 1152.16,
+   "text": "ease of use issues are areas that need"
+  },
+  {
+   "t": 1154.08,
+   "text": "attention. The reaction, yet again,"
+  },
+  {
+   "t": 1156.88,
+   "text": "wasn't very kind."
+  },
+  {
+   "t": 1160.64,
+   "text": "In the end, this story is less about"
+  },
+  {
+   "t": 1162.8,
+   "text": "Windows changing and more about"
+  },
+  {
+   "t": 1164.4,
+   "text": "Microsoft's priorities. The company"
+  },
+  {
+   "t": 1166.64,
+   "text": "found a model that maximizes shareholder"
+  },
+  {
+   "t": 1168.56,
+   "text": "value, but it comes at the cost of the"
+  },
+  {
+   "t": 1170.16,
+   "text": "user experience. So the real question is"
+  },
+  {
+   "t": 1172.8,
+   "text": "whether Microsoft is willing to put"
+  },
+  {
+   "t": 1174.32,
+   "text": "users first, even if that means earning"
+  },
+  {
+   "t": 1176.32,
+   "text": "a little less. But as Linux software"
+  },
+  {
+   "t": 1178.56,
+   "text": "compatibility improves, [music]"
+  },
+  {
+   "t": 1180.24,
+   "text": "especially for games, more users will"
+  },
+  {
+   "t": 1182.56,
+   "text": "migrate if things keep going. But it"
+  },
+  {
+   "t": 1184.8,
+   "text": "will be a long time until Windows is"
+  },
+  {
+   "t": 1186.4,
+   "text": "dethroned. So to all the Windows users"
+  },
+  {
+   "t": 1189.36,
+   "text": "out there, what's your take on this? Do"
+  },
+  {
+   "t": 1191.52,
+   "text": "you feel that Microsoft has pushed too"
+  },
+  {
+   "t": 1193.44,
+   "text": "far? For me, I sweared by Windows for"
+  },
+  {
+   "t": 1196.56,
+   "text": "the longest time, but I begrudgingly"
+  },
+  {
+   "t": 1198.24,
+   "text": "made the move to Mac OS when the M2"
+  },
+  {
+   "t": 1200.32,
+   "text": "generation came out. And frankly,"
+  },
+  {
+   "t": 1202.56,
+   "text": "besides some strange UI decisions,"
+  },
+  {
+   "t": 1204.56,
+   "text": "[music] it's been pretty smooth sailing."
+  },
+  {
+   "t": 1206.0,
+   "text": "And it's worth not feeling like you're"
+  },
+  {
+   "t": 1207.36,
+   "text": "being spied on or having ads in your"
+  },
+  {
+   "t": 1209.12,
+   "text": "software. And it's clear that I'm not"
+  },
+  {
+   "t": 1210.96,
+   "text": "the only one."
+  },
+  {
+   "t": 1211.68,
+   "text": ">> There's an update for our switching to"
+  },
+  {
+   "t": 1213.12,
+   "text": "Apple video."
+  },
+  {
+   "t": 1214.0,
+   "text": ">> Oh, for one thing,"
+  },
+  {
+   "t": 1217.28,
+   "text": "this is still in my backpack"
+  },
+  {
+   "t": 1219.2,
+   "text": ">> still."
+  },
+  {
+   "t": 1220.0,
+   "text": ">> Still, okay, I switched by now."
+  },
+  {
+   "t": 1224.08,
+   "text": "Wait, what about second MacBook Pro?"
+  },
+  {
+   "t": 1227.04,
+   "text": ">> I bought this with my own money."
+  },
+  {
+   "t": 1231.04,
+   "text": "I have not bursted the laptop in like 8"
+  },
+  {
+   "t": 1233.28,
+   "text": "years."
+  },
+  {
+   "t": 1235.84,
+   "text": "I opened this piece of crap up, this"
+  },
+  {
+   "t": 1237.96,
+   "text": "[music] Windows garbage. The driver"
+  },
+  {
+   "t": 1240.72,
+   "text": "update literally failed. Bricked it. It"
+  },
+  {
+   "t": 1242.96,
+   "text": "took me like 2 hours to get it. And I"
+  },
+  {
+   "t": 1245.36,
+   "text": "was just like, \"Fuck this.\" And ordered"
+  },
+  {
+   "t": 1247.04,
+   "text": "a [music] MacBook."
+  },
+  {
+   "t": 1249.1,
+   "text": "[laughter]"
+  },
+  {
+   "t": 1251.36,
+   "text": "I can't think of many people on staff"
+  },
+  {
+   "t": 1253.92,
+   "text": "who in the past were more adamantly"
+  },
+  {
+   "t": 1257.84,
+   "text": "anti-Mac than this man."
+  },
+  {
+   "t": 1260.48,
+   "text": ">> So that is the crisis in Windows. How it"
+  },
+  {
+   "t": 1263.2,
+   "text": "went from a beloved operating system to"
+  },
+  {
+   "t": 1265.2,
+   "text": "an absolute dumpster fire littered with"
+  },
+  {
+   "t": 1267.04,
+   "text": "ads and AI slop and the reasons as to"
+  },
+  {
+   "t": 1269.6,
+   "text": "why Microsoft drove it in that"
+  },
+  {
+   "t": 1270.96,
+   "text": "direction. Anyway, that's about it from"
+  },
+  {
+   "t": 1273.2,
+   "text": "me. My name is Dogo and you've been"
+  },
+  {
+   "t": 1275.36,
+   "text": "watching Cold Fusion and I'll catch you"
+  },
+  {
+   "t": 1276.88,
+   "text": "again soon for the next episode. [music]"
+  },
+  {
+   "t": 1278.96,
+   "text": "Cheers guys. Have a good one."
+  },
+  {
+   "t": 1300.84,
+   "text": "[music]"
+  },
+  {
+   "t": 1305.28,
+   "text": "Co fusion. It's me thinking."
+  }
+ ]
+}
