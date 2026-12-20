@@ -505,3 +505,69 @@ These are named here so the script avoids them entirely.
    (F1.6); Harpending says "The latter body indicted no one." No document we
    read records a criminal charge against Arnold, Slack or Cooper over the
    diamond fraud.
+
+---
+
+## N. Second-reader verification pass — 20 December 2026
+
+A second reader (the main session) independently re-fetched the pages and read
+them by eye, to test the research pass rather than trust it. Method: full page
+JPEG from `tile.loc.gov` IIIF at 100%, cropped locally and magnified
+1.9–2.6x. Recorded here whether it confirmed, failed to reach, or corrected
+each line checked.
+
+**URLs re-tested.** `www.loc.gov/resource/sn83030272/1872-12-05/ed-1/?sp=1&fo=json`
+and `.../sn83030214/1872-11-27/ed-1/?sp=2&fo=json` both returned HTTP 200.
+The IIIF service answers for the NDNP identifier built from the ALTO segment
+path, e.g.
+`https://tile.loc.gov/image-services/iiif/service:ndnp:nn:batch_nn_brown_ver01:data:sn83030272:00206536147:1872121701:0632/full/pct:100/0/default.jpg`
+(that page is 5252 x 6824). Use this, not the `public:gdc:` identifiers, which
+point at other pages.
+
+**The machine OCR for the 17 December page is unusable** and this was confirmed
+directly: the strings "Reid", "8,000", "150,000" and "bearing game" are all
+absent from the full ALTO text, while "$150,000" is plainly legible on the
+scan at 2x (it is OCR'd as "(I.VIUli)"). This is why every load-bearing line in
+section E is marked **[eye-checked]**, and the mark is justified.
+
+### Confirmed by the second reader, read off the scan
+
+| Line | What was read |
+|---|---|
+| E-header | The column heading "WILLIAM M. LENT'S STORY. / HOW THE SHARPEST MAN IN CALIFORNIA WAS SOLD." — confirmed, *The Sun*, Tuesday 17 December 1872, page 1, column 1 |
+| E9 | "the value of $150,000 was placed upon them there and then by Tiffany" — confirmed |
+| E11 | "...of stones (valued at $150,000) ... was a dilemma" — confirmed |
+| E13 | "take $50,000 each" — confirmed |
+| E14 | "to Arnold on 6,250 shares ... $150,000 to be paid upon the..." — confirmed |
+| — | Slack's buy-out: "one of them, named Slack, would not go unless he could make some money out of what he had; and that they could buy him out for $100,000, his interest being one-fourth" — confirmed, and it corroborates Dodge's $100,000 to Slack at D1.6 from a second, independent speaker |
+| — | "60 pounds of diamonds, rubies, &c., of the value of $600,000" — confirmed |
+
+### NOT confirmed — **E20 must not be spoken**
+
+The second reader could not reach the "Mr. Reid ... about $8,000" sentence. What
+it did find at the Barlow location, in the column describing the weighing, is a
+*different* transaction: Janin's valuation at **Barlow's office**, not Barlow's
+house, reading
+
+> "...said it was [necessary for him to] know the value of the stones he had
+> brought to enable him to make his report. We weighed the stones, and (not
+> counting the rubies anything) the result was, at [rate illegible] about
+> $?0,000. Barlow was excited."
+
+The leading digit of that total is damaged on the scan and could not be read.
+
+This is **not a refutation** — Lent's account runs across several columns and
+the second reader did not read all of them. It is a failure to confirm, and the
+rule stands: *a figure that cannot be checked is not spoken.*
+
+**Ruling: the script is to be written so that nothing depends on E20.** The
+$150,000 Tiffany valuation (E9, F1.2, F2.2, and confirmed above) is solid and
+carries the same story beat without it. If E20 is wanted later, someone must
+find and photograph the sentence first.
+
+### E23 — still `OCR-UNCERTAIN`, now for a second reason
+
+The research pass read the weighing rate as "$[3].85 per carat". The second
+reader, at 1.9x, read the same place as "$35 per carat". **Two readers, two
+readings.** Neither is reliable; the line stays unusable and the rate is not
+spoken. Recorded because the disagreement is itself the evidence.
