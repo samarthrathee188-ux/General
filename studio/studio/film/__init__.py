@@ -15,9 +15,12 @@ from .build import (
 )
 from .cards import CardStyle, data_card, title_card
 from .narrate import NarrationError, Track, speak, speak_all, wav_seconds
-from .script import Beat, FilmScript, ScriptError, check, load, parse
+from .script import (
+    Beat, FilmScript, ScriptError, check, load, parse, slideshow_warnings,
+)
 
 __all__ = [
+    "slideshow_warnings",
     "Beat", "BuildError", "CardStyle", "FilmScript", "FilmSpec",
     "NarrationError", "ScriptError", "Track",
     "apply_music", "beat_duration", "build_audio", "chapter_list", "check", "data_card",

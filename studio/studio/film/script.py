@@ -208,6 +208,90 @@ def _check_clip(b: Beat, root: Path) -> list[str]:
     return []
 
 
+# --------------------------------------------------- the slideshow detector ---
+# The laws below are ported from bang-motion (MIT, Bang Tutorial), whose
+# references/anti-ppt.md names the failure mode our first two films had:
+#
+#   "One image + one sentence per scene, changing every scene -> still a
+#    slideshow even if the camera moves."
+#   "Ken Burns as the only motion -> PPT."
+#   "No subject persisting between scenes: nothing is carried for the viewer."
+#
+# A script can satisfy every other rule in this file and still be a slideshow,
+# so these are measured from the beat list rather than left to judgement.
+# They are warnings, not errors: a film may have a good reason. But the
+# default must be that a slideshow is visible before it is rendered.
+
+STATIC_KINDS = frozenset({"statement", "quote", "stat", "delta"})
+RUN_LIMIT = 3            # consecutive beats on one component
+STATIC_SHARE = 0.55      # share of beats that are a still image or flat card
+MOTION_GAP_S = 180.0     # seconds a film may run with nothing that moves
+
+
+def _visual_kind(b: "Beat") -> str:
+    """What the viewer sees, collapsed to one word per beat."""
+    return b.component if b.kind == "gfx" else b.kind
+
+
+def slideshow_warnings(script: "FilmScript") -> list[str]:
+    """Measure the three slideshow signatures that this format can see."""
+    beats = [b for b in script.beats if b.kind != "title"]
+    if len(beats) < 6:
+        return []
+    out: list[str] = []
+
+    # 1. a run of one component. Four statements in a row is a deck.
+    run_start, run_kind, run = 0, _visual_kind(beats[0]), 1
+    runs: list[tuple[str, int, int]] = []
+    for i in range(1, len(beats) + 1):
+        kind = _visual_kind(beats[i]) if i < len(beats) else None
+        if kind == run_kind:
+            run += 1
+            continue
+        if run > RUN_LIMIT:
+            runs.append((run_kind, beats[run_start].index, run))
+        if i < len(beats):
+            run_start, run_kind, run = i, kind, 1
+    for kind, first, n in runs:
+        out.append(
+            f"beats {first}+: {n} '{kind}' beats in a row. Past {RUN_LIMIT} the "
+            f"viewer reads a deck, not a film; break the run with a different "
+            f"visual or carry one subject across them"
+        )
+
+    # 2. the share of the film that does not move.
+    static = sum(1 for b in beats if b.kind == "img" or _visual_kind(b) in STATIC_KINDS)
+    share = static / len(beats)
+    if share > STATIC_SHARE:
+        out.append(
+            f"{static} of {len(beats)} beats are a still or a flat card "
+            f"({share:.0%}); above {STATIC_SHARE:.0%} the film reads as a "
+            f"slideshow with lighting. Give some of them a camera move "
+            f"(studio/parallax.py) or a graphic that builds"
+        )
+
+    # 3. a long stretch with nothing moving in it.
+    wpm = MEASURED_WPM
+    gap, gap_from, elapsed = 0.0, beats[0].index, 0.0
+    worst = (0.0, beats[0].index)
+    for b in beats:
+        secs = len(b.text.split()) / wpm * 60.0 if b.text else 2.0
+        elapsed += secs
+        if b.kind == "clip" or _visual_kind(b) in {"ledger", "bars", "timeline", "doc"}:
+            gap, gap_from = 0.0, b.index
+        else:
+            gap += secs
+            if gap > worst[0]:
+                worst = (gap, gap_from)
+    if worst[0] > MOTION_GAP_S:
+        out.append(
+            f"beats {worst[1]}+: {worst[0] / 60:.1f} minutes pass with nothing "
+            f"that moves or builds. Put a clip, a ledger, bars, a timeline or a "
+            f"document somewhere in that stretch"
+        )
+    return out
+
+
 def check(script: FilmScript, root: Path) -> list[str]:
     """Problems worth stopping for, before anything is rendered."""
     problems: list[str] = []

@@ -36,6 +36,7 @@ from studio.film import (  # noqa: E402
     mux,
     preflight,
     render_beat,
+    slideshow_warnings,
     speak,
     timeline,
     write_sidecars,
@@ -67,6 +68,7 @@ def cmd_check(a) -> int:
     root = Path(a.script).resolve().parent
     problems = check(script, root) + preflight()
     problems, warns = _split_warnings(problems)
+    warns += [f"warning: {w}" for w in slideshow_warnings(script)]
     for w in warns:
         print(f"  ! {w}")
 
