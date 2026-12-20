@@ -39,6 +39,12 @@ SUB_LANGS = "en,en-US,en-GB,en-orig"
 RETRIES = 4
 BACKOFF = 20.0          # seconds before the first retry, doubling after
 
+# Set by --cookies-from-browser. Signed-out requests from a home connection
+# get rate limited within a few dozen calls and stay limited for hours, which
+# no amount of backoff fixes. Sending the browser's own YouTube cookies makes
+# the requests ordinary signed-in ones and the limit mostly goes away.
+COOKIES_FROM: str | None = None
+
 
 class TranscriptError(Exception):
     """Something stopped a fetch that the caller should see, not swallow."""
@@ -86,6 +92,8 @@ def _ytdlp(args: list[str], *, timeout=300, retries=RETRIES) -> subprocess.Compl
     cmd = _ytdlp_cmd()
     pace = ["--sleep-requests", "1.0", "--retry-sleep", "http:exp=2:120",
             "--extractor-retries", "3"]
+    if COOKIES_FROM:
+        pace += ["--cookies-from-browser", COOKIES_FROM]
     wait = BACKOFF
     for attempt in range(retries + 1):
         try:
@@ -93,7 +101,19 @@ def _ytdlp(args: list[str], *, timeout=300, retries=RETRIES) -> subprocess.Compl
                                text=True, timeout=timeout)
         except subprocess.TimeoutExpired:
             raise TranscriptError(f"yt-dlp timed out after {timeout}s") from None
-        if not _rate_limited(r) or attempt == retries:
+        if not _rate_limited(r):
+            return r
+        if attempt == retries:
+            if not COOKIES_FROM:
+                raise TranscriptError(
+                    "YouTube is still rate limiting after "
+                    f"{retries} waits. Signed-out requests from one address get "
+                    "limited for hours, and waiting longer will not clear it.\n"
+                    "    Pass your browser's YouTube cookies instead:\n"
+                    "        --cookies-from-browser chrome   (or firefox, edge, brave)\n"
+                    "    That makes these ordinary signed-in requests. It uses your "
+                    "own account, so only do it on your own machine, and know that "
+                    "heavy automated use of any account can get that account limited.")
             return r
         nap = wait + random.uniform(0, wait * 0.3)
         print(f"    rate limited, waiting {nap:.0f}s "
@@ -248,13 +268,21 @@ def main(argv=None) -> int:
     c.add_argument("--force", action="store_true", help="refetch files already here")
     c.add_argument("--pause", type=float, default=3.0,
                    help="seconds between videos; raise it if you still see 429s")
+    c.add_argument("--cookies-from-browser", default=None, dest="cookies",
+                   metavar="BROWSER",
+                   help="chrome, firefox, edge or brave: send that browser's "
+                        "YouTube cookies, which clears most rate limiting")
     c.set_defaults(fn=cmd_channels)
     o = sub.add_parser("one", help="a single video")
     o.add_argument("video"); o.add_argument("--force", action="store_true")
+    o.add_argument("--cookies-from-browser", default=None, dest="cookies",
+                   metavar="BROWSER")
     o.set_defaults(fn=cmd_one)
     r = sub.add_parser("report", help="what is on disk")
     r.set_defaults(fn=cmd_report)
     a = ap.parse_args(argv)
+    global COOKIES_FROM
+    COOKIES_FROM = getattr(a, "cookies", None)
     try:
         return a.fn(a)
     except TranscriptError as e:

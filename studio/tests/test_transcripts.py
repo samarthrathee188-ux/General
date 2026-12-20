@@ -159,12 +159,15 @@ def test_a_429_is_retried_with_a_growing_wait(monkeypatch):
 
 
 def test_retries_are_bounded_so_a_run_cannot_hang_forever(monkeypatch):
+    """Bounded, and then it stops rather than waiting forever. Without
+    cookies it raises with advice; the bound is what is tested here."""
     calls, naps = [], []
     monkeypatch.setattr(subprocess, "run", lambda cmd, **kw: (
         calls.append(cmd),
         subprocess.CompletedProcess(cmd, 1, "", "HTTP Error 429: Too Many Requests"))[1])
     monkeypatch.setattr(T.time, "sleep", lambda s: naps.append(s))
     T._YTDLP = ["yt-dlp"]
+    T.COOKIES_FROM = "chrome"          # so it returns instead of advising
     r = T._ytdlp(["--version"], retries=2)
     assert r.returncode == 1
     assert len(calls) == 3        # the first try plus two retries
@@ -191,3 +194,72 @@ def test_every_run_is_paced(monkeypatch):
     T._YTDLP = ["yt-dlp"]
     T._ytdlp(["--version"])
     assert "--sleep-requests" in seen[0]
+
+
+# --------------------------------------------------------- browser cookies ---
+
+@pytest.fixture(autouse=True)
+def _forget_cookies():
+    T.COOKIES_FROM = None
+    yield
+    T.COOKIES_FROM = None
+
+
+def test_cookies_are_passed_to_yt_dlp_when_asked_for(monkeypatch):
+    seen = []
+    monkeypatch.setattr(subprocess, "run", lambda cmd, **kw: (
+        seen.append(list(cmd)), subprocess.CompletedProcess(cmd, 0, "", ""))[1])
+    T._YTDLP = ["yt-dlp"]
+    T.COOKIES_FROM = "chrome"
+    T._ytdlp(["--version"])
+    assert "--cookies-from-browser" in seen[0]
+    assert seen[0][seen[0].index("--cookies-from-browser") + 1] == "chrome"
+
+
+def test_no_cookies_are_sent_unless_asked(monkeypatch):
+    """Sending someone's account cookies is not a default."""
+    seen = []
+    monkeypatch.setattr(subprocess, "run", lambda cmd, **kw: (
+        seen.append(list(cmd)), subprocess.CompletedProcess(cmd, 0, "", ""))[1])
+    T._YTDLP = ["yt-dlp"]
+    T._ytdlp(["--version"])
+    assert "--cookies-from-browser" not in seen[0]
+
+
+def test_the_module_default_really_is_no_cookies():
+    """The test above resets COOKIES_FROM in a fixture, which would hide a
+    module that shipped with a browser set. Reload a pristine copy and look
+    at what it actually declares."""
+    import importlib
+    fresh = importlib.reload(importlib.import_module("transcripts"))
+    try:
+        assert fresh.COOKIES_FROM is None, (
+            f"the module ships with cookies set to {fresh.COOKIES_FROM!r}; "
+            f"reading someone's browser profile must be asked for, never assumed")
+    finally:
+        importlib.reload(fresh)
+
+
+def test_exhausted_retries_without_cookies_say_what_to_do(monkeypatch):
+    """Four waits totalling six minutes and still limited is not something to
+    report as a bare failure: waiting longer genuinely will not clear it."""
+    monkeypatch.setattr(subprocess, "run", lambda cmd, **kw:
+                        subprocess.CompletedProcess(cmd, 1, "", "HTTP Error 429"))
+    monkeypatch.setattr(T.time, "sleep", lambda s: None)
+    T._YTDLP = ["yt-dlp"]
+    with pytest.raises(T.TranscriptError) as e:
+        T._ytdlp(["--version"], retries=2)
+    msg = str(e.value)
+    assert "--cookies-from-browser" in msg
+    assert "your own machine" in msg
+
+
+def test_exhausted_retries_with_cookies_do_not_repeat_the_advice(monkeypatch):
+    """Advising cookies to someone already using them is noise."""
+    monkeypatch.setattr(subprocess, "run", lambda cmd, **kw:
+                        subprocess.CompletedProcess(cmd, 1, "", "HTTP Error 429"))
+    monkeypatch.setattr(T.time, "sleep", lambda s: None)
+    T._YTDLP = ["yt-dlp"]
+    T.COOKIES_FROM = "firefox"
+    r = T._ytdlp(["--version"], retries=1)
+    assert r.returncode == 1          # returned, not raised
