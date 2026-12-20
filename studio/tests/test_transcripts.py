@@ -1,0 +1,130 @@
+"""Tests for the transcript fetcher.
+
+None of these touch the network. What is tested is the part that actually
+broke on a real machine: pip puts yt-dlp.exe in a per-user Scripts directory
+that Windows leaves off PATH, so invoking it by name fails with a message
+that wrongly says it is not installed.
+"""
+from __future__ import annotations
+import json
+import subprocess
+import sys
+from pathlib import Path
+
+import pytest
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import transcripts as T  # noqa: E402
+
+
+@pytest.fixture(autouse=True)
+def _forget_resolution():
+    T._YTDLP = None
+    yield
+    T._YTDLP = None
+
+
+def _fake_run(ok_for):
+    """A subprocess.run that only succeeds for one command shape."""
+    seen = []
+
+    def run(cmd, **kw):
+        seen.append(list(cmd))
+        head = list(cmd)[: len(ok_for)]
+        if head == ok_for:
+            return subprocess.CompletedProcess(cmd, 0, "2026.12.12\n", "")
+        raise FileNotFoundError(cmd[0])
+
+    run.seen = seen            # type: ignore[attr-defined]
+    return run
+
+
+def test_module_invocation_is_preferred(monkeypatch):
+    """Running it as a module works whatever PATH says, so try that first."""
+    run = _fake_run([sys.executable, "-m", "yt_dlp"])
+    monkeypatch.setattr(subprocess, "run", run)
+    assert T._ytdlp_cmd() == [sys.executable, "-m", "yt_dlp"]
+    assert run.seen[0][:3] == [sys.executable, "-m", "yt_dlp"]
+
+
+def test_the_executable_still_works_when_the_module_is_not_importable(monkeypatch):
+    run = _fake_run(["yt-dlp"])
+    monkeypatch.setattr(subprocess, "run", run)
+    assert T._ytdlp_cmd() == ["yt-dlp"]
+
+
+def test_a_path_only_install_is_still_found(monkeypatch):
+    """The real Windows case: the module import fails but the exe is there."""
+    def run(cmd, **kw):
+        if list(cmd)[:3] == [sys.executable, "-m", "yt_dlp"]:
+            return subprocess.CompletedProcess(cmd, 1, "", "No module named yt_dlp")
+        return subprocess.CompletedProcess(cmd, 0, "2026.12.12\n", "")
+    monkeypatch.setattr(subprocess, "run", run)
+    assert T._ytdlp_cmd() == ["yt-dlp"]
+
+
+def test_a_genuinely_missing_yt_dlp_names_the_interpreter_to_install_into(monkeypatch):
+    """The old message said 'pip install -U yt-dlp', which on a machine with
+    several Pythons installs it somewhere this script cannot see."""
+    def run(cmd, **kw):
+        raise FileNotFoundError(cmd[0])
+    monkeypatch.setattr(subprocess, "run", run)
+    with pytest.raises(T.TranscriptError) as e:
+        T._ytdlp_cmd()
+    assert sys.executable in str(e.value)
+    assert "-m pip install -U yt-dlp" in str(e.value)
+
+
+def test_the_resolution_is_remembered(monkeypatch):
+    run = _fake_run([sys.executable, "-m", "yt_dlp"])
+    monkeypatch.setattr(subprocess, "run", run)
+    T._ytdlp_cmd(); T._ytdlp_cmd(); T._ytdlp_cmd()
+    assert len(run.seen) == 1, "resolved once, not on every call"
+
+
+def test_a_timeout_is_reported_not_swallowed(monkeypatch):
+    T._YTDLP = ["yt-dlp"]
+    def run(cmd, **kw):
+        raise subprocess.TimeoutExpired(cmd, 300)
+    monkeypatch.setattr(subprocess, "run", run)
+    with pytest.raises(T.TranscriptError) as e:
+        T._ytdlp(["--version"])
+    assert "timed out" in str(e.value)
+
+
+def test_top_videos_drops_shorts_and_ranks_by_views(monkeypatch):
+    T._YTDLP = ["yt-dlp"]
+    payload = {"entries": [
+        {"id": "a", "title": "long quiet", "view_count": 10, "duration": 1200},
+        {"id": "b", "title": "a short", "view_count": 9_000_000, "duration": 45},
+        {"id": "c", "title": "long loud", "view_count": 500, "duration": 1500},
+    ]}
+    monkeypatch.setattr(subprocess, "run", lambda cmd, **kw:
+                        subprocess.CompletedProcess(cmd, 0, json.dumps(payload), ""))
+    rows = T.top_videos("@Someone", 5)
+    assert [r["id"] for r in rows] == ["c", "a"], rows
+
+
+def test_a_channel_lookup_failure_names_the_channel(monkeypatch):
+    T._YTDLP = ["yt-dlp"]
+    monkeypatch.setattr(subprocess, "run", lambda cmd, **kw:
+                        subprocess.CompletedProcess(cmd, 1, "", "ERROR: no such channel"))
+    with pytest.raises(T.TranscriptError) as e:
+        T.top_videos("@Nobody", 3)
+    assert "@Nobody" in str(e.value)
+
+
+def test_an_existing_transcript_is_not_refetched(tmp_path, monkeypatch):
+    monkeypatch.setattr(T, "OUT", tmp_path)
+    (tmp_path / "abc.json").write_text("{}")
+    called = []
+    monkeypatch.setattr(T, "_ytdlp", lambda *a, **k: called.append(a))
+    assert T.fetch("abc") is None
+    assert called == []
+
+
+def test_the_default_channel_list_is_handles_not_names():
+    """A name can resolve to a copycat channel; a handle cannot."""
+    assert T.CHANNELS
+    assert all(h.startswith("@") for h in T.CHANNELS), T.CHANNELS
+    assert len(set(T.CHANNELS)) == len(T.CHANNELS)

@@ -37,14 +37,39 @@ class TranscriptError(Exception):
     """Something stopped a fetch that the caller should see, not swallow."""
 
 
+def _ytdlp_cmd() -> list[str]:
+    """How to invoke yt-dlp on this machine.
+
+    pip installs `yt-dlp.exe` into a per-user Scripts directory that Windows
+    often leaves off PATH, and says so in a warning most people scroll past.
+    Running it as a module works whatever PATH says, so prefer that and only
+    fall back to the executable. Resolved once and remembered.
+    """
+    global _YTDLP
+    if _YTDLP is not None:
+        return _YTDLP
+    for cmd in ([sys.executable, "-m", "yt_dlp"], ["yt-dlp"]):
+        try:
+            r = subprocess.run([*cmd, "--version"], capture_output=True,
+                               text=True, timeout=60)
+        except (FileNotFoundError, subprocess.TimeoutExpired):
+            continue
+        if r.returncode == 0:
+            _YTDLP = cmd
+            return cmd
+    raise TranscriptError(
+        "yt-dlp is not available. Install it into the Python you are running "
+        f"this with:\n    {sys.executable} -m pip install -U yt-dlp")
+
+
+_YTDLP: list[str] | None = None
+
+
 def _ytdlp(args: list[str], *, timeout=300) -> subprocess.CompletedProcess:
-    exe = "yt-dlp"
+    cmd = _ytdlp_cmd()
     try:
-        return subprocess.run([exe, *args], capture_output=True, text=True,
+        return subprocess.run([*cmd, *args], capture_output=True, text=True,
                               timeout=timeout)
-    except FileNotFoundError:
-        raise TranscriptError(
-            "yt-dlp is not installed. Run:  pip install -U yt-dlp") from None
     except subprocess.TimeoutExpired:
         raise TranscriptError(f"yt-dlp timed out after {timeout}s") from None
 
