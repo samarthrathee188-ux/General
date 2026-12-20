@@ -571,3 +571,51 @@ The research pass read the weighing rate as "$[3].85 per carat". The second
 reader, at 1.9x, read the same place as "$35 per carat". **Two readers, two
 readings.** Neither is reliable; the line stays unusable and the rate is not
 spoken. Recorded because the disagreement is itself the evidence.
+
+### Corrections and additions from the second-reader pass
+
+Read directly off `images/04-sun-1872-12-09-swindlers-profits.jpg` at 1:1,
+*The Sun*, 9 December 1872, the column headed "THE SWINDLERS' PROFITS":
+
+**N1 — D1.6 was quoted with an ellipsis that removed the explanation.** The
+full sentence reads: "He puts the amount paid to Slack, $100,000, and that
+paid to Arnold, $550,000, **with some other small amounts**, making the total
+loss for some and gain for others not far from $750,000. Estimated expenses
+of the enterprise, time, travel, and salt, $50,000. Profits, $700,000."
+The hundred thousand dollars that appeared to be missing is accounted for in
+the dispatch, as "some other small amounts". **Any claim that Dodge's
+arithmetic does not close is false and must not be made.**
+
+**N2 — what the bag actually held** (same column, the paragraph immediately
+above the profits): "The big bag of garnets in the Bank of California proved
+to be of no account. They were poor spinals, some rubies, and many ordinary
+garnets. What was said to be a 108-carat diamond proved to be a bit of
+crystal, and the issue of a second edition of Monte Cristos was indefinitely
+postponed." **This qualifies the "every stone was genuine" framing**: the
+stones Tiffany valued were genuine, but the larger deposited parcel was
+largely poor goods and its most impressive single object was crystal.
+
+**N3 — Dodge's counterfactual** (same column): he "is of the opinion that all
+the money which was to be made had already been secured, and that even had
+Clarence King not reported as he did, it would have made no greater profit
+for the projectors of the enterprise, as the stock in the new companies was
+to be paid from earnings". Not used in the script, but recorded.
+
+Read directly off `images/02-tribune-1872-11-27-swindle-exposed.jpg` at 1:1,
+*New-York Tribune*, 27 November 1872:
+
+**N4 — who carried the loss**, verbatim: "All the stock thus far sold is still
+held by W. C. Ralston, at the Bank of California, and the original
+incorporators will assume the entire loss from the operations of the Company."
+This is better evidence for "the public lost nothing" than I22 (the memoir),
+and it is contemporaneous. The same column gives the board's resolution "that
+the fraud be at once and fully exposed, in order that the public may be
+protected", that no more stock be issued or transferred, and that the
+corporation be dissolved as soon as practicable.
+
+**N5 — the company's name as the Tribune printed it that day:** "the San
+Francisco and New-York Commercial and Mining Company". Note the word order
+differs from the form at K; three variants of the name are now on record.
+
+**N6 — King's survey party, named in the same column:** "Mr. King, D. D.
+Colton, Surveyor Bost, and Mr. Fry".
