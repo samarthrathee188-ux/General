@@ -128,3 +128,66 @@ def test_the_default_channel_list_is_handles_not_names():
     assert T.CHANNELS
     assert all(h.startswith("@") for h in T.CHANNELS), T.CHANNELS
     assert len(set(T.CHANNELS)) == len(T.CHANNELS)
+
+
+# ---------------------------------------------------- the rate-limit fixes ---
+
+def test_only_real_english_tracks_are_requested():
+    """'en.*' also matches every machine translation YouTube offers - en-ar,
+    en-bg, en-zh-Hans - so one video became a dozen requests and a whole run
+    was rate-limited within a minute. That is what this guards."""
+    assert ".*" not in T.SUB_LANGS
+    for lang in T.SUB_LANGS.split(","):
+        assert lang.startswith("en"), lang
+        assert lang.count("-") <= 1, f"{lang} looks like a translation pair"
+
+
+def test_a_429_is_retried_with_a_growing_wait(monkeypatch):
+    calls, naps = [], []
+    def run(cmd, **kw):
+        calls.append(cmd)
+        code = 1 if len(calls) < 3 else 0
+        err = "ERROR: HTTP Error 429: Too Many Requests" if code else ""
+        return subprocess.CompletedProcess(cmd, code, "", err)
+    monkeypatch.setattr(subprocess, "run", run)
+    monkeypatch.setattr(T.time, "sleep", lambda s: naps.append(s))
+    T._YTDLP = ["yt-dlp"]
+    r = T._ytdlp(["--version"])
+    assert r.returncode == 0
+    assert len(calls) == 3, "gave up instead of waiting the limit out"
+    assert naps[1] > naps[0], f"the wait must grow: {naps}"
+
+
+def test_retries_are_bounded_so_a_run_cannot_hang_forever(monkeypatch):
+    calls, naps = [], []
+    monkeypatch.setattr(subprocess, "run", lambda cmd, **kw: (
+        calls.append(cmd),
+        subprocess.CompletedProcess(cmd, 1, "", "HTTP Error 429: Too Many Requests"))[1])
+    monkeypatch.setattr(T.time, "sleep", lambda s: naps.append(s))
+    T._YTDLP = ["yt-dlp"]
+    r = T._ytdlp(["--version"], retries=2)
+    assert r.returncode == 1
+    assert len(calls) == 3        # the first try plus two retries
+    assert len(naps) == 2
+
+
+def test_an_ordinary_failure_is_not_retried(monkeypatch):
+    """Only a 429 means 'slow down'. Retrying a 404 just wastes a minute."""
+    calls, naps = [], []
+    monkeypatch.setattr(subprocess, "run", lambda cmd, **kw: (
+        calls.append(cmd),
+        subprocess.CompletedProcess(cmd, 1, "", "ERROR: HTTP Error 404: Not Found"))[1])
+    monkeypatch.setattr(T.time, "sleep", lambda s: naps.append(s))
+    T._YTDLP = ["yt-dlp"]
+    T._ytdlp(["--version"])
+    assert len(calls) == 1 and naps == []
+
+
+def test_every_run_is_paced(monkeypatch):
+    """yt-dlp is told to space its own requests, whatever else happens."""
+    seen = []
+    monkeypatch.setattr(subprocess, "run", lambda cmd, **kw: (
+        seen.append(list(cmd)), subprocess.CompletedProcess(cmd, 0, "", ""))[1])
+    T._YTDLP = ["yt-dlp"]
+    T._ytdlp(["--version"])
+    assert "--sleep-requests" in seen[0]

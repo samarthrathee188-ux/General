@@ -17,7 +17,7 @@ date, and the transcript as timed segments. That is enough to measure where a
 hook lands, how long a curiosity gap is held, and how fast the words go.
 """
 from __future__ import annotations
-import argparse, json, re, subprocess, sys, tempfile
+import argparse, json, random, re, subprocess, sys, tempfile, time
 from datetime import datetime
 from pathlib import Path
 
@@ -27,10 +27,17 @@ OUT = ROOT / "research" / "transcripts"
 # The channels the films are measured against. Handles, not names, so the
 # lookup cannot drift onto a copycat channel with a similar title.
 CHANNELS = [
-    "@MagnatesMedia", "@FernTV", "@Jamesjani", "@ColdFusion",
+    "@MagnatesMedia", "@fern-tv", "@Jamesjani", "@ColdFusion",
     "@BusinessCasual", "@LogicallyAnswered", "@TheInfographicsShow",
-    "@NewMoney", "@ModernMBA", "@HowMoneyWorks",
+    "@newmoneyyoutube", "@ModernMBA", "@HowMoneyWorks",
 ]
+
+# Only real English tracks. "en.*" also matches every machine translation
+# YouTube offers - en-ar, en-bg, en-zh-Hans and dozens more - so one video
+# became a dozen requests and the whole run was rate-limited within a minute.
+SUB_LANGS = "en,en-US,en-GB,en-orig"
+RETRIES = 4
+BACKOFF = 20.0          # seconds before the first retry, doubling after
 
 
 class TranscriptError(Exception):
@@ -65,13 +72,35 @@ def _ytdlp_cmd() -> list[str]:
 _YTDLP: list[str] | None = None
 
 
-def _ytdlp(args: list[str], *, timeout=300) -> subprocess.CompletedProcess:
+def _rate_limited(r: subprocess.CompletedProcess) -> bool:
+    return "429" in (r.stderr or "") or "Too Many Requests" in (r.stderr or "")
+
+
+def _ytdlp(args: list[str], *, timeout=300, retries=RETRIES) -> subprocess.CompletedProcess:
+    """Run yt-dlp, waiting out YouTube's rate limit rather than losing the video.
+
+    A 429 is not a failure, it is a request to slow down. Backing off and
+    retrying turns a run that lost half its videos into one that takes longer
+    and keeps them.
+    """
     cmd = _ytdlp_cmd()
-    try:
-        return subprocess.run([*cmd, *args], capture_output=True, text=True,
-                              timeout=timeout)
-    except subprocess.TimeoutExpired:
-        raise TranscriptError(f"yt-dlp timed out after {timeout}s") from None
+    pace = ["--sleep-requests", "1.0", "--retry-sleep", "http:exp=2:120",
+            "--extractor-retries", "3"]
+    wait = BACKOFF
+    for attempt in range(retries + 1):
+        try:
+            r = subprocess.run([*cmd, *pace, *args], capture_output=True,
+                               text=True, timeout=timeout)
+        except subprocess.TimeoutExpired:
+            raise TranscriptError(f"yt-dlp timed out after {timeout}s") from None
+        if not _rate_limited(r) or attempt == retries:
+            return r
+        nap = wait + random.uniform(0, wait * 0.3)
+        print(f"    rate limited, waiting {nap:.0f}s "
+              f"(attempt {attempt + 1} of {retries})", flush=True)
+        time.sleep(nap)
+        wait *= 2
+    return r
 
 
 def top_videos(handle: str, n: int) -> list[dict]:
@@ -107,7 +136,7 @@ def fetch(video_id: str, *, force=False) -> Path | None:
         return None
     with tempfile.TemporaryDirectory() as td:
         r = _ytdlp(["--skip-download", "--write-auto-sub", "--write-sub",
-                    "--sub-lang", "en.*", "--sub-format", "json3",
+                    "--sub-lang", SUB_LANGS, "--sub-format", "json3",
                     "--write-info-json", "--no-warnings",
                     "-o", str(Path(td) / "%(id)s.%(ext)s"),
                     f"https://www.youtube.com/watch?v={video_id}"], timeout=300)
@@ -156,7 +185,9 @@ def cmd_channels(a) -> int:
             print(f"  ! {e}"); failed += 1; continue
         if not vids:
             print("  ! no long-form videos found"); failed += 1; continue
-        for v in vids:
+        for i, v in enumerate(vids):
+            if i:
+                time.sleep(a.pause)
             try:
                 p = fetch(v["id"], force=a.force)
             except TranscriptError as e:
@@ -215,6 +246,8 @@ def main(argv=None) -> int:
     c.add_argument("handles", nargs="*", help="@handles; default is the measured list")
     c.add_argument("--per", type=int, default=5, help="videos per channel (default 5)")
     c.add_argument("--force", action="store_true", help="refetch files already here")
+    c.add_argument("--pause", type=float, default=3.0,
+                   help="seconds between videos; raise it if you still see 429s")
     c.set_defaults(fn=cmd_channels)
     o = sub.add_parser("one", help="a single video")
     o.add_argument("video"); o.add_argument("--force", action="store_true")
