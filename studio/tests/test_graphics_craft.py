@@ -87,23 +87,24 @@ def bars(**extra):
 
 
 # ------------------------------------------------------------ part 1a: wpm ---
-def test_filmspec_wpm_is_the_measured_173_1():
+def test_filmspec_wpm_is_the_measured_rate_of_the_current_narrator():
     from studio.film.build import FilmSpec
-    assert FilmSpec().wpm == 173.1
+    assert FilmSpec().wpm == 197.7
 
 
 def test_script_estimate_uses_the_same_rate():
     from studio.film.script import parse
     s = parse("## A\n\n[card: x]\n" + ("word " * 173) + "\n")
-    # 173 words at 173.1 wpm = 59.97 s; at 179 it would be 58.0 s
-    assert abs(s.estimated_minutes * 60 - 173 / 173.1 * 60) < 0.01
+    # 173 words at 197.7 wpm = 52.5 s; at the old 173.1 it would have been 60.0 s
+    assert abs(s.estimated_minutes * 60 - 173 / 197.7 * 60) < 0.01
 
 
 def test_claude_md_states_the_measured_rate():
     text = (Path(__file__).resolve().parents[2] / "CLAUDE.md").read_text()
-    assert "**173.1 words per minute**" in text
+    # the rate that matters is the one of the voice actually narrating
+    assert "197.7 words per\n  minute**" in text or "**197.7 words per minute**" in text
+    assert "en_US-ryan-high" in text
     assert "179 words per minute" not in text
-    assert "en_US-lessac-medium" in text
 
 
 # ----------------------------------------------- part 1b: lacquer is spent ---

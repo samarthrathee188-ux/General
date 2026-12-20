@@ -36,7 +36,10 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 DIRECTIVE = re.compile(r"^\[(img|card|title|gfx|clip)\s*:\s*(.+?)\]\s*$", re.I)
-MEASURED_WPM = 173.1   # Piper en_US-lessac-medium over the full 3,584-word video-one script
+MEASURED_WPM = 197.7   # Piper en_US-ryan-high over the full 3,937-word video-two script
+# 173.1 was the rate of en_US-lessac-medium, the voice before ryan-high. Keeping it
+# made check over-estimate every film by about 14%: video two was called 22.7 min
+# and came out at 21:15. Re-measure and change this if the narrator changes again.
 
 
 def _gfx_components() -> frozenset:
@@ -89,7 +92,7 @@ class FilmScript:
     @property
     def estimated_minutes(self) -> float:
         # Measured: piper en_US-lessac-medium at default settings runs
-        # 173.1 wpm, measured over the full 3,584-word video-one script.
+        # 197.7 wpm, measured over the full 3,937-word video-two script.
         # Real durations replace this as soon as the narration is generated.
         return self.words / MEASURED_WPM
 
