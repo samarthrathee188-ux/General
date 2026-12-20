@@ -1,0 +1,3238 @@
+{
+ "id": "eXXwN_TDdLU",
+ "title": "Why Building AI Data Centres Isn’t Working Anymore",
+ "channel": "ColdFusion",
+ "channel_id": "UC4QZ_LsYcvcq7qOsOhpAX4A",
+ "views": 1653597,
+ "seconds": 1635,
+ "upload_date": "20260608",
+ "fetched": "2026-12-20T16:57:56+05:30",
+ "has_captions": true,
+ "words": 4804,
+ "segments": [
+  {
+   "t": 0.0,
+   "text": "Hi. Welcome to another episode of"
+  },
+  {
+   "t": 2.08,
+   "text": "ColdFusion. $650 billion."
+  },
+  {
+   "t": 5.72,
+   "text": "That's the amount four tech companies"
+  },
+  {
+   "t": 7.52,
+   "text": "were expected to spend in 2026 alone for"
+  },
+  {
+   "t": 10.56,
+   "text": "new data centers."
+  },
+  {
+   "t": 11.79,
+   "text": ">> [music]"
+  },
+  {
+   "t": 12.24,
+   "text": ">> To put $650 billion into perspective,"
+  },
+  {
+   "t": 15.2,
+   "text": "stack that amount in a $100 bills and"
+  },
+  {
+   "t": 17.44,
+   "text": "the pile would rise 710 km, clearing the"
+  },
+  {
+   "t": 20.76,
+   "text": "orbit of the International Space Station"
+  },
+  {
+   "t": 22.44,
+   "text": "by over 300 km. And the plan is to get"
+  },
+  {
+   "t": 25.44,
+   "text": "this number up to 9 trillion by 2030."
+  },
+  {
+   "t": 29.04,
+   "text": "And yet with so much money allocated to"
+  },
+  {
+   "t": 31.0,
+   "text": "this, nearly half of the data centers"
+  },
+  {
+   "t": 32.96,
+   "text": "planned to open in the US this year have"
+  },
+  {
+   "t": 34.92,
+   "text": "already been delayed or canceled"
+  },
+  {
+   "t": 36.52,
+   "text": "outright. According to a report by"
+  },
+  {
+   "t": 38.44,
+   "text": "Bloomberg, around 140 data center"
+  },
+  {
+   "t": 40.96,
+   "text": "projects were supposed to open in the US"
+  },
+  {
+   "t": 42.84,
+   "text": "this year. Together, they represent"
+  },
+  {
+   "t": 44.88,
+   "text": "roughly 12 gigawatts of computing power,"
+  },
+  {
+   "t": 47.16,
+   "text": "enough energy to power 9 million homes."
+  },
+  {
+   "t": 49.76,
+   "text": "But there's a problem. So far, a third"
+  },
+  {
+   "t": 52.64,
+   "text": "of them are actually being built. The"
+  },
+  {
+   "t": 54.44,
+   "text": "rest just sits entirely on paper, press"
+  },
+  {
+   "t": 56.84,
+   "text": "releases and announcements."
+  },
+  {
+   "t": 58.3,
+   "text": ">> [music]"
+  },
+  {
+   "t": 58.52,
+   "text": ">> In another report by the Financial"
+  },
+  {
+   "t": 60.12,
+   "text": "Times, the data centers that are"
+  },
+  {
+   "t": 61.84,
+   "text": "actually being built will likely face"
+  },
+  {
+   "t": 63.56,
+   "text": "major delays. The companies involved in"
+  },
+  {
+   "t": 66.12,
+   "text": "building them may deny that there are"
+  },
+  {
+   "t": 67.8,
+   "text": "any delays, but satellite imagery says"
+  },
+  {
+   "t": 70.16,
+   "text": "otherwise."
+  },
+  {
+   "t": 71.24,
+   "text": ">> But if you go and look at Microsoft, for"
+  },
+  {
+   "t": 72.84,
+   "text": "example, none of the data centers that"
+  },
+  {
+   "t": 74.88,
+   "text": "they have announced have broken ground"
+  },
+  {
+   "t": 76.68,
+   "text": "since 2023 have actually been finished."
+  },
+  {
+   "t": 81.08,
+   "text": "The Fairwater data centers, they are"
+  },
+  {
+   "t": 83.48,
+   "text": "con- they've said that that was fully"
+  },
+  {
+   "t": 84.96,
+   "text": "complete. It's not even half complete."
+  },
+  {
+   "t": 87.24,
+   "text": "It's one of the strangest things I've"
+  },
+  {
+   "t": 89.04,
+   "text": "seen in history."
+  },
+  {
+   "t": 90.04,
+   "text": ">> But beyond just the completion issue,"
+  },
+  {
+   "t": 91.88,
+   "text": "the general public hates data centers."
+  },
+  {
+   "t": 94.64,
+   "text": "Between infrasound noise making people"
+  },
+  {
+   "t": 96.64,
+   "text": "sick, polluted water, higher energy"
+  },
+  {
+   "t": 98.88,
+   "text": "costs,"
+  },
+  {
+   "t": 99.56,
+   "text": ">> [music]"
+  },
+  {
+   "t": 99.6,
+   "text": ">> and a myriad of other problems, people"
+  },
+  {
+   "t": 101.64,
+   "text": "have had enough. Because who's actually"
+  },
+  {
+   "t": 103.68,
+   "text": "paying the price? Not the shareholders,"
+  },
+  {
+   "t": 106.04,
+   "text": "not the companies collecting tax breaks."
+  },
+  {
+   "t": 108.04,
+   "text": "It's ordinary people, homeowners,"
+  },
+  {
+   "t": 110.48,
+   "text": "families,"
+  },
+  {
+   "t": 111.35,
+   "text": ">> [music]"
+  },
+  {
+   "t": 111.48,
+   "text": ">> communities, those who happen to live a"
+  },
+  {
+   "t": 113.56,
+   "text": "few hundred meters from one of these"
+  },
+  {
+   "t": 115.08,
+   "text": "facilities. They never got much say in"
+  },
+  {
+   "t": 117.0,
+   "text": "the matter."
+  },
+  {
+   "t": 118.08,
+   "text": "So, here's the question. If the world is"
+  },
+  {
+   "t": 119.84,
+   "text": "spending so much money on AI"
+  },
+  {
+   "t": 121.36,
+   "text": "infrastructure, how is it possible that"
+  },
+  {
+   "t": 123.4,
+   "text": "that very infrastructure itself is"
+  },
+  {
+   "t": 125.24,
+   "text": "falling apart before it even gets built?"
+  },
+  {
+   "t": 127.6,
+   "text": "And is this finally the sign that many"
+  },
+  {
+   "t": 129.6,
+   "text": "have been predicting?"
+  },
+  {
+   "t": 131.2,
+   "text": "Let's get into it."
+  },
+  {
+   "t": 132.97,
+   "text": ">> [music]"
+  },
+  {
+   "t": 133.96,
+   "text": ">> You are watching ColdFusionTV."
+  },
+  {
+   "t": 138.21,
+   "text": ">> [music]"
+  },
+  {
+   "t": 140.92,
+   "text": ">> I love to hear your perspective, not on"
+  },
+  {
+   "t": 142.24,
+   "text": "the spend, but on the return needed to"
+  },
+  {
+   "t": 144.76,
+   "text": "make those numbers work."
+  },
+  {
+   "t": 146.28,
+   "text": ">> They'll never get it."
+  },
+  {
+   "t": 148.8,
+   "text": "Yeah, they're they're they're just"
+  },
+  {
+   "t": 149.96,
+   "text": "away that money."
+  },
+  {
+   "t": 153.84,
+   "text": "Right, we're going to spend a trillion"
+  },
+  {
+   "t": 155.28,
+   "text": "dollars cuz we need all this data center"
+  },
+  {
+   "t": 157.44,
+   "text": "capacity. Some of them are spending more"
+  },
+  {
+   "t": 159.6,
+   "text": "cash than they have available."
+  },
+  {
+   "t": 161.28,
+   "text": ">> They're away the money at"
+  },
+  {
+   "t": 162.48,
+   "text": "scale."
+  },
+  {
+   "t": 164.16,
+   "text": "It's hard to do, right? But"
+  },
+  {
+   "t": 166.37,
+   "text": ">> [laughter]"
+  },
+  {
+   "t": 167.96,
+   "text": ">> When the AI boom exploded into public"
+  },
+  {
+   "t": 169.65,
+   "text": "[music] consciousness with ChatGPT in"
+  },
+  {
+   "t": 171.44,
+   "text": "late 2022, the race to build the"
+  },
+  {
+   "t": 173.56,
+   "text": "underlying infrastructure became almost"
+  },
+  {
+   "t": 176.08,
+   "text": "frenzied. Data centers became the"
+  },
+  {
+   "t": 178.24,
+   "text": "hottest asset class on the planet."
+  },
+  {
+   "t": 179.96,
+   "text": "Investors poured in and governments"
+  },
+  {
+   "t": 181.88,
+   "text": "competed."
+  },
+  {
+   "t": 183.28,
+   "text": "Nowhere was the build-out more intense"
+  },
+  {
+   "t": 185.08,
+   "text": "than the United [music] States. Last"
+  },
+  {
+   "t": 186.96,
+   "text": "year, it was estimated that 92% of US"
+  },
+  {
+   "t": 189.88,
+   "text": "GDP growth came from data center"
+  },
+  {
+   "t": 192.24,
+   "text": "spending. If you remove AI"
+  },
+  {
+   "t": 193.96,
+   "text": "infrastructure, the rest of the economy"
+  },
+  {
+   "t": 195.92,
+   "text": "grew by 0.1%."
+  },
+  {
+   "t": 198.52,
+   "text": "That's why the stock market skyrocketing"
+  },
+  {
+   "t": 200.28,
+   "text": "felt so out of touch."
+  },
+  {
+   "t": 202.2,
+   "text": "And to give you an idea of where we're"
+  },
+  {
+   "t": 203.68,
+   "text": "at, the shoe company Allbirds recently"
+  },
+  {
+   "t": 206.24,
+   "text": "announced that they're pivoting to focus"
+  },
+  {
+   "t": 207.88,
+   "text": "on leasing AI data center equipment. It"
+  },
+  {
+   "t": 210.24,
+   "text": "made no sense, but their stock rallied"
+  },
+  {
+   "t": 212.48,
+   "text": "580% as a result. All the signs are"
+  },
+  {
+   "t": 215.6,
+   "text": "here. Data centers are in vogue."
+  },
+  {
+   "t": 218.64,
+   "text": "The pitch was simple. AI gets smarter"
+  },
+  {
+   "t": 220.88,
+   "text": "the more computing power you give it."
+  },
+  {
+   "t": 222.68,
+   "text": "Computing power [music] comes from data"
+  },
+  {
+   "t": 224.28,
+   "text": "centers. So, let's build data centers"
+  },
+  {
+   "t": 226.56,
+   "text": "fast. In the US alone, the number of AI"
+  },
+  {
+   "t": 229.52,
+   "text": "data centers went from essentially zero"
+  },
+  {
+   "t": 231.36,
+   "text": "a decade ago to somewhere between 4,000"
+  },
+  {
+   "t": 233.76,
+   "text": "and 5,400 today. The pace and scale of"
+  },
+  {
+   "t": 237.0,
+   "text": "the build-out was so violent that more"
+  },
+  {
+   "t": 239.32,
+   "text": "money has been committed to data centers"
+  },
+  {
+   "t": 241.0,
+   "text": "in 6 years than was given to the"
+  },
+  {
+   "t": 242.72,
+   "text": "Marshall Plan to rebuild Europe after"
+  },
+  {
+   "t": 244.72,
+   "text": "World War"
+  },
+  {
+   "t": 245.63,
+   "text": ">> [music]"
+  },
+  {
+   "t": 245.68,
+   "text": ">> II, the Manhattan Project to build the"
+  },
+  {
+   "t": 247.16,
+   "text": "atomic bomb, the entire Apollo program,"
+  },
+  {
+   "t": 249.8,
+   "text": "and the cost of the International Space"
+  },
+  {
+   "t": 251.32,
+   "text": "Station combined with a $120 billion"
+  },
+  {
+   "t": 254.96,
+   "text": "extra left over."
+  },
+  {
+   "t": 256.88,
+   "text": "All of this spending for a business plan"
+  },
+  {
+   "t": 258.68,
+   "text": "that isn't even solid yet. And besides,"
+  },
+  {
+   "t": 261.2,
+   "text": "GPUs rapidly become outdated, [music]"
+  },
+  {
+   "t": 263.44,
+   "text": "and they become expensive to keep"
+  },
+  {
+   "t": 264.8,
+   "text": "replacing. I'm not saying that AI is"
+  },
+  {
+   "t": 266.92,
+   "text": "never going to work, but is it going"
+  },
+  {
+   "t": 269.21,
+   "text": "[music] to be profitable in the time"
+  },
+  {
+   "t": 271.0,
+   "text": "frame that's needed for funding not to"
+  },
+  {
+   "t": 272.76,
+   "text": "completely collapse? It's looking less"
+  },
+  {
+   "t": 275.0,
+   "text": "likely. It's perfectly possible that"
+  },
+  {
+   "t": 277.52,
+   "text": "this is all a huge waste of money."
+  },
+  {
+   "t": 280.12,
+   "text": ">> So, when you think about all these"
+  },
+  {
+   "t": 281.96,
+   "text": "people spending all this money, look, if"
+  },
+  {
+   "t": 284.52,
+   "text": "you're the best programming, you know,"
+  },
+  {
+   "t": 286.12,
+   "text": "like Claude is, and that's your niche,"
+  },
+  {
+   "t": 288.2,
+   "text": "great. But I don't know what the niche"
+  },
+  {
+   "t": 290.24,
+   "text": "of these other ones are. Do you?"
+  },
+  {
+   "t": 293.08,
+   "text": ">> No."
+  },
+  {
+   "t": 294.24,
+   "text": ">> More than two of these facilities were"
+  },
+  {
+   "t": 295.8,
+   "text": "being built every single week at the"
+  },
+  {
+   "t": 297.32,
+   "text": "peak of the boom. States like Virginia,"
+  },
+  {
+   "t": 299.64,
+   "text": "Texas, [music]"
+  },
+  {
+   "t": 300.52,
+   "text": "Georgia, and Arizona were rolling out"
+  },
+  {
+   "t": 302.92,
+   "text": "the red carpet. The tax breaks made the"
+  },
+  {
+   "t": 305.12,
+   "text": "data center business even more"
+  },
+  {
+   "t": 306.48,
+   "text": "attractive. [music] Texas, for example,"
+  },
+  {
+   "t": 308.76,
+   "text": "handed out over $1 billion in incentives"
+  },
+  {
+   "t": 310.96,
+   "text": "for the Stargate project alone. The $500"
+  },
+  {
+   "t": 313.32,
+   "text": "billion Open AI and Oracle AI campus in"
+  },
+  {
+   "t": 315.88,
+   "text": "Abilene."
+  },
+  {
+   "t": 317.04,
+   "text": "Virginia, home to what's known as Data"
+  },
+  {
+   "t": 318.92,
+   "text": "Center Alley in Loudoun County, saw 56"
+  },
+  {
+   "t": 321.36,
+   "text": "data center projects [music] receive"
+  },
+  {
+   "t": 322.72,
+   "text": "nearly a billion dollars in tax savings"
+  },
+  {
+   "t": 324.6,
+   "text": "in a single fiscal year."
+  },
+  {
+   "t": 327.08,
+   "text": "The promises attached to all of this"
+  },
+  {
+   "t": 328.6,
+   "text": "were enormous. Thousands of jobs, a new"
+  },
+  {
+   "t": 331.44,
+   "text": "digital industrial revolution. One"
+  },
+  {
+   "t": 333.36,
+   "text": "analyst compared it to the railroad boom"
+  },
+  {
+   "t": 335.24,
+   "text": "of the 19th century. [music] The"
+  },
+  {
+   "t": 336.64,
+   "text": "reality, however, is very different."
+  },
+  {
+   "t": 339.32,
+   "text": "The companies bringing in these"
+  },
+  {
+   "t": 340.56,
+   "text": "facilities often receive property tax"
+  },
+  {
+   "t": 342.76,
+   "text": "abatements for years, meaning the local"
+  },
+  {
+   "t": 345.16,
+   "text": "community absorbs the infrastructure"
+  },
+  {
+   "t": 346.84,
+   "text": "costs without the tax revenue in return."
+  },
+  {
+   "t": 350.16,
+   "text": "One report found Oregon schools lost 275"
+  },
+  {
+   "t": 353.6,
+   "text": "million in potential tax income due to"
+  },
+  {
+   "t": 355.52,
+   "text": "these [music] abatements."
+  },
+  {
+   "t": 356.96,
+   "text": "And those jobs that were promised, well,"
+  },
+  {
+   "t": 358.92,
+   "text": "they rarely materialized at the scale"
+  },
+  {
+   "t": 360.8,
+   "text": "suggested. [music]"
+  },
+  {
+   "t": 361.52,
+   "text": "Even the largest data centers typically"
+  },
+  {
+   "t": 363.72,
+   "text": "employ fewer than 150 permanent workers."
+  },
+  {
+   "t": 367.04,
+   "text": "The construction jobs are real and"
+  },
+  {
+   "t": 368.68,
+   "text": "well-paid, but they're temporary and"
+  },
+  {
+   "t": 370.8,
+   "text": "many are filled from people outside the"
+  },
+  {
+   "t": 372.36,
+   "text": "state."
+  },
+  {
+   "t": 373.72,
+   "text": "The true cost on communities [music] has"
+  },
+  {
+   "t": 375.24,
+   "text": "been baffling and we'll expand on this"
+  },
+  {
+   "t": 377.16,
+   "text": "further in the next chapter, but we'll"
+  },
+  {
+   "t": 378.72,
+   "text": "also see where the big data center"
+  },
+  {
+   "t": 380.8,
+   "text": "build-out starts to fall apart."
+  },
+  {
+   "t": 383.4,
+   "text": "Now, you may not be transferring"
+  },
+  {
+   "t": 384.76,
+   "text": "hundreds of billions to buy a data"
+  },
+  {
+   "t": 386.28,
+   "text": "center, but if you're looking for a"
+  },
+  {
+   "t": 387.8,
+   "text": "simple and secure way to manage your"
+  },
+  {
+   "t": 389.28,
+   "text": "finances, then Revolut is a good option."
+  },
+  {
+   "t": 392.08,
+   "text": "Revolut is an all-in-one finance app"
+  },
+  {
+   "t": 394.2,
+   "text": "designed to simplify spending at home"
+  },
+  {
+   "t": 395.96,
+   "text": "and abroad. Over 75 million people are"
+  },
+  {
+   "t": 398.44,
+   "text": "already on it. You can get $40 when you"
+  },
+  {
+   "t": 400.56,
+   "text": "sign up to Revolut and make your first"
+  },
+  {
+   "t": 402.36,
+   "text": "purchase. The offer is available in"
+  },
+  {
+   "t": 404.4,
+   "text": "multiple countries, so check out the"
+  },
+  {
+   "t": 406.2,
+   "text": "link in the description or the QR code"
+  },
+  {
+   "t": 408.08,
+   "text": "on screen to learn more. One of their"
+  },
+  {
+   "t": 410.04,
+   "text": "unique features [music] is how easy it"
+  },
+  {
+   "t": 411.6,
+   "text": "is to generate single-use virtual cards,"
+  },
+  {
+   "t": 414.0,
+   "text": "helping protect your payments whenever"
+  },
+  {
+   "t": 415.52,
+   "text": "you're shopping online."
+  },
+  {
+   "t": 416.58,
+   "text": ">> [music]"
+  },
+  {
+   "t": 416.72,
+   "text": ">> Because whenever you're making an online"
+  },
+  {
+   "t": 418.12,
+   "text": "payment, it generates a one-time card"
+  },
+  {
+   "t": 420.28,
+   "text": "number that can't be reused. [music]"
+  },
+  {
+   "t": 422.04,
+   "text": "It massively reduces your risk of your"
+  },
+  {
+   "t": 423.84,
+   "text": "card details being exposed online. On"
+  },
+  {
+   "t": 425.92,
+   "text": "top of that, you can send or request"
+  },
+  {
+   "t": 427.76,
+   "text": "money, make [music] payments, and split"
+  },
+  {
+   "t": 429.76,
+   "text": "bills on the spot, even across different"
+  },
+  {
+   "t": 431.8,
+   "text": "countries and currencies. [music] It"
+  },
+  {
+   "t": 433.16,
+   "text": "just removes a lot of friction"
+  },
+  {
+   "t": 434.36,
+   "text": "day-to-day. And then there's the card"
+  },
+  {
+   "t": 436.12,
+   "text": "itself. You can customize it in the app"
+  },
+  {
+   "t": 438.32,
+   "text": "and add it straight [music] to Apple Pay"
+  },
+  {
+   "t": 439.8,
+   "text": "or Google Pay and make payments"
+  },
+  {
+   "t": 441.44,
+   "text": "instantly or upgrade to their metal plan"
+  },
+  {
+   "t": 443.64,
+   "text": "for a premium-looking clean stainless"
+  },
+  {
+   "t": 445.24,
+   "text": "steel card. Revolut lets you organize"
+  },
+  {
+   "t": 447.52,
+   "text": "all your finances in one place, instead"
+  },
+  {
+   "t": 449.68,
+   "text": "of juggling multiple apps, accounts, and"
+  },
+  {
+   "t": 451.96,
+   "text": "expensive fees. [music] So again, if you"
+  },
+  {
+   "t": 453.96,
+   "text": "want to check it out, you can get $40"
+  },
+  {
+   "t": 455.84,
+   "text": "when you sign up and make your first"
+  },
+  {
+   "t": 457.0,
+   "text": "purchase. Just hit the link in the"
+  },
+  {
+   "t": 458.56,
+   "text": "description or scan the QR code on"
+  },
+  {
+   "t": 460.48,
+   "text": "screen to learn more. Thanks to Revolut"
+  },
+  {
+   "t": 462.4,
+   "text": "for supporting ColdFusion. And now, back"
+  },
+  {
+   "t": 464.84,
+   "text": "to the story."
+  },
+  {
+   "t": 466.32,
+   "text": ">> The AI bubble is about to burst because"
+  },
+  {
+   "t": 468.76,
+   "text": "the hyperscalers, as they're called,"
+  },
+  {
+   "t": 470.3,
+   "text": "[music]"
+  },
+  {
+   "t": 470.92,
+   "text": "have used up all their own cash and are"
+  },
+  {
+   "t": 473.24,
+   "text": "now borrowing money. They are"
+  },
+  {
+   "t": 475.4,
+   "text": "effectively net debtors at a time when"
+  },
+  {
+   "t": 478.8,
+   "text": "they're spending"
+  },
+  {
+   "t": 480.16,
+   "text": "huge volumes of money on data centers"
+  },
+  {
+   "t": 483.24,
+   "text": "without having any guarantee that"
+  },
+  {
+   "t": 485.96,
+   "text": "they're going to earn"
+  },
+  {
+   "t": 487.68,
+   "text": "uh"
+  },
+  {
+   "t": 487.98,
+   "text": ">> [music]"
+  },
+  {
+   "t": 488.12,
+   "text": ">> profits from that."
+  },
+  {
+   "t": 489.76,
+   "text": "And it's that worry that actually there"
+  },
+  {
+   "t": 491.8,
+   "text": "isn't money to be made in that business,"
+  },
+  {
+   "t": 493.88,
+   "text": "[music] which is gradually dawning on"
+  },
+  {
+   "t": 496.0,
+   "text": "investors. And that's going to be why"
+  },
+  {
+   "t": 498.56,
+   "text": "they are going to pull away. In fact,"
+  },
+  {
+   "t": 500.2,
+   "text": "there's already signs of people"
+  },
+  {
+   "t": 502.28,
+   "text": "withdrawing from the AI sector because"
+  },
+  {
+   "t": 504.44,
+   "text": "they fear that this is a bubble. It"
+  },
+  {
+   "t": 506.92,
+   "text": "seems [music] to be utterly inevitable."
+  },
+  {
+   "t": 508.84,
+   "text": "The question is only when."
+  },
+  {
+   "t": 511.2,
+   "text": ">> So, what went wrong?"
+  },
+  {
+   "t": 512.92,
+   "text": "Well, the answer is a few things all at"
+  },
+  {
+   "t": 515.32,
+   "text": "once. So, bear with me here as I try to"
+  },
+  {
+   "t": 517.72,
+   "text": "get through them. At the top of the list"
+  },
+  {
+   "t": 519.84,
+   "text": "is supply. Power is the first bottleneck"
+  },
+  {
+   "t": 522.4,
+   "text": "for these data [music] centers. They're"
+  },
+  {
+   "t": 523.64,
+   "text": "extraordinarily power hungry. One single"
+  },
+  {
+   "t": 526.32,
+   "text": "large hyperscale facility can consume as"
+  },
+  {
+   "t": 528.6,
+   "text": "much electricity as a city of 200,000"
+  },
+  {
+   "t": 531.0,
+   "text": "homes. And the modern AI chips driving"
+  },
+  {
+   "t": 533.24,
+   "text": "modern data centers, the GPU racks"
+  },
+  {
+   "t": 535.4,
+   "text": "running models like Claude, Gemini,"
+  },
+  {
+   "t": 537.6,
+   "text": "ChatGPT, and Grok [music]"
+  },
+  {
+   "t": 539.6,
+   "text": "use significantly more power than the"
+  },
+  {
+   "t": 541.68,
+   "text": "servers that came before them."
+  },
+  {
+   "t": 543.76,
+   "text": "According to Sideline Climate, around"
+  },
+  {
+   "t": 545.96,
+   "text": "25% of planned 2026 projects haven't"
+  },
+  {
+   "t": 549.04,
+   "text": "even disclosed how they plan to power"
+  },
+  {
+   "t": 550.96,
+   "text": "themselves, which to me is insane. To"
+  },
+  {
+   "t": 553.64,
+   "text": "add to this, all the main electrical"
+  },
+  {
+   "t": 555.56,
+   "text": "components need to run these facilities,"
+  },
+  {
+   "t": 557.41,
+   "text": "[music] the transformers, switchgear,"
+  },
+  {
+   "t": 559.92,
+   "text": "batteries, they're all in critically"
+  },
+  {
+   "t": 561.76,
+   "text": "short supply, and the majority [music]"
+  },
+  {
+   "t": 563.52,
+   "text": "of which are imported from China. As"
+  },
+  {
+   "t": 565.88,
+   "text": "Bloomberg puts it, \"America's data"
+  },
+  {
+   "t": 568.16,
+   "text": "center buildout hinges on Chinese"
+  },
+  {
+   "t": 570.0,
+   "text": "imports.\" High power transformers from"
+  },
+  {
+   "t": 572.6,
+   "text": "China surged from fewer than 1,500 units"
+  },
+  {
+   "t": 575.52,
+   "text": "in 2022 to over 8,000 units in 2025."
+  },
+  {
+   "t": 579.76,
+   "text": "But, with geopolitical tensions and"
+  },
+  {
+   "t": 581.65,
+   "text": "[music] tariffs disrupting supply"
+  },
+  {
+   "t": 583.16,
+   "text": "chains, that pipeline has become"
+  },
+  {
+   "t": 585.16,
+   "text": "unreliable. As one analyst put it, \"If"
+  },
+  {
+   "t": 587.8,
+   "text": "one piece of your supply chain is"
+  },
+  {
+   "t": 589.12,
+   "text": "delayed, your whole project can't"
+  },
+  {
+   "t": 591.28,
+   "text": "deliver.\" [music]"
+  },
+  {
+   "t": 592.56,
+   "text": "Even skilled labor is a big issue. As"
+  },
+  {
+   "t": 594.84,
+   "text": "this tweet puts it, {quote} \"Meta can't"
+  },
+  {
+   "t": 597.28,
+   "text": "hire fiber technicians fast enough, so"
+  },
+  {
+   "t": 599.4,
+   "text": "now they're training them for free.\""
+  },
+  {
+   "t": 601.12,
+   "text": "{end quote}"
+  },
+  {
+   "t": 602.24,
+   "text": "And that's because they need the people"
+  },
+  {
+   "t": 603.44,
+   "text": "fast. So, basically, these tech giants"
+  },
+  {
+   "t": 606.44,
+   "text": "aren't only short on equipment, but the"
+  },
+  {
+   "t": 608.2,
+   "text": "people required to install them."
+  },
+  {
+   "t": 610.48,
+   "text": "The second big reason is the true cost"
+  },
+  {
+   "t": 612.36,
+   "text": "of [music] these data centers. The"
+  },
+  {
+   "t": 613.6,
+   "text": "community suffers."
+  },
+  {
+   "t": 615.44,
+   "text": "There's some crazy stats and stories"
+  },
+  {
+   "t": 617.16,
+   "text": "we're going to cover here. In Virginia,"
+  },
+  {
+   "t": 619.44,
+   "text": "it's estimated that residents are"
+  },
+  {
+   "t": 620.88,
+   "text": "already breathing in the exhaust gases"
+  },
+  {
+   "t": 622.64,
+   "text": "of 10,000 diesel generators."
+  },
+  {
+   "t": 625.0,
+   "text": "In Utah, there was an approval for a"
+  },
+  {
+   "t": 626.76,
+   "text": "40,000-acre AI data center that would"
+  },
+  {
+   "t": 629.16,
+   "text": "expel the heat equivalent of 23 atomic"
+  },
+  {
+   "t": 631.72,
+   "text": "bombs into the surrounding valley every"
+  },
+  {
+   "t": 633.76,
+   "text": "day."
+  },
+  {
+   "t": 634.68,
+   "text": "Upon its announcement, people went"
+  },
+  {
+   "t": 636.72,
+   "text": "bananas. The owner of the data center,"
+  },
+  {
+   "t": 639.08,
+   "text": "Kevin O'Leary, decided to shrink it to"
+  },
+  {
+   "t": 641.04,
+   "text": "half the [music] size, citing that he"
+  },
+  {
+   "t": 642.76,
+   "text": "had no choice."
+  },
+  {
+   "t": 644.24,
+   "text": "According to the UN, data centers will"
+  },
+  {
+   "t": 646.64,
+   "text": "use as much water as 1.3 billion people"
+  },
+  {
+   "t": 649.96,
+   "text": "by 2030. [music]"
+  },
+  {
+   "t": 651.4,
+   "text": "The scale of some of these projects is"
+  },
+  {
+   "t": 652.84,
+   "text": "baffling. A lot of people don't realize"
+  },
+  {
+   "t": 654.72,
+   "text": "the magnitude of what's going on."
+  },
+  {
+   "t": 656.36,
+   "text": ">> The kind of AI data center that it's"
+  },
+  {
+   "t": 658.2,
+   "text": "constructing now in Louisiana is nearly"
+  },
+  {
+   "t": 660.36,
+   "text": "400 [music] times the size in footprint"
+  },
+  {
+   "t": 664.04,
+   "text": "of the first data center that it built"
+  },
+  {
+   "t": 665.6,
+   "text": "to support Facebook, its [music] social"
+  },
+  {
+   "t": 667.16,
+   "text": "media platform. And that data center is"
+  },
+  {
+   "t": 670.52,
+   "text": "on track to be 1/5 the size of"
+  },
+  {
+   "t": 672.44,
+   "text": "Manhasset."
+  },
+  {
+   "t": 673.35,
+   "text": ">> [music]"
+  },
+  {
+   "t": 673.6,
+   "text": ">> And it is on track to use around 5"
+  },
+  {
+   "t": 675.84,
+   "text": "gigawatts of power, which is nearly the"
+  },
+  {
+   "t": 677.88,
+   "text": "average power demand of London."
+  },
+  {
+   "t": 680.0,
+   "text": "That's it's it's one facility that would"
+  },
+  {
+   "t": 682.92,
+   "text": "use the average power demand of a city"
+  },
+  {
+   "t": 686.24,
+   "text": "like London."
+  },
+  {
+   "t": 687.56,
+   "text": ">> Wow."
+  },
+  {
+   "t": 688.04,
+   "text": ">> Meta wants to build more than one of"
+  },
+  {
+   "t": 689.64,
+   "text": "these facilities, and of course, every"
+  },
+  {
+   "t": 691.04,
+   "text": "single one of its competitors wants to"
+  },
+  {
+   "t": 692.64,
+   "text": "build."
+  },
+  {
+   "t": 692.72,
+   "text": ">> that's just Meta."
+  },
+  {
+   "t": 693.6,
+   "text": ">> That's just one facility for Meta."
+  },
+  {
+   "t": 697.24,
+   "text": ">> He used that Meta data center in person,"
+  },
+  {
+   "t": 699.08,
+   "text": "so he can really see the scale."
+  },
+  {
+   "t": 701.4,
+   "text": ">> You can start to see the lights from"
+  },
+  {
+   "t": 702.8,
+   "text": "back here."
+  },
+  {
+   "t": 706.36,
+   "text": "I knew they were starting this, but I"
+  },
+  {
+   "t": 707.92,
+   "text": "didn't know it was this impactful. Look"
+  },
+  {
+   "t": 709.48,
+   "text": "at all the semi trucks, all the cement"
+  },
+  {
+   "t": 711.34,
+   "text": "[music] trucks you'll drive by, and it"
+  },
+  {
+   "t": 712.68,
+   "text": "just keeps going"
+  },
+  {
+   "t": 715.0,
+   "text": "and going, it continues on for more"
+  },
+  {
+   "t": 718.52,
+   "text": "and more. This Meta AI data center that"
+  },
+  {
+   "t": 721.24,
+   "text": "they are putting in here that's taking"
+  },
+  {
+   "t": 723.44,
+   "text": "up all of this beautiful farmland that"
+  },
+  {
+   "t": 726.08,
+   "text": "we will never be able to replace, it's"
+  },
+  {
+   "t": 728.08,
+   "text": "only going to employ 1 to 500 people."
+  },
+  {
+   "t": 732.96,
+   "text": "So, all this"
+  },
+  {
+   "t": 734.68,
+   "text": "for about the same amount of jobs as my"
+  },
+  {
+   "t": 736.92,
+   "text": "local Walmart."
+  },
+  {
+   "t": 738.16,
+   "text": ">> While writing this episode, I had a"
+  },
+  {
+   "t": 740.0,
+   "text": "researcher from North Carolina reach out"
+  },
+  {
+   "t": 741.76,
+   "text": "to me, and they were working on a data"
+  },
+  {
+   "t": 743.12,
+   "text": "center documentary."
+  },
+  {
+   "t": 744.6,
+   "text": "This next clip will give you an idea of"
+  },
+  {
+   "t": 746.24,
+   "text": "just how much permanent damage can be"
+  },
+  {
+   "t": 747.8,
+   "text": "done to water via the cooling systems."
+  },
+  {
+   "t": 749.56,
+   "text": ">> How much water is this thing going to"
+  },
+  {
+   "t": 751.16,
+   "text": "use? And he said 2 million gallons a"
+  },
+  {
+   "t": 754.12,
+   "text": "day."
+  },
+  {
+   "t": 755.32,
+   "text": ">> Well, what about the the the"
+  },
+  {
+   "t": 757.16,
+   "text": "contaminants, [music] the forever"
+  },
+  {
+   "t": 758.92,
+   "text": "chemicals?"
+  },
+  {
+   "t": 760.0,
+   "text": ">> We do know that they have to put"
+  },
+  {
+   "t": 762.0,
+   "text": "additives, just like your car radiator,"
+  },
+  {
+   "t": 764.92,
+   "text": "you have to put antifreeze in there to"
+  },
+  {
+   "t": 767.24,
+   "text": "keep it from overheating or keep it from"
+  },
+  {
+   "t": 769.28,
+   "text": "freezing. The additives generally be"
+  },
+  {
+   "t": 771.2,
+   "text": "things like PFAS that won't stick"
+  },
+  {
+   "t": 773.56,
+   "text": "[music] to metals, but also can't be"
+  },
+  {
+   "t": 775.76,
+   "text": "removed from the water when it goes to a"
+  },
+  {
+   "t": 778.4,
+   "text": "treatment plant."
+  },
+  {
+   "t": 779.48,
+   "text": ">> If you want to watch the documentary,"
+  },
+  {
+   "t": 780.96,
+   "text": "I'll leave a link for it below. The data"
+  },
+  {
+   "t": 782.92,
+   "text": "centers that did get built left a trail"
+  },
+  {
+   "t": 784.92,
+   "text": "of grievances across the country."
+  },
+  {
+   "t": 786.72,
+   "text": "Residents living near facilities in"
+  },
+  {
+   "t": 788.4,
+   "text": "Virginia, Georgia, and Texas report a"
+  },
+  {
+   "t": 791.24,
+   "text": "consistent low frequency hum from the"
+  },
+  {
+   "t": 793.08,
+   "text": "cooling system."
+  },
+  {
+   "t": 797.08,
+   "text": "Noise that vibrates through walls and"
+  },
+  {
+   "t": 798.88,
+   "text": "disrupts sleep. One resident in"
+  },
+  {
+   "t": 800.88,
+   "text": "Manassas, Virginia, spent $200,000 on"
+  },
+  {
+   "t": 803.84,
+   "text": "installation and new windows and still"
+  },
+  {
+   "t": 806.12,
+   "text": "can't escape the drone. In Georgia,"
+  },
+  {
+   "t": 808.32,
+   "text": "families started finding heavy sediment"
+  },
+  {
+   "t": 810.36,
+   "text": "in their taps after construction began"
+  },
+  {
+   "t": 812.2,
+   "text": "nearby. And if somehow you can get"
+  },
+  {
+   "t": 814.16,
+   "text": "through a good night's rest, you might"
+  },
+  {
+   "t": 815.88,
+   "text": "wake up to an envelope with a massive"
+  },
+  {
+   "t": 817.36,
+   "text": "electricity bill, and that's just to"
+  },
+  {
+   "t": 818.88,
+   "text": "ruin the rest of your day. The Georgia"
+  },
+  {
+   "t": 820.88,
+   "text": "Power Utilities company raised rates six"
+  },
+  {
+   "t": 823.56,
+   "text": "times. That's right, six times between"
+  },
+  {
+   "t": 826.96,
+   "text": "2023 and 2025, a 24% jump, and that's"
+  },
+  {
+   "t": 830.88,
+   "text": "because of data center demand. During"
+  },
+  {
+   "t": 832.96,
+   "text": "that period, how many times do you think"
+  },
+  {
+   "t": 834.8,
+   "text": "the wages of the residents in that area"
+  },
+  {
+   "t": 836.44,
+   "text": "had risen? I can safely bet it's not"
+  },
+  {
+   "t": 839.16,
+   "text": "six."
+  },
+  {
+   "t": 840.48,
+   "text": "In Oregon, Pacific Power consumers saw a"
+  },
+  {
+   "t": 842.88,
+   "text": "50% increase in their bills since 2020."
+  },
+  {
+   "t": 845.64,
+   "text": ">> I think that we all collectively should"
+  },
+  {
+   "t": 847.16,
+   "text": "just stop paying our electric bill,"
+  },
+  {
+   "t": 848.68,
+   "text": "because this is getting out of hand."
+  },
+  {
+   "t": 850.24,
+   "text": "There has to be something that we"
+  },
+  {
+   "t": 851.52,
+   "text": "collectively can do. $814"
+  },
+  {
+   "t": 854.88,
+   "text": "for 1 month of electric? This is"
+  },
+  {
+   "t": 856.68,
+   "text": "ridiculous. How do they expect people to"
+  },
+  {
+   "t": 858.64,
+   "text": "be able to keep their lights on when the"
+  },
+  {
+   "t": 860.48,
+   "text": "bill [music] is half of my mortgage?"
+  },
+  {
+   "t": 862.88,
+   "text": ">> Sometimes it feels like a rush to see"
+  },
+  {
+   "t": 864.52,
+   "text": "who can destroy the world the fastest."
+  },
+  {
+   "t": 866.24,
+   "text": ">> You know, I think AI will probably,"
+  },
+  {
+   "t": 868.16,
+   "text": "like, most likely sort of lead to the"
+  },
+  {
+   "t": 870.2,
+   "text": "end of the world, but in the meantime,"
+  },
+  {
+   "t": 872.48,
+   "text": "uh, there will be great companies"
+  },
+  {
+   "t": 873.44,
+   "text": "created with serious machine learning."
+  },
+  {
+   "t": 875.96,
+   "text": ">> And then we all know about the RAM"
+  },
+  {
+   "t": 877.28,
+   "text": "issue. Chip markets have been thrown"
+  },
+  {
+   "t": 878.92,
+   "text": "into complete chaos. I've already done"
+  },
+  {
+   "t": 880.92,
+   "text": "an episode on this, but AI data centers"
+  },
+  {
+   "t": 883.36,
+   "text": "are absorbing an estimated 70% of all"
+  },
+  {
+   "t": 886.08,
+   "text": "global DRAM production capacity in 2026,"
+  },
+  {
+   "t": 888.92,
+   "text": "and consumers suffer as a result. A"
+  },
+  {
+   "t": 891.24,
+   "text": "standard 64GB DDR5 memory kit went from"
+  },
+  {
+   "t": 894.52,
+   "text": "$190 to over $700 in just 3 months. And"
+  },
+  {
+   "t": 899.36,
+   "text": "Sam Altman was to thank for that one. He"
+  },
+  {
+   "t": 901.64,
+   "text": "promised to purchase 40% of global DRAM"
+  },
+  {
+   "t": 904.04,
+   "text": "output from two manufacturers"
+  },
+  {
+   "t": 905.4,
+   "text": "simultaneously, apparently without"
+  },
+  {
+   "t": 907.64,
+   "text": "either one knowing about each other."
+  },
+  {
+   "t": 909.28,
+   "text": "When Micron learned the commitment"
+  },
+  {
+   "t": 910.88,
+   "text": "wasn't legally binding, its stock"
+  },
+  {
+   "t": 912.76,
+   "text": "dropped 22% in a single day."
+  },
+  {
+   "t": 915.48,
+   "text": "So naturally, all of this has led to"
+  },
+  {
+   "t": 917.44,
+   "text": "backlash. Data center cancellations due"
+  },
+  {
+   "t": 919.8,
+   "text": "to local opposition quadrupled in 2025."
+  },
+  {
+   "t": 923.28,
+   "text": "According to intelligence from the"
+  },
+  {
+   "t": 924.56,
+   "text": "platform Heatmap Pro, at least 25"
+  },
+  {
+   "t": 927.12,
+   "text": "projects were canceled that year due to"
+  },
+  {
+   "t": 928.84,
+   "text": "community backlash, up from just six in"
+  },
+  {
+   "t": 931.2,
+   "text": "2024. And that number is accelerating."
+  },
+  {
+   "t": 934.8,
+   "text": "The will of the people may not last"
+  },
+  {
+   "t": 936.6,
+   "text": "because the US government is watching"
+  },
+  {
+   "t": 938.0,
+   "text": "this backlash closely, and the FBI has"
+  },
+  {
+   "t": 939.96,
+   "text": "classified anti-AI sentiment as an"
+  },
+  {
+   "t": 941.92,
+   "text": "emerging terrorist threat."
+  },
+  {
+   "t": 943.32,
+   "text": ">> If you've criticized AI or data centers,"
+  },
+  {
+   "t": 945.92,
+   "text": "you may now be considered a domestic"
+  },
+  {
+   "t": 948.16,
+   "text": "terrorist. US law enforcement warns of"
+  },
+  {
+   "t": 951.44,
+   "text": "anti-tech extremism. The chaotic"
+  },
+  {
+   "t": 954.2,
+   "text": "atmosphere that may result from emergent"
+  },
+  {
+   "t": 956.16,
+   "text": "AI technology in the next 5 years may"
+  },
+  {
+   "t": 958.64,
+   "text": "fuel large-scale protests that devolve"
+  },
+  {
+   "t": 961.36,
+   "text": "into civil unrest and anti-tech violent"
+  },
+  {
+   "t": 964.08,
+   "text": "extremist [music]"
+  },
+  {
+   "t": 964.76,
+   "text": "activity. So, if you have ever protested"
+  },
+  {
+   "t": 968.0,
+   "text": "AI publicly, you are now on a list."
+  },
+  {
+   "t": 971.48,
+   "text": ">> But despite the potential of ending up"
+  },
+  {
+   "t": 973.08,
+   "text": "on an FBI watchlist, people are fighting"
+  },
+  {
+   "t": 975.6,
+   "text": "back."
+  },
+  {
+   "t": 976.36,
+   "text": ">> THEY CANCELED IT!"
+  },
+  {
+   "t": 978.56,
+   "text": ">> THEY WHAT?"
+  },
+  {
+   "t": 979.08,
+   "text": ">> THEY CANCELED IT!"
+  },
+  {
+   "t": 981.2,
+   "text": ">> [cheering]"
+  },
+  {
+   "t": 984.04,
+   "text": ">> WE ARE GOING TO BE FIGHTING"
+  },
+  {
+   "t": 986.56,
+   "text": "AGAINST DATA CENTERS EVERYWHERE IN NEW"
+  },
+  {
+   "t": 989.2,
+   "text": "JERSEY."
+  },
+  {
+   "t": 991.36,
+   "text": ">> A RECENT Quinnipiac survey found a 65%"
+  },
+  {
+   "t": 994.36,
+   "text": "of Americans now oppose data centers"
+  },
+  {
+   "t": 996.68,
+   "text": "being built in their communities. Maine"
+  },
+  {
+   "t": 998.76,
+   "text": "became the first US state to pass a"
+  },
+  {
+   "t": 1000.72,
+   "text": "statewide ban on data center"
+  },
+  {
+   "t": 1002.44,
+   "text": "construction, prohibiting new builds"
+  },
+  {
+   "t": 1004.44,
+   "text": "until late 2027."
+  },
+  {
+   "t": 1006.44,
+   "text": "13 other states are now considering"
+  },
+  {
+   "t": 1008.6,
+   "text": "similar measures."
+  },
+  {
+   "t": 1010.08,
+   "text": "This has become a kitchen table issue."
+  },
+  {
+   "t": 1012.28,
+   "text": "Rising electricity bills, water use, and"
+  },
+  {
+   "t": 1014.88,
+   "text": "a sense that decisions are being made"
+  },
+  {
+   "t": 1016.4,
+   "text": "behind closed doors without any"
+  },
+  {
+   "t": 1018.16,
+   "text": "community input."
+  },
+  {
+   "t": 1019.4,
+   "text": ">> One small town voted to prevent an AI"
+  },
+  {
+   "t": 1021.64,
+   "text": "data center from being built, but"
+  },
+  {
+   "t": 1023.4,
+   "text": "construction went ahead anyway. The town"
+  },
+  {
+   "t": 1026.52,
+   "text": "was sued by the developer, and a small"
+  },
+  {
+   "t": 1029.08,
+   "text": "town like Saline Township wouldn't be"
+  },
+  {
+   "t": 1030.96,
+   "text": "able to defend itself in a lawsuit."
+  },
+  {
+   "t": 1033.36,
+   "text": ">> Illinois just approved a data center the"
+  },
+  {
+   "t": 1035.4,
+   "text": "size of 600 football fields. It will"
+  },
+  {
+   "t": 1038.16,
+   "text": "consume more than half the amount of"
+  },
+  {
+   "t": 1040.16,
+   "text": "electricity as the entire city of"
+  },
+  {
+   "t": 1042.48,
+   "text": "Chicago. But, the silver lining to this"
+  },
+  {
+   "t": 1044.64,
+   "text": "is that hundreds of community members"
+  },
+  {
+   "t": 1046.36,
+   "text": "came out to say no against this"
+  },
+  {
+   "t": 1048.92,
+   "text": "proposal. But, unfortunately, the city"
+  },
+  {
+   "t": 1051.04,
+   "text": "just didn't give a and approved it"
+  },
+  {
+   "t": 1053.04,
+   "text": "anyway. Remember, these are the same"
+  },
+  {
+   "t": 1055.36,
+   "text": "people that tell you to take shorter"
+  },
+  {
+   "t": 1057.28,
+   "text": "showers."
+  },
+  {
+   "t": 1058.2,
+   "text": ">> And this all isn't just happening in the"
+  },
+  {
+   "t": 1059.72,
+   "text": "US."
+  },
+  {
+   "t": 1060.46,
+   "text": ">> [music]"
+  },
+  {
+   "t": 1060.56,
+   "text": ">> In Australia, where I live, for some"
+  },
+  {
+   "t": 1062.4,
+   "text": "reason, we're planning to be the second"
+  },
+  {
+   "t": 1064.2,
+   "text": "largest data center [music] hub in the"
+  },
+  {
+   "t": 1065.68,
+   "text": "world."
+  },
+  {
+   "t": 1066.88,
+   "text": ">> A quarter of Sydney's drinking water"
+  },
+  {
+   "t": 1068.8,
+   "text": "will soon be needed to power 270 new AI"
+  },
+  {
+   "t": 1072.72,
+   "text": "data centers. [music] Australia is"
+  },
+  {
+   "t": 1074.84,
+   "text": "getting set up to become the second"
+  },
+  {
+   "t": 1077.0,
+   "text": "biggest data center location in the"
+  },
+  {
+   "t": 1078.92,
+   "text": "world."
+  },
+  {
+   "t": 1080.84,
+   "text": ">> I'm in Westfoot gray, and this is just"
+  },
+  {
+   "t": 1082.68,
+   "text": "one of the many data centers that have"
+  },
+  {
+   "t": 1084.2,
+   "text": "popped up around the area."
+  },
+  {
+   "t": 1085.68,
+   "text": ">> We call it Mordor because it's so"
+  },
+  {
+   "t": 1087.04,
+   "text": "imposing over the whole neighborhood."
+  },
+  {
+   "t": 1088.28,
+   "text": "You can literally see it from every"
+  },
+  {
+   "t": 1089.64,
+   "text": "corner."
+  },
+  {
+   "t": 1090.44,
+   "text": ">> Australia's data centers are projected"
+  },
+  {
+   "t": 1092.12,
+   "text": "to use more new electricity than all of"
+  },
+  {
+   "t": 1094.16,
+   "text": "the country's homes and EVs over the"
+  },
+  {
+   "t": 1096.04,
+   "text": "next 15 years, and they have the"
+  },
+  {
+   "t": 1098.04,
+   "text": "potential to drive up power prices."
+  },
+  {
+   "t": 1099.76,
+   "text": "[music]"
+  },
+  {
+   "t": 1100.12,
+   "text": ">> It's turned the opposition for data"
+  },
+  {
+   "t": 1101.56,
+   "text": "centers into a universal rallying cry,"
+  },
+  {
+   "t": 1103.84,
+   "text": "even in today's political landscape."
+  },
+  {
+   "t": 1106.88,
+   "text": "Microsoft, meanwhile, has slowly"
+  },
+  {
+   "t": 1108.68,
+   "text": "canceled or deferred up to 2 gigawatts"
+  },
+  {
+   "t": 1111.16,
+   "text": "of planned data center capacity"
+  },
+  {
+   "t": 1112.64,
+   "text": "globally. Analysts at TD Cowen described"
+  },
+  {
+   "t": 1115.36,
+   "text": "the pullbacks as pointing to, quote,"
+  },
+  {
+   "t": 1117.44,
+   "text": "[music] data center oversupply relative"
+  },
+  {
+   "t": 1119.6,
+   "text": "to current demand forecasts, end quote."
+  },
+  {
+   "t": 1122.84,
+   "text": "The famous Oracle Open AI startup"
+  },
+  {
+   "t": 1125.04,
+   "text": "campus, the one in Texas, reportedly"
+  },
+  {
+   "t": 1127.56,
+   "text": "quietly stalled its expansion amid"
+  },
+  {
+   "t": 1129.44,
+   "text": "ongoing supply and financial"
+  },
+  {
+   "t": 1131.04,
+   "text": "complications."
+  },
+  {
+   "t": 1132.64,
+   "text": "Of course, they had to do it quietly"
+  },
+  {
+   "t": 1134.8,
+   "text": "because the speculation of the dreaded B"
+  },
+  {
+   "t": 1136.6,
+   "text": "word is just around the corner, the"
+  },
+  {
+   "t": 1138.52,
+   "text": "bubble."
+  },
+  {
+   "t": 1142.08,
+   "text": "So, is the bubble popping? Uh, kind of."
+  },
+  {
+   "t": 1144.76,
+   "text": "Probably not in the dramatic 2008-style"
+  },
+  {
+   "t": 1147.08,
+   "text": "collapse sense, but it's definitely a"
+  },
+  {
+   "t": 1148.84,
+   "text": "strong reality check. I've touched on"
+  },
+  {
+   "t": 1150.8,
+   "text": "this a few times in previous episodes,"
+  },
+  {
+   "t": 1152.84,
+   "text": "but there's a structural problem here."
+  },
+  {
+   "t": 1154.64,
+   "text": "These investments are being made on the"
+  },
+  {
+   "t": 1156.44,
+   "text": "assumption that AI demand will grow"
+  },
+  {
+   "t": 1158.24,
+   "text": "exponentially and indefinitely. [music]"
+  },
+  {
+   "t": 1160.56,
+   "text": "It's still a big bet because the"
+  },
+  {
+   "t": 1162.16,
+   "text": "infrastructure spending is very real,"
+  },
+  {
+   "t": 1164.16,
+   "text": "but the returns, they're still"
+  },
+  {
+   "t": 1165.8,
+   "text": "speculative. For example, something as"
+  },
+  {
+   "t": 1168.32,
+   "text": "simple as open-source models could"
+  },
+  {
+   "t": 1169.8,
+   "text": "derail the whole thing. Who would pay"
+  },
+  {
+   "t": 1171.32,
+   "text": "$20 or $200 a month to get something"
+  },
+  {
+   "t": 1173.84,
+   "text": "that's only 20% better than an"
+  },
+  {
+   "t": 1175.68,
+   "text": "open-source model that's free? If"
+  },
+  {
+   "t": 1177.56,
+   "text": "there's much cheaper or free models that"
+  },
+  {
+   "t": 1179.52,
+   "text": "are 80% as good, company spending $1"
+  },
+  {
+   "t": 1182.24,
+   "text": "trillion to train frontier models seems"
+  },
+  {
+   "t": 1184.8,
+   "text": "ridiculous in comparison."
+  },
+  {
+   "t": 1186.36,
+   "text": ">> We are talking in an industry that has"
+  },
+  {
+   "t": 1187.96,
+   "text": "absorbed over a trillion dollars in the"
+  },
+  {
+   "t": 1189.96,
+   "text": "last 3 years. The media attention from"
+  },
+  {
+   "t": 1192.24,
+   "text": "everyone and these continual stories"
+  },
+  {
+   "t": 1194.92,
+   "text": "about the magic of AI, but when you say,"
+  },
+  {
+   "t": 1197.36,
+   "text": "\"Hey, is it making any money?\" They go,"
+  },
+  {
+   "t": 1198.92,
+   "text": "\"Oh, no. Oh, we couldn't possibly. Uh we"
+  },
+  {
+   "t": 1201.4,
+   "text": "we don't do that yet, but don't worry."
+  },
+  {
+   "t": 1203.16,
+   "text": "Um Uber lost a lot of money. Uber burned"
+  },
+  {
+   "t": 1205.08,
+   "text": "about $32 billion, which is less than"
+  },
+  {
+   "t": 1208.08,
+   "text": "half of what Anthropic has raised in the"
+  },
+  {
+   "t": 1209.88,
+   "text": "last 6 months."
+  },
+  {
+   "t": 1211.64,
+   "text": ">> But all of this hasn't stopped the talk"
+  },
+  {
+   "t": 1213.24,
+   "text": "of building data centers in space, but"
+  },
+  {
+   "t": 1215.24,
+   "text": "that's a story for another day. In terms"
+  },
+  {
+   "t": 1217.4,
+   "text": "of financing, the situation has become"
+  },
+  {
+   "t": 1219.68,
+   "text": "uncomfortable. It does echo previous"
+  },
+  {
+   "t": 1221.8,
+   "text": "cycles. Around $34 billion in data"
+  },
+  {
+   "t": 1224.64,
+   "text": "center bonds were issued recently with"
+  },
+  {
+   "t": 1226.64,
+   "text": "84% of them being rated A. That's a very"
+  },
+  {
+   "t": 1229.44,
+   "text": "safe level, low enough risk for pension"
+  },
+  {
+   "t": 1231.76,
+   "text": "funds to buy."
+  },
+  {
+   "t": 1233.36,
+   "text": "But there's something fishy here. Those"
+  },
+  {
+   "t": 1235.32,
+   "text": "A-rated bonds are paying eight, nine, or"
+  },
+  {
+   "t": 1238.08,
+   "text": "sometimes 12% interest. That is junk"
+  },
+  {
+   "t": 1241.16,
+   "text": "bond level rates, and that implies"
+  },
+  {
+   "t": 1243.16,
+   "text": "there's a huge amount of risk. It's risk"
+  },
+  {
+   "t": 1245.48,
+   "text": "that credit ratings haven't acknowledged"
+  },
+  {
+   "t": 1247.08,
+   "text": "yet. And now, where have we seen this"
+  },
+  {
+   "t": 1249.44,
+   "text": "before? Hint, it rhymes with blue"
+  },
+  {
+   "t": 1252.0,
+   "text": "thousand and eight crisis. But this time"
+  },
+  {
+   "t": 1254.2,
+   "text": "though, it's not systematic in banks,"
+  },
+  {
+   "t": 1256.24,
+   "text": "but more so private investors and"
+  },
+  {
+   "t": 1257.8,
+   "text": "groups."
+  },
+  {
+   "t": 1259.28,
+   "text": "The AI build-out assumed infinite"
+  },
+  {
+   "t": 1261.2,
+   "text": "political tolerance, infinite grid"
+  },
+  {
+   "t": 1263.16,
+   "text": "capacity, infinite supply chains, and"
+  },
+  {
+   "t": 1266.04,
+   "text": "infinite community patience. None of"
+  },
+  {
+   "t": 1268.56,
+   "text": "these assumptions held."
+  },
+  {
+   "t": 1270.88,
+   "text": "At this point, this is what the AI data"
+  },
+  {
+   "t": 1272.64,
+   "text": "center build out kind of feels like."
+  },
+  {
+   "t": 1274.44,
+   "text": ">> And in tech news, Open AI launched"
+  },
+  {
+   "t": 1276.6,
+   "text": "construction of a new data center in"
+  },
+  {
+   "t": 1278.4,
+   "text": "Greenville, Tennessee on top of a sick"
+  },
+  {
+   "t": 1280.24,
+   "text": "child today. The artificial intelligence"
+  },
+  {
+   "t": 1282.28,
+   "text": "company announced the data center will"
+  },
+  {
+   "t": 1283.92,
+   "text": "be positioned in the heart of the small"
+  },
+  {
+   "t": 1286.16,
+   "text": "race car themed bedroom where 8-year-old"
+  },
+  {
+   "t": 1288.68,
+   "text": "Billy Treacher fights a rare kidney"
+  },
+  {
+   "t": 1290.64,
+   "text": "disease on a daily basis. Engineers and"
+  },
+  {
+   "t": 1293.0,
+   "text": "surveyors began laying the groundwork"
+  },
+  {
+   "t": 1294.96,
+   "text": "for the data center this week, which"
+  },
+  {
+   "t": 1296.68,
+   "text": "they say will unleash up to 10 gigawatts"
+  },
+  {
+   "t": 1298.84,
+   "text": "of power annually once fully up and"
+  },
+  {
+   "t": 1300.8,
+   "text": "running on top of Stan and Rebecca"
+  },
+  {
+   "t": 1302.44,
+   "text": "Treacher's only child. Open AI"
+  },
+  {
+   "t": 1304.36,
+   "text": "executives say they plan on expanding"
+  },
+  {
+   "t": 1306.32,
+   "text": "out from Billy's sleeping area to his"
+  },
+  {
+   "t": 1308.48,
+   "text": "play and reading areas, as well as to"
+  },
+  {
+   "t": 1310.6,
+   "text": "the corner of his room where his mother"
+  },
+  {
+   "t": 1312.48,
+   "text": "sits in a rocking chair praying for her"
+  },
+  {
+   "t": 1314.32,
+   "text": "son's survival every night, all to"
+  },
+  {
+   "t": 1316.24,
+   "text": "guarantee ample space for their 10-ton"
+  },
+  {
+   "t": 1318.52,
+   "text": "processors to operate."
+  },
+  {
+   "t": 1320.0,
+   "text": ">> To further understand how badly the"
+  },
+  {
+   "t": 1321.56,
+   "text": "build out is going, here's a quick"
+  },
+  {
+   "t": 1323.04,
+   "text": "story."
+  },
+  {
+   "t": 1323.77,
+   "text": ">> [music]"
+  },
+  {
+   "t": 1323.88,
+   "text": ">> In June 2025, Fermi America, co-founded"
+  },
+  {
+   "t": 1327.24,
+   "text": "by former US Energy Secretary Rick"
+  },
+  {
+   "t": 1329.36,
+   "text": "Perry, announced Project Matador, later"
+  },
+  {
+   "t": 1332.2,
+   "text": "rebranded as the President Donald J."
+  },
+  {
+   "t": 1333.92,
+   "text": "Trump Advanced Energy and Intelligence"
+  },
+  {
+   "t": 1336.12,
+   "text": "Campus,"
+  },
+  {
+   "t": 1337.24,
+   "text": "a 17-gigawatt AI mega project in the"
+  },
+  {
+   "t": 1339.48,
+   "text": "Texas Panhandle. It was one of the most"
+  },
+  {
+   "t": 1341.68,
+   "text": "ambitious data center proposals ever"
+  },
+  {
+   "t": 1343.48,
+   "text": "announced. But, in less than a year, the"
+  },
+  {
+   "t": 1346.36,
+   "text": "CEO had resigned, then the CFO followed"
+  },
+  {
+   "t": 1349.04,
+   "text": "2 days later. The company still had no"
+  },
+  {
+   "t": 1351.4,
+   "text": "confirmed anchor tenant. That's the"
+  },
+  {
+   "t": 1353.08,
+   "text": "client who's going to be leasing the"
+  },
+  {
+   "t": 1354.36,
+   "text": "data centers. It's a basic prerequisite"
+  },
+  {
+   "t": 1356.6,
+   "text": "for any data center business. [music]"
+  },
+  {
+   "t": 1358.48,
+   "text": "Its market cap collapsed from nearly $20"
+  },
+  {
+   "t": 1361.36,
+   "text": "to $3.4 billion. The departing CEO"
+  },
+  {
+   "t": 1363.8,
+   "text": "admitted that he may have, quote,"
+  },
+  {
+   "t": 1365.69,
+   "text": "[music] misunderstood where the supply"
+  },
+  {
+   "t": 1367.6,
+   "text": "chain is, end quote, on cooling"
+  },
+  {
+   "t": 1369.36,
+   "text": "infrastructure. Quote, \"I will accept"
+  },
+  {
+   "t": 1371.84,
+   "text": "that as a failure,\" he said."
+  },
+  {
+   "t": 1374.24,
+   "text": "If the sitting president of the United"
+  },
+  {
+   "t": 1375.8,
+   "text": "States can't get his named data center"
+  },
+  {
+   "t": 1378.0,
+   "text": "off the ground, it tells you something"
+  },
+  {
+   "t": 1379.72,
+   "text": "for the broader state of the industry."
+  },
+  {
+   "t": 1380.76,
+   "text": "[music]"
+  },
+  {
+   "t": 1381.72,
+   "text": "If compute capacity keeps getting"
+  },
+  {
+   "t": 1383.36,
+   "text": "constrained, there can be cancellations,"
+  },
+  {
+   "t": 1385.64,
+   "text": "community bans, or supply chain issues."
+  },
+  {
+   "t": 1388.16,
+   "text": "The companies that depend on it, like"
+  },
+  {
+   "t": 1389.64,
+   "text": "OpenAI and Anthropic, face a very real"
+  },
+  {
+   "t": 1392.08,
+   "text": "growth ceiling that has nothing to do"
+  },
+  {
+   "t": 1393.72,
+   "text": "with the quality of their models."
+  },
+  {
+   "t": 1395.6,
+   "text": "There's even speculation that that's why"
+  },
+  {
+   "t": 1397.56,
+   "text": "when a new model releases, it performs"
+  },
+  {
+   "t": 1399.52,
+   "text": "relatively well, but after a few months,"
+  },
+  {
+   "t": 1401.6,
+   "text": "it gets throttled down to save on"
+  },
+  {
+   "t": 1403.12,
+   "text": "compute costs."
+  },
+  {
+   "t": 1404.34,
+   "text": ">> [music]"
+  },
+  {
+   "t": 1408.04,
+   "text": ">> Now, before we finish, [music] this"
+  },
+  {
+   "t": 1409.48,
+   "text": "wouldn't be complete without the other"
+  },
+  {
+   "t": 1410.84,
+   "text": "side of the coin. Are there sustainable"
+  },
+  {
+   "t": 1412.8,
+   "text": "ways to build data centers? Or do we"
+  },
+  {
+   "t": 1414.76,
+   "text": "even need massive data centers for AI at"
+  },
+  {
+   "t": 1416.72,
+   "text": "all? Well, for the first question, there"
+  },
+  {
+   "t": 1418.84,
+   "text": "is such a thing as subsea data centers."
+  },
+  {
+   "t": 1421.08,
+   "text": "Underwater data centers almost sounds"
+  },
+  {
+   "t": 1422.88,
+   "text": "like something in science fiction, but"
+  },
+  {
+   "t": 1424.4,
+   "text": "they already exist in China. It includes"
+  },
+  {
+   "t": 1426.72,
+   "text": "deploying container-like capsules on the"
+  },
+  {
+   "t": 1428.4,
+   "text": "ocean floor, using the naturally cold"
+  },
+  {
+   "t": 1430.72,
+   "text": "seawater as a passive cooling system."
+  },
+  {
+   "t": 1433.36,
+   "text": "One operator reports that 99% of the"
+  },
+  {
+   "t": 1435.64,
+   "text": "electricity goes directly to computing"
+  },
+  {
+   "t": 1437.88,
+   "text": "compared to roughly 50% in traditional"
+  },
+  {
+   "t": 1439.92,
+   "text": "air-cooled facilities."
+  },
+  {
+   "t": 1441.8,
+   "text": "Do we even need big data [music]"
+  },
+  {
+   "t": 1443.04,
+   "text": "centers? Recently, local AI models have"
+  },
+  {
+   "t": 1445.88,
+   "text": "become more common. Instead of using a"
+  },
+  {
+   "t": 1447.56,
+   "text": "billion-dollar data center, just use"
+  },
+  {
+   "t": 1449.56,
+   "text": "smaller models that run locally on your"
+  },
+  {
+   "t": 1451.12,
+   "text": "device. If it's 80% as good, then most"
+  },
+  {
+   "t": 1453.92,
+   "text": "users will be satisfied for simple"
+  },
+  {
+   "t": 1455.36,
+   "text": "tasks. Apple's large unified memory is a"
+  },
+  {
+   "t": 1458.32,
+   "text": "leading example of the kind of local"
+  },
+  {
+   "t": 1459.92,
+   "text": "hardware that enables this."
+  },
+  {
+   "t": 1461.96,
+   "text": "It could be that in 3 years, when most"
+  },
+  {
+   "t": 1464.32,
+   "text": "laptops can run decent models, the"
+  },
+  {
+   "t": 1466.12,
+   "text": "demand for centralized infrastructure"
+  },
+  {
+   "t": 1467.92,
+   "text": "drops. The data center doesn't"
+  },
+  {
+   "t": 1469.84,
+   "text": "disappear, but it gets smaller and less"
+  },
+  {
+   "t": 1472.16,
+   "text": "intrusive."
+  },
+  {
+   "t": 1473.56,
+   "text": "And then there's the argument that in"
+  },
+  {
+   "t": 1475.0,
+   "text": "the future, all mainstream LLMs will"
+  },
+  {
+   "t": 1477.16,
+   "text": "become a commodity. Even Larry Ellison"
+  },
+  {
+   "t": 1479.08,
+   "text": "hints at this. Although his solution is,"
+  },
+  {
+   "t": 1481.63,
+   "text": ">> [music]"
+  },
+  {
+   "t": 1481.68,
+   "text": ">> well, typical of him."
+  },
+  {
+   "t": 1484.4,
+   "text": ">> So, if you look at ChatGPT,"
+  },
+  {
+   "t": 1486.21,
+   "text": ">> [music]"
+  },
+  {
+   "t": 1486.64,
+   "text": ">> Anthropic,"
+  },
+  {
+   "t": 1488.44,
+   "text": "Llama, what what have you, they're all"
+  },
+  {
+   "t": 1490.48,
+   "text": "trained on all of the data on the"
+  },
+  {
+   "t": 1492.64,
+   "text": "internet. In other words, publicly"
+  },
+  {
+   "t": 1494.2,
+   "text": "available data. But"
+  },
+  {
+   "t": 1497.08,
+   "text": "for these models to reach their peak"
+  },
+  {
+   "t": 1499.8,
+   "text": "value,"
+  },
+  {
+   "t": 1501.4,
+   "text": "you need to not train them not just on"
+  },
+  {
+   "t": 1504.08,
+   "text": "publicly available data,"
+  },
+  {
+   "t": 1505.86,
+   "text": ">> [music]"
+  },
+  {
+   "t": 1505.92,
+   "text": ">> but you need to make private, privately"
+  },
+  {
+   "t": 1508.76,
+   "text": "owned data available."
+  },
+  {
+   "t": 1511.84,
+   "text": ">> And critically, community engagement and"
+  },
+  {
+   "t": 1514.04,
+   "text": "transparency need to become"
+  },
+  {
+   "t": 1515.64,
+   "text": "foundational. It can't be an"
+  },
+  {
+   "t": 1517.0,
+   "text": "afterthought. The backlash happening"
+  },
+  {
+   "t": 1519.16,
+   "text": "right now, at its core, is a failure of"
+  },
+  {
+   "t": 1521.64,
+   "text": "trust."
+  },
+  {
+   "t": 1523.44,
+   "text": "So, what do we make of all of this?"
+  },
+  {
+   "t": 1525.52,
+   "text": "So, I've been covering AI on this"
+  },
+  {
+   "t": 1526.84,
+   "text": "channel for over 10 years now, and"
+  },
+  {
+   "t": 1528.56,
+   "text": "despite the recent appearance in the"
+  },
+  {
+   "t": 1529.92,
+   "text": "public zeitgeist, my stance on it has"
+  },
+  {
+   "t": 1532.24,
+   "text": "always been the same. AI can be"
+  },
+  {
+   "t": 1534.12,
+   "text": "revolutionary if used correctly,"
+  },
+  {
+   "t": 1535.96,
+   "text": "simplifying maths in cutting-edge"
+  },
+  {
+   "t": 1537.52,
+   "text": "physics, recognizing patterns in data"
+  },
+  {
+   "t": 1539.8,
+   "text": "that humans might miss, making"
+  },
+  {
+   "t": 1541.56,
+   "text": "repetitive tasks easier, but it's"
+  },
+  {
+   "t": 1543.6,
+   "text": "certainly not a silver bullet in all use"
+  },
+  {
+   "t": 1545.88,
+   "text": "cases."
+  },
+  {
+   "t": 1547.04,
+   "text": "So, if we're raising electricity prices"
+  },
+  {
+   "t": 1548.84,
+   "text": "for hardworking communities so someone"
+  },
+  {
+   "t": 1550.64,
+   "text": "on X can generate a meme by typing a few"
+  },
+  {
+   "t": 1552.72,
+   "text": "words, or other people can fill the"
+  },
+  {
+   "t": 1554.8,
+   "text": "internet with slop, well, call me crazy,"
+  },
+  {
+   "t": 1557.48,
+   "text": "but that doesn't sound like a great"
+  },
+  {
+   "t": 1559.08,
+   "text": "trade-off to me."
+  },
+  {
+   "t": 1560.72,
+   "text": "Don't get me wrong. We've always needed"
+  },
+  {
+   "t": 1562.64,
+   "text": "data centers. Before [music] AI, they"
+  },
+  {
+   "t": 1564.96,
+   "text": "were quietly running everything from our"
+  },
+  {
+   "t": 1566.48,
+   "text": "bank accounts to our streaming services."
+  },
+  {
+   "t": 1568.96,
+   "text": "The truth is, they're not going [music]"
+  },
+  {
+   "t": 1570.08,
+   "text": "away, and they probably shouldn't. But"
+  },
+  {
+   "t": 1572.08,
+   "text": "the question isn't whether we should"
+  },
+  {
+   "t": 1573.36,
+   "text": "build them at all. It's how. [music]"
+  },
+  {
+   "t": 1575.2,
+   "text": "And it's also a question that's a"
+  },
+  {
+   "t": 1576.52,
+   "text": "function of is the amount being built"
+  },
+  {
+   "t": 1578.84,
+   "text": "really worth the payoff? It's something"
+  },
+  {
+   "t": 1580.92,
+   "text": "to think about. So, what do you guys"
+  },
+  {
+   "t": 1582.72,
+   "text": "think?"
+  },
+  {
+   "t": 1583.15,
+   "text": ">> [music]"
+  },
+  {
+   "t": 1583.64,
+   "text": ">> What are your views on data centers? And"
+  },
+  {
+   "t": 1585.6,
+   "text": "where do you see the future of all of"
+  },
+  {
+   "t": 1587.08,
+   "text": "this going?"
+  },
+  {
+   "t": 1588.32,
+   "text": "Anyway, that's about it from me. Thanks"
+  },
+  {
+   "t": 1590.2,
+   "text": "so much for watching all the way through"
+  },
+  {
+   "t": 1591.52,
+   "text": "to the end. Really appreciate it."
+  },
+  {
+   "t": 1593.92,
+   "text": "So, my name is Dagogo, [music] and"
+  },
+  {
+   "t": 1595.28,
+   "text": "you've been watching Cold Fusion, and"
+  },
+  {
+   "t": 1596.92,
+   "text": "I'll catch you again soon for the next"
+  },
+  {
+   "t": 1598.32,
+   "text": "episode. Cheers, guys."
+  },
+  {
+   "t": 1600.44,
+   "text": "Have a good one."
+  },
+  {
+   "t": 1602.15,
+   "text": ">> [music]"
+  },
+  {
+   "t": 1619.83,
+   "text": "[music]"
+  },
+  {
+   "t": 1626.38,
+   "text": "[music]"
+  },
+  {
+   "t": 1632.0,
+   "text": ">> Cold fusion."
+  },
+  {
+   "t": 1633.56,
+   "text": "It's new thinking."
+  }
+ ]
+}

@@ -1,0 +1,894 @@
+{
+ "id": "QmWyQ-BCD8E",
+ "title": "Why A National Debt Default Now Looks Genuinely Possible... (sort of)",
+ "channel": "How Money Works",
+ "channel_id": "UCkCGANrihzExmu9QiqZpPlQ",
+ "views": 3114100,
+ "seconds": 1118,
+ "upload_date": "20260907",
+ "fetched": "2026-12-20T17:00:53+05:30",
+ "has_captions": true,
+ "words": 3745,
+ "segments": [
+  {
+   "t": 0.0,
+   "text": "If we are clearly never going to pay down our debt, why are people still lending us money? And"
+  },
+  {
+   "t": 4.88,
+   "text": "well, what happens if they stop? In the past, this kind of question was basically dismissed by most"
+  },
+  {
+   "t": 10.44,
+   "text": "people in the no as a little more than an absurd hypothetical. But well, it seems these days,"
+  },
+  {
+   "t": 15.8,
+   "text": "even the Treasury is kind of taking it seriously. Last month, our national debt passed $40 trillion,"
+  },
+  {
+   "t": 21.92,
+   "text": "more than doubling within the last decade alone. All fueled by a long trend of running"
+  },
+  {
+   "t": 26.4,
+   "text": "progressively bigger and bigger budget deficits. Even when adjusted for overall economic growth,"
+  },
+  {
+   "t": 31.4,
+   "text": "we are currently spending more and bringing in less than we have at any point in history outside"
+  },
+  {
+   "t": 36.04,
+   "text": "of major recessions, pandemics, and the Second World War. This recent track record, in addition"
+  },
+  {
+   "t": 41.16,
+   "text": "to massive new tax cuts and spending proposals, has made it pretty clear that our government"
+  },
+  {
+   "t": 45.56,
+   "text": "doesn't really have any intention of paying this debt back or even really paying it down anymore."
+  },
+  {
+   "t": 51.4,
+   "text": "To make matters worse, other governments and even major corporations are now trying to attract the"
+  },
+  {
+   "t": 56.16,
+   "text": "same group of lenders, creating a bidding war, pushing interest rates across the world to record"
+  },
+  {
+   "t": 60.64,
+   "text": "highs. At the same time, debt is also at record highs, meaning all of these borrowers need to"
+  },
+  {
+   "t": 66.12,
+   "text": "borrow more just to pay for their borrowing. It also raises the question of if everybody is in"
+  },
+  {
+   "t": 72.24,
+   "text": "record levels of debt, who is there actually left to lend us this money? It's not great,"
+  },
+  {
+   "t": 77.68,
+   "text": "but it's already causing some behaviors that could really only be described as desperate,"
+  },
+  {
+   "t": 82.08,
+   "text": "like declaring economic D-Day or using the military to fight the bond markets,"
+  },
+  {
+   "t": 86.64,
+   "text": "which isn't really a thing. But even outside of direct military intervention in financial markets,"
+  },
+  {
+   "t": 91.88,
+   "text": "whatever that might look like, the world's governments are still leaning more and more on"
+  },
+  {
+   "t": 95.56,
+   "text": "complicated financial trickery to keep things from getting too bad. Which means unfortunately we all"
+  },
+  {
+   "t": 101.28,
+   "text": "need to sit down and talk about the bond markets to find out what happens when those tricks stop"
+  },
+  {
+   "t": 106.44,
+   "text": "working. The national debt just hit a record high 40 trillion. [music] Yes, with a t dollars. The"
+  },
+  {
+   "t": 113.0,
+   "text": "number staggering and it arrives sooner than predicted. The debt we believe that they are"
+  },
+  {
+   "t": 116.68,
+   "text": "going to uh continue to put the right policies in place that will lead the yen to get [music] back"
+  },
+  {
+   "t": 122.2,
+   "text": "to more of a normal equilibrium price. We we are going to make a market the end. We routinely do"
+  },
+  {
+   "t": 129.12,
+   "text": "buybacks and we're going to increase the size of the buyback. Talking of China, [music] it"
+  },
+  {
+   "t": 133.36,
+   "text": "has cut its holdings of US Treasury bonds to the lowest level since 2008. Even as global"
+  },
+  {
+   "t": 138.12,
+   "text": "foreign ownerships of US debt hit a record high. We have many types of intervention. That's one."
+  },
+  {
+   "t": 143.28,
+   "text": "The ultimate intervention is our military. And uh if we have to use that, we will. Yeah."
+  },
+  {
+   "t": 149.44,
+   "text": "Okay. So, to understand why people seem to be freaking out over bond markets all of the sudden,"
+  },
+  {
+   "t": 154.0,
+   "text": "I'm sorry, but you're going to need to understand how bond markets are supposed to work so that you"
+  },
+  {
+   "t": 158.6,
+   "text": "can also understand how they could stop working. Because of this, you are going to hear me say"
+  },
+  {
+   "t": 163.88,
+   "text": "words like usually and typically and almost always and during normal times a lot for the next 5"
+  },
+  {
+   "t": 170.92,
+   "text": "minutes. Partially, this is because bond markets are unintuitive even in those normal times,"
+  },
+  {
+   "t": 176.68,
+   "text": "but also because, well, these aren't normal times. So, again, I'm sorry. Either way,"
+  },
+  {
+   "t": 182.08,
+   "text": "since understanding how bonds work is basically understanding how money works, and well, you know,"
+  },
+  {
+   "t": 187.0,
+   "text": "that's why I'm here. Let's get into it. Okay, so to pay for everything the government does,"
+  },
+  {
+   "t": 192.48,
+   "text": "the Treasury has the Treasury General Account. Our tax dollars go into this account and effectively"
+  },
+  {
+   "t": 197.56,
+   "text": "everything the federal government spends money on comes out of it. It is for all intents and"
+  },
+  {
+   "t": 202.12,
+   "text": "purposes a national checking account. But we haven't had nearly enough tax dollars coming"
+  },
+  {
+   "t": 206.8,
+   "text": "in to pay for the expenses coming out for more than 20 years. So to keep enough money in this"
+  },
+  {
+   "t": 211.52,
+   "text": "account to in turn keep paying for everything the government does, we need to borrow money."
+  },
+  {
+   "t": 216.12,
+   "text": "The way we do that is that on a set schedule, we will go to the market and offer to sell different"
+  },
+  {
+   "t": 220.76,
+   "text": "IUs with different maturities. We sell these IUs with payback terms ranging from 4 weeks"
+  },
+  {
+   "t": 225.96,
+   "text": "to 30 years with a lot of options in between. A little side note is that this debt goes by"
+  },
+  {
+   "t": 230.56,
+   "text": "different names depending on that payback term. If the Treasury will pay back the IUS in less than a"
+  },
+  {
+   "t": 235.8,
+   "text": "year, they are called Treasury bills. Between 2 and 10 years are Treasury notes. And then there"
+  },
+  {
+   "t": 241.16,
+   "text": "are 20 and 30-year terms that are called Treasury bonds. There are some minor differences in when"
+  },
+  {
+   "t": 246.72,
+   "text": "interest is paid on [music] this debt. But for our purposes, when you hear treasury bills, notes, or"
+  },
+  {
+   "t": 251.32,
+   "text": "bonds, just remember that the only real difference is the payback period. Now, in a perfect world,"
+  },
+  {
+   "t": 256.56,
+   "text": "the Treasury would love to borrow all of its money over a nice long 30-year time horizon."
+  },
+  {
+   "t": 261.28,
+   "text": "But it doesn't do this for two reasons. The first is that not all potential lenders want"
+  },
+  {
+   "t": 266.24,
+   "text": "their money to be locked away for effectively half a human lifetime. While it's true that if you buy"
+  },
+  {
+   "t": 271.04,
+   "text": "one of these long-term bonds, you can sell them in secondary markets. This is surprisingly hard"
+  },
+  {
+   "t": 275.32,
+   "text": "to do because anybody looking to buy your bonds would need a good reason not just to buy one of"
+  },
+  {
+   "t": 279.84,
+   "text": "the brand new ones that the Treasury is constantly issuing. And because we are constantly turnurning"
+  },
+  {
+   "t": 284.32,
+   "text": "out new ones at different times, and they stick around for decades, there are also just so many"
+  },
+  {
+   "t": 288.68,
+   "text": "different variations of these bonds. A bond with 27 years left on it paying 5% interest"
+  },
+  {
+   "t": 293.76,
+   "text": "is totally different from one paying 3% over the next 22 years. So yeah, because of this,"
+  },
+  {
+   "t": 299.32,
+   "text": "the secondary markets for long-term bonds are surprisingly illquid for such a large asset class,"
+  },
+  {
+   "t": 304.36,
+   "text": "which is actually kind of important to remember for what's going on right now. So keep that in"
+  },
+  {
+   "t": 308.56,
+   "text": "mind for later. The other problem with really long-term bonds is that they are also highly"
+  },
+  {
+   "t": 312.84,
+   "text": "susceptible to interest rate changes. If you lend money to the US government at 3% for 30 years and"
+  },
+  {
+   "t": 318.16,
+   "text": "then interest rates climb to 6%, you will almost certainly still get your money back plus the"
+  },
+  {
+   "t": 322.52,
+   "text": "interest rate once your 30 years is up. But in the meantime, your bond will be worth a lot less than"
+  },
+  {
+   "t": 328.56,
+   "text": "a new one paying the higher interest rate. So if you do need to sell it to free up some cash before"
+  },
+  {
+   "t": 333.36,
+   "text": "then, you will take a significant loss, especially early on. A $1,000 bond paying 3% is $30 a year."
+  },
+  {
+   "t": 340.44,
+   "text": "But if interest rates are 6%, someone could get the same yearly return by only investing $500."
+  },
+  {
+   "t": 345.8,
+   "text": "So your bond is naturally worth closer to this amount with only the promise of a larger principal"
+  },
+  {
+   "t": 350.4,
+   "text": "repayment in the distant future to differentiate them. As a not so fun fact, this is actually what"
+  },
+  {
+   "t": 355.52,
+   "text": "brought down Silicon Valley Bank. They put a lot of their reserves in longdated treasuries when"
+  },
+  {
+   "t": 359.84,
+   "text": "interest rates were low at the start of the pandemic. And then when interest rates rose,"
+  },
+  {
+   "t": 363.68,
+   "text": "the market value of those bonds fell, meaning that their reserves were not worth enough to cover"
+  },
+  {
+   "t": 368.2,
+   "text": "withdrawals, even though in theory the money was invested in one of the safest assets there are, on"
+  },
+  {
+   "t": 373.32,
+   "text": "paper at least. Now, I know this can be a little bit counterintuitive. But if you understand this"
+  },
+  {
+   "t": 377.92,
+   "text": "dynamic, then congratulations. You are apparently doing better than the risk and financial officers"
+  },
+  {
+   "t": 382.92,
+   "text": "of a major former financial institution. Either way, because of that ili liquidity as well as the"
+  },
+  {
+   "t": 388.32,
+   "text": "risk of inflation eating into real returns or even just the potential that the USA won't be around in"
+  },
+  {
+   "t": 392.84,
+   "text": "30 years to honor this debt, longerterm treasuries almost always sell at a premium. This is the yield"
+  },
+  {
+   "t": 398.72,
+   "text": "curve that you might have heard people talking about, which is really just a technical way"
+  },
+  {
+   "t": 402.44,
+   "text": "of saying that typically the shorter bonds pay interest much closer to the floor set by the Fed."
+  },
+  {
+   "t": 407.64,
+   "text": "This is also one of those unintuitive things because in our own personal lives, we typically"
+  },
+  {
+   "t": 412.44,
+   "text": "associate short-term borrowing with higher risk, higher interest consumer debt. But yeah,"
+  },
+  {
+   "t": 417.12,
+   "text": "when lending to the government, it's the opposite. This means theoretically it would almost always be"
+  },
+  {
+   "t": 422.48,
+   "text": "cheaper to fund the government based on short-term borrowing because people are willing to accept"
+  },
+  {
+   "t": 426.68,
+   "text": "lower interest rates for those IUs. The problem with that is if we just take out short-term debt,"
+  },
+  {
+   "t": 432.12,
+   "text": "the government constantly has to borrow new money to not only fund its fiscal shortfalls,"
+  },
+  {
+   "t": 436.4,
+   "text": "but also cover the bills that are expiring. If it does this in short-term markets exclusively,"
+  },
+  {
+   "t": 441.64,
+   "text": "that means the rate of turnurning would increase, and any increase in interest"
+  },
+  {
+   "t": 444.72,
+   "text": "rates would be immediately felt rather than being softly smoothed out over many years. Right now,"
+  },
+  {
+   "t": 450.08,
+   "text": "the weighted average of all of the interest we are paying on our debt is actually around 3.1%"
+  },
+  {
+   "t": 455.0,
+   "text": "even though new treasuries are paying between 3.8 8 and 5.3% interest. And that's because most"
+  },
+  {
+   "t": 459.96,
+   "text": "of our debt pile is still from notes and bonds issued from many years which we took out back"
+  },
+  {
+   "t": 464.12,
+   "text": "when interest rates were much lower. If we relied purely on short-term borrowing, it would have been"
+  },
+  {
+   "t": 469.16,
+   "text": "even cheaper back then. But our interest expense today would be double what it currently is."
+  },
+  {
+   "t": 474.8,
+   "text": "This kind of cost predictability trade-off is why we offer so many different debt durations."
+  },
+  {
+   "t": 480.24,
+   "text": "It lets us get money from different groups of lenders. And we typically like to balance this"
+  },
+  {
+   "t": 484.4,
+   "text": "out so we have a good mix of long-term debt from a financing foundation and short-term debt to absorb"
+  },
+  {
+   "t": 489.44,
+   "text": "any sudden movements in borrowing requirements. Okay. So now in the middle of this yield curve"
+  },
+  {
+   "t": 494.64,
+   "text": "is the 10-year rate. And this is important for two reasons. For the government, this is the term over"
+  },
+  {
+   "t": 500.56,
+   "text": "which they do a bulk of their borrowing. But also this is the benchmark by which most major consumer"
+  },
+  {
+   "t": 505.52,
+   "text": "lending is based. If a bank can get 4.8% 8% interest lending to the government for 10 years,"
+  },
+  {
+   "t": 510.76,
+   "text": "they are going to want more out of you because there is a much higher chance that you will"
+  },
+  {
+   "t": 514.96,
+   "text": "default on your loan. Now, the reason that it's the 10-year that's particularly important"
+  },
+  {
+   "t": 519.12,
+   "text": "and not the 30-year, even though we do 30-year mortgages, is that almost nobody actually keeps"
+  },
+  {
+   "t": 524.08,
+   "text": "their mortgage for 30 years. People typically sell and refinance well before that. So, the"
+  },
+  {
+   "t": 529.36,
+   "text": "average mortgage actually lasts about 10 years. And corporations also tend to borrow money around"
+  },
+  {
+   "t": 534.08,
+   "text": "this time frame as well as a nice happy medium. Again, as a bit of foreshadowing, this is also why"
+  },
+  {
+   "t": 539.6,
+   "text": "the government is kind of obsessed with bending this curve to get that number as low as possible,"
+  },
+  {
+   "t": 544.32,
+   "text": "especially around major political events like, oh, I don't know, something like midterm elections."
+  },
+  {
+   "t": 550.12,
+   "text": "So, now you know how the money markets work. It's time to learn how money works to find out why the"
+  },
+  {
+   "t": 554.24,
+   "text": "money market suddenly uh isn't working. This video is sponsored by Flexis Spot and their E7"
+  },
+  {
+   "t": 560.56,
+   "text": "Pro standing desk. And if you spend all day at a computer like I do, this is an upgrade that"
+  },
+  {
+   "t": 565.2,
+   "text": "actually matters. The E7 Pro is their upgraded dual monitor standing desk with a 440 lb static"
+  },
+  {
+   "t": 571.48,
+   "text": "load capacity, a height range from 25 to 50.6 in, anti-colision protection, and a kid lock."
+  },
+  {
+   "t": 578.08,
+   "text": "It also comes with a 15-year warranty and a 30-day risk-free return window. My old desk always had"
+  },
+  {
+   "t": 583.64,
+   "text": "a bit of a shake under my setup, but the E7 Pro stays solid at any height, whether I am typing or"
+  },
+  {
+   "t": 588.84,
+   "text": "gaming, and switching between sitting and standing through the day has been a lot easier on my back."
+  },
+  {
+   "t": 593.96,
+   "text": "They also sent over a C7 Max ergonomic chair. The headrest, back rest height, seat depth, and 5D"
+  },
+  {
+   "t": 599.44,
+   "text": "armrests all adjust to fit you. The lumbar support catches your lower back and sacrum instead of just"
+  },
+  {
+   "t": 604.52,
+   "text": "the lumbar, and the high rebound and breathability of the mesh material holds up through long sits."
+  },
+  {
+   "t": 609.96,
+   "text": "It also comes with a 10-year warranty and a 30-day return policy. Flexispot is running"
+  },
+  {
+   "t": 614.48,
+   "text": "their Labor Day sale right now. Up to [music] 65% off, plus extra discounts for students,"
+  },
+  {
+   "t": 618.96,
+   "text": "teachers, medical workers, military, and recent grads. [music] If you are on a tight budget,"
+  },
+  {
+   "t": 623.32,
+   "text": "check out the regular E7 desk or their C5 chair. And they just launched the C7 Morpher 2. Head to"
+  },
+  {
+   "t": 629.32,
+   "text": "flexispot.com and use my code HMW50 for $50 off either the E7 Pro desk or the C7 Max chair. And if"
+  },
+  {
+   "t": 636.56,
+   "text": "you grab one, leave a note with my channel name to help support the channel. Okay, so the bond market"
+  },
+  {
+   "t": 642.16,
+   "text": "has always relied on three assumptions. That America will continue to make its repayments. That"
+  },
+  {
+   "t": 646.8,
+   "text": "the American dollar it makes those repayments with will still be worth something in the future. and"
+  },
+  {
+   "t": 651.04,
+   "text": "that there are no better options out there to lend your money to. The fact that yields are spiking"
+  },
+  {
+   "t": 655.56,
+   "text": "across the world is generally an indication that those assumptions are being a little less assumed"
+  },
+  {
+   "t": 661.0,
+   "text": "than they might have been previously. And there are a few reasons for this. The first is that a"
+  },
+  {
+   "t": 665.84,
+   "text": "lot of the parties that typically lent money to us kind of need that money for themselves right now."
+  },
+  {
+   "t": 670.64,
+   "text": "Around $8 trillion of our total outstanding debt is currently held up by the government itself in"
+  },
+  {
+   "t": 675.6,
+   "text": "a trust to finance various programs like social security. This is often referred to as the money"
+  },
+  {
+   "t": 681.2,
+   "text": "the government lends to itself, which is honestly needlessly confusing because really it's money"
+  },
+  {
+   "t": 686.16,
+   "text": "that it takes from paychecks to pay for programs that it's obligated to cover. It just keeps the"
+  },
+  {
+   "t": 690.88,
+   "text": "buffer in these bonds. But over time, as more people are drawing from these programs than paying"
+  },
+  {
+   "t": 695.88,
+   "text": "into them, this buffer is shrinking, meaning that one of the reliable buyers of government"
+  },
+  {
+   "t": 700.16,
+   "text": "debt has also been shrinking, even if it was kind of the government itself. On top of this,"
+  },
+  {
+   "t": 705.4,
+   "text": "private pensions are also becoming far less common as most people have transitioned their retirement"
+  },
+  {
+   "t": 710.04,
+   "text": "planning to individual accounts. In the past, corporations covering their employees pension"
+  },
+  {
+   "t": 715.12,
+   "text": "payments were a big buyer of bonds, but obviously that's become a smaller pool as well. Now, none of"
+  },
+  {
+   "t": 720.92,
+   "text": "this is really a shock. We knew these variables were coming for at least the last two decades,"
+  },
+  {
+   "t": 726.12,
+   "text": "but there are now a few extra factors on top of it. Another major group thinking twice about"
+  },
+  {
+   "t": 731.04,
+   "text": "lending money to us right now is investors from overseas. Some of them can get higher yields from"
+  },
+  {
+   "t": 736.04,
+   "text": "their own governments with just as good or even better borrowing safety without the currency risk."
+  },
+  {
+   "t": 741.6,
+   "text": "Other governments are also thinking twice about holding too much of their foreign reserves and US"
+  },
+  {
+   "t": 746.16,
+   "text": "bonds because of [music] recent unpredictability around trade and the potential for sanctions."
+  },
+  {
+   "t": 751.88,
+   "text": "China, in particular saw what we did to Russian bond holdings and decided to slowly pivot into"
+  },
+  {
+   "t": 756.48,
+   "text": "less sanctionable reserve assets, bringing their holdings down to an 18-year low. On top of this,"
+  },
+  {
+   "t": 762.16,
+   "text": "a lot of major corporations who have typically had large cash reserves to keep in treasury bills"
+  },
+  {
+   "t": 766.48,
+   "text": "are now using them to fund AI development or going even further and actually issuing their own bonds,"
+  },
+  {
+   "t": 771.56,
+   "text": "which in theory compete with the bonds from the Treasury. In plain English, when the government"
+  },
+  {
+   "t": 776.08,
+   "text": "goes to auction off its IUs, there are fewer parties bidding on a greater number of lots, and"
+  },
+  {
+   "t": 781.52,
+   "text": "some of them have even gone so far as to actually start selling their own IUs in the corner."
+  },
+  {
+   "t": 786.76,
+   "text": "Less competition for the IUs on offer means the Treasury is forced to offer higher yields to"
+  },
+  {
+   "t": 791.44,
+   "text": "tempt the smaller group who's left to buy them. So, the thing that made the headlines last week"
+  },
+  {
+   "t": 796.24,
+   "text": "is that Treasury Secretary Scott Bessant basically tried using some of the money in the Treasury"
+  },
+  {
+   "t": 800.8,
+   "text": "checking account to buy up some old long-term bonds to kind of act like another bidder to in"
+  },
+  {
+   "t": 805.6,
+   "text": "turn try and make these long-term bonds seem more attractive. He also tried using some of"
+  },
+  {
+   "t": 810.68,
+   "text": "our spare cash to buy Japanese yen to maintain Japan's bidding power at this auction. All in an"
+  },
+  {
+   "t": 816.12,
+   "text": "attempt to get more parties bidding on long-term bonds to bring this side of the curve down a bit,"
+  },
+  {
+   "t": 820.92,
+   "text": "which would also hopefully bring the 10-year down as well. In effect, the Treasury has kind"
+  },
+  {
+   "t": 825.48,
+   "text": "of resorted to day trading forex and bond markets to keep interest rates manageable, which is not"
+  },
+  {
+   "t": 831.24,
+   "text": "a great long-term strategy. Patrick Bole did an entire video on the futility of this little dance,"
+  },
+  {
+   "t": 836.48,
+   "text": "so I will leave a link to that like always, but the TLDDR is that it basically achieved nothing."
+  },
+  {
+   "t": 841.6,
+   "text": "After a small dip, rates went right back up again. Now again, by itself, this wouldn't necessarily be"
+  },
+  {
+   "t": 847.68,
+   "text": "a problem. With inflation still running higher than ideal, slightly elevated interest rates"
+  },
+  {
+   "t": 852.64,
+   "text": "can help to control demand as a bitter but arguably necessary medicine. Yes, in theory,"
+  },
+  {
+   "t": 858.52,
+   "text": "the government is going to pay more in interest every year. But in practice, the government is"
+  },
+  {
+   "t": 862.68,
+   "text": "not a monolith. It's made up of people with their own objectives. And realistically,"
+  },
+  {
+   "t": 866.88,
+   "text": "the current administration doesn't like this because higher borrowing costs for the government"
+  },
+  {
+   "t": 871.04,
+   "text": "means higher borrowing costs for businesses and voters. They are clearly trying to fix this, which"
+  },
+  {
+   "t": 876.8,
+   "text": "in turn might ironically be making the problem worse. There are only four ways this debt will"
+  },
+  {
+   "t": 881.92,
+   "text": "ever be resolved. The first is that we grow our economy and ultimately our tax base faster than"
+  },
+  {
+   "t": 886.92,
+   "text": "the debt grows. This is the ideal scenario, and it's clearly what is being pitched as a solution."
+  },
+  {
+   "t": 892.8,
+   "text": "It's like someone with $30,000 in credit card debt. On minimum wage, that is a crippling"
+  },
+  {
+   "t": 897.56,
+   "text": "problem. But if they somehow land a job making six figures, it's far more manageable. The problem is"
+  },
+  {
+   "t": 903.32,
+   "text": "now we have so much debt that the government is on track to spend more than a trillion dollars this"
+  },
+  {
+   "t": 908.12,
+   "text": "year just on interest payments alone. Meaning that a lot of that growth is basically only keeping up"
+  },
+  {
+   "t": 912.64,
+   "text": "with interest. And the higher the interest rate is, the more we need to grow just to offset it."
+  },
+  {
+   "t": 917.24,
+   "text": "This is not helped by our aging demographics, which means fewer workers paying taxes and"
+  },
+  {
+   "t": 922.0,
+   "text": "more old people claiming benefits. That's not to mention the fact that we are actually lowering the"
+  },
+  {
+   "t": 926.96,
+   "text": "tax base with cuts from the one big beautiful bill. So, we would need to grow even faster to"
+  },
+  {
+   "t": 933.28,
+   "text": "offset the interest and the shrinking tax rate. So, while it would be nice to rely on this alone,"
+  },
+  {
+   "t": 938.8,
+   "text": "most potential lenders realize it's probably not going to happen. The second slightly less"
+  },
+  {
+   "t": 943.48,
+   "text": "appealing option is that we start taxing more and spending less and run a fiscal surplus or,"
+  },
+  {
+   "t": 948.56,
+   "text": "you know, just a slightly less gaping deficit to pay down the debt. It seems reasonable,"
+  },
+  {
+   "t": 953.64,
+   "text": "but a lot of our spending commitments are non-discretionary. and what big spending"
+  },
+  {
+   "t": 957.4,
+   "text": "categories we can control like the military are actually being increased. And again on the other"
+  },
+  {
+   "t": 963.2,
+   "text": "side we have cut taxes especially on high-income earners and businesses. Now there is always the"
+  },
+  {
+   "t": 968.44,
+   "text": "argument that even extreme taxes on wealthy people wouldn't go very far to covering this debt. But uh"
+  },
+  {
+   "t": 974.52,
+   "text": "there are some problems with this logic. It's true that our debt has grown to levels that are going"
+  },
+  {
+   "t": 979.28,
+   "text": "to be hard to deal with quickly. But the thing is who do you think is lending us this money in the"
+  },
+  {
+   "t": 984.24,
+   "text": "first place? The majority of our lending is funded by domestic lenders who are mostly wealthy people"
+  },
+  {
+   "t": 989.52,
+   "text": "with money market accounts, direct bond holdings or indirectly through their banks. Regardless of"
+  },
+  {
+   "t": 994.84,
+   "text": "the technicalities, they have enough money to fund the government through bond issuances. So"
+  },
+  {
+   "t": 999.6,
+   "text": "they also have enough money to fund the government through taxes. It's just that obviously one is"
+  },
+  {
+   "t": 1004.84,
+   "text": "not quite as appealing. Thought exercises aside though, if fiscal responsibility was the hope,"
+  },
+  {
+   "t": 1010.48,
+   "text": "we are clearly not heading in the right direction. The third even less appealing option is just to"
+  },
+  {
+   "t": 1015.92,
+   "text": "inflate away the debt, get the Fed to lower rates, crank up that money printer, put money"
+  },
+  {
+   "t": 1020.28,
+   "text": "into circulation, and pay the whole thing off in 5 years with a single crisp $40 trillion note,"
+  },
+  {
+   "t": 1025.92,
+   "text": "which at the time would be enough to buy about 8 GB of RAM. Obviously, that is an extreme scenario,"
+  },
+  {
+   "t": 1032.4,
+   "text": "but the market is kind of already pricing in a much more toned down version. Inflation is already"
+  },
+  {
+   "t": 1037.92,
+   "text": "up due to tariffs in the war in Iran. spending is not slowing and even if nobody else is willing to"
+  },
+  {
+   "t": 1043.96,
+   "text": "lend the government money to roll over their debt, the Fed won't realistically let the US government"
+  },
+  {
+   "t": 1048.32,
+   "text": "default. So, they'll create dollars to buy this debt, but those dollars it makes will just end up"
+  },
+  {
+   "t": 1053.52,
+   "text": "being worth less. Not necessarily worthless, but worth less, if you get what I mean. The problem"
+  },
+  {
+   "t": 1060.04,
+   "text": "is since lenders are already anticipating this, they want a higher interest rate to offset the"
+  },
+  {
+   "t": 1064.6,
+   "text": "inflation risk, which in turn makes it even harder to grow or tax their way out of this, meaning"
+  },
+  {
+   "t": 1069.96,
+   "text": "inflation is more likely, meaning even higher interest rates to offset the inflation risk."
+  },
+  {
+   "t": 1075.6,
+   "text": "Short-term rates will ultimately closely follow the Fed's target rate. But long-term lenders might"
+  },
+  {
+   "t": 1081.12,
+   "text": "actually see an interest rate cut as capitulation to inflation and end up demanding even higher"
+  },
+  {
+   "t": 1086.48,
+   "text": "rates, making the problem even worse. It's a rock and a hard place. And technically speaking,"
+  },
+  {
+   "t": 1091.76,
+   "text": "the government has never been poorer. Even when adjusted for total economic growth, but it's also"
+  },
+  {
+   "t": 1097.2,
+   "text": "not like we haven't been here before. Despite all of this talk about being unprecedented,"
+  },
+  {
+   "t": 1101.84,
+   "text": "there was a time when our debt level was just as bad as it is today. So go and watch this video"
+  },
+  {
+   "t": 1106.68,
+   "text": "next to find out how we fixed it back then and if we could just do the same thing again today."
+  },
+  {
+   "t": 1112.4,
+   "text": "Oh, and don't forget to like and subscribe to keep on learning how money works."
+  }
+ ]
+}

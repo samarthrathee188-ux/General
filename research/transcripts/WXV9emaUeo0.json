@@ -1,0 +1,1294 @@
+{
+ "id": "WXV9emaUeo0",
+ "title": "Why China's AI Bubble Popped... And Ours Hasn't...",
+ "channel": "How Money Works",
+ "channel_id": "UCkCGANrihzExmu9QiqZpPlQ",
+ "views": 2847990,
+ "seconds": 1611,
+ "upload_date": "20261110",
+ "fetched": "2026-12-20T17:01:08+05:30",
+ "has_captions": true,
+ "words": 5440,
+ "segments": [
+  {
+   "t": 0.08,
+   "text": "I am going to go out on a limb here and say you've probably heard the current investment"
+  },
+  {
+   "t": 4.16,
+   "text": "mania surrounding AI compared to the dotcom bubble of the late '9s and early 2000s by basically"
+  },
+  {
+   "t": 9.92,
+   "text": "everybody on the internet at this point, including myself to be fair. But the obvious question that"
+  },
+  {
+   "t": 15.28,
+   "text": "comes from this deluge of critique is that given the parallels are so obvious and almost everybody"
+  },
+  {
+   "t": 21.04,
+   "text": "agrees it is a bubble, why hasn't it popped yet? It's been about 3 months since I last covered the"
+  },
+  {
+   "t": 27.52,
+   "text": "AI industry and back then I perhaps naively said that yeah sure this is probably unsustainable"
+  },
+  {
+   "t": 33.84,
+   "text": "but the market can remain rational longer than anybody can stay solvent and part of the reason"
+  },
+  {
+   "t": 39.2,
+   "text": "for the longevity of this particular hype cycle was because of the solvency of the companies"
+  },
+  {
+   "t": 44.32,
+   "text": "themselves. Most of the big players involved in this little dance were either making a lot of"
+  },
+  {
+   "t": 48.96,
+   "text": "money selling shovels or at the very least had money coming in from other wildly profitable"
+  },
+  {
+   "t": 53.68,
+   "text": "regular business operations. This was on top of the fact that in the decades beforehand,"
+  },
+  {
+   "t": 58.72,
+   "text": "the tech industry had stacked up hundreds of billions of dollars in cash that was lying"
+  },
+  {
+   "t": 62.64,
+   "text": "around to fund these commitments in the first place. So, they weren't really putting themselves"
+  },
+  {
+   "t": 66.72,
+   "text": "at the mercy of taking on debt. But, uh, my oh my, what a difference a few months makes."
+  },
+  {
+   "t": 72.72,
+   "text": "Today, even companies like Google that have very strong core revenue streams are losing"
+  },
+  {
+   "t": 76.48,
+   "text": "money for the first time in decades, and they are taking on debt to keep the party"
+  },
+  {
+   "t": 80.48,
+   "text": "going. In the first half of this year alone, AI companies have borrowed a reported $489 billion,"
+  },
+  {
+   "t": 86.96,
+   "text": "mostly in highinterest rate bonds, paying over 10% per year. For context, after adjusting for"
+  },
+  {
+   "t": 92.72,
+   "text": "inflation, that is more than the total subprime lending originated in 2006 at the height of real"
+  },
+  {
+   "t": 98.0,
+   "text": "estate mania. What's worse is that this lending is somehow even riskier. No income, no credit,"
+  },
+  {
+   "t": 104.24,
+   "text": "no money down, adjustable rate mortgages to buy a fifth investment condo clearly, in hindsight,"
+  },
+  {
+   "t": 109.28,
+   "text": "had their problems. But at least in theory, these loans were still secured by a piece of real estate"
+  },
+  {
+   "t": 114.08,
+   "text": "that could be repossessed and sold to cover a portion of the original mortgage. Today's lending,"
+  },
+  {
+   "t": 119.28,
+   "text": "not so much. Which is why hundreds of billions of dollars worth of these bonds, including from"
+  },
+  {
+   "t": 123.44,
+   "text": "top 20 companies, are now considered junk status. But it's okay because we are now employing things"
+  },
+  {
+   "t": 128.96,
+   "text": "like credit default swaps from major insurance firms to mitigate that risk. Wait. So yeah,"
+  },
+  {
+   "t": 135.2,
+   "text": "it's possible that we are in a financial bubble, but it's also possible that we have all been"
+  },
+  {
+   "t": 140.0,
+   "text": "looking at the wrong historical case study. And to find out what step of the plan we are on, we"
+  },
+  {
+   "t": 145.12,
+   "text": "should probably also talk about how the AI bubble in China and South Korea has already popped. And I"
+  },
+  {
+   "t": 150.16,
+   "text": "guess ask why the same thing hasn't happened here yet. China's main index of AI stocks, the Star 50,"
+  },
+  {
+   "t": 157.36,
+   "text": "has lost 40% of its value in the last four months, or about $480 billion in shareholder value. Why"
+  },
+  {
+   "t": 163.68,
+   "text": "is Nvidia stock going down? Amazon stock also plummeting after hours this evening. Coming up,"
+  },
+  {
+   "t": 169.28,
+   "text": "Intel shares plunge. So, we have this sort of kind of push back by the markets at this moment"
+  },
+  {
+   "t": 174.4,
+   "text": "in time, saying, you know what, enough is enough. A major move in America's AI arms race today with"
+  },
+  {
+   "t": 179.44,
+   "text": "Anthropic. It launched a $50 billion national infrastructure. It's debt side. It's 50 billion"
+  },
+  {
+   "t": 185.52,
+   "text": "in debt. The worst [music] day ever for Alphabet. That is all resulting in a negative quarterly free"
+  },
+  {
+   "t": 191.28,
+   "text": "cash flow for the first time in over 20 years. Okay, so in just the last few weeks alone, there"
+  },
+  {
+   "t": 196.64,
+   "text": "have been some major developments in the AI space that are each worth understanding individually"
+  },
+  {
+   "t": 200.88,
+   "text": "before they can be considered collectively. I also just want to say from the beginning that a lot of"
+  },
+  {
+   "t": 205.84,
+   "text": "these trends have been so unintuitive that they have kind of made a lot of people look a little"
+  },
+  {
+   "t": 210.0,
+   "text": "bit silly in hindsight including myself to be fair but we will get [music] to that. So with"
+  },
+  {
+   "t": 214.88,
+   "text": "that in mind the first big thing catching up with us right now is how company balance sheets have"
+  },
+  {
+   "t": 219.12,
+   "text": "been rebalanced. AI development is obviously very expensive particularly when it comes to buying"
+  },
+  {
+   "t": 224.72,
+   "text": "chips and building out data centers but most of it is not a direct expense that disappears into"
+  },
+  {
+   "t": 229.44,
+   "text": "the ether. When a company like Meta takes some of its cash and uses it to buy a data center,"
+  },
+  {
+   "t": 234.32,
+   "text": "in theory, its net balance sheet doesn't actually change. It's just readjusting its assets from"
+  },
+  {
+   "t": 239.68,
+   "text": "cash into property, plant, and equipment. So again, in theory, it's not really any worse"
+  },
+  {
+   "t": 244.16,
+   "text": "off on paper. Additionally, of course, to make this whole process a little bit harder to track,"
+  },
+  {
+   "t": 249.52,
+   "text": "there's been a lot of circular financing and complicated deals involved in this bailout."
+  },
+  {
+   "t": 254.24,
+   "text": "This whole process has rarely been as clear-cut as Meta building out its own data centers and then"
+  },
+  {
+   "t": 258.8,
+   "text": "just using them for themselves. There were other investments into complimentary or competing labs,"
+  },
+  {
+   "t": 264.32,
+   "text": "cloud providers building data centers to lease out to hyperscalers, and increasingly a lot of"
+  },
+  {
+   "t": 268.48,
+   "text": "debt being taken on by these parties to keep up the investment. But again,"
+  },
+  {
+   "t": 272.48,
+   "text": "that by itself doesn't actually impact the balance sheet directly. If you take on $10,000 in credit"
+  },
+  {
+   "t": 277.76,
+   "text": "card debt and throw in $2,000 of your own money to buy a single RTX5090, because apparently"
+  },
+  {
+   "t": 283.04,
+   "text": "that's what it takes. These days, you aren't technically any worse off than you were before"
+  },
+  {
+   "t": 286.88,
+   "text": "making the transaction. You have just in theory increased your liabilities while increasing your"
+  },
+  {
+   "t": 292.08,
+   "text": "assets by a similar amount. And again, obviously it was a lot more complicated than that in this"
+  },
+  {
+   "t": 297.04,
+   "text": "industry. But if you actually glombmed over these guys together, then in aggregate that's"
+  },
+  {
+   "t": 301.68,
+   "text": "what's been happening. But you might have already noticed a problem with this little balancing act."
+  },
+  {
+   "t": 307.12,
+   "text": "Even though it might be necessary these days, there are obviously some problems with piling"
+  },
+  {
+   "t": 311.44,
+   "text": "your net worth into a graphics card, especially if you have taken on a lot of debt to do it. The"
+  },
+  {
+   "t": 316.72,
+   "text": "obvious one is that computer hardware doesn't hold its value particularly well. In the good old days,"
+  },
+  {
+   "t": 322.0,
+   "text": "computers got cheaper every year relative to their performance as newer, better alternatives"
+  },
+  {
+   "t": 326.08,
+   "text": "came out. This means if your assets consist primarily of those increasingly obsolete pieces of"
+  },
+  {
+   "t": 330.8,
+   "text": "technology, you're going to lose purchasing power far faster than had you just kept it in cash."
+  },
+  {
+   "t": 336.64,
+   "text": "This fairly obvious fact has caused a lot of controversy from some big names critiquing"
+  },
+  {
+   "t": 340.8,
+   "text": "this industry because the major AI companies had deliberately started depreciating computer"
+  },
+  {
+   "t": 344.96,
+   "text": "chips over as long as 6 years. This is what actually gets recorded as an expense on the"
+  },
+  {
+   "t": 349.92,
+   "text": "income statement and then eats away at the balance sheet. So the longer companies could expense these"
+  },
+  {
+   "t": 354.32,
+   "text": "components over time, the better because it spread out the depreciating accounting entry."
+  },
+  {
+   "t": 359.04,
+   "text": "Depreciation is not a cash expense that actually needs to be paid, but in theory smooths out"
+  },
+  {
+   "t": 364.8,
+   "text": "the bumps and costs that come from replacing big pieces of capital once every few years. Again, as"
+  },
+  {
+   "t": 369.92,
+   "text": "a simple example, if you run a trucking company, eventually you would need to replace that truck"
+  },
+  {
+   "t": 373.92,
+   "text": "as it wears out or become so old and inefficient that it's no longer worth it to keep it on the"
+  },
+  {
+   "t": 378.24,
+   "text": "road compared to newer, more competitive models. If this cost was counted up front, it would make"
+  },
+  {
+   "t": 383.44,
+   "text": "it look like the business is wildly unprofitable one year when a new truck is purchased and then"
+  },
+  {
+   "t": 388.08,
+   "text": "much more profitable for the years in between. For tax reasons and for a better understanding"
+  },
+  {
+   "t": 392.56,
+   "text": "of how the company is actually doing, the general accepted accounting practice is to instead take"
+  },
+  {
+   "t": 397.76,
+   "text": "that truck as an asset and then apply depreciation to it as an expense on the income statement and an"
+  },
+  {
+   "t": 402.64,
+   "text": "offset on the balance sheet. And we do this so at any given time it's easier to see how the business"
+  },
+  {
+   "t": 407.52,
+   "text": "is actually doing rather than being shocked every few years when a big purchase needs to be remade."
+  },
+  {
+   "t": 412.8,
+   "text": "So yeah, this is a pretty standard accounting technique used by basically every business"
+  },
+  {
+   "t": 417.52,
+   "text": "everywhere. The only real area for discernment is how long that depreciation schedule should be. A"
+  },
+  {
+   "t": 423.92,
+   "text": "lot of tax offices and accounting bodies have guidelines for these schedules based on what"
+  },
+  {
+   "t": 427.76,
+   "text": "kind of asset you are depreciating. Because again, in theory, an office building should lose value"
+  },
+  {
+   "t": 432.24,
+   "text": "slower and need to be replaced less often than a printer inside that building. So, the controversy"
+  },
+  {
+   "t": 437.52,
+   "text": "that a lot of critics were pointing out was that the major tech companies, and in particular,"
+  },
+  {
+   "t": 441.76,
+   "text": "the Neoclad providers were being overly generous with how long their shiny new graphics cards would"
+  },
+  {
+   "t": 447.2,
+   "text": "maintain their value to make their paper expenses look better than they realistically should. Most"
+  },
+  {
+   "t": 452.48,
+   "text": "cuttingedge components are normally phased out in 1 to 3 years, but they were depreciating"
+  },
+  {
+   "t": 457.12,
+   "text": "over 6 years. But you know what? They kind of had a point. The demand for computer chips,"
+  },
+  {
+   "t": 463.12,
+   "text": "especially RAM, coming from a constrained group of suppliers, has been so high that in many cases,"
+  },
+  {
+   "t": 468.56,
+   "text": "a lot of these outdated pieces of hardware are actually appreciating in value. As a fun"
+  },
+  {
+   "t": 474.24,
+   "text": "little detail for later, SKH, a memory maker, just reported an 80% profit margin on its best"
+  },
+  {
+   "t": 480.16,
+   "text": "quarter ever. As a bit of a personal anecdote, I recently wanted to purchase three new computers"
+  },
+  {
+   "t": 485.04,
+   "text": "for the editors who make these videos, but they were all sold out. And even a secondhand, now"
+  },
+  {
+   "t": 490.48,
+   "text": "3-year-old Mac Studio is more expensive than the day it was released, despite being surpassed in"
+  },
+  {
+   "t": 495.52,
+   "text": "almost every way by a newer model because people are using them for local LLMs. And all of those"
+  },
+  {
+   "t": 500.56,
+   "text": "new ones are sold out for months. Even for more commercial equipment used by the big companies,"
+  },
+  {
+   "t": 505.68,
+   "text": "the same thing is happening. The rental rates that cloud providers were charging companies"
+  },
+  {
+   "t": 510.16,
+   "text": "to use the now relatively outdated H100 GPUs from Nvidia were falling, as they should, from around"
+  },
+  {
+   "t": 516.32,
+   "text": "$7 an hour to about $1.50 an hour as newer, more capable chips became available in the same market."
+  },
+  {
+   "t": 522.4,
+   "text": "But now, those rental rates are going back up again despite the hardware itself not getting"
+  },
+  {
+   "t": 526.64,
+   "text": "any newer with the median hourly rate up about 13% over the past year. Now, this all might sound like"
+  },
+  {
+   "t": 532.8,
+   "text": "a good thing for the tech space, and it's possible that it is, but it's also possible that it's just"
+  },
+  {
+   "t": 538.08,
+   "text": "allowed these companies to kick the can down the road a bit further into dangerous territory. Most"
+  },
+  {
+   "t": 542.64,
+   "text": "of these data centers are now being financed with debt, and a lot of that new lending being done to"
+  },
+  {
+   "t": 547.2,
+   "text": "build out data centers is going to cloud companies that won't ever use it themselves. they will just"
+  },
+  {
+   "t": 552.16,
+   "text": "rent it out to other AI companies who need the excess capacity, either because they don't want"
+  },
+  {
+   "t": 556.96,
+   "text": "to build data centers of their own or because their own data centers aren't online yet. As a"
+  },
+  {
+   "t": 562.24,
+   "text": "side note, there is an awful lot of data center sharing between companies involved in the space"
+  },
+  {
+   "t": 566.56,
+   "text": "with even theoretical competitors like SpaceX, Meta, Amazon, Microsoft, and OpenAI renting"
+  },
+  {
+   "t": 572.4,
+   "text": "compute infrastructure around between them. OpenAI alone signed a $ 38 billion deal a year ago to"
+  },
+  {
+   "t": 578.56,
+   "text": "rent out Nvidia chips out of Amazon's data centers despite again making competing products. It all"
+  },
+  {
+   "t": 584.08,
+   "text": "looks a bit questionable, but realistically, as the demand ramps up and down separately,"
+  },
+  {
+   "t": 588.8,
+   "text": "it's kind of just an easier, less expensive way to get access to hardware they need at any given"
+  },
+  {
+   "t": 593.84,
+   "text": "time. Yes, it's probably not ideal that it's been done with direct competitors, but it's kind of"
+  },
+  {
+   "t": 598.88,
+   "text": "just like the corporate equivalent of a carpool. And to get back to my point, on top of that little"
+  },
+  {
+   "t": 603.68,
+   "text": "jerk are the Neoclouds that are just there to provide this compute as a service with no AI of"
+  },
+  {
+   "t": 608.72,
+   "text": "their own. So the interesting thing with these guys is that obviously they need a lot of money"
+  },
+  {
+   "t": 613.2,
+   "text": "to buy the hardware and build data centers to then rent out. But now more than ever, they have"
+  },
+  {
+   "t": 618.08,
+   "text": "been able to use the graphics cards themselves as collateral on their loans the same way you would"
+  },
+  {
+   "t": 622.56,
+   "text": "use your home as security on a mortgage. In March, Cororeweave closed an $8.5 billion loan secured on"
+  },
+  {
+   "t": 628.88,
+   "text": "a pile of Nvidia chips, and the deal was given an investment grade rating. The fact that this"
+  },
+  {
+   "t": 633.68,
+   "text": "hardware is holding its value surprisingly well has actually made lenders more willing to fund"
+  },
+  {
+   "t": 638.4,
+   "text": "them because through a combination of appreciating collateral and contracts with well- capitalized"
+  },
+  {
+   "t": 642.88,
+   "text": "tech companies, they have convinced themselves that even though this is a risky industry, in the"
+  },
+  {
+   "t": 647.2,
+   "text": "worst case scenario, they could just repossess the data centers and chips from themselves and either"
+  },
+  {
+   "t": 651.6,
+   "text": "sell them or run the leases. Back in the early days of the AI boom, the interest rates being"
+  },
+  {
+   "t": 656.88,
+   "text": "placed on Neocloud providers like Cororeweave were extremely high because taking on tens of billions"
+  },
+  {
+   "t": 662.4,
+   "text": "in debt to build out a depreciating asset that only paid off if an unfounded technology became"
+  },
+  {
+   "t": 667.28,
+   "text": "exponentially more important was kind of risky. Its first big loan in 2023 was made at an interest"
+  },
+  {
+   "t": 673.76,
+   "text": "rate of just under 15% or about 10% above the risk-free rate. But thanks to the surprisingly"
+  },
+  {
+   "t": 680.08,
+   "text": "solid market for this hardware and the consistent demand from companies to rent compute capacity,"
+  },
+  {
+   "t": 684.48,
+   "text": "their borrowing cost shrank to just 2.25% above the risk-free rate in March of this year. Uh"
+  },
+  {
+   "t": 690.4,
+   "text": "don't worry about what's happening in the months since, though. We will get to that soon. Anyway,"
+  },
+  {
+   "t": 695.12,
+   "text": "the point is that for a little while there, these companies were able to access borrowing"
+  },
+  {
+   "t": 698.8,
+   "text": "rates more or less in line with major well-funded companies and even a lot of"
+  },
+  {
+   "t": 702.72,
+   "text": "governments. And the reason they were able to do that was because people thought it was secured."
+  },
+  {
+   "t": 708.24,
+   "text": "Lenders were happy to hand over money because their loans were secured against depreciating"
+  },
+  {
+   "t": 712.24,
+   "text": "hardware. The hardware was appreciating because of strong demand from AI companies. AI companies"
+  },
+  {
+   "t": 716.8,
+   "text": "could keep up this demand thanks to outside funding and outside funding was coming courtesy"
+  },
+  {
+   "t": 720.8,
+   "text": "of the people doing the lending and in many cases making the hardware in the first place. Oh yeah,"
+  },
+  {
+   "t": 726.08,
+   "text": "and it's still probably worth mentioning that a lot of this hardware is still sitting in boxes"
+  },
+  {
+   "t": 730.56,
+   "text": "waiting to be slotted into a data center. We made a whole video on that. But the TLDDR is"
+  },
+  {
+   "t": 735.92,
+   "text": "with weight times on hardware and construction schedules blowing out and costs going up every"
+  },
+  {
+   "t": 740.56,
+   "text": "month, companies are desperate to just get their hands on anything they can buy. Because even"
+  },
+  {
+   "t": 744.72,
+   "text": "if they don't eventually find a use for it, the stuff is holding its value or even appreciating,"
+  },
+  {
+   "t": 749.76,
+   "text": "right? So even if they never actually need it, there isn't any risk because they should just"
+  },
+  {
+   "t": 754.56,
+   "text": "be able to scalp it along at a premium. The only real risk is letting a potential competitor get"
+  },
+  {
+   "t": 759.52,
+   "text": "their hands on the tools that they might need, which is more or less what the industry has been"
+  },
+  {
+   "t": 764.24,
+   "text": "telling itself. Yeah, it's a bit silly, but in isolation, this might look like a nice little"
+  },
+  {
+   "t": 769.52,
+   "text": "string of cover positions where every part of the chain has some kind of security in"
+  },
+  {
+   "t": 773.2,
+   "text": "place from the next party along. But a chain is only as strong as its weakest link. This whole"
+  },
+  {
+   "t": 778.88,
+   "text": "system has created a potential problem where everybody thinks they are secure in their own"
+  },
+  {
+   "t": 783.2,
+   "text": "corner of the market without accounting for the market itself. As a random hypothetical example,"
+  },
+  {
+   "t": 788.64,
+   "text": "if there's a bad quarter of user growth from these companies because people don't see the value in"
+  },
+  {
+   "t": 792.88,
+   "text": "burning millions of dollars in the name of token maxing anymore, that could lead to fewer ongoing"
+  },
+  {
+   "t": 797.52,
+   "text": "leases. If the leases slow down, companies could dump their hardware on the open market. If all of"
+  },
+  {
+   "t": 803.04,
+   "text": "that hardware makes its way to the open market, their prices will drop. if their prices drop,"
+  },
+  {
+   "t": 807.68,
+   "text": "then all of those super secure loans suddenly aren't so secure anymore. Kind of like what's"
+  },
+  {
+   "t": 812.56,
+   "text": "happening right now. But here's the thing, this was pretty obvious to see. And even though I do"
+  },
+  {
+   "t": 819.12,
+   "text": "think very highly of myself, some insufferable influencer yapping about finance isn't exactly"
+  },
+  {
+   "t": 823.84,
+   "text": "uncovering anything that the collective wisdom of the entire bond market missed. So, if they"
+  },
+  {
+   "t": 828.96,
+   "text": "knew this was going to happen, why did they do it anyway? Well, it's time to learn how many works to"
+  },
+  {
+   "t": 833.84,
+   "text": "find out why all of these companies are crashing and why they are doing it now. Most people have"
+  },
+  {
+   "t": 839.2,
+   "text": "no idea how much of their personal information is already out there. Hundreds of data brokers"
+  },
+  {
+   "t": 843.52,
+   "text": "are collecting and selling your data right now and they don't need your permission to do it. That's"
+  },
+  {
+   "t": 848.0,
+   "text": "why this video is sponsored by Incogn. Your email address, phone number, home address, and more are"
+  },
+  {
+   "t": 853.36,
+   "text": "probably sitting on data broker websites right now ready for scammers and identity thieves to buy."
+  },
+  {
+   "t": 858.56,
+   "text": "And that's mostly on the companies you trusted with your data which weren't careful enough with"
+  },
+  {
+   "t": 863.12,
+   "text": "it. Now that AI can turn a few personal details into a convincing scam, that data is a lot more"
+  },
+  {
+   "t": 868.56,
+   "text": "useful to the wrong people. Incogn automatically contacts more than 420 data broker sites on your"
+  },
+  {
+   "t": 874.56,
+   "text": "behalf and requests they remove your information. They handle the back and forth, the follow-ups,"
+  },
+  {
+   "t": 879.28,
+   "text": "and the legal requests, and they keep sending them so your info doesn't quietly get relisted."
+  },
+  {
+   "t": 884.24,
+   "text": "On their unlimited plan, the Exposure Scanner also searches the wider web for anywhere else"
+  },
+  {
+   "t": 888.72,
+   "text": "your info shows up, like news sites, fitness apps, or random websites you've never heard"
+  },
+  {
+   "t": 892.96,
+   "text": "of. Anything outside their standard list, you can send through custom removals. And Incogn's"
+  },
+  {
+   "t": 898.0,
+   "text": "privacy specialists handle the removal process for you. The way I see it, they can't steal your"
+  },
+  {
+   "t": 902.88,
+   "text": "identity if they have no idea who you are. Go to incogn.com/howoney works or use code"
+  },
+  {
+   "t": 908.32,
+   "text": "howy works at the link below to get 60% off an annual plan and take your personal data back."
+  },
+  {
+   "t": 917.52,
+   "text": "Okay, so a lot of the big companies that had plenty of money to spare to finance this whole"
+  },
+  {
+   "t": 922.08,
+   "text": "game are suddenly running negative cash flows for the first time in decades because yeah,"
+  },
+  {
+   "t": 926.24,
+   "text": "on top of the obvious cost of this AI buildout, this technology is simultaneously hurting their"
+  },
+  {
+   "t": 931.12,
+   "text": "own core business. Google just reported its second negative free cash flow in a quarter"
+  },
+  {
+   "t": 936.08,
+   "text": "now. Something that had never happened in its 22 years as a public company. Google search has"
+  },
+  {
+   "t": 941.28,
+   "text": "basically just become a worst version of an AI summary you can get on other models. So,"
+  },
+  {
+   "t": 945.44,
+   "text": "search ads are getting squeezed and even things like just the cost of hosting all of this content"
+  },
+  {
+   "t": 949.92,
+   "text": "has shot up. Its search ad growth has slowed from 19 to 12% in two quarters despite actually"
+  },
+  {
+   "t": 955.84,
+   "text": "pushing a lot more advertising into the shrinking pool of regular search users. Now, to be fair,"
+  },
+  {
+   "t": 960.96,
+   "text": "the company itself blamed part of that on the lower monetization of AI mode. Regular"
+  },
+  {
+   "t": 965.76,
+   "text": "data centers are also getting more expensive to build and maintain because of the rising tide of"
+  },
+  {
+   "t": 970.4,
+   "text": "hardware costs and the cost of everything else that goes into building and maintaining these"
+  },
+  {
+   "t": 974.08,
+   "text": "centers. Something like YouTube is now having more content uploaded to it than ever before thanks to"
+  },
+  {
+   "t": 979.52,
+   "text": "people just posting AI slop. And that costs a lot of money to host all while also competing"
+  },
+  {
+   "t": 984.64,
+   "text": "for the same basic resources that go into an AI data center. these risks to the other impervious"
+  },
+  {
+   "t": 990.16,
+   "text": "core businesses that these companies could fall back on is why we have started to see a little"
+  },
+  {
+   "t": 994.64,
+   "text": "bit of a wobble in these markets. Of course, the price growth of a lot of these stocks has been so"
+  },
+  {
+   "t": 999.84,
+   "text": "strong over the last 3 years that even more major corrections have only put valuations back to where"
+  },
+  {
+   "t": 1004.64,
+   "text": "they were at the beginning of the year. But no matter how it's spun, a 50% drop in the stock"
+  },
+  {
+   "t": 1009.44,
+   "text": "price of these cloud providers and collectively about $5 trillion being wiped from the big dogs"
+  },
+  {
+   "t": 1013.92,
+   "text": "in the space is clearly a sign that the market is getting a little jittery. But at the same time,"
+  },
+  {
+   "t": 1018.48,
+   "text": "you might also be thinking, \"Is that it?\" Spending slows down a bit. Stock prices fall back to where"
+  },
+  {
+   "t": 1023.6,
+   "text": "they were 6 months ago. And maybe, if you're lucky, you might be able to afford a stick of"
+  },
+  {
+   "t": 1028.48,
+   "text": "RAM again. I mean, I'm not complaining. And it might not be a great investment environment for"
+  },
+  {
+   "t": 1033.52,
+   "text": "companies like Enthropic planning to go public this month. But in the grand scheme of things,"
+  },
+  {
+   "t": 1037.52,
+   "text": "it's not exactly the spectacular bubble pop that we were all promised, right? Well, yeah,"
+  },
+  {
+   "t": 1042.48,
+   "text": "that is right. And for what it's worth, if this is all that happens, that would be a great outcome."
+  },
+  {
+   "t": 1047.92,
+   "text": "But unfortunately, at this point, the debt that we have allowed to build up in the system is"
+  },
+  {
+   "t": 1052.0,
+   "text": "going to make a nice low stable deflating of the bubble extremely difficult. If a stock price falls"
+  },
+  {
+   "t": 1056.88,
+   "text": "in normal times, it's obviously not great, and it might be the sign of a problem in the company, but"
+  },
+  {
+   "t": 1061.92,
+   "text": "it usually doesn't have a material impact on the business itself. If I sell a Meta share to you,"
+  },
+  {
+   "t": 1066.96,
+   "text": "Meta doesn't see any of that money directly, and they aren't immediately dependent on their stock"
+  },
+  {
+   "t": 1070.88,
+   "text": "price to fund their operations. So bad business operations can cause falling stock prices,"
+  },
+  {
+   "t": 1076.4,
+   "text": "but falling stock prices by themselves don't cause bad business operations. There are two exceptions,"
+  },
+  {
+   "t": 1082.4,
+   "text": "though. One is that employees paid in stock-based compensation are going to be more drawn to"
+  },
+  {
+   "t": 1086.8,
+   "text": "a company with a booming stock price. And even more important than that is if a business itself"
+  },
+  {
+   "t": 1091.6,
+   "text": "actually wants to sell some of its own stock to raise money to fund business operations"
+  },
+  {
+   "t": 1095.44,
+   "text": "that aren't paying for themselves. Up until recently, this was kind of rare. And in fact,"
+  },
+  {
+   "t": 1100.72,
+   "text": "most of the biggest companies were doing the opposite and using their excess cash to buy"
+  },
+  {
+   "t": 1105.12,
+   "text": "back their own stock. S&P 500 companies bought back a record trillion dollars of stock in the"
+  },
+  {
+   "t": 1110.08,
+   "text": "12 months of September last year. But since even companies like Google are starting to"
+  },
+  {
+   "t": 1114.48,
+   "text": "run cash flow negative, they have started going the other way and selling their own stock back to"
+  },
+  {
+   "t": 1118.88,
+   "text": "the market again while also relying more and more on debt to maintain their cash balances. In June,"
+  },
+  {
+   "t": 1124.64,
+   "text": "Google announced an $85 billion equity raise, the largest in American corporate history. Now,"
+  },
+  {
+   "t": 1130.64,
+   "text": "Google can still borrow relatively cheaply. Just last week, Google sold 19-year euro bonds paying"
+  },
+  {
+   "t": 1136.64,
+   "text": "5.25% interest, but these other companies can't. The client providers that were enjoying low-risk"
+  },
+  {
+   "t": 1142.64,
+   "text": "premiums a few months ago are now effectively paying double the interest they were in March."
+  },
+  {
+   "t": 1147.84,
+   "text": "By August, Quiv's next big loan had to be priced at 5.5% above the risk-free rate,"
+  },
+  {
+   "t": 1153.04,
+   "text": "up from 2.25% in March. And as a quick side note, these loans are usually made on a fixed premium,"
+  },
+  {
+   "t": 1159.52,
+   "text": "plus an adjustable rate based on the risk-free overnight fund rate from the Fed. So their 2.25%"
+  },
+  {
+   "t": 1165.2,
+   "text": "rate was really actually more like 5.9% after adding on the risk-free rate. But now both the"
+  },
+  {
+   "t": 1171.44,
+   "text": "risk premium and the underlying interest rates are increasing. And all of this interest expense,"
+  },
+  {
+   "t": 1176.32,
+   "text": "ironically, makes them even more risky because so much of their money is going into interest"
+  },
+  {
+   "t": 1180.4,
+   "text": "payments. Additionally, if people can make almost 6% lending to the American government, which they"
+  },
+  {
+   "t": 1185.44,
+   "text": "could last month, they sure as ain't going to give money to some cyber slum lord for that same rate."
+  },
+  {
+   "t": 1191.04,
+   "text": "It sounds bad, but it gets worse. This is just the rate they are paying on their highest tier"
+  },
+  {
+   "t": 1197.28,
+   "text": "safest form of lending, which is in theory secured against their contracts with big companies and"
+  },
+  {
+   "t": 1202.16,
+   "text": "their hardware. The regular unsecured lending is now being made at rates of over 15%. Which"
+  },
+  {
+   "t": 1207.68,
+   "text": "is insane. It indicates that this is the kind of lending that gets given to people buying Laboos"
+  },
+  {
+   "t": 1212.88,
+   "text": "on their maxed out credit cards levels of risky. But the good news is that the financial system"
+  },
+  {
+   "t": 1217.44,
+   "text": "has a plan to mitigate all of these risks. It's taking these loans and bundling them up and then"
+  },
+  {
+   "t": 1222.96,
+   "text": "writing insurance contracts against them called credit default swaps. The exact mechanics of these"
+  },
+  {
+   "t": 1228.16,
+   "text": "contracts are kind of complicated. But in effect, if you are holding a bond and you think, hm, seems"
+  },
+  {
+   "t": 1233.2,
+   "text": "kind of sus. I don't think this guy is going to pay me back. You can take your bond to an insurer,"
+  },
+  {
+   "t": 1237.76,
+   "text": "that will charge you a premium to guarantee its repayment. If the bond doesn't default,"
+  },
+  {
+   "t": 1242.24,
+   "text": "that's great. The insurer gets a nice little premium. And sure, your annualized return is a"
+  },
+  {
+   "t": 1246.96,
+   "text": "little bit lower because of the premium you paid, but you still made money. If it does default,"
+  },
+  {
+   "t": 1251.92,
+   "text": "well, you still get paid from your insurance contract, and the insurer takes the hit. The fun"
+  },
+  {
+   "t": 1256.32,
+   "text": "part about these is you can kind of ensure these insurance contracts to make synthetic CDS's which"
+  },
+  {
+   "t": 1261.52,
+   "text": "can simulate the cash flow that comes from a real bond without actually having to lend money to a"
+  },
+  {
+   "t": 1265.76,
+   "text": "business or a consumer in the first place which I am sure would never go wrong but anyway obviously"
+  },
+  {
+   "t": 1271.84,
+   "text": "the riskier the bond is the higher the premium the insurer will charge because there is a greater"
+  },
+  {
+   "t": 1276.72,
+   "text": "risk of default and well yeah this is becoming a problem the premium on lending from companies like"
+  },
+  {
+   "t": 1282.88,
+   "text": "Microsoft have more than doubled over the past air alphabets have more than tripled. Companies"
+  },
+  {
+   "t": 1288.24,
+   "text": "like Oracle are now charging nearly 300 basis points of premium, which in plain English means"
+  },
+  {
+   "t": 1293.12,
+   "text": "if you have made a $10 million loan to Oracle, an insurer would want $300,000 a year in premiums to"
+  },
+  {
+   "t": 1298.8,
+   "text": "cover the risk of default. That's then on top of the risk-free rate and the existing risk premium"
+  },
+  {
+   "t": 1304.16,
+   "text": "when the loan was originated, which in even more plain English means that nobody is lending money"
+  },
+  {
+   "t": 1308.48,
+   "text": "to Oracle for much less than 9% interest. Bonds are due regardless of cash flow or the vibes. So"
+  },
+  {
+   "t": 1315.36,
+   "text": "these rates are really pulling the tide out on a lot of these companies. It takes a good business"
+  },
+  {
+   "t": 1319.92,
+   "text": "to return a nice stable 10% a year in the first place. So making a profit on top of that after the"
+  },
+  {
+   "t": 1324.88,
+   "text": "interest expense is going to be extremely hard. And this creates a bit of a logical problem."
+  },
+  {
+   "t": 1330.0,
+   "text": "It's obvious now that these bonds are risky and that anybody lending money to these AI companies,"
+  },
+  {
+   "t": 1334.64,
+   "text": "especially the cloud providers, would need a very high conviction that the AI industry is going to"
+  },
+  {
+   "t": 1339.04,
+   "text": "continue to prosper so that they can make their money back. But if these investors have so much"
+  },
+  {
+   "t": 1343.44,
+   "text": "confidence in AI to the point where they are willing to take this kind of risk, why wouldn't"
+  },
+  {
+   "t": 1347.6,
+   "text": "they just invest in the AI companies themselves, especially now that they are kind of going on"
+  },
+  {
+   "t": 1352.48,
+   "text": "sale? This is genuinely pulling liquidity out of these markets as some investors just pursue equity"
+  },
+  {
+   "t": 1357.84,
+   "text": "on the opposite side of the same coin. Other investors are seeing that they can make over 5%"
+  },
+  {
+   "t": 1362.16,
+   "text": "on government bonds and locking that in instead. There are not a lot of lenders left in the middle,"
+  },
+  {
+   "t": 1367.68,
+   "text": "which again means that they can get away with charging higher interest rates, accelerating this"
+  },
+  {
+   "t": 1371.92,
+   "text": "little feedback loop. The real answer is basically timing. If you can get a 15% yield on a 4-year"
+  },
+  {
+   "t": 1378.48,
+   "text": "bond with Coreweave, and their business model completely implodes in year five, you don't care."
+  },
+  {
+   "t": 1383.12,
+   "text": "You've made your returns. Obviously, in the market today, there are a lot of investors who want to"
+  },
+  {
+   "t": 1387.76,
+   "text": "cash in on the AI hype, but also expect some kind of correction at some point. Doing this kind of"
+  },
+  {
+   "t": 1392.96,
+   "text": "risk lending in theory lets them play the game of who can keep their hand above the fire the longest"
+  },
+  {
+   "t": 1397.6,
+   "text": "without getting burned. Again, the market can stay irrational longer than anybody can stay solvent."
+  },
+  {
+   "t": 1403.28,
+   "text": "But these kinds of financing pressures mean that anything short of continued strong uninterrupted"
+  },
+  {
+   "t": 1408.56,
+   "text": "growth can quickly cause downward spirals. And it also means if something does go wrong on this"
+  },
+  {
+   "t": 1413.68,
+   "text": "side of the market, it's going to do a lot more damage than just some depressed stock prices."
+  },
+  {
+   "t": 1418.88,
+   "text": "But is this something we should actually be afraid of? Or more importantly, why didn't this happen in"
+  },
+  {
+   "t": 1424.08,
+   "text": "the countries that have already seen their own AI bubbles pop? In particular, China and South"
+  },
+  {
+   "t": 1428.4,
+   "text": "Korea. Well, the first most obvious question is how can those bubbles pop over there but ours"
+  },
+  {
+   "t": 1434.64,
+   "text": "still remain relatively intact over here. Global confidence in the future of this technology should"
+  },
+  {
+   "t": 1439.36,
+   "text": "be relatively global, right? Well, yes, but the companies making up the majority of the markets"
+  },
+  {
+   "t": 1444.96,
+   "text": "in these countries were in a different part of the AI supply chain than the companies that make up"
+  },
+  {
+   "t": 1449.52,
+   "text": "a majority of the market in our country. Samsung and SKH Highex alone made up more than half of the"
+  },
+  {
+   "t": 1455.28,
+   "text": "entire Korean stock market. And if anything, they were kind of the proverbial merchants selling the"
+  },
+  {
+   "t": 1460.32,
+   "text": "shovels. Our AI companies are kind of making the AI, whereas theirs were second- order businesses"
+  },
+  {
+   "t": 1466.8,
+   "text": "making the components making the AI. This meant that they were more susceptible to the unforgiving"
+  },
+  {
+   "t": 1471.52,
+   "text": "long schlong of reality and fundamentals. Their markets ultimately faltered on fears of pricing"
+  },
+  {
+   "t": 1476.32,
+   "text": "competition and capped demand for all of the chips and components they were making. SKH Highex fell"
+  },
+  {
+   "t": 1481.52,
+   "text": "10% in a single day in October after a Chinese rival announced a new memory chip design about a"
+  },
+  {
+   "t": 1486.24,
+   "text": "third smaller than the current generation. It's much easier for Anthropic or Meta or OpenAI to"
+  },
+  {
+   "t": 1491.44,
+   "text": "keep selling the story that they are on the verge of making super intelligence that is going to"
+  },
+  {
+   "t": 1495.36,
+   "text": "change the world than it is for SKHEX or Samsung to say that they are on the verge of making super"
+  },
+  {
+   "t": 1500.24,
+   "text": "RAM because if anything that would just undercut their own supply. If you want to get rich in a"
+  },
+  {
+   "t": 1505.12,
+   "text": "gold rush, sell the shovels. But on the flip side, the people digging for gold can't keep themselves"
+  },
+  {
+   "t": 1509.92,
+   "text": "fooled for a lot longer that the next major payday is just around the corner compared to someone"
+  },
+  {
+   "t": 1514.72,
+   "text": "tracking actual daily sales of inventory. So, it's possible that their markets are just more grounded"
+  },
+  {
+   "t": 1519.92,
+   "text": "in the measurable reality of how many shovels they will be able to sell in the future. It's also"
+  },
+  {
+   "t": 1524.4,
+   "text": "possible they are just a little bit further ahead than us. But all right, despite the difference,"
+  },
+  {
+   "t": 1529.44,
+   "text": "if we do follow in their footsteps, what are we in for? From their peaks, their markets have"
+  },
+  {
+   "t": 1534.24,
+   "text": "crashed far more spectacularly than ours. And in a lot of ways, their stock markets were even more"
+  },
+  {
+   "t": 1539.6,
+   "text": "AI dependent. The Korean stock market fell 40% from its peak in June to its October low. And for"
+  },
+  {
+   "t": 1545.44,
+   "text": "comparison, the NASDAQ 100 correction everybody has been talking about is a drop of about 10%."
+  },
+  {
+   "t": 1550.96,
+   "text": "These market corrections also came on top of an existing economic malaise in these countries"
+  },
+  {
+   "t": 1555.52,
+   "text": "off the back of property bubbles. But even still, the major stock market declines have been largely"
+  },
+  {
+   "t": 1561.04,
+   "text": "contained for now. And this is despite the fact that average investors in these markets"
+  },
+  {
+   "t": 1565.04,
+   "text": "were somehow even more reckless than we were. For reference, by July, South Korea had more than two"
+  },
+  {
+   "t": 1570.32,
+   "text": "active trading accounts for every single person in the country. They are still selling a lot of chips"
+  },
+  {
+   "t": 1574.96,
+   "text": "for now. Korea's chip exports more than tripled year-over-year in October, and unemployment"
+  },
+  {
+   "t": 1580.0,
+   "text": "hasn't really done anything major, and even retail sales actually improved in September. Of course,"
+  },
+  {
+   "t": 1585.44,
+   "text": "these are again very different markets, but we should still probably watch them closely to"
+  },
+  {
+   "t": 1589.92,
+   "text": "see if there is a way we can just let this whole thing slowly deflate to its natural level rather"
+  },
+  {
+   "t": 1595.04,
+   "text": "than hitting the big red bailout button as soon as things get a little bit scary. But of course,"
+  },
+  {
+   "t": 1599.68,
+   "text": "we aren't going to do that. And to see why, go and watch this video next to find out how"
+  },
+  {
+   "t": 1603.76,
+   "text": "short-term thinking won. And don't forget to like and subscribe to keep on learning how money works."
+  }
+ ]
+}

@@ -1,0 +1,974 @@
+{
+ "id": "EhbkCW3iTvA",
+ "title": "How American Real Estate Is Delaying The Inevitable... For Now",
+ "channel": "How Money Works",
+ "channel_id": "UCkCGANrihzExmu9QiqZpPlQ",
+ "views": 1772933,
+ "seconds": 1233,
+ "upload_date": "20261024",
+ "fetched": "2026-12-20T17:01:23+05:30",
+ "has_captions": true,
+ "words": 4036,
+ "segments": [
+  {
+   "t": 0.24,
+   "text": "Okay, so why haven't home prices crashed yet? Because they kind of should be,"
+  },
+  {
+   "t": 5.12,
+   "text": "right? Interest rates have more than tripled over the last four years. Enormous new sources"
+  },
+  {
+   "t": 9.68,
+   "text": "of housing stock have become available. Corporate investors are rushing for the exits. Hundreds of"
+  },
+  {
+   "t": 14.48,
+   "text": "thousands of people are already underwater on their low deposit home loans, and households"
+  },
+  {
+   "t": 18.96,
+   "text": "are just generally struggling to keep up with the cost of everything else, let alone owning a home."
+  },
+  {
+   "t": 24.0,
+   "text": "In basically every other country that has been hit by this malange of macroeconomic herbs and spices,"
+  },
+  {
+   "t": 29.04,
+   "text": "prices have indeed fallen. But here in America, they haven't. At least not yet. But why not?"
+  },
+  {
+   "t": 36.96,
+   "text": "The obvious answer would be that unlike these other countries, we have 30-year fixed rate"
+  },
+  {
+   "t": 41.28,
+   "text": "mortgages. So all of the interest rate hikes in the world effectively mean nothing to the people"
+  },
+  {
+   "t": 45.44,
+   "text": "who purchased or refinanced onto a 2.7% rate and now don't want to sell that home for any reason."
+  },
+  {
+   "t": 52.32,
+   "text": "And that does make sense in theory, except for the fact that in reality, sellers now outnumber"
+  },
+  {
+   "t": 57.92,
+   "text": "buyers by the widest recorded margin in history. This is also ignoring the fact that in many ways,"
+  },
+  {
+   "t": 63.76,
+   "text": "the American housing market should really be doing worse on the demand side as well. For a number of"
+  },
+  {
+   "t": 68.8,
+   "text": "reasons, net immigration into America has fallen by almost 2 million people a year from 2024,"
+  },
+  {
+   "t": 74.24,
+   "text": "as obviously fewer people are coming in, but also more people are heading out. And look, no matter"
+  },
+  {
+   "t": 80.0,
+   "text": "which side of the proverbial wall you sit on this issue, that's still millions of people that are"
+  },
+  {
+   "t": 84.4,
+   "text": "either selling a home or no longer going to be in the market to buy one. But despite all of this,"
+  },
+  {
+   "t": 89.44,
+   "text": "the market keeps chugging. So, what is making real estate so resilient? And is there anything we"
+  },
+  {
+   "t": 95.92,
+   "text": "could do to make it slightly less resilient? And if we really do let all of the built-up tension"
+  },
+  {
+   "t": 101.6,
+   "text": "out of the system, are we in store for another housing financial crisis? The US is facing the"
+  },
+  {
+   "t": 107.68,
+   "text": "widest gap on record between the number of home buyers and home sellers in the country. The number"
+  },
+  {
+   "t": 113.2,
+   "text": "of new homes listed for sale nationwide fell last week and some sellers are pulling their homes off"
+  },
+  {
+   "t": 118.64,
+   "text": "of the market. Builders across the country are struggling to sell homes. Sales of newly built"
+  },
+  {
+   "t": 123.52,
+   "text": "houses dropped more than 8% just last month. That's new data and they fell more than 17%. All"
+  },
+  {
+   "t": 128.96,
+   "text": "new at 6 tonight. The Seminal tribe is suing Miami based Lenor Homes after it says hundreds of the"
+  },
+  {
+   "t": 135.68,
+   "text": "homes built on their land are defective. Okay, so in the simplest possible terms, when considering"
+  },
+  {
+   "t": 142.64,
+   "text": "all of the variables, housing has never been less affordable than it is today. According"
+  },
+  {
+   "t": 147.44,
+   "text": "to data from the Fed, the median household income here in America is currently $865,000."
+  },
+  {
+   "t": 152.96,
+   "text": "But at the same time, the median household income required to actually purchase a home is $1265,000,"
+  },
+  {
+   "t": 160.8,
+   "text": "a gap of almost exactly $40,000, which is significantly wider than it was even before"
+  },
+  {
+   "t": 165.92,
+   "text": "the 2008 mortgage crisis. This number also doesn't include all of the other second order"
+  },
+  {
+   "t": 171.44,
+   "text": "stuff that comes with actually owning a home, like insurance and maintenance, which as a surprise to"
+  },
+  {
+   "t": 176.0,
+   "text": "absolutely nobody have also significantly outpaced overall inflation. And don't worry, we will get to"
+  },
+  {
+   "t": 181.68,
+   "text": "that. But for now, the point is with this price to earnings gap as wet as it is, you might think that"
+  },
+  {
+   "t": 187.12,
+   "text": "we are just overdue for a big league correction, right? Except there are really four reasons"
+  },
+  {
+   "t": 192.56,
+   "text": "why this hasn't happened like it has basically everywhere else, at least for now. The first is"
+  },
+  {
+   "t": 197.92,
+   "text": "that there is a whole lot of good old-fashioned circular finance going on behind the scenes to"
+  },
+  {
+   "t": 202.0,
+   "text": "make a lot of these numbers look better than they really should. Some of the most desperate sellers"
+  },
+  {
+   "t": 206.24,
+   "text": "making up this line here are property developers whose business model works by buying vacant land"
+  },
+  {
+   "t": 211.12,
+   "text": "or decrepit properties, building something new, and then selling them for a profit. It's a fairly"
+  },
+  {
+   "t": 216.0,
+   "text": "straightforward business, but it requires a lot of capital to pull off. Because in the years"
+  },
+  {
+   "t": 220.16,
+   "text": "while the property is actually being developed, these companies have to own the land and pay for"
+  },
+  {
+   "t": 224.24,
+   "text": "the construction. Because of this, almost all major real estate developers use a range of"
+  },
+  {
+   "t": 228.88,
+   "text": "debt facilities to manage their liquidity. These commercial loans are normally on shorter terms and"
+  },
+  {
+   "t": 234.08,
+   "text": "much higher rates than typical home mortgages because they are just inherently much riskier."
+  },
+  {
+   "t": 238.8,
+   "text": "The typical construction loan right now has an effective rate of 10 to 13% once the upfront fees"
+  },
+  {
+   "t": 244.08,
+   "text": "are counted according to the National Association of Homebuilders. Basically, they are paying the"
+  },
+  {
+   "t": 248.56,
+   "text": "same interest on multi-million dollar real estate projects as your useless brother-in-law pays on"
+  },
+  {
+   "t": 253.04,
+   "text": "his BMW Supra because they are effectively seen as just as risky. If your home dips by 20% in value,"
+  },
+  {
+   "t": 259.76,
+   "text": "you will hopefully still have a job to make your repayments on a regular mortgage. For development"
+  },
+  {
+   "t": 264.32,
+   "text": "loans, their ability to repay comes from the value of the property itself. Oftent times,"
+  },
+  {
+   "t": 269.52,
+   "text": "these developers will actually only make a single one-time repayment right at the"
+  },
+  {
+   "t": 273.2,
+   "text": "very end of the term to close out the loan, but there is still interest acrewing in the meantime."
+  },
+  {
+   "t": 278.24,
+   "text": "The point is, these variable rate short-term loans are now biting a lot of developers in the"
+  },
+  {
+   "t": 282.72,
+   "text": "ass. Because they were originally taken out while rates were cheap, property prices were booming,"
+  },
+  {
+   "t": 287.28,
+   "text": "and there were a lot of buyers lining up to purchase anything with a roof. Today, it's not"
+  },
+  {
+   "t": 291.6,
+   "text": "so easy. A lot of these projects are now hitting the market all at the same time, and potential"
+  },
+  {
+   "t": 296.8,
+   "text": "purchasers just don't have as much buying power anymore. Again, for a range of reasons we will get"
+  },
+  {
+   "t": 301.76,
+   "text": "into soon. So, like any healthy market where supply has increased and demand has fallen,"
+  },
+  {
+   "t": 307.04,
+   "text": "they are doing the obvious thing and selling these homes to themselves. A recent investigation and"
+  },
+  {
+   "t": 313.28,
+   "text": "subsequent lawsuit by shareholders has alleged that one of the country's biggest home builders,"
+  },
+  {
+   "t": 317.28,
+   "text": "Lenar, has used its own spin-off, Milrose Properties to buy up the houses it had sitting on"
+  },
+  {
+   "t": 322.16,
+   "text": "the market, but wasn't able to move. Hunterbrook, the outlet behind the original investigation,"
+  },
+  {
+   "t": 327.44,
+   "text": "tracked more than 700 self-doubt properties being bought up in the space of about a month."
+  },
+  {
+   "t": 332.08,
+   "text": "Now, as a quick little tangent, a small detail that has been lost in the flurry of headlines"
+  },
+  {
+   "t": 335.92,
+   "text": "surrounding this issue is that Hunterbrook is technically an investigative journalism outlet,"
+  },
+  {
+   "t": 340.32,
+   "text": "but they operate by having a hedge fund stapled to the side of them. The idea is that they report"
+  },
+  {
+   "t": 345.12,
+   "text": "stories of fraud or deceptive business practices, short the company, and hopefully profit off that"
+  },
+  {
+   "t": 349.92,
+   "text": "story through speculative returns rather than selling ads or charging a reader subscription. On"
+  },
+  {
+   "t": 355.12,
+   "text": "one hand, it means they have a vested interest in keeping the reporting accurate. On the other hand,"
+  },
+  {
+   "t": 359.76,
+   "text": "there are some potential conflicts of interest that could come of this. Now, it's not totally"
+  },
+  {
+   "t": 363.84,
+   "text": "dissimilar to something like Hindenburg Research, which broke stories about Nickeloss, the Adoni"
+  },
+  {
+   "t": 368.32,
+   "text": "Group, and Carl Icon as part of a short-selling campaign. I guess the only difference is that they"
+  },
+  {
+   "t": 372.96,
+   "text": "said they were investment firm that occasionally released reports rather than a reporting agency"
+  },
+  {
+   "t": 377.44,
+   "text": "that just happened to have a hedge fund in the background. You're welcome to have your"
+  },
+  {
+   "t": 381.2,
+   "text": "own opinion on this. I just wanted to mention it because nobody else was. Most other outlets have"
+  },
+  {
+   "t": 385.6,
+   "text": "just run with a nice headline. also because this obviously gives them a direct financial"
+  },
+  {
+   "t": 389.76,
+   "text": "incentive to make this particular story sound worse than it is. So yeah, I thought you should"
+  },
+  {
+   "t": 394.32,
+   "text": "know. Regardless of the specifics though, this little shell game has let Lenar offload burden"
+  },
+  {
+   "t": 399.28,
+   "text": "assets at a price above what the market was willing to pay for them. Milrose was paying"
+  },
+  {
+   "t": 403.36,
+   "text": "around 13% more than regular buyers in the very same communities once incentives were accounted"
+  },
+  {
+   "t": 407.84,
+   "text": "for. And it's also helped to create the illusion of strong market activity in those same troubled"
+  },
+  {
+   "t": 412.88,
+   "text": "property markets they had been building homes in. 356 of these purchases happened in the final week"
+  },
+  {
+   "t": 418.48,
+   "text": "of Leonard's fiscal quarter, enough to carry it past the bottom of its delivery guidance. Now,"
+  },
+  {
+   "t": 423.6,
+   "text": "I just want to quickly mention that another smaller channel by the name of MHF Finn did a"
+  },
+  {
+   "t": 427.68,
+   "text": "deep dive into this lawsuit looking specifically at property examples, which he released as I was"
+  },
+  {
+   "t": 432.24,
+   "text": "putting this video together. As always, I will leave a link to that below if you are interested"
+  },
+  {
+   "t": 436.4,
+   "text": "in some specifics. More broadly, though, even outside of this one particularly egregious"
+  },
+  {
+   "t": 441.44,
+   "text": "example, the circular financing in real estate doesn't really stop here. A lot of the deals on"
+  },
+  {
+   "t": 446.32,
+   "text": "new home sales are being sweetened with generous financing offerings coming from financial arms of"
+  },
+  {
+   "t": 450.96,
+   "text": "the homebuilders themselves. Over 80% of the people still buying homes from builders like"
+  },
+  {
+   "t": 455.6,
+   "text": "Lenar and Dr. Horton have financed it through their own subsidiary mortgage companies. This"
+  },
+  {
+   "t": 460.24,
+   "text": "is kind of like car dealers that might write up a generous financing offer to move some inventory."
+  },
+  {
+   "t": 465.12,
+   "text": "But now property developers are offering the same kind of deals to people that buy their homes."
+  },
+  {
+   "t": 469.52,
+   "text": "In many instances, they are offering interest rates as low as 0.99% for the first year and then"
+  },
+  {
+   "t": 474.64,
+   "text": "subsidized down to 3.99% fixed for the duration of the 30-year term. At today's interest rates,"
+  },
+  {
+   "t": 480.88,
+   "text": "that represents a significant loss over the life of the loan. On a $400,000 mortgage, a 300 basis"
+  },
+  {
+   "t": 487.2,
+   "text": "point discount could cost close to $60,000 in discounted future cash flows. But the homebuilders"
+  },
+  {
+   "t": 493.68,
+   "text": "still get to say that a house transacted at its full market value. Lenar alone spent on average"
+  },
+  {
+   "t": 500.48,
+   "text": "$51,000 per home on incentives last quarter, which by working backwards from their own sales"
+  },
+  {
+   "t": 505.28,
+   "text": "records was about 12% of what the homes actually sold for. And to be honest, it's not much of a"
+  },
+  {
+   "t": 510.64,
+   "text": "mystery why they are doing this. A lot of home buyers these days are ultimately limited by"
+  },
+  {
+   "t": 515.44,
+   "text": "their monthly repayments, which again, more on that soon. But for the most desperate sellers,"
+  },
+  {
+   "t": 520.48,
+   "text": "which are these property developers, this has allowed them to put lipstick on a pig and make the"
+  },
+  {
+   "t": 524.56,
+   "text": "numbers look all right on paper. Now, to be fair, this little game is not entirely unique to the"
+  },
+  {
+   "t": 530.08,
+   "text": "American real estate market. During the Chinese real estate collapse, local governments actually"
+  },
+  {
+   "t": 534.56,
+   "text": "banned price drops on apartments in many cities to try and stop the panic. So, to get around this,"
+  },
+  {
+   "t": 540.64,
+   "text": "some developers were offering people up to 20% of the property's value in gold bars as a gift"
+  },
+  {
+   "t": 545.84,
+   "text": "with their purchase. Now, this was clearly a way to cheese around an unfavorable market,"
+  },
+  {
+   "t": 550.4,
+   "text": "but it's also basically exactly the same thing that we are doing today. It's certainly not a"
+  },
+  {
+   "t": 555.12,
+   "text": "great sign, but the difference in America is that we have far more outlets for creative financing,"
+  },
+  {
+   "t": 560.0,
+   "text": "including private credit firms, which have increasingly been filling the gaps on these Sunb"
+  },
+  {
+   "t": 563.92,
+   "text": "Belt developments. Blackstone launched a dedicated homebuilder lending arm in May that it says will"
+  },
+  {
+   "t": 569.2,
+   "text": "fund more than 50,000 new homes a year. All at the same time that they are also trying to back out"
+  },
+  {
+   "t": 574.24,
+   "text": "of their pandemic era purchases. So, it's time to learn how many works to find out what other"
+  },
+  {
+   "t": 578.88,
+   "text": "tricks we have pulled to keep the music going. For now, this video is sponsored by Monarch. Every few"
+  },
+  {
+   "t": 585.28,
+   "text": "months, I do a net worth check-in, and it used to mean logging into half a dozen apps and pasting"
+  },
+  {
+   "t": 590.16,
+   "text": "numbers into a spreadsheet. Monarch is a private ad-free personal finance platform that pulls all"
+  },
+  {
+   "t": 595.2,
+   "text": "of your accounts, cards, loans, and investments into one clean dashboard, so the full picture is"
+  },
+  {
+   "t": 600.4,
+   "text": "just there. The feature I use most is goals. You can set a save up goal tied to a real account,"
+  },
+  {
+   "t": 605.84,
+   "text": "like an emergency fund or trip, or a payown goal for a credit card or student loan. And Monarch"
+  },
+  {
+   "t": 610.88,
+   "text": "shows you a timeline for when you will get there based on what you actually contribute. It also"
+  },
+  {
+   "t": 615.6,
+   "text": "does not bury you in alerts. It separates fixed and flexible spending. And when something changes,"
+  },
+  {
+   "t": 620.48,
+   "text": "like a spending spike or a transaction that looks off, it explains what happened in plain"
+  },
+  {
+   "t": 624.88,
+   "text": "English. You can even ask it questions about your own finances and get a clear answer."
+  },
+  {
+   "t": 629.84,
+   "text": "Because everything sits in one place, my partner and I look at the same dashboard, the same goals,"
+  },
+  {
+   "t": 634.48,
+   "text": "and the same recurring bills, which means fewer money surprises. And you are the customer,"
+  },
+  {
+   "t": 639.92,
+   "text": "not the product. Monarch is completely adfree with bank level encryption and readonly access"
+  },
+  {
+   "t": 644.88,
+   "text": "to your accounts and never holds or moves your money. Try Monarch yourself. Scan the QR code"
+  },
+  {
+   "t": 650.24,
+   "text": "on screen or use the link in my description and use code HMW50 to get 50% off your first year."
+  },
+  {
+   "t": 660.0,
+   "text": "Okay, so as a surprise to probably none of you who have watched this channel before,"
+  },
+  {
+   "t": 664.4,
+   "text": "the second reason our real estate market has remained comparatively resilient on paper"
+  },
+  {
+   "t": 668.4,
+   "text": "is good old-fashioned lying with statistics. Tracking the real estate market is basically"
+  },
+  {
+   "t": 673.76,
+   "text": "impossible. America doesn't really have a singular market. It has dozens of regional"
+  },
+  {
+   "t": 678.8,
+   "text": "markets and then within that you need to consider if you are tracking old or new property prices,"
+  },
+  {
+   "t": 683.92,
+   "text": "what end of the market you are looking at and even how you are addressing changes in price. The"
+  },
+  {
+   "t": 688.88,
+   "text": "market for high-end properties in a resort town like Aspen are basically going to move completely"
+  },
+  {
+   "t": 693.28,
+   "text": "independently from something like a newly built studio condominium in Miami. This can lead to some"
+  },
+  {
+   "t": 698.56,
+   "text": "confusing disconnects like this where according to data from the Fed, the median sales price of a new"
+  },
+  {
+   "t": 703.44,
+   "text": "home is down close to 10% since an all-time peak in 2022. But the K Schiller home price index is"
+  },
+  {
+   "t": 709.76,
+   "text": "up by 10% over exactly the same time period. This is despite the fact that these two data sets are"
+  },
+  {
+   "t": 715.92,
+   "text": "probably the most used indicators for addressing the American real estate market in aggregate. So,"
+  },
+  {
+   "t": 720.8,
+   "text": "uh, what's going on here? Well, as the name might suggest, the new houses sold data set"
+  },
+  {
+   "t": 725.92,
+   "text": "only tracks new homes. So, people reselling their existing properties won't show up in this set. On"
+  },
+  {
+   "t": 732.0,
+   "text": "the other hand, the K Schiller set is an index that only tracks homes from the second they were"
+  },
+  {
+   "t": 736.32,
+   "text": "sold to compare the price difference to the first time they were sold. Now, beyond the obvious of"
+  },
+  {
+   "t": 740.88,
+   "text": "comparing two different types of home purchases, this divergence does mean a few things. The"
+  },
+  {
+   "t": 745.92,
+   "text": "first is that even despite all of the financial shenanigans that developers are playing, the price"
+  },
+  {
+   "t": 750.16,
+   "text": "of new homes is still falling. So imagine how much worse it would be without them. The second thing"
+  },
+  {
+   "t": 755.84,
+   "text": "is that on the surface, it looks like the price of existing homes is still rising. Anecdotally, this"
+  },
+  {
+   "t": 761.12,
+   "text": "kind of makes sense. For all of the reasons you're probably already thinking, people who have already"
+  },
+  {
+   "t": 765.68,
+   "text": "purchased a home and locked in a nice low interest rate or even had time to pay off their mortgage"
+  },
+  {
+   "t": 770.08,
+   "text": "entirely are obviously going to be less desperate to actually get a sale done compared to property"
+  },
+  {
+   "t": 774.72,
+   "text": "developers getting hit with elevated commercial rates and angry shareholders. Now, this dynamic"
+  },
+  {
+   "t": 780.16,
+   "text": "is certainly part of the story, and it's also why you have probably seen headlines like this saying"
+  },
+  {
+   "t": 785.2,
+   "text": "that new homes are now cheaper than used homes. In August, the median existing home sold for $428,000"
+  },
+  {
+   "t": 792.32,
+   "text": "against $394,000 for a brand new one, which the National Association of Realators says has only"
+  },
+  {
+   "t": 798.48,
+   "text": "happened a handful of times in decades because it doesn't really make that much sense. It would"
+  },
+  {
+   "t": 803.36,
+   "text": "be very unusual for a brand new car to sell for less than a 30-year-old used model, right? So,"
+  },
+  {
+   "t": 809.44,
+   "text": "why is it happening in the housing market? Yes, of course, a lot of the value of the homes is"
+  },
+  {
+   "t": 814.8,
+   "text": "still in the land it sits on. And land doesn't really depreciate, but even in apartment sales,"
+  },
+  {
+   "t": 820.0,
+   "text": "the same kind of trend is being seen. So, are developers really that desperate to offload"
+  },
+  {
+   "t": 824.8,
+   "text": "inventory? Well, kind of. But these headlines are also kind of misunderstanding what these numbers"
+  },
+  {
+   "t": 830.48,
+   "text": "actually mean. We can only really measure what actually sells. Most of the new homes actually"
+  },
+  {
+   "t": 835.92,
+   "text": "being constructed and transacted are lowerc cost starter homes that are selling at lower prices."
+  },
+  {
+   "t": 841.6,
+   "text": "The number of new homes selling for under $300,000 is up by almost 30% in just 2 years according to"
+  },
+  {
+   "t": 847.2,
+   "text": "the Census Bureau, which by itself is kind of a good thing. On the other hand, a greater share"
+  },
+  {
+   "t": 852.16,
+   "text": "of the existing homes that are transacting are larger, more established properties transacting"
+  },
+  {
+   "t": 856.32,
+   "text": "between existing homeowners that don't have the same kind of mortgage burden on either"
+  },
+  {
+   "t": 860.24,
+   "text": "side of the transaction, and therefore interest rates don't mean as much. The actual share of"
+  },
+  {
+   "t": 865.12,
+   "text": "first-time home buyers is now a record low of just 21% of overall sales. and even those who can break"
+  },
+  {
+   "t": 871.12,
+   "text": "into the property market are now doing it at an average age of 40. This means that new homes tend"
+  },
+  {
+   "t": 876.48,
+   "text": "to be transacting cheaper offerings, whereas the existing homes that are actually being sold are"
+  },
+  {
+   "t": 881.2,
+   "text": "more valuable from areas that have maintained stronger markets. It's kind of like comparing"
+  },
+  {
+   "t": 885.76,
+   "text": "the sales of a new Honda dealership to the sales of a used Ferrari dealership. Yeah, in theory,"
+  },
+  {
+   "t": 891.6,
+   "text": "the brand new products should be more valuable, but not if they are comparing totally different"
+  },
+  {
+   "t": 896.56,
+   "text": "markets. In fact, a lot of markets like New York and San Francisco have actually seen a"
+  },
+  {
+   "t": 901.04,
+   "text": "bit of a resurgence in their existing property stock. New York prices are up 5.8% in a year,"
+  },
+  {
+   "t": 907.2,
+   "text": "the second fastest of K Schiller's 20 big cities, and San Francisco's median sale price"
+  },
+  {
+   "t": 912.16,
+   "text": "hit a record $1.7 million this spring. This is mostly because people moved out of these"
+  },
+  {
+   "t": 917.04,
+   "text": "centers during work from home pushes and went to lower tax states like Florida, Texas, and Nevada,"
+  },
+  {
+   "t": 922.08,
+   "text": "which in turn also pushed a lot of developers to build in those areas. In 2022 alone, Florida"
+  },
+  {
+   "t": 927.6,
+   "text": "picked up a net 310,000 people from other states, according to the Census Bureau. But now, 5 years"
+  },
+  {
+   "t": 933.36,
+   "text": "later, all of those new construction projects are finished right as people are moving back to these"
+  },
+  {
+   "t": 937.84,
+   "text": "more established commercial centers and competing in the real estate markets they moved out of back"
+  },
+  {
+   "t": 941.76,
+   "text": "then. This is also not to mention in a lot of these places, people are competing against other"
+  },
+  {
+   "t": 946.48,
+   "text": "potential buyers making millions of dollars a year working in AI. Across the entire country, home"
+  },
+  {
+   "t": 952.0,
+   "text": "sellers really do outnumber home buyers by the widest margin ever. But in a lot of these major"
+  },
+  {
+   "t": 957.52,
+   "text": "cities, it's still a sellers market. We built a lot of housing. We just built it in the wrong"
+  },
+  {
+   "t": 962.88,
+   "text": "places. Again, this happens in other countries, too, but not nearly to the same extent. We are the"
+  },
+  {
+   "t": 969.04,
+   "text": "United States, and a lot of other countries don't have state level income and property taxes that"
+  },
+  {
+   "t": 974.0,
+   "text": "push people around purely for financial savings. Other countries like Australia don't have state"
+  },
+  {
+   "t": 979.12,
+   "text": "level income tax differences. And even in places like Canada, the difference between provincial"
+  },
+  {
+   "t": 983.76,
+   "text": "tax rates is a lot closer than it would be between California and Nevada, for example. California's"
+  },
+  {
+   "t": 989.28,
+   "text": "top rate is 13.3%. And Nevada's is zero. Whereas the gap between the highest and lowest taxing"
+  },
+  {
+   "t": 995.76,
+   "text": "Canadian provinces is about 7 points. And that's assuming that regular remote workers are going to"
+  },
+  {
+   "t": 1000.88,
+   "text": "consider moving to Nunvoot. In the same vein, we also have a lot more individual markets to choose"
+  },
+  {
+   "t": 1005.92,
+   "text": "from. America has far more major cities, even when adjusting for population, than most other big real"
+  },
+  {
+   "t": 1011.28,
+   "text": "estate comparables. If you want to move to a major city in Australia, you basically have two"
+  },
+  {
+   "t": 1015.76,
+   "text": "and a half choices. Spicy Los Angeles, hipster Chicago, or upside down Miami. Joking aside,"
+  },
+  {
+   "t": 1022.48,
+   "text": "this just naturally keeps the real estate markets more unified, including on the downswing,"
+  },
+  {
+   "t": 1027.2,
+   "text": "where we can kind of blend things out for a little bit longer. Another variable that needs to be"
+  },
+  {
+   "t": 1031.76,
+   "text": "considered with this disconnect is that a lot of newly built homes are kind of crap. The same group"
+  },
+  {
+   "t": 1036.96,
+   "text": "of large builders pushing a lot of stock onto the market have consistently faced litigation for"
+  },
+  {
+   "t": 1041.52,
+   "text": "construction defects. So, a lot of buyers aren't even considering them as a potential alternative,"
+  },
+  {
+   "t": 1046.24,
+   "text": "which does shrink this gap a bit. Again, this has happened in a lot of other countries as well. But"
+  },
+  {
+   "t": 1051.92,
+   "text": "it has statistically been easier to avoid in the United States of urban sprawl where a freestanding"
+  },
+  {
+   "t": 1056.56,
+   "text": "culde-sac home would be available in the same kind of price range as something like a newly developed"
+  },
+  {
+   "t": 1060.96,
+   "text": "apartment. Detached houses make up almost 2/3 of America's housing stock according to the OECD"
+  },
+  {
+   "t": 1066.48,
+   "text": "compared to about a quarter in Germany and the UK. And yeah, we can't record falling sales prices"
+  },
+  {
+   "t": 1072.64,
+   "text": "if we never actually make any sales. We sold 4.1 million houses last year, which is a 30-year low."
+  },
+  {
+   "t": 1079.84,
+   "text": "There are just a lot more factors keeping people in their homes here in America than there are in"
+  },
+  {
+   "t": 1084.24,
+   "text": "most other countries. I know I kind of dismissed it a little bit earlier as not the only reason,"
+  },
+  {
+   "t": 1089.12,
+   "text": "but 30-year fixed mortgages don't really exist in most other major real estate markets. Fixed"
+  },
+  {
+   "t": 1094.16,
+   "text": "mortgage terms everywhere else generally only exist for a maximum of 10 years. And even then,"
+  },
+  {
+   "t": 1099.44,
+   "text": "a lot of people just choose to be on variable rates that move up and down with the market."
+  },
+  {
+   "t": 1103.92,
+   "text": "This means they don't lock themselves into a house they happen to own on a good rate. But"
+  },
+  {
+   "t": 1108.56,
+   "text": "even beyond that, things like property taxes in many of our major markets are based on the price"
+  },
+  {
+   "t": 1113.44,
+   "text": "that people originally paid for the house, not the current market price today. This means that the"
+  },
+  {
+   "t": 1118.88,
+   "text": "same house, even with the same outstanding loan amount, could cost an existing buyer less than a"
+  },
+  {
+   "t": 1123.28,
+   "text": "third as much in taxes and repayments as it does a new buyer today, which is basically exactly what's"
+  },
+  {
+   "t": 1128.64,
+   "text": "happening. According to realer.com, the typical mortgage holder is paying $1,291 a month, while"
+  },
+  {
+   "t": 1135.28,
+   "text": "buying the median home today would cost $2,236. In Los Angeles, it's $2,96 versus 5,792. And yes, I"
+  },
+  {
+   "t": 1144.96,
+   "text": "know people shouldn't be making purchases based on monthly repayments, but we do. Tripling the price"
+  },
+  {
+   "t": 1150.48,
+   "text": "basically makes it a completely different product, appealing to a completely different buyer. Not"
+  },
+  {
+   "t": 1154.8,
+   "text": "many people who could only budget $2,000 a month in 2022 can now find $5,000 a month for exactly"
+  },
+  {
+   "t": 1160.96,
+   "text": "the same property. I'm sure they exist, but it would be very rare. About 3 years ago, I made"
+  },
+  {
+   "t": 1167.2,
+   "text": "a video about how a real estate crash probably won't make homes affordable for you. And while I"
+  },
+  {
+   "t": 1172.24,
+   "text": "hate to say I told you so, there are a few things still worth considering for the average hopeful"
+  },
+  {
+   "t": 1176.48,
+   "text": "homeowner. In reality, most homes, if they were marked to market accurately, are not as valuable"
+  },
+  {
+   "t": 1182.08,
+   "text": "in real terms as they were back then. But with interest rates, insurance, taxes, and other fees,"
+  },
+  {
+   "t": 1187.44,
+   "text": "they have never been less affordable. And while it may be fun to laugh at greedy developers and"
+  },
+  {
+   "t": 1192.24,
+   "text": "institutional investors losing their shirt right now, the problem is that this is going to make"
+  },
+  {
+   "t": 1196.16,
+   "text": "them much less likely to build more homes in the future, resulting in less supply if rates ever do"
+  },
+  {
+   "t": 1201.2,
+   "text": "come back down again. Housing completions are already down 27% from a year ago, according to"
+  },
+  {
+   "t": 1206.8,
+   "text": "the Census Bureau. Add on top of that, a lot of tradesmen and materials are being pulled away to"
+  },
+  {
+   "t": 1211.44,
+   "text": "data center construction, and there is a very real chance that this market gap won't last as long as"
+  },
+  {
+   "t": 1216.32,
+   "text": "a lot of people expect if and when rates start coming down again. Now, hopefully I am wrong,"
+  },
+  {
+   "t": 1222.24,
+   "text": "but in the meantime, go and watch this video next to find out how we made affordable housing so"
+  },
+  {
+   "t": 1226.16,
+   "text": "politically toxic. And don't forget to like and subscribe to keep on learning how money works."
+  }
+ ]
+}
