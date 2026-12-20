@@ -126,3 +126,50 @@ def test_check_reports_a_missing_script_rather_than_crashing(tmp_path, capsys):
                                            corpus=None))
     assert rc == 1
     assert "not found" in capsys.readouterr().err
+
+
+# ------------------------------------------------ comparing like with like ---
+
+def test_a_channel_can_be_picked_loosely(tmp_path):
+    _transcript(tmp_path, "a", "He went. " * 50, channel="MagnatesMedia")
+    _transcript(tmp_path, "b", "He went. " * 50, channel="How Money Works")
+    rows = S.load_corpus(tmp_path)
+    assert [d["id"] for d in S.pick_channel(rows, "magnates")] == ["a"]
+    assert [d["id"] for d in S.pick_channel(rows, "how money works")] == ["b"]
+
+
+def test_an_unknown_channel_lists_the_ones_there_are(tmp_path):
+    _transcript(tmp_path, "a", "He went. " * 50, channel="MagnatesMedia")
+    with pytest.raises(S.StatsError) as e:
+        S.pick_channel(S.load_corpus(tmp_path), "fern")
+    assert "MagnatesMedia" in str(e.value)
+
+
+def test_an_ambiguous_match_is_refused_rather_than_guessed(tmp_path):
+    _transcript(tmp_path, "a", "He went. " * 50, channel="Money Weekly")
+    _transcript(tmp_path, "b", "He went. " * 50, channel="How Money Works")
+    with pytest.raises(S.StatsError) as e:
+        S.pick_channel(S.load_corpus(tmp_path), "money")
+    assert "matches 2" in str(e.value)
+
+
+def test_pooling_channels_can_hide_a_real_difference(tmp_path):
+    """The reason --like exists. One channel asks no questions, another asks
+    many. Pooled, a script matching the quiet one looks 'low'; against its
+    own format it is exactly right."""
+    for i in range(4):
+        _transcript(tmp_path, f"q{i}", "Why? " * 30 + "He went. " * 200,
+                    channel="Chatty", seconds=1200)
+    for i in range(4):
+        _transcript(tmp_path, f"s{i}", "He went. " * 200, channel="Quiet", seconds=1200)
+    rows = S.load_corpus(tmp_path)
+    pooled = S.corpus_bands(rows)["questions_per_10min"]
+    quiet = S.corpus_bands(S.pick_channel(rows, "quiet"))["questions_per_10min"]
+    assert quiet["high"] < pooled["median"], (quiet, pooled)
+
+
+def test_channels_are_listed_sorted_and_unique(tmp_path):
+    _transcript(tmp_path, "a", "He went. " * 50, channel="Beta")
+    _transcript(tmp_path, "b", "He went. " * 50, channel="Alpha")
+    _transcript(tmp_path, "c", "He went. " * 50, channel="Alpha")
+    assert S.channels(S.load_corpus(tmp_path)) == ["Alpha", "Beta"]

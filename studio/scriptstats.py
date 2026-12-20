@@ -89,8 +89,32 @@ def load_corpus(path: Path | None = None) -> list[dict]:
     return out
 
 
+def channels(rows: list[dict]) -> list[str]:
+    return sorted({d.get("channel", "?") for d in rows})
+
+
+def pick_channel(rows: list[dict], like: str) -> list[dict]:
+    """The rows of one channel, matched loosely so '-like magnates' works."""
+    want = like.strip().lower().replace(" ", "")
+    hit = [d for d in rows if want in d.get("channel", "").lower().replace(" ", "")]
+    if not hit:
+        raise StatsError(
+            f"no channel matching {like!r}. The corpus holds: "
+            + ", ".join(channels(rows)))
+    found = {d["channel"] for d in hit}
+    if len(found) > 1:
+        raise StatsError(f"{like!r} matches {len(found)}: " + ", ".join(sorted(found)))
+    return hit
+
+
 def corpus_bands(rows: list[dict]) -> dict:
-    """Median and 10th-90th percentile for each figure, over the corpus."""
+    """Median and 10th-90th percentile for each figure, over the corpus.
+
+    Pool these across channels only when the channels share a format. Measured
+    on 36 videos, the question rate runs from 0.0 per ten minutes (James Jani)
+    to 9.1 (ColdFusion): a pooled median says a script is "low on questions"
+    when it is in fact exactly where its own format sits. Use --like.
+    """
     gathered: dict[str, list[float]] = {}
     for d in rows:
         for k, v in measure(d["_text"], d["_minutes"]).items():
@@ -142,9 +166,16 @@ def cmd_check(a) -> int:
     text = " ".join(b.text for b in script.beats)
     minutes = script.words / MEASURED_WPM
     ours = measure(text, minutes)
-    bands = corpus_bands(load_corpus(getattr(a, "corpus", None)))
+    rows = load_corpus(getattr(a, "corpus", None))
+    like = getattr(a, "like", None)
+    if like:
+        rows = pick_channel(rows, like)
+    bands = corpus_bands(rows)
 
-    print(f"{script.title}\n  {script.words:,} words, ~{minutes:.1f} min\n")
+    against = (f"{rows[0]['channel']}, {len(rows)} videos" if like
+               else f"all {len(rows)} videos, {len(channels(rows))} channels")
+    print(f"{script.title}\n  {script.words:,} words, ~{minutes:.1f} min")
+    print(f"  measured against: {against}\n")
     print(f"{'figure':<22}{'ours':>9}{'median':>9}{'10th':>9}{'90th':>9}   verdict")
     outside = 0
     for k, b in bands.items():
@@ -177,6 +208,9 @@ def main(argv=None) -> int:
     k = sub.add_parser("check", help="a draft against the corpus")
     k.add_argument("script")
     k.add_argument("--corpus", default=None, help="another folder of transcripts")
+    k.add_argument("--like", default=None, metavar="CHANNEL",
+                   help="compare against one channel that shares this format, "
+                        "not the pooled median of every channel")
     k.set_defaults(fn=cmd_check)
     a = ap.parse_args(argv)
     try:
