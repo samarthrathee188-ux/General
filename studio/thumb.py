@@ -47,6 +47,8 @@ def cmd_make(a) -> int:
         accent=a.accent,
         darken=a.darken,
         max_words=a.max_words,
+        subject=a.subject, subject_side=a.subject_side, kicker=a.kicker,
+        desaturate=a.desaturate, arrow=a.arrow,
         size=(a.width, int(a.width * 9 / 16)),
     )
     if a.brand:
@@ -126,6 +128,17 @@ def main(argv=None) -> int:
         s.add_argument("--brand", default=None, choices=list(BRANDS),
                        help="apply a channel brand preset")
         s.add_argument("--out", default=None)
+        # The cinematic school, measured on the eight biggest videos in
+        # this niche: a face that is not yours, one saturated colour,
+        # two weights of text, sometimes an arrow.
+        s.add_argument("--subject", default=None,
+                       help="a portrait to cut in; 7 of 8 big thumbnails carry one")
+        s.add_argument("--subject-side", default="right", choices=["left", "right"])
+        s.add_argument("--kicker", default="", help="the small line over the big words")
+        s.add_argument("--desaturate", type=float, default=0.0,
+                       help="0 keeps the colour, 0.85 leaves the accent the only saturated thing")
+        s.add_argument("--arrow", action="store_true",
+                       help="a red arrow at the subject; 2 of 8 used one")
 
     s = sub.add_parser("make", help="render one thumbnail")
     s.add_argument("headline")
