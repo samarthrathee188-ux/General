@@ -45,6 +45,8 @@ docs/     varnish-launch.md     the lane, title formula, first twelve videos
           varnish-checklist.md  the 84-step build checklist
           first-video-a-to-z.md research method and the measured patterns
 studio/   film.py               long-form assembler (the main tool)
+          parallax.py           a moving camera shot from one still
+          transcripts.py        competitor transcripts (run on the laptop)
           thumb.py              thumbnails, --brand varnish
           templates/video.film.md  the script format
 ytscout/  scout.py              channel and niche analysis, no API key needed
@@ -73,7 +75,7 @@ python studio/thumb.py ab "Variant A" "Variant B" --brand varnish --bg hero.jpg
 python ytscout/scout.py channel @SomeChannel --sample 60 --dates 12
 ```
 
-Tests: `python -m pytest clipkit/tests studio/tests ytscout/tests -q` (247).
+Tests: `python -m pytest clipkit/tests studio/tests ytscout/tests -q` (314).
 
 ## Measured, not estimated
 
@@ -106,6 +108,16 @@ Tests: `python -m pytest clipkit/tests studio/tests ytscout/tests -q` (247).
   8.7-17.9), not a flat 12: deeper on loud passages. The bed used was a
   synthesised drone; no real track is sourced, see `docs/music-library.md`.
   Music: `film.py build --music <file>`.
+- **`scene` is the default beat now.** A world, 2-5 elements arriving across
+  the beat, and a camera, in one directive: 0.78 s per second of video.
+  `film.py check` warns when a script is more than 55% stills and flat cards,
+  when one component runs more than three beats, or when three minutes pass
+  with nothing that moves. Video two measures 93% static; the rebuilt opening
+  passes clean. Rules and the ported laws: `docs/varnish-craft.md`.
+- Parallax from one still: **0.33-0.61 s per second of video**. Blender via
+  `bpy` is 658 s/s at 1080p and 110 s/s even at 720p/16 samples, so it cannot
+  carry a film without a GPU; EEVEE is *slower* than Cycles here because it
+  falls back to software OpenGL. `docs/production-and-earn-plan.md`.
 - Winners in this lane run **8–12 minutes**, not the 23-minute median of
   established business channels.
 
