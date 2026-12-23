@@ -96,9 +96,13 @@ two halves of `studio/tests` take 6.5 minutes each beside a render).
 - **Kokoro `am_fenrir`, the settled narrator**: 196 words per minute while
   speaking, **160 overall** with its pauses, on the full SALTED script (2,973
   words, 18:38). The two Piper voices ran at 197.7 and 173.1.
-- **3D film render, 1920x1080 at 24 fps, 4 cores, no GPU:** 1.06-1.31 s a
-  frame per process with three running, so about 2 h 50 min for 18:38.
-  Finish the checks before starting it.
+- **3D film render, 1920x1080 at 24 fps, 4 cores, no GPU:** 0.97 s a
+  frame per process on average (0.81-1.23), so about 2 h 20 min for 18:38 with
+  three or four running, then 23 min to join. Run `--probe` and `snaps.py`
+  first: they found the snaps and pop-ins that stills missed.
+- **Sending a film to the owner:** one ordinary file can be 400 MiB at most
+  (a video may be up to 500). `split -b 355000000`, check the joined
+  sha256, and give them `copy /b` to put it back together.
 - **Sentence rhythm decides whether a script sounds human.** fern: 13-24% of
   sentences at six words or fewer, 23-46% at fifteen or more. Our first draft
   was 46% and 5%. See `docs/script-corpus.md`.
