@@ -88,7 +88,7 @@ python studio/thumb.py ab "Variant A" "Variant B" --brand varnish --bg hero.jpg
 python ytscout/scout.py channel @SomeChannel --sample 60 --dates 12
 ```
 
-Tests: `python -m pytest clipkit/tests studio/tests ytscout/tests -q` (365 tests; the
+Tests: `python -m pytest clipkit/tests studio/tests ytscout/tests -q` (366 tests; the
 two halves of `studio/tests` take 6.5 minutes each beside a render).
 
 ## Measured, not estimated

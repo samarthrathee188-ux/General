@@ -25,6 +25,7 @@ window.probe=async(a,z,fps)=>{const out=[],P=new THREE.Vector3();let run=null,H=
   let n=0;const say=(k,m,d)=>{let q=m;const N=[];while(q&&q!==o.scene){if(q.name)N.push(q.name);q=q.parent;}out.push([k,+t.toFixed(3),+d.toFixed(3),s.beat.i,s.beat.set,s.cam,N.join("<")||m.type]);};
   o.scene.traverse(m=>{if(m.isLight||m.isInstancedMesh||m.isPoints||n++>1500)return;let vis=true;for(let q=m;q;q=q.parent)vis&&=q.visible;const p=V.get(m);V.set(m,vis);
    const e=[];let inn=false;for(const v of[[0,0,0],[.12,.08,.05]]){P.set(...v).applyMatrix4(m.matrixWorld).project(C);inn||=P.z<1&&Math.abs(P.x)<1&&Math.abs(P.y)<1;e.push(P.x,P.y*9/16);}
+   if(m.isMesh&&p!==undefined&&p!==vis){m.geometry.boundingSphere||m.geometry.computeBoundingSphere();const b=m.geometry.boundingSphere,q=P.copy(b.center).applyMatrix4(m.matrixWorld).applyMatrix4(C.matrixWorldInverse),r=b.radius*m.matrixWorld.getMaxScaleOnAxis(),h=Math.tan(C.fov*Math.PI/360)*Math.max(.05,-q.z);inn=q.z<r&&Math.abs(q.x)<h*16/9+r&&Math.abs(q.y)<h+r;}
    if(p!==undefined&&p!==vis&&inn&&m.isMesh)say(vis?"appears":"vanishes",m,0);if(!vis){H.delete(m);return;}
    const h=H.get(m)||{e:null,d:[]};if(h.e){const d=Math.max(Math.hypot(e[0]-h.e[0],e[1]-h.e[1]),Math.hypot(e[2]-h.e[2],e[3]-h.e[3]));h.d.push(d);if(h.d.length>3)h.d.shift();if(h.d.length===3&&h.in&&h.d[1]>.012&&h.d[0]<.3*h.d[1]&&h.d[2]<.3*h.d[1])say("snap",m,h.d[1]);}h.e=e;h.in=inn;H.set(m,h);});}
  return out;};
