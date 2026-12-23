@@ -504,8 +504,8 @@ there as, some other small amounts.
 
 [gfx: statement | text=SOME OTHER SMALL AMOUNTS | sub=One hundred thousand dollars, in 1872]
 
-A hundred thousand dollars, in this story, bought one-eighth of the company.
-It was the exact sum they paid to buy Slack out. In the paragraph totting up
+A hundred thousand dollars, in this story, was twice what Lent paid for one-eighth
+of the company. It was the exact sum they paid to buy Slack out. In the paragraph totting up
 the theft, it is a rounding note.
 
 Harpending's memoir, forty-one years later, gives smaller numbers again.

@@ -81,10 +81,8 @@ Tests: `python -m pytest clipkit/tests studio/tests ytscout/tests -q` (314).
 
 - Piper narration, **`en_US-ryan-high` (the settled narrator): 197.7 words per
   minute**, measured on the full video-two script - 3,937 words, 1,195 s of
-  speech, 19:55 of narration inside a 21:15 film. **`FilmSpec.wpm` is still
-  173.1 and so `check` over-estimates a ryan-high film by about 14%.** Video
-  two was estimated at 22.7 min and came out at 21:15. Change the constant, or
-  read every estimate as high.
+  speech, 19:55 of narration inside a 21:15 film. `FilmSpec.wpm` now uses 197.7. Re-measure it when the
+  narrator changes.
 - The earlier figure of 173.1 wpm was measured on `en_US-lessac-medium` over the full video-one script: 3,584 words, 1,242 s of
   speech. With the 0.35 s breath after each beat and the section cards, the
   full film comes to **21:17**, not 20. (Earlier figure of 179 was too fast;
@@ -118,15 +116,22 @@ Tests: `python -m pytest clipkit/tests studio/tests ytscout/tests -q` (314).
   `bpy` is 658 s/s at 1080p and 110 s/s even at 720p/16 samples, so it cannot
   carry a film without a GPU; EEVEE is *slower* than Cycles here because it
   falls back to software OpenGL. `docs/production-and-earn-plan.md`.
-- Winners in this lane run **8–12 minutes**, not the 23-minute median of
-  established business channels.
+- Length: the earlier claim that winners run 8-12 minutes is **wrong for this
+  corpus**. 36 measured videos have a median of 19.5 minutes; fern 27.0 and
+  MagnatesMedia 39.9. How fern and MagnatesMedia build a film, a title and a
+  thumbnail: `docs/reverse-engineering.md`.
 
 ## Settled — do not reopen without new evidence
 
 - Long-form over paid clipping. Clipping was built, costed and set aside.
 - Diamonds are one of seven sub-niches, not the whole channel.
 - Synthetic narration (Piper, free) over ElevenLabs until revenue covers it.
-- **Narrator: `en_US-ryan-high`** — male, the only Piper English voice at `high`
+- **NARRATOR REOPENED 23 Dec 2026: do not publish with `en_US-ryan-high`.** Its
+  own MODEL_CARD gives the training data licence as CC BY-NC-SA 4.0, which is
+  non-commercial: the same reason VoiceStudio was rejected. Commercially safe
+  candidates: Kokoro-82M (Apache-2.0) and Piper `en_US-joe-medium` (CC0 data).
+  The owner still has to pick by ear. The entry below is the history.
+- **Narrator (superseded): `en_US-ryan-high`** — male, the only Piper English voice at `high`
   quality. Chosen by ear from four male candidates on 19 Dec 2026, replacing
   `en_US-lessac-medium`. Re-rendering a finished film to change voice costs an
   hour, so this is settled.
