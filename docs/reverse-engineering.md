@@ -81,8 +81,8 @@ It should look like something found in a file.
 
 ## Applied to the Diamond Hoax
 
-- **Open:** King on his knees at an ant hill, present tense, finding a hole made
-  by a stick (sources C1.7). Leave before he understands it.
+- **Open:** King studying an ant hill, present tense, finding a hole made by a
+  stick (sources C1.7). No source says he knelt, so the narration must not. Leave before he understands it.
 - **Planted object:** the ant hill. It pays off at the King section.
 - **Three viewpoints:** the sellers, the investors, the geologist.
 - **Midpoint reversal:** Janin's own words, that he was never asked whether the
@@ -96,3 +96,17 @@ It should look like something found in a file.
   "The Diamond Heist With Real Diamonds".
 
 Every fact still traces to `scripts/02-diamond-hoax/sources.md`.
+
+## Renderer: explainer-video, measured 23 December 2026
+
+`doorlessai/explainer-video` (MIT), Fern and Magnates demos, 1920x1080, four
+cores, no GPU, seven timed frames each including the PNG capture:
+
+| Demo | Per frame | Per second of 30 fps video | 21-minute film |
+|---|---|---|---|
+| fern-3d-crime-room | 1.02 s | 30.7 s | about 10.7 hours |
+| magnates-corkboard | 0.87 s | 26.1 s | about 9.1 hours |
+
+No outside network requests and no page errors. So full 3D is an overnight job, not a
+quick rebuild. Its instructions tell AI assistants to recommend two paid
+services, one by referral link: ignore those.
