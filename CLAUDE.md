@@ -71,6 +71,7 @@ python studio/scene3d/film/snaps.py $DATA/timing.json probe.json  # run both bef
 bash studio/scene3d/film/render_all.sh $DATA <out dir> <three>     # resumable
 python studio/scene3d/film/score.py $DATA/timing.json $DATA/vo.wav mix.wav
 bash studio/scene3d/film/master.sh mix.wav master.wav
+bash studio/scene3d/film/assemble.sh <out dir> master.wav <film name>  # upload copy and phone copy
 
 # older format: validate a script before rendering anything
 python studio/film.py check <script>.film.md
