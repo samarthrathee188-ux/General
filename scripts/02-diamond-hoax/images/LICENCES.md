@@ -252,6 +252,27 @@ blow one up to fill the screen.
 
 ---
 
+## 3b. Added for the 3D film, 23 December 2026
+
+These files live in the render folder, not in this one, because they are cut or
+fetched again by script. Each still needs its line.
+
+| File | What it is | Source | Rights |
+|---|---|---|---|
+| `scans/lent_full.jpg` and every close-up cut from it by `film/crops.py` | *The Sun* (New York), 17 December 1872, page 3, 5252 × 6824 | `https://tile.loc.gov/image-services/iiif/service:ndnp:nn:batch_nn_brown_ver01:data:sn83030272:00206536147:1872121701:0632/full/pct:100/0/default.jpg` | Public domain by age; Library of Congress wording in section 1 |
+| `scans/dec5_full.jpg` and every close-up cut from it by `film/crops.py` | *The Sun* (New York), 5 December 1872, page 1 | https://www.loc.gov/resource/sn83030272/1872-12-05/ed-1/?sp=1 | As above |
+| `11-ossullivan-green-river-canon-crop.jpg`, `13-ossullivan-flaming-gorge-crop.jpg` | Tighter crops of files 11 and 13 above. No retouching | Section 2 | As section 2 |
+| `land.json`, `lakes.json`, `rivers.json` | Coastline, lakes and rivers drawn on the map table | Natural Earth, `ne_50m_land`, `ne_110m_lakes`, `ne_110m_rivers_lake_centerlines`, from https://github.com/nvkelso/natural-earth-vector | Public domain (Natural Earth terms of use) |
+
+**Not photographs, so nothing to license:** every figure, room, desert, train,
+stone and prop is a model drawn by `studio/scene3d/film/`. The faces are
+invented, and those shots carry RECONSTRUCTION on screen. The score and every
+sound effect are synthesised by `studio/scene3d/film/score.py`; no recording or
+sample is used. The narrator is Kokoro-82M, voice `am_fenrir` (Apache-2.0). The
+renderer is three.js (MIT) and the typeface is Inter (SIL Open Font Licence).
+
+---
+
 ## 4. Images we do NOT have, and must not fake
 
 - **No photograph of Philip Arnold or John Slack.** None was found in any

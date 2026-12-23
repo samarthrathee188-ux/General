@@ -10,7 +10,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 RATE, SPEED, VOICE, CUTIN = 24000, .90, "am_fenrir", .22
 # Only how a name sounds. Captions always use the script's own spelling.
-SAY = {"Janin": "Jannin", "Harpending": "Harpen-ding", "exposé": "expozay", "J. B. Cooper": "Jay Bee Cooper"}
+SAY = {"Janin": "Jannin", "Harpending": "Harpen-ding", "exposé": "expozay", "befooled": "be fooled", "Asbury": "Azbury", "J. B. Cooper": "Jay Bee Cooper"}
 
 
 def attrs(s):
@@ -31,7 +31,7 @@ def parse(text):
             beats[-1]["lines"].append({"text": "", "hold": float(m[1]), **attrs(m[2])}); continue
         if l.startswith("["):
             m = re.match(r'\[((?:[^\]"]|"[^"]*")*)\]\s*(.*?)\s*(?:\{(.*?)\})?$', l); assert m and m[2], (n, l)
-            a = attrs(m[1]); beats[-1]["lines"].append({**a, "gap": float(a.get("gap", .4)), "text": m[2].strip(), "src_ids": (m[3] or "").split()}); continue
+            a = attrs(m[1]); beats[-1]["lines"].append({**a, "gap": float(a.get("gap", .4)) * (.6 if m[2].strip().endswith(",") and float(a.get("gap", .4)) <= .5 else 1), "text": m[2].strip(), "src_ids": (m[3] or "").split()}); continue
         if beats or chapter: raise SystemExit(f"line {n}: {l}")
     return beats
 
