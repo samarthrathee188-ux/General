@@ -19,3 +19,7 @@ scripts/**/shots/**/*.wav
 scripts/**/shots/**/*.html
 scripts/**/shots/**/check/
 scripts/**/shots/**/*.log
+
+# 3D scene renders: rebuilt from studio/scene3d
+studio/scene3d/**/*.mp4
+studio/scene3d/**/*.wav

@@ -2,9 +2,9 @@
 
 Measured 23 December 2026 from 14 full transcripts (6 fern, 4 MagnatesMedia,
 4 James Jani) and their 14 thumbnails. Two fern films and one MagnatesMedia
-film were read closely. **Not yet measured: cut rate, camera moves, colour
-grade and sound**, because the video itself has not been seen from here.
-Nothing in this file is a claim about those.
+film were read closely. Cut rate, camera, colour and sound have **not been
+measured by us**: the section "What the pictures do" is vidIQ's AI watching
+the videos, which is a description, not a measurement.
 
 ## The numbers
 
@@ -110,3 +110,41 @@ cores, no GPU, seven timed frames each including the PNG capture:
 No outside network requests and no page errors. So full 3D is an overnight job, not a
 quick rebuild. Its instructions tell AI assistants to recommend two paid
 services, one by referral link: ignore those.
+
+## What the pictures do (vidIQ's AI watch, 23 December 2026)
+
+Three videos watched in full by `vidiq_video_watch` (75 credits). Shares and
+shot lengths are **that model's estimates**. It contradicts itself in places
+(it gives single "scenes" of 53 and 74 s alongside a 3.5-5 s average), so use
+these as direction, never as figures to quote.
+
+| | fern, Bank Heist | fern, $10M scam | Magnates, J.P. Morgan |
+|---|---|---|---|
+| 3D reconstruction | ~65% | ~35% | ~25% |
+| Archive / stock footage | ~20% | ~10% | ~15% |
+| Still photographs | - | ~5% | ~50% |
+| Documents, maps, text, UI | ~15% | ~30% | ~10% |
+| Interview | - | ~20% | - |
+| Average shot | 3.5-5 s | ~4.2 s | ~3.5 s |
+
+What all three do, and we now copy:
+
+1. **Mix the evidence with the reconstruction.** fern cuts from 3D to a real
+   court document for about a second at 0:49. Never 3D for minutes on end.
+2. **Label the 3D.** fern prints "Abstract representation" top right. Ours says
+   "RECONSTRUCTION". It is honest and it reads as confidence.
+3. **Date and place, bottom left, plain sans.** Set once, then gone.
+4. **Colour means something.** Cool for explaining, red for the crime. Ours:
+   desert warmth for the scene, one red reserved for the lie.
+5. **Sound drops out before the reveal**, then a single low hit.
+6. **Wide to microscopic.** The scam film jumps from a web listing to yellow
+   printer dots. Ours goes from the desert to inside the ant hill.
+7. **MagnatesMedia, with the same problem as us (only old photographs)**, gets
+   through half its film on parallax stills with money shown as large numerals
+   over real documents.
+
+## Ant hill scene: our own renderer
+
+`studio/scene3d/` builds this world from code in three.js: no models, no
+downloads, no licence to track. `render.js` renders any time range, so parts
+run in parallel.

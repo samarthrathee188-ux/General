@@ -40,8 +40,9 @@ subscribers and 3,000 hours**, and it opens onto three things: fan funding
 (memberships, Super Thanks), **YouTube Creator Partnerships — the brand-deal
 marketplace**, and Shopping.
 
-That is **one sixteenth** of the entry bar everyone is writing about, measured
-in subscriber-hours.
+That is **half the subscribers and three-eighths of the watch hours** of the
+1,000 / 8,000 bar. (An earlier version of this page said "one sixteenth". That
+was wrong.)
 
 ### Also from 1 February 2027
 
@@ -265,7 +266,8 @@ Seedance deadline has passed.** Not a plan.
 
 1. **Ship Varnish.** Nothing above pays for an unpublished film. Two are made.
 2. **Target 500 subscribers and 3,000 watch hours**, not 1,000 and 8,000. It is
-   a sixteenth of the work and it opens fan funding and brand deals.
+   half the subscribers and three-eighths of the hours, and it opens fan
+   funding and brand deals.
 3. **Spend one hour, once**, creating a Higgsfield Earn account to find out
    whether campaigns appear for this country. That answers the only question
    that matters about Earn, at zero cost.
