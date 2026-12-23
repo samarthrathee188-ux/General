@@ -619,3 +619,60 @@ differs from the form at K; three variants of the name are now on record.
 
 **N6 — King's survey party, named in the same column:** "Mr. King, D. D.
 Colton, Surveyor Bost, and Mr. Fry".
+
+
+---
+
+## O. Lent's account read in full at 100% scale, 23 December 2026
+
+Page: *The Sun*, 17 December 1872, **page 3** (section N's "page 1" is wrong; E's header is right).
+Image: `https://tile.loc.gov/image-services/iiif/service:ndnp:nn:batch_nn_brown_ver01:data:sn83030272:00206536147:1872121701:0632/full/pct:100/0/default.jpg`
+(5252 x 6824). Columns 1-4 were cut into strips, sharpened and read by eye.
+
+**E20 is now CONFIRMED and may be spoken.** The sentence is at the foot of column 2, under
+"MR. LENT SCENTS A BEARING GAME": "On the morning of June 25, 1872, we went to Barlow's house, where
+we met Tiffany's man, Mr. Reid, who valued the stones at about $8,000. This we all looked upon as a
+part of a bearing game". This replaces the ruling in section N. It concerns a **different parcel** from
+the one at Duncan's that Tiffany put at $150,000 (E21), so never call them the same stones.
+
+E23 reads "$35 per carat, about $30,000" at 100%. Not used. E25's sum reads **$150,000**, not $100,000.
+
+| # | What Lent says | Wording |
+|---|---|---|
+| O1 | **Warning one.** Roberts takes it back | "Some few weeks (or it may have been sixty days) afterward he came to me and told me that there was nothing in his diamond story; he had been deceived." |
+| O2 | He reverses again | "About the 1st of June he called on me and said that he wanted to have a confidential talk, and he then told me that what he said at the conversation with me was not true, as he had been censured by his party for telling any one about the discovery" |
+| O3 | The billiard table | "I went to Harpending's house, and the bag was placed on a sheet on the billiard table and the stones emptied out there. I was shown what was represented to me to be diamonds, rubies, and other stones of value." |
+| O4 | Slack's price, and the good question | "they could buy him out for $100,000, his interest being one-fourth. I replied to him, 'George, why don't you sell the bag of stones and pay him his $100,000, and make the difference?' He replied that the other owners would not permit the bag to be sold or exhibited, for fear that the news would go out and their prospects would be destroyed" |
+| O5 | Dodge looks | "I then declined to go in unless he would permit me to allow Gen. Dodge to go up and see what he had shown me." |
+| O6 | The first $50,000 | "we bought from Roberts and Harpending what we were informed was the interest of Slack, one-eighth of the whole, for the sum of $50,000" |
+| O7 | New York, autumn 1871 | returns "in September or October, 1871"; Dodge and Harpending arrive with a bag |
+| O8 | The raft story | "in crossing a river the raft that they had built was wrecked, and when they did get to the fields that they found themselves with only a few days' provisions and a shovel, and the stones they had brought up were the proceeds of the two days' work with the shovel" |
+| O9 | The company on paper | "forming a company upon the basis of $10,000,000"; the meeting "at the office of Barlow" |
+| O10 | Barlow takes Arnold home | "went with Barlow to his house at Glencove. Upon Barlow's return I asked him how he liked the man. He said he was fully convinced that the man told the truth" |
+| O11 | Arnold's argument | "Suppose I go in the spring, and the man they select says the ground is not what I have represented, my secret is known, although the property might be worth more, and be richer than I represented." |
+| O12 | The party | Janin, Dodge, Harpending, with Arnold and Slack; Rubery and Slack left on the ground |
+| O13 | The cipher telegram | "About June 20, 1872, there was a telegram in cypher received by Mr. Barlow, in New York, signed by Janin, Dodge, and Harpending, giving a glowing account of what they saw … 'that they had just struck the road.'" |
+| O14 | Three men kept out | Boyd "for myself and Dodge", E. M. Fry "for Ralston" and Jos. Roberts "for his brother" were to join at Denver; Harpending "would not go into the fields" with them |
+| O15 | Janin at breakfast, 24 June | "He was more excited than I ever saw him. He assured me that we had a brilliant property." |
+| O16 | **Warning two.** Duncan, 24 June | "Why did you come back so soon; it appears to me you were more in a hurry to get back than to remain and pick up diamonds." Reasons given: "Gen. Dodge was taken ill", Harpending "anxious to return on account of the expected illness of his wife" |
+| O17 | The family's money | "I got of my elder brother and his partner $5,000 each, and had a younger brother, who had little less than $1,000 in the savings bank, draw out his money and invest with me." |
+| O18 | The rush | "all who had read Janin's report were satisfied, and would take their stock … In a few hours the 15,000 shares were taken"; Lent and Ralston "had paid $40 per share" |
+| O19 | The next price | "Mr. Harpending did not want any of his sold at less than $100 per share … Mr. Ralston insisted that no stock should be sold at a less price than $80" |
+| O20 | **Warning four.** The papers | "The next morning the newspapers came out with an exposé, and the sale of stock was stopped. We then agreed that we would not sell at any price until we had heard from Janin." |
+| O21 | President | "A company was formed and I was elected its President." |
+| O22 | **Warning five.** The cable | "there came cable news saying that our stones had been bought in London. This news did not disturb me, as I thought it was a trick of the trade." The cable's own words are not given, so the telegram on screen is labelled RECONSTRUCTION. |
+| O23 | Arnold leaves | "ARNOLD GETS HIS COIN AND LEAVES … In the end Arnold obtained his money and left for the East." |
+| O24 | King's pits (*The Sun*, 5 Dec 1872, finding 4) | "I sank a series of four pits to bed rock down the gulch at intervals, excavating probably a couple of tons of material … NOT A RUBY OR DIAMOND WAS FOUND." |
+
+> Lent heard of King's visit only on "Friday, the 22d of November". The Geological Survey's 1979 history
+> (J8) says "the directors" begged King to keep quiet. So the film attributes that scene to the Survey and
+> does not put Lent in it.
+
+Read the same day from *The Sun*, **5 December 1872, page 1**, at 100%
+(`...data:sn83030272:00206536147:1872120501:0586/full/pct:100/0/default.jpg`, 5224 x 6803):
+
+| # | Fact | Wording |
+|---|---|---|
+| O25 | The hour's walk (settles C2.9) | "The previous party, after returning from the ground, related that in one hour's walk they had picked up 285 diamonds." (Colton) |
+| O26 | The cold (settles C2.12) | "surrounded much of the time by snow, with the thermometer 15 to 20 degrees below zero" (Colton) |
+| O27 | The control mounds | "Many outside ant hills were studied, but there were neither artificial holes piercing them, rubies within or without, nor human tracks." (King) |

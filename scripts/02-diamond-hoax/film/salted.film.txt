@@ -1,0 +1,413 @@
+# Film script. `== Chapter`, `@ set key=val` starts a beat, `~ secs [..]` is a silent hold,
+# every other line is narration: [cam=.. gap=.. key=val] words {source ids}
+# Source ids point at sources.md and are never spoken or shown.
+
+== Cold open
+@ desert cast=king
+[cam=walk gap=.4 sub="NOVEMBER 1872|THE DIAMOND FIELDS"] Clarence King is studying an ant hill. {C1.7}
+[cam=crouch gap=.35] It is November, eighteen seventy-two, and he has a problem. {C1.2}
+[cam=gems gap=.3] The ground around him is scattered with diamonds and rubies. {C1.3 C1.7}
+@ paper mark=sold src="THE SUN, NEW YORK|17 DECEMBER 1872"
+[gap=.3] Rich men in San Francisco have already paid for it. {E7 E14 I18}
+[gap=.6] And Tiffany, of New York, has already put a price on the stones. {E9}
+@ desert cast=king pose=crouch
+[cam=hole gap=.35] Then he sees a hole in the side of the mound. {C1.7}
+[cam=holeclose gap=.45] It runs in sideways, through the crust. {C1.7}
+@ bore
+[cam=in gap=.45] No ant made this. {C1.7}
+[cam=stick gap=.8] Somebody pushed a stick in here. {C1.7}
+[cam=follow gap=.7] He follows it to the end. {C1.7}
+[cam=ruby gap=2.2] And there, in the dirt, is a ruby. {C1.7}
+@ desert cast=king pose=stand
+[cam=prints gap=.5] Around the mound there are footprints. Old ones. A man's. {C1.7}
+[cam=printsback gap=1.0] Somebody has been here first.
+@ montage
+[cut=pour gap=.3] King calls it an unparalleled fraud. {C1.1}
+[cut=bank gap=.3] It takes in a banker, a general, and Tiffany of New York. {E9 E13 D1.6}
+[cut=cash gap=.7] The men who built it walk away with more than half a million dollars. {D1.2 D1.5}
+@ room set=office cast=table light=low
+[cam=wide gap=.35] And here is the strange part. They were warned.
+[cam=table gap=1.0 tally=5] Five times.
+@ paper mark=page src="LIBRARY OF CONGRESS|CHRONICLING AMERICA"
+[gap=.3] We went back to the newspapers of eighteen seventy-two, and read what the victims said in their own words.
+[gap=.6] And one by one, they describe the warnings they ignored.
+@ desert cast=none light=dusk
+[cam=high gap=.35] So who planted that ruby?
+[cam=high gap=.35] How do you fool Tiffany?
+[cam=high gap=.9] And why did nobody listen?
+@ title
+~ 6.5 [big=SALTED]
+
+== The bag
+@ street city=sf
+[cam=down gap=.4 sub="SAN FRANCISCO|EARLY 1871"] San Francisco. Early in eighteen seventy-one. {E2}
+[cam=men gap=.4] A mining man named George Roberts calls on some friends, with a few stones to show them. {E2 J2}
+@ room set=parlour cast=three
+[cam=hand gap=.4] He says there's no doubt about them. They're diamonds. {E2}
+[cam=wide gap=.4] One of the men looking at them is called William Lent. {E2}
+[cam=lent gap=.35 sub="WILLIAM M. LENT|INVESTOR"] Later on, a newspaper will call him the sharpest man in California. {E1}
+@ paper mark=sharpest src="THE SUN, NEW YORK|17 DECEMBER 1872"
+[gap=.8] It isn't a compliment. {E1}
+@ room set=parlour cast=three
+[cam=door gap=.45] A few weeks pass. Then Roberts comes back, and he says something odd. {O1}
+[cam=lent gap=.5] There is nothing in his diamond story. He's been deceived. {O1}
+@ warn n=1
+[gap=.9 label="THE PROMOTER SAYS IT'S NOTHING"] That is warning number one. {O1}
+@ room set=parlour cast=two light=low
+[cam=lean gap=.4] Then, around the first of June, Roberts asks Lent for a confidential talk. {O2}
+[cam=lent gap=.4] What I told you wasn't true, he says. There are diamonds. {O2}
+[cam=wide gap=.7] He only denied it because his partners were angry that he'd been talking. {O2}
+[cam=lent gap=1.0] Think about how good that is. The denial has just become the proof.
+[cam=lean gap=.4] Three men have been to the place, Roberts says. They came back with sixty pounds of diamonds and rubies. {E3}
+@ stat value=600000 prefix=$ label="WHAT ROBERTS SAYS THE BAG IS WORTH" src="THE SUN|17 DECEMBER 1872"
+[gap=.8] He puts it at six hundred thousand dollars. {E3}
+@ room set=billiard cast=billiard
+[cam=wide gap=.4 sub="HARPENDING'S HOUSE|SAN FRANCISCO"] So Lent goes to see it. The bag is at the house of Asbury Harpending, another promoter. {O3}
+[cam=table gap=.3] There's a billiard table, with a sheet laid over it. {O3}
+[cam=pour gap=.2 do=pour] And somebody empties the bag. {O3}
+~ 3.2 [cam=pour]
+[cam=close gap=.7] Diamonds. Rubies. Stones he can't even name. {O3}
+@ duo a=arnold b=slack
+[gap=.4] The men who say they found them are two prospectors, Philip Arnold and John Slack. {F2.1 I12}
+[gap=.5] And Slack wants out. A hundred thousand dollars, for his quarter. {O4}
+@ room set=billiard cast=billiard
+[cam=lent gap=.4] Lent has a very good question. {O4}
+[cam=close gap=.4] Why not just sell the bag, and pay him out of that? {O4}
+[cam=harp gap=.5] And Roberts has a very good answer. {O4}
+[cam=wide gap=.8] If the news gets out, everything is ruined. So the bag can't be sold, and it can't be shown. {O4}
+[cam=lent gap=.4] Lent is careful. He won't go in until a man he trusts has looked. {O5}
+[cam=dodge gap=.4 sub="GENERAL GEORGE S. DODGE|LENT'S MAN"] That man is General George Dodge. {O5}
+[cam=close gap=.6] The general looks. And the general wants in. {O5 O6}
+@ stat value=50000 prefix=$ label="FOR ONE EIGHTH OF THE FIELD" src="THE SUN|17 DECEMBER 1872"
+[gap=.9] Fifty thousand dollars, for one eighth of a diamond field. {O6}
+@ blindfold
+[cam=face gap=.5] And when a man is finally taken to see it, he has to wear a blindfold. {J2}
+[cam=wide gap=.4] That detail comes from the Geological Survey's own history of the affair. {J2}
+[cam=face gap=1.0] He comes home with more diamonds. {J2}
+
+== Tiffany
+@ train light=night
+[cam=side gap=.4 sub="AUTUMN 1871|WEST TO EAST"] In the autumn, the stones go to New York. {O7}
+@ campfire
+[cam=wide gap=.4] And they come with a story. {O8}
+[cam=raft gap=.4] Arnold and Slack went back to the field, and they had bad luck. Crossing a river, their raft was wrecked. {O8}
+[cam=fire gap=.5] They got there with a few days' food, and a shovel. {O8}
+[cam=wide gap=.9] So this bag, the men are told, is just two days' work. {O8}
+@ room set=office cast=table
+[cam=wide gap=.4 sub="SAMUEL BARLOW'S OFFICE|NEW YORK, 1871"] The meeting is at Samuel Barlow's office. {O9}
+[cam=faces gap=.4] Around the table are Belmont, Seligman, Duncan the banker, and Mr. Tiffany. {E8 I10}
+[cam=table gap=.6 do=stones] The stones are examined carefully. {E9}
+[cam=tiffany gap=.7] And there and then, Tiffany gives them his number. {E9}
+@ paper mark=150 src="THE SUN, NEW YORK|17 DECEMBER 1872"
+[gap=1.4] A hundred and fifty thousand dollars. {E9}
+@ room set=office cast=table
+[cam=tiffany gap=.5] Until now, this was two prospectors with a bag. Now it has Tiffany's name on it.
+[cam=table gap=.45] But look at what he's actually told them. He's told them what the stones are worth.
+[cam=close gap=1.2] Not where they came from.
+[cam=wide gap=.7] Hold on to that. It's the whole trick.
+@ duo a=arnold
+[gap=.4] Then Philip Arnold arrives in New York. Barlow takes him home, to his house at Glen Cove. {O10}
+[gap=.7] And he comes back fully convinced that the man is telling the truth. {O10}
+@ room set=office cast=pair light=low
+[cam=arnold gap=.4] But Arnold won't sign a thing until he is paid. {E11}
+[cam=arnold gap=.35] Suppose your expert goes out, he says, and tells you the ground isn't what I said it was. {O11}
+[cam=wide gap=.6] By then, my secret is known. {O11}
+[cam=bag gap=.45] A hundred thousand dollars down. Or he leaves the city, and he takes the bag with him. {E11}
+@ paper mark=dilemma src="THE SUN, NEW YORK|17 DECEMBER 1872"
+[gap=.9] Here, says Lent, was a dilemma. {E11}
+@ portrait who=ralston name="WILLIAM C. RALSTON" role="THE BANK OF CALIFORNIA"
+[gap=.4] So he wires William Ralston, at the Bank of California. Will Ralston come in with him? {E13}
+@ wire text="TAKE $50,000 EACH."
+[gap=.35] The answer comes the next day, with a hundred thousand dollars. {E13}
+[gap=1.0] Take fifty thousand each. {E13}
+@ money kind=stack amount=100000
+[cam=stack gap=.45] Arnold has his money. {E14}
+[cam=stack gap=1.1] And no expert has even seen the ground. {E14}
+
+== The careful man
+@ room set=hotel cast=janin
+[cam=wide gap=.4] There is one thing that can still stop all this. A man who knows what he's looking at.
+[cam=janin gap=.4 sub="HENRY JANIN|MINING ENGINEER"] His name is Henry Janin. He's a mining engineer, and Clarence King calls him trustworthy, and cautious. {C1.11}
+[cam=desk gap=.4] This is his deal. Twenty-five hundred dollars in cash. {E17 I11}
+[cam=desk gap=.7] And the right to buy a thousand shares. {E17 I11}
+[cam=janin gap=1.0] So if the mine is good, the man checking the mine gets paid more.
+[cam=wide gap=.8] Old man, he tells Lent, I made a better bargain than you offered. {E18}
+@ map mode=rail
+[gap=.4] June, eighteen seventy-two. Janin and General Dodge head west, with Harpending. Arnold and Slack lead the way. {O12 O13}
+[gap=.4] In Denver, three more men are waiting. The California investors have sent them to see it too. {O14}
+[gap=.9] They are told they can't come. {O14}
+@ desert cast=party light=noon
+[cam=mesa gap=.4] And then, there it is. A bare table of sandstone, out in the middle of nowhere. {C2.5}
+[cam=pick gap=.4] There are diamonds lying on it. {C1.3 C1.5}
+[cam=gemsparty gap=.5] There are rubies in the cracks. {C1.5}
+[cam=party gap=.9] In one hour's walk, they pick up two hundred and eighty-five diamonds. {O25}
+@ wire text="JUST STRUCK THE ROAD"
+[gap=.4] Around the twentieth of June, a telegram in cipher reaches New York. It is a glowing account. {O13}
+@ room set=cafe cast=janin2
+[cam=janin gap=.4] Lent finds Janin at breakfast, more excited than he has ever seen him. {O15}
+[cam=wide gap=.35] Give him twenty men, Janin says, and in thirty days he'll send back a million dollars. {E22}
+[cam=janin gap=1.0] This is the careful one.
+
+== Five warnings
+@ room set=office cast=table
+[cam=duncan gap=.4] That same day, Duncan the banker asks him a question. {O16}
+[cam=duncan gap=.35] Why did you come back so soon? {O16}
+[cam=wide gap=.9] You were in more of a hurry to get back than to stay and pick up diamonds. {O16}
+@ warn n=2
+[gap=.5 label="THE BANKER SMELLS SOMETHING"] Warning number two. {O16}
+@ room set=office cast=table
+[cam=table gap=.8] There's an excuse. General Dodge was ill. Harpending was worried about his wife. {O16}
+@ room set=house cast=reid light=morning
+[cam=door gap=.4 sub="BARLOW'S HOUSE|25 JUNE 1872"] The next morning, they take the stones to Barlow's house. Tiffany's own man is there. {E20}
+[cam=reid gap=.4 sub="MR. REID|TIFFANY'S MAN"] His name is Reid. {E20}
+[cam=loupe gap=.6] He goes through the stones, and he gives them a price. {E20}
+@ hold
+~ .7 []
+@ paper mark=8000 src="THE SUN, NEW YORK|17 DECEMBER 1872"
+[gap=1.6] About eight thousand dollars. {E20}
+@ warn n=3
+[gap=.7 label="TIFFANY'S MAN SAYS $8,000"] Warning number three.
+@ room set=house cast=reid light=morning
+[cam=wide gap=.4] So what do they do with it? Lent wrote it down himself. {E20}
+@ paper mark=bearing src="THE SUN, NEW YORK|17 DECEMBER 1872"
+[gap=.6] This we all looked upon as a part of a bearing game. {E20}
+@ room set=house cast=reid light=morning
+[cam=reid gap=.5] A bearing game means talking the price down. They decide that somebody wants to buy in cheap.
+[cam=door gap=.45] And Tiffany himself tells them, again, that the first bag is worth a hundred and fifty thousand. {E21}
+[cam=loupe gap=1.1] So now they have two prices. They believe the big one.
+@ family
+[cam=two gap=.4] Lent is now so sure of it that he goes to his own family. {O17}
+[cam=two gap=.4] His older brother puts in five thousand dollars. {O17}
+[cam=book gap=.4] His younger brother has a little less than a thousand, in a savings bank. {O17}
+[cam=book gap=1.6] He takes it all out. {O17}
+@ street city=sfday
+[cam=crowd gap=.4 sub="SAN FRANCISCO|LATE JULY 1872"] By late July, the deal is in San Francisco, and everyone who reads Janin's report wants in. {O18}
+@ stat value=15000 label="SHARES, GONE IN A FEW HOURS" src="THE SUN|17 DECEMBER 1872"
+[gap=.5] Fifteen thousand shares are taken in a few hours. {O18}
+@ price
+[gap=.35] They paid forty dollars a share. {O18}
+[gap=.35] Now Ralston won't let one go for less than eighty. {O19}
+[gap=.9] Harpending wants a hundred. {O19}
+@ press
+[gap=.5] And the very next morning, the newspapers come out with an exposé. {O20}
+@ warn n=4
+[gap=.6 label="THE PAPERS PRINT AN EXPOSE"] Warning number four. {O20}
+@ room set=board cast=board
+[cam=wide gap=.4] The sale stops. And what do the owners decide? {O20}
+[cam=ralston gap=.9] Not to sell at any price, until they hear from Janin. {O20}
+[cam=lent gap=.5] They make it a proper company. Ten million dollars, on paper. William Lent is president. {O9 O21 I17}
+@ map mode=cable
+[gap=.5] And then a cable comes in from London. {O22}
+@ wire text="STONES BOUGHT IN LONDON" slow=1 recon=1
+[gap=1.8] The stones, it says, were bought here. {O22}
+@ warn n=5
+[gap=.9 label="LONDON SAYS: WE SOLD THEM"] Warning number five. {O22}
+@ room set=board cast=lentalone light=low
+[cam=lent gap=.4] That is the entire secret, on one piece of paper. All he has to do is believe it.
+@ paper mark=trick src="THE SUN, NEW YORK|17 DECEMBER 1872"
+[gap=.3] This news did not disturb me, Lent says, {O22}
+[gap=1.5] as I thought it was a trick of the trade. {O22}
+@ walkaway
+[cam=back gap=.4] Philip Arnold comes to San Francisco. He asks for his money, and he gets it. {O23}
+[cam=back gap=1.0] And he leaves for the East. {O23}
+@ tally
+[gap=.4] Five warnings. And nobody has stopped it.
+[gap=1.2] So now it comes down to a man that none of them hired.
+
+== The second day
+@ photo img=13-ossullivan-flaming-gorge.jpg src="T. H. O'SULLIVAN, 1872|LIBRARY OF CONGRESS"
+[gap=.4] Clarence King runs the government's survey of the fortieth parallel. {C1.13 C3.1}
+@ photo img=12-ossullivan-survey-camp.jpg src="KING'S SURVEY, 1868|T. H. O'SULLIVAN, LIBRARY OF CONGRESS"
+[gap=.45] This is one of its camps. His men have worked all across this country. {J4}
+[gap=.7] And in all that work, they have never seen a single diamond. {J4}
+@ photo img=11-ossullivan-green-river-canon.jpg src="T. H. O'SULLIVAN, 1872|LIBRARY OF CONGRESS"
+[gap=.4] So if there's a diamond field on his ground, he has missed the biggest thing on it. {C1.2}
+@ map mode=search
+[gap=.35] But where is it? Some people say Arizona. Some say Nevada. Some say Colorado. {J5}
+[gap=.45] King's men know the trail of every party that has gone out there. {C1.2}
+[gap=.8] They put the pieces together. And on the second of November, they walk onto it. {C1.2 J5}
+@ desert cast=survey
+[cam=wide gap=.4 sub="2 NOVEMBER 1872|THE FIRST DAY"] And the diamonds are real.
+[cam=pick gap=.4] They're finding diamonds. They're finding rubies. {C1.3}
+[cam=king gap=.5] King says that if they had stopped that night, they'd have gone home believers. {C1.3}
+@ paper mark=believers src="CLARENCE KING'S REPORT|THE SUN, 5 DECEMBER 1872"
+[gap=1.0] Confident believers. {C1.3}
+@ camp
+[cam=wide gap=.5] So he is one night away from getting it wrong, like everybody else.
+[cam=fire gap=.9] But King stays for a second day. {C1.3}
+@ desert cast=survey light=morning
+[cam=gemsparty gap=.4 sub="THE SECOND DAY|"] And that's when it starts to bother him. {C1.3}
+@ ratio
+[gap=.4] First, the numbers. Wherever he looks, the rubies and the diamonds come in about the same proportion. {C1.4}
+[gap=.9] It's as if somebody had mixed them. 
+@ desert cast=survey light=morning
+[cam=surface gap=.4] Then, where they are. Nine times out of ten, the stones are sitting on the surface. On bare rock, or hard crust. {C1.5}
+[cam=dig gap=.4] So he digs. He shovels off the top inch, and he sieves and washes everything below it. {C1.6}
+[cam=sieve gap=.45] He does that about thirty times. {C1.6}
+[cam=sieveclose gap=.9] Not one ruby. Not one diamond. {C1.6}
+[cam=pits gap=.4] He sinks four pits down the gulch. A couple of tons of dirt. {O24}
+[cam=sieveclose gap=.8] Nothing. {O24}
+@ mix
+[gap=.45] And then there's the mix. Diamonds, rubies, sapphires, emeralds, amethysts, all from the same rock. {C1.8}
+[gap=.9] King says he believes that's impossible in nature. {C1.8}
+@ desert cast=king pose=crouch
+[cam=crouch gap=.4] Which brings us back to the ant hill.
+[cam=holeclose gap=.45] He goes from mound to mound. The ones with holes have a ruby at the end. Sometimes two. {C1.7}
+[cam=printsback gap=.6] And around them, worn down by the storms, are the footprints of a man. {C1.7}
+[cam=farmound gap=.8] The mounds further out have no holes. No rubies. And no footprints. {O27}
+@ word
+[gap=.4] There's a word for this. Salting.
+@ desert cast=salter light=night
+[cam=salt gap=.45] You take a worthless piece of ground, and you plant what the buyer wants to find.
+[cam=salt2 gap=.9] And you let him find it himself.
+@ paper mark=swindler src="CLARENCE KING'S REPORT|THE SUN, 5 DECEMBER 1872"
+[gap=.4] King is almost impressed. This, he writes, is the work of no common swindler. {C1.10}
+
+== The offer
+@ desert cast=meet light=dusk
+[cam=meet gap=.4 sub="5 NOVEMBER 1872|EVENING"] As he's leaving, he runs into a party of prospectors, coming in. {C1.12}
+[cam=meet gap=.7] So it's not a secret any more.
+@ train light=dusk
+[cam=front gap=.4] He rides all day to the railway, and catches the train for San Francisco. {J7}
+@ room set=hotel cast=knock light=low
+[cam=door gap=.45 sub="SAN FRANCISCO|10 NOVEMBER 1872, NIGHT"] On the night of the tenth, he finds Henry Janin. And he tells him. {C3.1}
+[cam=janin gap=1.0] A stupendous fraud, Janin will call it. {C3.1}
+@ room set=board cast=king light=low
+[cam=wide gap=.4] Together, they go to the directors. {J8}
+[cam=directors gap=.4] And according to the Geological Survey's history, this is what the directors ask him. {J8}
+[cam=king gap=.6] They beg him to keep quiet. {J8}
+[cam=directors gap=1.8] Until they can sell out. {J8}
+[cam=wide gap=.6] So in one evening, the victims get a chance to become the swindlers.
+[cam=king gap=1.2] King refuses. {J8}
+[cam=king gap=.6] But he does agree to one thing. He'll go back with them, and let them check. {J8 C3.2}
+@ map mode=return
+[gap=.4] So they take the train to Black Butte Station, in Wyoming. Then they ride due south, into Colorado. {C2.1}
+@ desert cast=five light=snow
+[cam=wide gap=.4 sub="18 NOVEMBER 1872|"] There's snow all around them. It's fifteen to twenty degrees below zero. {O26 C2.1}
+[cam=party gap=.4] There's Janin. There's General Colton, who is the company's new manager. There are two more witnesses. And there's King. {C2.3 C2.4}
+[cam=dig gap=.4] They make ninety-three tests. {C2.6}
+[cam=sieveclose gap=1.0] They don't find one single stone. {C2.6}
+[cam=colton gap=.4] And then Colton does something clever. {C2.7}
+[cam=plant gap=.45] He drops a tiny ruby into the dirt that each man is working. {C2.7}
+[cam=find gap=.4] Every one of them finds it. {C2.7}
+[cam=party gap=1.0] And every one of them believes it. {C2.7}
+[cam=colton gap=.5] That's how easy it is.
+@ map mode=marble
+[gap=.35] Colton says it would be as impossible for nature to put those rubies there as for a person in San Francisco to toss a marble in the air, {C2.8}
+[gap=1.0] and have it land on Bunker Hill Monument. {C2.8}
+@ room set=hotel cast=janin light=low
+[cam=janin gap=.4] And that leaves Henry Janin. The careful man. {C1.11}
+@ paper mark=befooled src="HENRY JANIN'S REPORT|THE SUN, 5 DECEMBER 1872"
+[gap=.8] The newspaper prints his confession under three words. I was befooled. {C3.7}
+@ room set=hotel cast=janin light=low
+[cam=desk gap=.5] But the important part comes a little further down. Listen to what he thought his job was. {C3.8}
+@ quote text="I looked upon my investigation as undertaken not to determine the fact of the discovery, but to ascertain approximately the extent and value of the same." who="HENRY JANIN" src="THE SUN|5 DECEMBER 1872"
+[gap=.8] Not to determine the fact of the discovery, but to ascertain approximately the extent and value of the same. {C3.8}
+@ room set=hotel cast=janin light=low
+[cam=janin gap=.7] Nobody had asked him if the mine was real. He thought he was there to say how big it was.
+@ chain
+[gap=.35] Tiffany priced the stones.
+[gap=.35] Janin measured the field.
+[gap=.35] Lent trusted Tiffany, and Janin.
+[gap=.6] Everybody checked something.
+[gap=1.4] And nobody checked the one thing that mattered.
+
+== Collapse
+@ room set=board cast=board light=low
+[cam=wide gap=.45 sub="25 NOVEMBER 1872|"] On the twenty-fifth of November, the board votes to expose the fraud, and to shut the company down. {A1.2 A1.5}
+@ paper mark=exposed src="NEW-YORK TRIBUNE|27 NOVEMBER 1872"
+[gap=.6] Two days later, it's all over New York. {A1.1 B1.1}
+@ paper mark=frauds src="THE NEW YORK HERALD|27 NOVEMBER 1872"
+[gap=.6] No diamonds, says the Herald, except those placed there by tricksters and swindlers. {B1.1}
+@ room set=board cast=colton light=low
+[cam=lent gap=.5] When General Colton left home, he says, the property had a cash value of many millions of dollars. {C2.11}
+@ crash
+[gap=1.2] Now it's absolutely valueless. {C2.11}
+@ room set=vault cast=none
+[cam=bag gap=.4] And what about the big bag, in the Bank of California? {N2}
+[cam=bagopen gap=.4] Poor spinels. Some rubies. A lot of ordinary garnets. {N2}
+[cam=crystal gap=1.0] And the giant diamond, the star of the collection, was a bit of crystal. {N2 D1.8}
+
+== How they did it
+@ duo a=cooper
+[gap=.4] So how did they do it? In December, a man called J. B. Cooper starts talking. {D2.1}
+[gap=.45] He's a bookkeeper, for a company that makes diamond drills. And he's known Philip Arnold for six years. {D2.1}
+[gap=.6] He's also confessing to being part of it. So this is his version, and we can't check all of it. {D2.2}
+@ drill
+[gap=.5] It starts with the drills. The company has diamonds on hand. Mix them with other stones, says Cooper, salt the earth, and make a show. {F1.3}
+[gap=.5] But a show isn't enough. Arnold needs a lot more diamonds. {D2.3}
+@ map mode=london
+[gap=.4] So he takes fifty thousand dollars. He crosses into Canada, and he sails from Quebec, to London. {D2.3}
+@ street city=london
+[cam=down gap=.4 sub="LONDON|"] In London, he gets to know two American sailors. {D2.3}
+[cam=sailors gap=.45] He pays them five hundred dollars each. He makes them swear an oath of secrecy. {D2.3}
+[cam=sailors gap=.4] And he sends them out, to one jeweller after another. {D2.3}
+@ room set=jeweller cast=sailors
+[cam=wide gap=.35] Two sailors, buying rough diamonds. {D2.3}
+[cam=counter gap=.4] In every shop, it's a small sale. Nobody sees the whole pile.
+[cam=counter gap=.7] He goes home with thirty-seven thousand dollars' worth. {D2.3}
+@ desert cast=salters light=night
+[cam=salt gap=.45] Then they pick a few acres, up on a mountain, and they scatter it all. {D2.5}
+[cam=scatter gap=1.0] With reckless profusion, says Cooper. {D2.5}
+@ room set=office cast=table
+[cam=tiffany gap=.4] So remember what Tiffany said about the diamonds. His experts called them genuine. {F2.1}
+[cam=close gap=.6] And they were. 
+[cam=table gap=1.2] They were just genuine somewhere else.
+
+== The money
+@ money kind=ledger
+[cam=stack gap=.4 sub="GENERAL DODGE'S FIGURES|THE SUN, 9 DECEMBER 1872"] General Dodge adds it all up for a reporter. {D1.6}
+[cam=slack gap=.35 add=100000 who="SLACK"] Slack got a hundred thousand dollars. {D1.1}
+[cam=arnold gap=.35 add=550000 who="ARNOLD"] Arnold got five hundred and fifty thousand. {D1.2}
+[cam=stack gap=.6 add=100000 who="WITH SMALLER SUMS, NOT FAR FROM"] With a few smaller amounts, it's not far from three quarters of a million. {D1.3 D1.6}
+[cam=cost gap=.5 cost=50000 who="COST: STONES, TRAVEL, TIME"] And the cost? The stones, the travel, and the time came to about fifty thousand. {D1.4}
+[cam=stack gap=.6 profit=700000 who="PROFIT"] The profit is seven hundred thousand dollars. {D1.5}
+[cam=stack gap=1.2] That's fourteen dollars of profit, for every dollar they put in. {D1.4 D1.5}
+@ duo a=arnold
+[gap=.4] By now, Philip Arnold is home in Kentucky. And he denies all of it. {F2.5 F2.6}
+@ paper mark=defense src="NEW-YORK TRIBUNE|16 DECEMBER 1872"
+[gap=.45] The discovery was honest, he says. He never salted anything. And Lent is the swindler. {F2.6 F2.7}
+@ duo a=arnold
+[gap=.4] And then he announces that he's made another discovery. {F2.8}
+[gap=.35] It's a silver mine. It's in Kentucky. {F2.8}
+@ stat value=300000000 prefix=$ label="ARNOLD'S KENTUCKY SILVER MINE" src="NEW-YORK TRIBUNE|16 DECEMBER 1872"
+[gap=1.4] And it's worth three hundred million dollars. {F2.8}
+@ room set=court cast=court
+[cam=wide gap=.4 sub="LOUISVILLE|24 MARCH 1873"] Lent sues him for three hundred and fifty thousand. {G1 G3}
+[cam=desk gap=.5] They settle. Arnold hands back a hundred and fifty thousand, in greenbacks. {G1 G2}
+@ settle
+[gap=.4] So by General Dodge's figures, that leaves Philip Arnold with four hundred thousand dollars. {D1.2 G1}
+[gap=1.0] And in everything we read, we found no record of anyone being charged over the diamonds. {M8}
+
+== What we don't know
+@ portrait who=harpending name="ASBURY HARPENDING" role="PROMOTER"
+[gap=.4] So was anybody on the inside helping them? Asbury Harpending was one of the people suspected. {I0}
+[gap=.8] Forty-one years later, he published a book, to say that he was only a dupe. {I0}
+@ duo a=slack
+[gap=.45] John Slack just disappears. We couldn't find out what happened to him. {M2 I45}
+@ duo a=arnold
+[gap=.4] The last we could find of Philip Arnold is October, eighteen seventy-eight. He's alive, he's in Kentucky, and he's in court over something else. {H3}
+[gap=1.0] We never found out how he died. {M1}
+@ tally
+[gap=.4] So go back to those five warnings.
+[gap=.35 lit=1] The promoter said that it was nothing.
+[gap=.35 lit=2] The banker said that it was too quick.
+[gap=.35 lit=3] Tiffany's man said eight thousand dollars.
+[gap=.35 lit=4] The newspapers printed an exposé.
+[gap=.6 lit=5] And London said, we sold you those.
+[gap=1.0 lit=6] None of it was hidden.
+@ room set=office cast=table light=low
+[cam=wide gap=.4] And nobody in this room was stupid.
+[cam=table gap=.35] The diamonds were real.
+[cam=tiffany gap=.35] Tiffany was real. 
+[cam=close gap=.6] The money was real.
+[cam=wide gap=1.4] The thing that was fake was the mine.
+@ desert cast=king light=dusk
+[cam=king gap=.4] And the man who caught it had almost believed it himself. {C1.3}
+[cam=king gap=1.6] He just stayed for a second day. {C1.3}
+@ desert cast=none light=dusk
+[cam=prints gap=.5] King's report never says whose footprints they were. {C1.7}
+[cam=printsback gap=.5] Somebody stood right here, with a stick, and a handful of rubies.
+[cam=high gap=2.4] And he had guessed right about everyone who would come after him.
+@ end
+~ 14 []
