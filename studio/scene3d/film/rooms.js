@@ -1,7 +1,7 @@
 // Every interior: one builder, twelve rooms. Panelled walls, tall windows, lamplight, people who listen.
 import {THREE,PI,TAU,clamp,lerp,ease,V,rng,noise,fbm,mat,mesh,group,loft,scatter} from "/kit.js";
 import {rubyShape,diamondShape,pebbleShape,gem,gems,place} from "/film/gem.js";
-import {person,stand,sit,walk,hand,head,LOOK} from "/film/cast.js";
+import {person,stand,sit,walk,hand,head,LOOK,blend} from "/film/cast.js";
 import {cam,dolly,arr,wp} from "/film/cams.js";
 import {sack} from "/film/desert.js";
 const cnv=(w,h,f)=>{const c=document.createElement("canvas");c.width=w;c.height=h;f(c.getContext("2d"),w,h);const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=8;return t;};
@@ -99,10 +99,10 @@ export function make(env,beat){
  const macro=(q,s,o={})=>{const a=(o.a??.6)+(s.rep%3)*.7+s.n*.5,d=o.d??.62,h=o.h??.30;const f=dolly([q.x+Math.cos(a)*d,q.y+h,q.z+Math.sin(a)*d],[q.x+Math.cos(a+.35)*d*.78,q.y+h*.72,q.z+Math.sin(a+.35)*d*.78],[q.x,q.y,q.z],[q.x,q.y+.01,q.z],o.fov??34,s,.003);return{f,ap:o.ap??11};};
  return{scene:D,draw(s){const t=s.t,c=s.cam;for(const l of lamps)for(const q of l.children)q.visible=true;let o={ex:low?1.12:1.0,vig:low?.95:.75,bloom:.6};
   const act=P[c]||(c==="harp"?P.harpending:c==="directors"?P.harpending:c==="door"&&key==="house"?P.tiffany:c==="lean"||c==="door"&&key==="parlour"?P.roberts:c==="faces"?P.belmont:null);
-  const spk=s.lt>0&&s.lu<1?1:0,ah=act?HP(act):null;
-  for(const m of all){m.root.visible=true;let look=0,nod=.06;const tgt=act&&m!==act?ah:K.focus&&(!act||(m.L===act?.L&&!spk))?K.focus:null;if(tgt){const h=HP(m),dx=tgt.x-h.x,dz=tgt.z-h.z,a=Math.atan2(-dz,dx)-m.root.rotation.y;look=clamp(Math.atan2(Math.sin(a),Math.cos(a)),-1.0,1.0)*.85;nod=clamp((h.y-tgt.y)/Math.hypot(dx,dz)*.8,-.2,.55);}
+  let spk=0;for(const l of s.beat.lines)if(l.text)spk=Math.max(spk,ease(l.a-.35,l.a+.35,t)*(1-ease(l.b+.05,l.b+.95,t)));const ah=act?HP(act):null;  // how much he is speaking, 0 to 1: a switch here made heads snap
+  for(const m of all){m.root.visible=true;let look=0,nod=.06;const tgt=act&&m!==act?ah:K.focus||null;if(tgt){const h=HP(m),dx=tgt.x-h.x,dz=tgt.z-h.z,a=Math.atan2(-dz,dx)-m.root.rotation.y;look=clamp(Math.atan2(Math.sin(a),Math.cos(a)),-1.0,1.0)*.85;nod=clamp((h.y-tgt.y)/Math.hypot(dx,dz)*.8,-.2,.55);if(m===act){look*=.55*(1-spk);nod=lerp(nod,.06,spk);}}
    if(m.pose==="sit")sit(m,t,{table:TY,look,nod,lean:c==="lean"&&(m===act||m===P.lent)?.30:.10});else stand(m,t,{look,nod,lean:cf.bill||cf.counter?.14:0});
-   if(m===act&&(spk||s.rd<9)){const g=.5+.5*Math.sin(t*2.1+m.root.position.x),g2=Math.max(0,Math.sin(t*1.3));m.head.rotation.z-=.07*Math.sin(t*3.2)*spk;const y0=m.pose==="sit"?TY+.10:1.02;hand(m,m.right,.42+.06*g,y0+.16*g2,.15+.06*g);}
+   if(m===act){const g=.5+.5*Math.sin(t*2.1+m.root.position.x),g2=Math.max(0,Math.sin(t*1.3));m.head.rotation.z-=.07*Math.sin(t*3.2)*spk;const y0=m.pose==="sit"?TY+.10:1.02;hand(m,m.right,.42+.06*g,y0+.16*g2,.15+.06*g);}
   }
   const cu=(m,q)=>{const z=shot(m,s,q);o.focus=z.f;o.ap=z.ap;if(low)o.hot=key==="board"&&cast==="king"?1.15:.42;},mc=(q,z)=>{const m=macro(q,s,z);o.focus=m.f;o.ap=m.ap;};
   if(key==="house"&&P.reid&&(c==="reid"||c==="loupe"||s.beat.set==="hold")){const m=P.reid,g=1;hand(m,m.right,.30,1.24,.05);hand(m,m.left,.36,1.13,-.03);head(m,0,.30+.03*Math.sin(t));if(!K.lp){K.lp=group(D);const q=mesh(K.lp,new THREE.TorusGeometry(.030,.005,10,30),mat("#C99A4B",.3,.8));const gl=mesh(K.lp,new THREE.CircleGeometry(.028,24),new THREE.MeshPhysicalMaterial({color:"#DCE8F0",transparent:true,opacity:.35,roughness:.05}));K.gm=gem(D,"diamond",diamondShape(4),.018,go);}const h=wp(m.right.hand),e=wp(m.left.hand);K.lp.position.set(h.x,h.y+.06,h.z+.045);K.gm.position.set(e.x+.0,e.y+.05,e.z+.05);K.gm.rotation.set(t*.4,t*.6,0);}
@@ -131,7 +131,7 @@ export function make(env,beat){
   case"desk":key==="court"?mc(K.focus,{d:.9,h:.42,a:.9,ap:9}):mc(K.focus,{d:.62,h:.44,a:1.35,ap:8});break;
   case"hand":mc(K.focus,{d:.46,h:.20,a:1.5,ap:9});break;
   case"lean":wide([.35,1.25,1.75],[.15,1.22,1.5],[-.1,1.12,0],[-.1,1.14,0],38,9);break;
-  case"door":if(key==="parlour"){cu(P.roberts,{d:1.7,ang:.5});}else if(key==="house"){s.beat.t0>430?cu(P.tiffany,{d:1.5}):wide([2.7,1.6,2.2],[2.2,1.5,2.0],[-.1,1.0,-.4],[-.1,1.0,-.4],40,7);}else{const m=P.king;const e=ease(s.beat.t0+.1,s.beat.t0+1.9,t);m.root.position.x=lerp(2.9,1.35,e);if(e<1)walk(m,t,.75,{});wide([-1.9,1.55,.95],[-1.6,1.52,.8],[1.2,1.25,-.6],[1.1,1.3,-.6],38,9);}break;
+  case"door":if(key==="parlour"){cu(P.roberts,{d:1.7,ang:.5});}else if(key==="house"){s.beat.t0>430?cu(P.tiffany,{d:1.5}):wide([2.7,1.6,2.2],[2.2,1.5,2.0],[-.1,1.0,-.4],[-.1,1.0,-.4],40,7);}else{const m=P.king;const e=ease(s.beat.t0+.1,s.beat.t0+1.9,t);m.root.position.x=lerp(2.9,1.35,e);blend(m,1-ease(s.beat.t0+1.25,s.beat.t0+2.15,t),()=>{},()=>walk(m,t,.75,{}));wide([-1.9,1.55,.95],[-1.6,1.52,.8],[1.2,1.25,-.6],[1.1,1.3,-.6],38,9);}break;
   case"directors":s.n%2?cu(P.ralston,{d:1.5}):(()=>{o.focus=dolly([-1.7,1.42,.5],[-1.2,1.40,.42],[1.4,1.12,-.6],[1.5,1.14,-.6],36,s);o.ap=9;})();break;
   default:if(s.beat.set==="hold"){cu(P.reid,{d:1.0,side:1});}else if(act)cu(act,{d:act.pose==="stand"?1.55:1.42});else mc(K.focus,{});}
   for(const l of lamps)l.userData.l.intensity=(low?3.4:1.4)*(o.hot||(low&&c==="desk"?.45:1))*(1+.06*noise(t*6,l.position.x));if(fire){fire.children.forEach((f,i)=>{f.scale.set(1,.7+.5*Math.abs(noise(t*5+i*3,i)),1);f.rotation.z=.25*noise(t*3+i,2);});fire.userData.l.intensity=5*(1+.25*noise(t*7,4));}

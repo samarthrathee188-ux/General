@@ -56,6 +56,8 @@ export function stand(m,t=0,o={}){const s=(m.root.position.x*7+m.root.position.z
   leg(m,m.left,.03,0,-.12);leg(m,m.right,-.05,0,.12);
   if(o.arms!==0){m.left.arm.rotation.set(.10,0,.06+.02*b);m.left.elbow.rotation.set(0,0,.28);m.right.arm.rotation.set(-.10,0,.02-.02*b);m.right.elbow.rotation.set(0,0,.34);}
   head(m,(o.look||0)+.05*Math.sin(t*.5+s),(o.nod||0)+.02*Math.sin(t*.8+s));}
+// Poses a, then b, and leaves the figure k of the way between them, so a walk can settle into a stand without a snap.
+export function blend(m,k,a,b){a();if(k<=0)return;const S=[];m.root.traverse(o=>{if(o!==m.root)S.push([o,o.position.clone(),o.quaternion.clone()]);});b();if(k>=1)return;for(const[o,p,q]of S){o.position.lerpVectors(p,o.position.clone(),k);o.quaternion.copy(q.clone().slerp(o.quaternion,k));}}
 export function head(m,yaw,nod,tilt=0){m.head.rotation.set(tilt,yaw,-nod);}
 export function sit(m,t=0,o={}){const s=(m.root.position.x*5+m.root.position.z*9)%6,b=Math.sin(t*1.4+s);m.hips.position.set(0,(o.seat??.47)+.06,0);m.hips.rotation.set(0,0,0);m.spine.rotation.set(0,o.twist||0,-(o.lean??.10)-.01*b);leg(m,m.left,.44,0,-.13);leg(m,m.right,.40,0,.14);
   if(o.arms!==0){const y=(o.table??.76)+.05;hand(m,m.left,.40,y,-.17);hand(m,m.right,.38,y,.16);}head(m,(o.look||0)+.07*Math.sin(t*.45+s),(o.nod??.12)+.02*b);}

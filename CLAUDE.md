@@ -66,6 +66,8 @@ Working files live outside the repo, in `~/varnish/` (Windows:
 # 3D films. DATA holds timing.json, the voice track and the archive images
 python scripts/<slug>/film/voice.py <kokoro.onnx> <voices.bin> $DATA --jobs 3
 node studio/scene3d/film/render.js $DATA <dir> --stills 12.5,40 --threeDir <three>
+node studio/scene3d/film/render.js $DATA probe.json --probe --rw 320 --w 320 --threeDir <three>  # one-frame snaps, no drawing
+python studio/scene3d/film/snaps.py $DATA/timing.json probe.json  # run both before the full render
 bash studio/scene3d/film/render_all.sh $DATA <out dir> <three>     # resumable
 python studio/scene3d/film/score.py $DATA/timing.json $DATA/vo.wav mix.wav
 bash studio/scene3d/film/master.sh mix.wav master.wav
@@ -85,7 +87,7 @@ python studio/thumb.py ab "Variant A" "Variant B" --brand varnish --bg hero.jpg
 python ytscout/scout.py channel @SomeChannel --sample 60 --dates 12
 ```
 
-Tests: `python -m pytest clipkit/tests studio/tests ytscout/tests -q` (363 tests; the
+Tests: `python -m pytest clipkit/tests studio/tests ytscout/tests -q` (365 tests; the
 two halves of `studio/tests` take 6.5 minutes each beside a render).
 
 ## Measured, not estimated

@@ -77,3 +77,17 @@ def test_the_sentences_run_like_ferns_not_like_a_trailer():
     n = [len(x.split()) for x in re.split(r"(?<=[.!?])\s+", SPOKEN)]
     assert .10 <= sum(x <= 6 for x in n) / len(n) <= .24
     assert .23 <= sum(x >= 15 for x in n) / len(n) <= .50
+
+
+def test_snap_report_keeps_heads_and_drops_smoke():
+    spec = importlib.util.spec_from_file_location("snaps", ROOT / "studio/scene3d/film/snaps.py")
+    m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
+    marks = [["snap", 102.958, .185, 11, "parlour", "lent", "Group"], ["snap", 102.958, .214, 11, "parlour", "lent", "Mesh"],
+             ["snap", 224.4, .3, 23, "campfire", "wide", "Sprite"], ["appears", 316.7, 0, 32, "money", "stack", "Mesh"]]
+    assert m.snaps(marks) == [(102.958, 11, "parlour", "lent", 2, .214)]
+
+
+def test_speaking_fades_in_and_out_instead_of_switching():
+    # A yes/no switch here made heads turn in a single frame: 33 parts at 1:43 and 1:45.
+    rooms = (ROOT / "studio/scene3d/film/rooms.js").read_text()
+    assert "s.lu<1?1:0" not in rooms and "ease(l.a-.35,l.a+.35,t)" in rooms
