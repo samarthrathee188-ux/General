@@ -13,6 +13,23 @@ measured figures. This file is the procedure, not the reasoning.
 Research → sources → script → `check` → images → `build` → thumbnail →
 title → upload. Never skip `check`; it is cheaper than a failed render.
 
+## The 3D pipeline (use this one for films)
+
+`studio/film.py` below makes the older stills-and-cards format. Films are now
+made in three.js, scene by scene. SALTED is the worked example:
+
+1. `scripts/<slug>/film/<name>.film.txt`: the script, one line per shot, with
+   its source ids in braces.
+2. `voice.py`: Kokoro `am_fenrir`, the settled narrator. Writes `timing.json`,
+   the voice track and the SRT. Everything else reads `timing.json`.
+3. `studio/scene3d/film/`: the sets. `render.js --stills` for one frame a shot,
+   then a 640 px, 6 fps preview for motion, then `render_all.sh` (resumable).
+4. `score.py` then `master.sh`: music and effects, all synthesised, tied to
+   beats, mastered to -14 LUFS.
+
+Look at a still of every shot and scan the preview for jumps **before** the
+full render. It costs about 2.5 hours; the checks cost ten minutes.
+
 ## 1. Research and sources
 
 The owner studies finance and their family is in the diamond trade. That
@@ -33,9 +50,10 @@ a fraud documentary ends the channel.
 Start from `studio/templates/video.film.md`. Four directives only:
 `[img: path]`, `[card: A | B | C]`, `[title: TEXT | SUB]`, `## Heading`.
 
-- **179 words per minute.** 10 min ≈ 1,800 words, 20 min ≈ 3,600.
-- Target **8–12 minutes** for early videos. The 23-minute median belongs to
-  channels with an established audience.
+- **160 words a minute overall** (196 while speaking): 20 min is about 3,200 words.
+- Length: the 36 measured hits have a median of **19.5 minutes**; fern 27.0.
+- **Rhythm like fern's:** 13-24% of sentences at six words or fewer, 23-46% at
+  fifteen or more. Join sentences; keep short ones for the punch.
 - **Past and present tense only.** No buy/sell/hold, no forecast, no "will".
 - Cards: at most three lines, last line is the payoff.
 - Name the person or the crime in the title and the first 30 seconds.
@@ -54,7 +72,7 @@ from published data. Agency press photographs are the usual claim.
 ```bash
 python studio/film.py check <script>.film.md
 python studio/film.py build <script>.film.md \
-  --voice ~/varnish/voices/en_US-lessac-medium.onnx \
+  --voice <voice>.onnx \
   --out   ~/varnish/videos/<slug>/out/film.mp4
 ```
 

@@ -30,7 +30,7 @@ LENGTH
     10 minutes ~ 1,800 words
     12 minutes ~ 2,150 words
     20 minutes ~ 3,600 words
-  The winners in this lane run 8-12 minutes. Start there.
+  The 36 hits measured have a median of 19.5 minutes. See docs/script-corpus.md.
 
 Delete this comment block before you build.
 -->

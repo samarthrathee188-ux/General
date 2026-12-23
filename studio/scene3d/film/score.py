@@ -140,7 +140,7 @@ SEC = [(0.0, s(3) - .1, "mystery", .95), (rubyT + .3, s(5), "dread", .8), (s(5),
  (s(62), s(66), "climb", .8), (s(66), s(67), "wonder", 1.0), (s(68), s(69), "mystery", 1.0), (s(69), L(71, 3) - .1, "climb", .9), (L(71, 4), L(71, 5) - .1, "tense", .7), (s(72), s(73), "climb", .85, 3), (s(73), s(74) - .1, "mystery", 1.0), (s(75), s(77), "dread", .95),
  (s(77), s(79), "climb", 1.0, 0, None, 112), (s(79), s(80), "dread", .9), (s(80), L(80, 5) - .15, "tense", .9), (L(80, 6), s(82), "climb", .9), (s(82), L(82, 4) - .1, "mystery", .95), (L(82, 4), s(83), "con", .85, -2), (s(83), s(84), "wonder", .85), (s(84), s(85), "dread", .8), (s(86), s(89), "mystery", .85),
  (s(89), L(89, 4) + 1.5, "tense", 1.0), (s(90), s(94), "dread", 1.05), (s(95), s(96), "mystery", .95), (s(96), s(98), "con", .85), (s(98), s(101), "con", .9, 2), (s(101), s(102), "dread", .95), (L(102, 1) + .8, s(103), "reflect", .8), (s(103), L(103, 5), "climb", .85), (L(103, 6), s(104), "wonder", .95),
- (s(104), s(107), "con", .85, -2), (s(108), s(109), "tense", .7), (s(109), s(110), "dread", .9), (s(110), s(113), "mystery", .95), (s(113), s(114), "tense", .85), (s(114), s(115), "reflect", .95), (s(115), s(117), "reflect", 1.1), (s(117), DUR - 2.6, "end", 1.25)]
+ (s(104), s(107), "con", .85, -2), (s(108), s(109), "tense", .7), (s(109), s(110), "dread", .9), (s(110), s(114), "mystery", .95), (s(114), s(115), "tense", .85), (s(115), s(116), "reflect", .95), (s(116), s(118), "reflect", 1.1), (s(118), DUR - 2.6, "end", 1.25)]
 for x in SEC: section(*x)
 # the title: the only time the whole band plays at once
 t0 = s(9); rise(t0, 2.6, .20)
@@ -319,12 +319,19 @@ def verb(bus, sec, decay, lo, hi, amt):
 verb(mus, 2.6, 2.4, 180, 5200, .30); verb(fx, 1.3, 5.0, 220, 5000, .14)
 # keep the score out of the way of consonants
 vo, r = sf.read(sys.argv[2], dtype="float32"); assert SR == 2 * r, r
-F = np.fft.rfft(vo); v = np.fft.irfft(np.pad(F, (0, len(vo) + 1 - len(F))), 2 * len(vo)).astype(np.float32) * 2; v = np.pad(v[:N], (0, max(0, N - len(v))))
-def box(x, w): c = np.cumsum(np.insert(x.astype(np.float64), 0, 0)); h = w // 2; i = np.arange(len(x)); return (c[np.minimum(i + h, len(x))] - c[np.maximum(i - h, 0)]) / w
-env = np.sqrt(box(v ** 2, int(.30 * SR)).clip(0)); on = np.clip(env / .035, 0, 1); on = box(on, int(.25 * SR))
-v = filt(v, 78, 0) ; v = v + .30 * filt(v, 2600, 7500); VREF = np.sqrt((v[env > .03] ** 2).mean()); v *= .115 / VREF          # speech at a fixed level
-mus *= .80 * (1 - .72 * on)[:, None].astype(np.float32); amb *= (1 - .30 * on)[:, None].astype(np.float32); fx *= .95 * (1 - .50 * on)[:, None].astype(np.float32)
-end = np.minimum(1, (DUR - np.arange(N) / SR) / 2.2).clip(0).astype(np.float32); bedmix = (mus + amb + fx) * end[:, None]
+# In blocks with a margin, because one transform over eighteen minutes needs several gigabytes.
+v = np.zeros(N, np.float32); BL, MG = 1 << 20, 1 << 13
+for o in range(0, len(vo), BL):
+    a = max(0, o - MG); x = np.zeros(BL + 2 * MG, np.float32); y = vo[a:o + BL + MG]; x[:len(y)] = y
+    f = np.fft.rfft(x); y = np.fft.irfft(np.pad(f, (0, len(x) + 1 - len(f))), 2 * len(x)).astype(np.float32) * 2
+    y = filt(y, 78, 0); y = y + .30 * filt(y, 2600, 7500); k = 2 * (o - a); e = min(N, 2 * (o + BL)); v[2 * o:e] = y[k:k + e - 2 * o]
+HOP = SR // 100; nh = N // HOP
+def smooth(x, w): c = np.cumsum(np.insert(x, 0, 0.0)); i = np.arange(len(x)); h = w // 2; return (c[np.minimum(i + h, len(x))] - c[np.maximum(i - h, 0)]) / w
+eh = np.sqrt(smooth((v[:nh * HOP].reshape(nh, HOP).astype(np.float64) ** 2).mean(1), 30).clip(0)); oh = smooth(np.clip(eh / .035, 0, 1), 26)
+at = np.arange(nh) * HOP + HOP // 2; up = lambda x: np.concatenate([np.interp(np.arange(a, min(N, a + BL)), at, x).astype(np.float32) for a in range(0, N, BL)])
+VREF = np.sqrt(np.mean(np.repeat(eh > .03, HOP) * v[:nh * HOP] ** 2) / (eh > .03).mean()); on = up(oh); v *= .115 / VREF          # speech at a fixed level
+mus *= .80 * (1 - .72 * on)[:, None]; amb *= (1 - .30 * on)[:, None]; fx *= .95 * (1 - .50 * on)[:, None]
+bedmix = mus + amb; bedmix += fx; n = int(2.2 * SR); bedmix[-n:] *= np.linspace(1, 0, n, dtype=np.float32)[:, None]
 out = bedmix + v[:, None]
 if "--stems" in sys.argv:
     d = sys.argv[sys.argv.index("--stems") + 1]; os.makedirs(d, exist_ok=True)

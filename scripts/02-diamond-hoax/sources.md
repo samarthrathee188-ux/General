@@ -676,3 +676,18 @@ Read the same day from *The Sun*, **5 December 1872, page 1**, at 100%
 | O25 | The hour's walk (settles C2.9) | "The previous party, after returning from the ground, related that in one hour's walk they had picked up 285 diamonds." (Colton) |
 | O26 | The cold (settles C2.12) | "surrounded much of the time by snow, with the thermometer 15 to 20 degrees below zero" (Colton) |
 | O27 | The control mounds | "Many outside ant hills were studied, but there were neither artificial holes piercing them, rubies within or without, nor human tracks." (King) |
+
+## P. What became of John Slack
+
+Found 23 December 2026, after the script was first voiced. The town's own paper, read on the page image at 100%
+(`tile.loc.gov/image-services/iiif/service:ndnp:nmu:batch_nmu_diamondback_ver02:data:sn87090065:00296024946:1896073001:1035`).
+
+| # | Fact | Wording |
+|---|---|---|
+| P1 | The obituary: *The White Oaks Eagle* (White Oaks, N.M.), **30 July 1896, page 4**, "AN HONORED CITIZEN GONE" — https://www.loc.gov/resource/sn87090065/1896-07-30/ed-1/?sp=4 | "On Saturday night last Mr. John B. Slack, one of the oldest and most universally respected residents of White Oaks, retired in apparently his usual state of health … In the morning he was found dead … Mr. Slack was born May 20th, 1820, at Elizabethtown, Hardin county, Kentucky … Much of his life since has been spent in the mining camps of the Rockies and Sierra Nevadas. He located at White Oaks in 1880 and engaged in the cabinet and undertaking business … He was honest and always just in his intercourse and dealings with his fellow men". The obituary and the lodge resolution under it ("whose honesty, sterling character, and kind heartedness …") were read in full. **Neither mentions diamonds.** |
+| P2 | The estate sale: same paper, 12, 19 and 26 November 1896, page 4 (OCR only) | "All the cabinet and furniture tools, also household … effects, formerly of the late John B. Slack." |
+| P3 | That this is the hoax's John Slack | **Secondary, and not read directly.** A web search on 23 December 2026 summarised HistoryNet, *True West*, Wikipedia and a Prescott history blog as saying Slack became a coffin maker or undertaker at White Oaks and died in 1896, one crediting the author Bruce A. Woodard. The pages themselves are outside this session's network. The obituary supports it (same name, Philip Arnold's town, the mining camps) but does not prove it, so the film says "later histories say". |
+
+> This replaces two lines, "we couldn't find out what happened to him" and "We never found out how he died". Both were
+> true of our own search and both would have looked careless: published histories do give an answer for Slack. We still
+> have no document for Arnold's death, so the film says nothing about it.

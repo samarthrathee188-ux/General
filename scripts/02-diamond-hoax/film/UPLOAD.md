@@ -28,9 +28,9 @@ diamond hoax, great diamond hoax of 1872, tiffany, clarence king, philip arnold,
 
 ## Description
 ```
-In 1871, a bag of rough diamonds turned up in San Francisco. Two prospectors said they had found the field it came from. Charles Tiffany valued the stones at $150,000. A mining engineer known for caution went to see the place, and came back certain. There was no diamond field.
+In 1871, a bag of rough diamonds turned up in San Francisco. Two prospectors said they had found the field it came from. Charles Tiffany valued the stones at $150,000. A mining engineer known for his caution went to see the place, and came back more excited than anyone. There was no diamond field.
 
-This is how the biggest names in American money bought an empty piece of desert, the five warnings they ignored, and the ant hill that ended it.
+This is how careful, wealthy men paid for an empty piece of desert, the five warnings they ignored, and the ant hill that ended it.
 
 CHAPTERS
 0:00 Cold open
@@ -64,6 +64,8 @@ The New York Herald, 27 Nov 1872, p.3
 https://www.loc.gov/resource/sn83030313/1872-11-27/ed-1/?sp=3
 Nashville Union and American, 25 Mar 1873, p.1 (the settlement)
 Chicago Daily Tribune, 24 Oct 1878, p.5
+The White Oaks Eagle (New Mexico), 30 Jul 1896, p.4: the obituary of John B. Slack
+https://www.loc.gov/resource/sn87090065/1896-07-30/ed-1/?sp=4
 Asbury Harpending, The Great Diamond Hoax (1913), a memoir by one of the men involved
 https://www.gutenberg.org/ebooks/48834
 Mary C. Rabbitt, Minerals, Lands, and Geology for the Common Defence and General Welfare, vol. 1 (USGS, 1979)

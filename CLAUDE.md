@@ -7,7 +7,9 @@ This file is the handover. Read the linked docs before acting on anything here.
 
 - Channel is **live**: **@watchvarnish**, named Varnish. Branding uploaded,
   settings done, tools installed, narration voice approved.
-- **Video one has not been made.** That is the current work.
+- **First upload: SALTED** (`scripts/02-diamond-hoax/`), an 18-minute animated
+  film on the 1872 diamond hoax. Title, description and settings are in its
+  `film/UPLOAD.md`. The De Beers film (`01`) was built and rejected by the owner.
 - Nothing is monetised yet. YPP needs 1,000 subscribers and 8,000 watch hours
   (from 1 Feb 2027, up from 4,000).
 
@@ -44,7 +46,8 @@ docs/     varnish-launch.md     the lane, title formula, first twelve videos
           varnish-brand.md      palette, asset specs, seven sub-niches
           varnish-checklist.md  the 84-step build checklist
           first-video-a-to-z.md research method and the measured patterns
-studio/   film.py               long-form assembler (the main tool)
+studio/   scene3d/film/         the 3D film pipeline: sets, renderer, score (films are made here)
+          film.py               the older stills-and-cards assembler
           parallax.py           a moving camera shot from one still
           transcripts.py        competitor transcripts (run on the laptop)
           thumb.py              thumbnails, --brand varnish
@@ -60,7 +63,14 @@ Working files live outside the repo, in `~/varnish/` (Windows:
 ## Commands
 
 ```bash
-# validate a script before rendering anything
+# 3D films. DATA holds timing.json, the voice track and the archive images
+python scripts/<slug>/film/voice.py <kokoro.onnx> <voices.bin> $DATA --jobs 3
+node studio/scene3d/film/render.js $DATA <dir> --stills 12.5,40 --threeDir <three>
+bash studio/scene3d/film/render_all.sh $DATA <out dir> <three>     # resumable
+python studio/scene3d/film/score.py $DATA/timing.json $DATA/vo.wav mix.wav
+bash studio/scene3d/film/master.sh mix.wav master.wav
+
+# older format: validate a script before rendering anything
 python studio/film.py check <script>.film.md
 
 # build: narration, visuals, concat, mux, SRT, chapters, description
@@ -75,20 +85,21 @@ python studio/thumb.py ab "Variant A" "Variant B" --brand varnish --bg hero.jpg
 python ytscout/scout.py channel @SomeChannel --sample 60 --dates 12
 ```
 
-Tests: `python -m pytest clipkit/tests studio/tests ytscout/tests -q` (314).
+Tests: `python -m pytest clipkit/tests studio/tests ytscout/tests -q` (363 tests; the
+two halves of `studio/tests` take 6.5 minutes each beside a render).
 
 ## Measured, not estimated
 
-- Piper narration, **`en_US-ryan-high` (the settled narrator): 197.7 words per
-  minute**, measured on the full video-two script - 3,937 words, 1,195 s of
-  speech, 19:55 of narration inside a 21:15 film. `FilmSpec.wpm` now uses 197.7. Re-measure it when the
-  narrator changes.
-- The earlier figure of 173.1 wpm was measured on `en_US-lessac-medium` over the full video-one script: 3,584 words, 1,242 s of
-  speech. With the 0.35 s breath after each beat and the section cards, the
-  full film comes to **21:17**, not 20. (Earlier figure of 179 was too fast;
-  `FilmSpec.wpm` and `check` now use 173.1.) Per-beat rates run 144-222 wpm; number-heavy beats are faster.
-  Piper's output length varies by 1-2% between runs of the same text.
-- Video two, full build, cold, 4 cores: **21:15 film in 7.8 min**, about 2.7x
+- **Kokoro `am_fenrir`, the settled narrator**: 196 words per minute while
+  speaking, **160 overall** with its pauses, on the full SALTED script (2,973
+  words, 18:38). The two Piper voices ran at 197.7 and 173.1.
+- **3D film render, 1920x1080 at 24 fps, 4 cores, no GPU:** 1.06-1.31 s a
+  frame per process with three running, so about 2 h 50 min for 18:38.
+  Finish the checks before starting it.
+- **Sentence rhythm decides whether a script sounds human.** fern: 13-24% of
+  sentences at six words or fewer, 23-46% at fifteen or more. Our first draft
+  was 46% and 5%. See `docs/script-corpus.md`.
+- Older format, video two, full build, cold, 4 cores: **21:15 film in 7.8 min**, about 2.7x
   realtime - narration 169 s, 85 beats of visuals 277 s, assemble, mix, mux and
   captions the rest. Master **-14.0 LUFS, true peak -1.1 dBFS**, no music bed.
 - Build, on real Piper, cold: the 4:08 graphics excerpt (687 words, 5 graphics)
@@ -125,16 +136,12 @@ Tests: `python -m pytest clipkit/tests studio/tests ytscout/tests -q` (314).
 
 - Long-form over paid clipping. Clipping was built, costed and set aside.
 - Diamonds are one of seven sub-niches, not the whole channel.
-- Synthetic narration (Piper, free) over ElevenLabs until revenue covers it.
-- **NARRATOR REOPENED 23 Dec 2026: do not publish with `en_US-ryan-high`.** Its
-  own MODEL_CARD gives the training data licence as CC BY-NC-SA 4.0, which is
-  non-commercial: the same reason VoiceStudio was rejected. Commercially safe
-  candidates: Kokoro-82M (Apache-2.0) and Piper `en_US-joe-medium` (CC0 data).
-  The owner still has to pick by ear. The entry below is the history.
-- **Narrator (superseded): `en_US-ryan-high`** — male, the only Piper English voice at `high`
-  quality. Chosen by ear from four male candidates on 19 Dec 2026, replacing
-  `en_US-lessac-medium`. Re-rendering a finished film to change voice costs an
-  hour, so this is settled.
+- Synthetic narration (free, local) over ElevenLabs until revenue covers it.
+- **Narrator: Kokoro-82M `am_fenrir`** (Apache-2.0, so commercial use is
+  allowed), picked by the owner by ear on 23 Dec 2026. Its pace comes from the
+  pauses, not from slowing the words. **Never publish with Piper
+  `en_US-ryan-high`**: its MODEL_CARD gives the training data as CC BY-NC-SA 4.0,
+  which is non-commercial.
 - VoiceStudio (debpalash/VoiceStudio, 130k stars) is **not** usable: its default
   OmniVoice weights are CC-BY-NC per its own README, and a monetised channel is
   commercial use. The AGPL code is not the constraint; the model weights are.

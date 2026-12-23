@@ -383,11 +383,16 @@
 @ portrait who=harpending name="ASBURY HARPENDING" role="PROMOTER"
 [gap=.4] So was anybody on the inside helping them? Asbury Harpending was one of the people suspected, {I0}
 [gap=.8] and forty-one years later, he published a book, to say that he was only a dupe. {I0}
-@ duo a=slack
-[gap=.45] John Slack just disappears, and we couldn't find out what happened to him. {M2 I45}
-@ duo a=arnold
-[gap=.4] The last trace we could find of Philip Arnold is from October, eighteen seventy-eight, when he's in Kentucky, and in court over something else. {H3}
-[gap=1.0] We never found out how he died. {M1}
+@ duo a=arnold b=slack
+[gap=.5] The last trace we could find of Philip Arnold is from October, eighteen seventy-eight, when he's in court in Elizabethtown, Kentucky, over something else. {H3}
+[gap=.6] And John Slack just disappears. {M2 I45}
+@ paper mark=gone src="THE WHITE OAKS EAGLE|30 JULY 1896"
+[gap=.4] But in the summer of eighteen ninety-six, a small newspaper in New Mexico prints an obituary, for a man called John B. Slack. {P1}
+[gap=.4] He was born in that same Kentucky town, and he'd gone into the undertaking business. {P1 H3}
+[gap=.5] Later histories say that it's the same man. {P3}
+@ paper mark=honest src="THE WHITE OAKS EAGLE|30 JULY 1896"
+[gap=.6] The paper says that he was honest, and always just in his dealings. {P1}
+[gap=1.3] It doesn't mention the diamonds. {P1}
 @ tally
 [gap=.4] So go back to those five warnings.
 [gap=.35 lit=1] The promoter said that it was nothing,

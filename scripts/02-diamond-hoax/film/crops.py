@@ -8,7 +8,7 @@ from pathlib import Path
 from PIL import Image, ImageFilter, ImageOps
 Image.MAX_IMAGE_PIXELS = None
 I = Path(__file__).resolve().parents[1] / "images"
-SUN17, SUN5 = "sun17", "sun5"
+SUN17, SUN5, EAGLE = "sun17", "sun5", "15-white-oaks-eagle-1896-07-30-slack-obituary.jpg"
 # mark: (page, lines, width of page shown, zoom)
 MARKS = {
  "sold": (SUN17, [[262, 613, 519]], 1150), "sharpest": (SUN17, [[190, 762, 486], [262, 480, 519]], 1150),
@@ -20,6 +20,7 @@ MARKS = {
  "befooled": (SUN5, [[2497, 2722, 4803]], 950),
  "exposed": ("02-tribune-1872-11-27-swindle-exposed.jpg", [[292, 1913, 190]], 2040),
  "frauds": ("07-herald-1872-11-27-great-diamond-frauds.jpg", [[205, 1893, 700], [187, 1072, 790]], 2400),
+ "gone": (EAGLE, [[800, 1325, 122]], 950), "honest": (EAGLE, [[907, 1418, 2649], [782, 1419, 2692], [782, 948, 2734]], 900),
  "defense": ("06-tribune-1872-12-16-arnolds-defense.jpg", [[118, 1712, 1025]], 2040),
 }
 def prep(im):

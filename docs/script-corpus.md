@@ -1,26 +1,58 @@
-# What 26 competitor transcripts actually say
+# What 36 competitor transcripts actually say
 
-**Measured 20 December 2026** from `research/transcripts/`, fetched with
-`studio/transcripts.py`. **26 videos, 90,777 words, 8.6 hours of narration**
-across ColdFusion, How Money Works, James Jani, Logically Answered and The
-Infographics Show.
+**Measured 23 December 2026** from `research/transcripts/`, fetched with
+`studio/transcripts.py`. **36 videos, 153,133 words, 14.3 hours of narration**
+across seven channels.
 
-Measure a draft against it:
+| Channel | Videos | Median length | Median views |
+|---|---|---|---|
+| fern | 6 | 27.0 min | 9.27M |
+| James Jani | 4 | 18.2 min | 8.61M |
+| MagnatesMedia | 4 | 39.9 min | 3.47M |
+| How Money Works | 6 | 19.9 min | 2.56M |
+| ColdFusion | 4 | 22.0 min | 1.94M |
+| The Infographics Show | 6 | 15.7 min | 0.95M |
+| Logically Answered | 6 | 14.6 min | 0.59M |
+
+Median length of all 36: **19.5 minutes**. These are each channel's most-viewed
+films, so they show what a hit looks like, not what a typical upload does.
 
 ```bash
 python studio/scriptstats.py corpus
-python studio/scriptstats.py check scripts/02-diamond-hoax/script.film.md
+python studio/scriptstats.py check <script>.film.md --like fern
 ```
 
 ## The bands
 
 | Figure | 10th | Median | 90th |
 |---|---|---|---|
-| Questions per 10 minutes | 0.0 | **4.24** | 9.63 |
-| Numbers per 1,000 words | 12.9 | **23.75** | 53.2 |
-| "you"/"your" per 1,000 words | 2.1 | **9.0** | 40.7 |
-| Median sentence, words | 11 | **14** | 21 |
-| Sentences over 25 words, % | 3.1 | **10.3** | 35.7 |
+| Questions per 10 minutes | 0.62 | **4.24** | 9.39 |
+| Numbers per 1,000 words | 12.9 | **21.75** | 49.9 |
+| "you"/"your" per 1,000 words | 2.3 | **7.75** | 23.3 |
+| Median sentence, words | 10.5 | **14** | 21 |
+| Sentences over 25 words, % | 2.2 | **10.3** | 34.9 |
+
+**Compare with one channel, not the pool.** The question rate runs from 0
+(James Jani, three of four) to 9.1 (ColdFusion). It is a signature, not a law.
+
+## Sentence rhythm: the figure that caught the film out
+
+A median hides rhythm. The share of short and long sentences shows it:
+
+| | 6 words or fewer | 15 words or more | Median |
+|---|---|---|---|
+| fern, six films | 13-24% | 23-46% | 10-14 |
+| SALTED, first draft | **46%** | **5%** | 7 |
+| SALTED, as filmed | 19% | 42% | 13 |
+
+The first draft read as one long list of punches, and every line looked strong
+on its own. A short line only lands after a long one. `test_salted_film.py` now
+fails a draft outside fern's range.
+
+---
+
+*Everything below was measured on the first 26 transcripts, on 20 December
+2026, and has not been re-measured.*
 
 ## Two corrections to what I told you earlier
 
@@ -86,8 +118,5 @@ quietly.
 
 ## What is still missing
 
-Six of the ten channels returned nothing on the first run — rate limiting and
-two wrong handles, both now fixed. **MagnatesMedia, fern, Business Casual,
-Modern MBA and New Money are not in these numbers yet**, and three of those
-are the closest comparisons the channel has. Re-running the fetch will add
-them, and every figure above should be read again afterwards.
+Business Casual, Modern MBA and New Money returned nothing. MagnatesMedia and
+fern are now in the tables at the top.

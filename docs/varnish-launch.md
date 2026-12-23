@@ -124,9 +124,9 @@ One finding worth noting: Jani's two biggest videos (19M and 9.3M) are about
 Failed to Teach You About Money"* — not about a company. His exposés peak lower
 than his personal-finance framing.
 
-**Length:** the diamond-lane winners run **8–12 minutes**, not the 23-minute
-median measured on established business channels. Start shorter; grow into
-length as the channel earns attention.
+**Length (corrected 23 Dec 2026):** this said winners run 8–12 minutes. The 36
+hits measured since have a median of **19.5 minutes**, and fern's six run to
+27.0. Figures in `docs/script-corpus.md`.
 
 ---
 

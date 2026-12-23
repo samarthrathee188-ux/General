@@ -102,8 +102,8 @@ def test_script_estimate_uses_the_same_rate():
 def test_claude_md_states_the_measured_rate():
     text = (Path(__file__).resolve().parents[2] / "CLAUDE.md").read_text()
     # the rate that matters is the one of the voice actually narrating
-    assert "197.7 words per\n  minute**" in text or "**197.7 words per minute**" in text
-    assert "en_US-ryan-high" in text
+    assert "**Kokoro `am_fenrir`, the settled narrator**: 196 words per minute" in text
+    assert "**160 overall**" in text
     assert "179 words per minute" not in text
 
 

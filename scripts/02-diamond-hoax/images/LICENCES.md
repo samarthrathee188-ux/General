@@ -273,6 +273,12 @@ renderer is three.js (MIT) and the typeface is Inter (SIL Open Font Licence).
 
 ---
 
+### 15-white-oaks-eagle-1896-07-30-slack-obituary.jpg — 2200 × 3000
+- *The White Oaks Eagle* (White Oaks, N.M.), 30 July 1896, page 4. Library of Congress, Chronicling America, LCCN sn87090065.
+- https://www.loc.gov/resource/sn87090065/1896-07-30/ed-1/?sp=4 — region 1000,360,2200,3000 of the full scan.
+- **Public domain**: published in the United States before 1931.
+- Used twice, as the `gone` and `honest` close-ups.
+
 ## 4. Images we do NOT have, and must not fake
 
 - **No photograph of Philip Arnold or John Slack.** None was found in any

@@ -174,8 +174,8 @@ touch sources.md script.md images/LICENCES.md
 
 ## Phase 6 — Script  ·  ~90 min  ·  laptop
 
-- [ ] Target **1,600–1,900 words** for 10–12 minutes. (The diamond-lane
-      winners run 8–12 min, not the 23-min business-channel median.)
+- [ ] Target **about 3,000 words** for 18–20 minutes, at 160 words a minute
+      overall. (The 36 hits measured have a median of 19.5 min.)
 - [ ] Write to this structure:
 
 | Section | Share | Job |
