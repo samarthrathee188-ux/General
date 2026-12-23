@@ -158,7 +158,7 @@
 @ room set=office cast=table
 [cam=table gap=.8] There's an excuse. General Dodge was ill. Harpending was worried about his wife. {O16}
 @ room set=house cast=reid light=morning
-[cam=door gap=.4 sub="BARLOW'S HOUSE|25 JUNE 1872"] The next morning, they take the stones to Barlow's house. Tiffany's own man is there. {E20}
+[cam=door gap=.4 sub="BARLOW'S HOUSE|25 JUNE 1872"] The next morning, they take another parcel of stones to Barlow's house. Tiffany's own man is there. {E20 E21}
 [cam=reid gap=.4 sub="MR. REID|TIFFANY'S MAN"] His name is Reid. {E20}
 [cam=loupe gap=.6] He goes through the stones, and he gives them a price. {E20}
 @ hold
@@ -174,7 +174,7 @@
 @ room set=house cast=reid light=morning
 [cam=reid gap=.5] A bearing game means talking the price down. They decide that somebody wants to buy in cheap.
 [cam=door gap=.45] And Tiffany himself tells them, again, that the first bag is worth a hundred and fifty thousand. {E21}
-[cam=loupe gap=1.1] So now they have two prices. They believe the big one.
+[cam=loupe gap=1.1] Two parcels. Two prices. And they only believe the big one. {E20 E21}
 @ family
 [cam=two gap=.4] Lent is now so sure of it that he goes to his own family. {O17}
 [cam=two gap=.4] His older brother puts in five thousand dollars. {O17}

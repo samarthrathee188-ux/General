@@ -39,7 +39,7 @@ export function person(parent,name,x=0,z=0,ry=0,o={}){
   else shell(m.head,hm,-.10,.06,(c,s,y)=>S(.15,-.25,c)*S(-.10,-.05,y)*S(.055,.02,y));
   if(L.beard)shell(m.head,hm,-.13,.045,(c,s,y)=>{const top=lerp(.035,-.068,S(.15,.80,c));return S(-.22,.10,c)*S(top,top-.030,y)*L.beard*(1.0+.5*S(-.06,-.12,y));});
   if(L.side)shell(m.head,hm,-.10,.03,(c,s,y)=>S(.62,.98,Math.abs(s))*S(-.115,-.06,y)*S(.03,.0,y)*.62);
-  if(L.tache||L.beard>.5){for(const s of[-1,1]){const q=mesh(m.head,new THREE.CapsuleGeometry(.0085,.034,4,8),hm,.112,-.050,s*.020);q.rotation.set(PI/2+s*.35,0,0);}}
+  if(L.tache||L.beard>.5){for(const s of[-1,1]){const q=mesh(m.head,new THREE.CapsuleGeometry(.0115,.030,6,10),hm,.111,-.043,s*.019);q.rotation.set(PI/2+s*.20,0,0);const e=mesh(m.head,new THREE.CapsuleGeometry(.0075,.020,6,10),hm,.103,-.046,s*.046);e.rotation.set(PI/2-s*.30,0,0);}}
   if(L.specs){const w=mat("#C99A4B",.35,.8);for(const s of[-1,1]){const q=mesh(m.head,new THREE.TorusGeometry(.021,.0025,8,24),w,.132,.004,s*.030);q.rotation.y=PI/2;const t=mesh(m.head,new THREE.CylinderGeometry(.002,.002,.11,6),w,.080,.006,s*.082);t.rotation.set(0,s*.5,PI/2);}}
   if(L.cap){const c=mat("#141C2C",.9);mesh(m.head,loft([[.055,.128,.112],[.095,.130,.114],[.10,.155,.142],[.128,.158,.146],[.142,.12,.11],[.146,0,0]],36),c);mesh(m.head,loft([[.052,0,0,.09],[.050,.055,.085,.09],[.060,.055,.085,.09],[.062,0,0,.09]],24),mat("#0C0C0E",.35));}
   if(L.blind){const b=mat("#D8CDB8",.95);mesh(m.head,loft([[-.026,.112,.098,.008],[-.022,.124,.106,.010],[.024,.130,.111,.008],[.030,.118,.104,.006]],40),b);for(const s of[-1,1]){const t=mesh(m.head,new THREE.BoxGeometry(.012,.12,.03),b,-.135,-.05,s*.018);t.rotation.set(s*.18,0,-.25);}}
