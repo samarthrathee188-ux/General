@@ -53,11 +53,24 @@ def speak(job):
 
 
 def chunks(text, cap=44):
-    out, cur = [], ""
-    for w in text.split():
-        if cur and (len(cur) + len(w) + 1 > cap or (cur[-1] in ".?!" ) or (cur[-1] in ",:" and len(cur) > 22)): out.append(cur); cur = w
-        else: cur = (cur + " " + w).strip()
-    if cur: out.append(cur)
+    """Caption phrases: whole sentences where they fit, otherwise the most even split that
+    prefers a comma and never leaves a word on its own or ends on 'the', 'a', 'of'."""
+    import re
+    weak = {"a", "an", "the", "of", "to", "in", "on", "at", "and", "or", "but", "for", "his", "her", "their", "that", "he", "it", "is", "was", "with", "as", "by", "from", "mr.", "henry", "philip", "george", "william", "general", "clarence", "j.", "b."}
+    out = []
+    for sent in re.findall(r".*?(?<!Mr)(?<!\bJ)(?<!\bB)[.?!](?:\s+|$)|.+$", text):
+        w = sent.split(); n = len(w); best = [(0, None)] + [(1e9, None)] * n
+        for e in range(1, n + 1):
+            for b in range(e):
+                L = len(" ".join(w[b:e]))
+                if L > cap and e - b > 1: continue
+                c = best[b][0] + 6 + ((cap * .72 - L) / 9) ** 2 * (1 if not (b == 0 and e == n) else 0)
+                if e < n: c += 0 if w[e - 1][-1] in ",:;" else 5; c += 14 if w[e - 1].lower() in weak else 0
+                if e - b == 1 and n > 1: c += 30
+                if c < best[e][0]: best[e] = (c, b)
+        cut, e = [], n
+        while e: b = best[e][1]; cut.append(" ".join(w[b:e])); e = b
+        out += cut[::-1]
     return out
 
 

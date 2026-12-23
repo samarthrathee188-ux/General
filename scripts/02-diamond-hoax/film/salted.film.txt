@@ -215,12 +215,12 @@
 [gap=1.2] So now it comes down to a man that none of them hired.
 
 == The second day
-@ photo img=13-ossullivan-flaming-gorge.jpg src="T. H. O'SULLIVAN, 1872|LIBRARY OF CONGRESS"
+@ photo img=13-ossullivan-flaming-gorge-crop.jpg src="T. H. O'SULLIVAN, 1872|LIBRARY OF CONGRESS"
 [gap=.4] Clarence King runs the government's survey of the fortieth parallel. {C1.13 C3.1}
 @ photo img=12-ossullivan-survey-camp.jpg src="KING'S SURVEY, 1868|T. H. O'SULLIVAN, LIBRARY OF CONGRESS"
 [gap=.45] This is one of its camps. His men have worked all across this country. {J4}
 [gap=.7] And in all that work, they have never seen a single diamond. {J4}
-@ photo img=11-ossullivan-green-river-canon.jpg src="T. H. O'SULLIVAN, 1872|LIBRARY OF CONGRESS"
+@ photo img=11-ossullivan-green-river-canon-crop.jpg src="T. H. O'SULLIVAN, 1872|LIBRARY OF CONGRESS"
 [gap=.4] So if there's a diamond field on his ground, he has missed the biggest thing on it. {C1.2}
 @ map mode=search
 [gap=.35] But where is it? Some people say Arizona. Some say Nevada. Some say Colorado. {J5}
@@ -402,7 +402,7 @@
 [cam=tiffany gap=.35] Tiffany was real. 
 [cam=close gap=.6] The money was real.
 [cam=wide gap=1.4] The thing that was fake was the mine.
-@ desert cast=king light=dusk
+@ desert cast=king light=dusk pose=stand
 [cam=king gap=.4] And the man who caught it had almost believed it himself. {C1.3}
 [cam=king gap=1.6] He just stayed for a second day. {C1.3}
 @ desert cast=none light=dusk

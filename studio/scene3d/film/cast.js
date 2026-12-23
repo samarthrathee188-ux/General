@@ -3,7 +3,7 @@ import {THREE,PI,TAU,clamp,lerp,ease,V,noise,mat,mesh,group,loft,gentleman} from
 const HEAD=[[-.132,0,0,.055],[-.126,.045,.046,.055],[-.105,.07,.068,.045],[-.065,.1,.086,.02],[-.012,.116,.1,.007],[.04,.122,.104,0],[.08,.115,.1,-.004],[.117,.093,.086,-.006],[.15,.03,.03,-.008],[.153,0,0,-.008]];
 const rowAt=y=>{for(let i=1;i<HEAD.length;i++)if(y<=HEAD[i][0]){const a=HEAD[i-1],b=HEAD[i],k=(y-a[0])/(b[0]-a[0]);return[lerp(a[1],b[1],k),lerp(a[2],b[2],k),lerp(a[3],b[3],k)];}return[0,0,0];};
 // hair and beards are a second skin over the skull, raised only where hair grows
-function shell(head,m,y0,y1,grow){const n=48,rows=34,p=[],ix=[];for(let j=0;j<=rows;j++){const y=lerp(y0,y1,j/rows),[rx,rz,ox]=rowAt(y);for(let i=0;i<n;i++){const a=TAU*i/n,c=Math.cos(a),s=Math.sin(a),g=grow(c,s,y),k=lerp(.93,1.0,clamp(g*3))+g*.17+ (g>0?noise(c*9,s*9,y*60)*.018:0);p.push(ox+rx*c*k,y+(g<0?0:0)+(y<-.09?-g*.05:0)+(y>.13?g*.014:0),rz*s*k);if(j){const o=(j-1)*n+i,q=(j-1)*n+(i+1)%n;ix.push(o,o+n,q,q,o+n,q+n);}}}const g=new THREE.BufferGeometry();g.setAttribute("position",new THREE.Float32BufferAttribute(p,3));g.setIndex(ix);g.computeVertexNormals();return mesh(head,g,m);}
+function shell(head,m,y0,y1,grow){const n=48,rows=34,p=[],ix=[];for(let j=0;j<=rows;j++){const y=lerp(y0,y1,j/rows),[rx,rz,ox]=rowAt(y);for(let i=0;i<n;i++){const a=TAU*i/n,c=Math.cos(a),s=Math.sin(a),g=grow(c,s,y),k=lerp(.93,1.0,clamp(g*3))+g*.17+ (g>0?noise(c*9,s*9,y*60)*.018:0);p.push(ox+rx*c*k,y+(g<0?0:0)+(y<-.07?-g*.26*S(-.07,-.125,y):0)+(y>.13?g*.014:0),rz*s*k);if(j){const o=(j-1)*n+i,q=(j-1)*n+(i+1)%n;ix.push(o,o+n,q,q,o+n,q+n);}}}const g=new THREE.BufferGeometry();g.setAttribute("position",new THREE.Float32BufferAttribute(p,3));g.setIndex(ix);g.computeVertexNormals();return mesh(head,g,m);}
 const S=(a,b,x)=>{const u=clamp((x-a)/(b-a));return u*u*(3-2*u);};
 export const LOOK={
  king:{coat:"#4A3A2C",vest:"#7A3B2E",trouser:"#3A3733",hair:"#8A6A42",beard:1,hat:1},
@@ -11,14 +11,14 @@ export const LOOK={
  roberts:{coat:"#5A4632",vest:"#3C4A44",trouser:"#33302C",hair:"#3A2A1E",beard:.8},
  harpending:{coat:"#1E2230",vest:"#8E1A20",trouser:"#22242C",hair:"#17120F",beard:0},
  dodge:{coat:"#1E2B40",vest:"#28344A",trouser:"#20242E",hair:"#5A4632",beard:0,tache:1,brass:1},
- tiffany:{coat:"#141416",vest:"#1E1E22",trouser:"#1A1A1C",hair:"#C9C3B8",beard:1},
+ tiffany:{coat:"#141416",vest:"#1E1E22",trouser:"#1A1A1C",hair:"#8F8A82",beard:1},
  duncan:{coat:"#33302E",vest:"#5C2A24",trouser:"#2A2826",hair:"#6E6258",bald:1,side:1},
  barlow:{coat:"#2C2430",vest:"#3E3A34",trouser:"#242226",hair:"#4A3828",beard:0,tache:1},
  belmont:{coat:"#1C2420",vest:"#7A6A44",trouser:"#20221F",hair:"#2A201A",side:1},
- seligman:{coat:"#3A2E26",vest:"#2E3630",trouser:"#2A2622",hair:"#A79E92",beard:.9},
+ seligman:{coat:"#3A2E26",vest:"#2E3630",trouser:"#2A2622",hair:"#7C746A",beard:.9},
  ralston:{coat:"#17191F",vest:"#4A3E2C",trouser:"#1A1B20",hair:"#5E3E22",beard:1},
  arnold:{coat:"#6A4E30",vest:"#3A3028",trouser:"#40382E",hair:"#2E2018",tache:1,beard:.35,hat:1,hatC:"#4E3A26",band:"#1A1512"},
- slack:{coat:"#3E4A54",vest:"#4A4034",trouser:"#383430",hair:"#8A8076",beard:1,hat:1,hatC:"#2E2A26",band:"#4A4238"},
+ slack:{coat:"#3E4A54",vest:"#4A4034",trouser:"#383430",hair:"#5A5048",beard:1,hat:1,hatC:"#2E2A26",band:"#4A4238"},
  janin:{coat:"#3E3428",vest:"#54603E",trouser:"#33302A",hair:"#1E1712",tache:1,beard:.0},
  reid:{coat:"#4C4A48",vest:"#22201E",trouser:"#2E2C2A",hair:"#74685A",bald:1,specs:1},
  colton:{coat:"#38403A",vest:"#6A4A2C",trouser:"#34322E",hair:"#6E4628",beard:1,hat:1,hatC:"#3A342C"},
@@ -31,14 +31,14 @@ export const LOOK={
  blind:{coat:"#4E463A",vest:"#6A4A2C",trouser:"#3A362E",hair:"#4A3626",blind:1}};
 export function person(parent,name,x=0,z=0,ry=0,o={}){
   const L={...LOOK[name],...o},m=gentleman(parent,{coat:L.coat,vest:L.vest,trouser:L.trouser,hat:L.hatC,band:L.band});m.root.position.set(x,o.y||0,z);m.root.rotation.y=ry;m.name=name;m.L=L;
-  m.hatGroup.visible=!!L.hat;const hm=mat(L.hair||"#3A2A1E",.95),skin=m.head.children[0].material;
+  m.hatGroup.visible=!!L.hat;const hm=mat(L.hair||"#3A2A1E",.95),skin=m.head.children[0].material;skin.color.set("#D9C9B2");skin.roughness=.62;
   // a nose and a brow, so light has something to land on
   const nose=mesh(m.head,new THREE.SphereGeometry(1,16,12),skin,.122,-.018,0);nose.scale.set(.020,.027,.015);nose.rotation.z=.25;
   const brow=mesh(m.head,new THREE.CapsuleGeometry(.010,.085,4,10),skin,.112,.028,0);brow.rotation.x=PI/2;
   if(!L.bald)shell(m.head,hm,-.10,.153,(c,s,y)=>S(.045,.085,y+(-c)*.075+Math.abs(s)*.028)*(c>.55&&y<.075?0:1));
   else shell(m.head,hm,-.10,.06,(c,s,y)=>S(.15,-.25,c)*S(-.10,-.05,y)*S(.055,.02,y));
-  if(L.beard)shell(m.head,hm,-.13,-.02,(c,s,y)=>S(.05,.35,c+.10)*S(-.022,-.055,y)*L.beard*1.5);
-  if(L.side)shell(m.head,hm,-.10,.03,(c,s,y)=>S(.75,.95,Math.abs(s))*S(-.10,-.07,y)*1.1);
+  if(L.beard)shell(m.head,hm,-.13,.045,(c,s,y)=>{const top=lerp(.035,-.068,S(.15,.80,c));return S(-.22,.10,c)*S(top,top-.030,y)*L.beard*(1.0+.5*S(-.06,-.12,y));});
+  if(L.side)shell(m.head,hm,-.10,.03,(c,s,y)=>S(.62,.98,Math.abs(s))*S(-.115,-.06,y)*S(.03,.0,y)*.62);
   if(L.tache||L.beard>.5){for(const s of[-1,1]){const q=mesh(m.head,new THREE.CapsuleGeometry(.0085,.034,4,8),hm,.112,-.050,s*.020);q.rotation.set(PI/2+s*.35,0,0);}}
   if(L.specs){const w=mat("#C99A4B",.35,.8);for(const s of[-1,1]){const q=mesh(m.head,new THREE.TorusGeometry(.021,.0025,8,24),w,.132,.004,s*.030);q.rotation.y=PI/2;const t=mesh(m.head,new THREE.CylinderGeometry(.002,.002,.11,6),w,.080,.006,s*.082);t.rotation.set(0,s*.5,PI/2);}}
   if(L.cap){const c=mat("#141C2C",.9);mesh(m.head,loft([[.055,.128,.112],[.095,.130,.114],[.10,.155,.142],[.128,.158,.146],[.142,.12,.11],[.146,0,0]],36),c);mesh(m.head,loft([[.052,0,0,.09],[.050,.055,.085,.09],[.060,.055,.085,.09],[.062,0,0,.09]],24),mat("#0C0C0E",.35));}
