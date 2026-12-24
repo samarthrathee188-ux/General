@@ -1,0 +1,2772 @@
+{
+ "read": "2026-12-24",
+ "note": "Public YouTube search pages. A sample, not a census. First-pass small-channel counts were wrong and are left out.",
+ "finalists": {
+  "alcatraz": {
+   "query": "alcatraz escape",
+   "over_1m": 5,
+   "best": 17276292,
+   "median": 338870,
+   "year_over_300k": 22,
+   "year_best": 11196236,
+   "small_wins": 11,
+   "small_best": 1941736,
+   "month_over_50k": 8,
+   "month_uploads": 22,
+   "all": [
+    {
+     "id": "s4iRCanCf4k",
+     "title": "How Three Inmates Escaped Alcatraz | | History's Greatest Mysteries (S5)",
+     "views": 5192592,
+     "minutes": 10.3,
+     "channel": "HISTORY",
+     "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ"
+    },
+    {
+     "id": "VWOwps5YVSQ",
+     "title": "Alcatraz Escape Documentary: The Overlooked Evidence",
+     "views": 1752035,
+     "minutes": 28.5,
+     "channel": "VULDAR",
+     "channel_id": "UCqnYRbOnwVAWU6plY904eAg"
+    },
+    {
+     "id": "qr4MSVxfYBE",
+     "title": "The Incredible Alcatraz Prison Break",
+     "views": 17276292,
+     "minutes": 23.3,
+     "channel": "BuzzFeed Unsolved Network",
+     "channel_id": "UCKijjvu6bN1c-ZHVwR7-5WA"
+    },
+    {
+     "id": "za34HuD8ca4",
+     "title": "The Genius Escape of Alcatraz Prison",
+     "views": 1433001,
+     "minutes": 26.4,
+     "channel": "Atrium ",
+     "channel_id": "UC7JNJKtjcFi6E0Akh5CwZLA"
+    },
+    {
+     "id": "E1LXqDyfPvQ",
+     "title": "The Alcatraz Escape (2016) | Full Documentary",
+     "views": 401301,
+     "minutes": 55.3,
+     "channel": "PBS America",
+     "channel_id": "UC5HC4XFxoBK20yNiuzstcBA"
+    },
+    {
+     "id": "Tj51TunYiIA",
+     "title": "The 1962 Alcatraz Escape: An Unsolved Mystery | FULL DOCUMENTARY",
+     "views": 34594,
+     "minutes": 50.2,
+     "channel": "SLICE Full Doc",
+     "channel_id": "UCGDXj3vSgJ8MCbzbb_C9thA"
+    },
+    {
+     "id": "SWjxp2eIZzA",
+     "title": "24 Reasons The Alcatraz Escapees Survived (And 12 Reasons They Didn't)",
+     "views": 99560,
+     "minutes": 54.6,
+     "channel": "The Mystorian",
+     "channel_id": "UCg0q8pbwhjCLzMVDUYVYUxw"
+    },
+    {
+     "id": "GjWqqxkAiWc",
+     "title": "The ACTUAL Alcatraz Escape Attempt | Beneath Alcatraz | Documentary Central",
+     "views": 188336,
+     "minutes": 50.0,
+     "channel": "Documentary Central",
+     "channel_id": "UCp4wHZCrDhITkiUILOd4gRw"
+    }
+   ],
+   "year": [
+    {
+     "id": "uCoxtYhB-rA",
+     "title": "I EXPLORED THE WORLD'S MOST DANGEROUS PRISON... ALCATRAZ",
+     "views": 11196236,
+     "minutes": 23.7,
+     "channel": "Cellegrini",
+     "channel_id": "UCe_s_lvQPpCBsLYSkDLcXng",
+     "subs": 14800000
+    },
+    {
+     "id": "5kg7TJxIB1A",
+     "title": "WWII Marines vs Convicts - The Battle of Alcatraz",
+     "views": 3236185,
+     "minutes": 30.2,
+     "channel": "The Fat Electrician",
+     "channel_id": "UC_T3Zsw2257Ke-g3F20ZCRA",
+     "subs": 2410000
+    },
+    {
+     "id": "fE6-4ypAOoU",
+     "title": "I Snuck Into Alcatraz and Showed You How to Escape",
+     "views": 2785143,
+     "minutes": 8.2,
+     "channel": "Alexis Omman",
+     "channel_id": "UCC8DLho9GFOr-VNVLAe9-Bg",
+     "subs": 15400000
+    },
+    {
+     "id": "P-hQglhBIEo",
+     "title": "\u0c05\u0c32\u0c4d\u0c15\u0c3e\u0c1f\u0c4d\u0c30\u0c3e\u0c1c\u0c4d: \u0c2a\u0c4d\u0c30\u0c2a\u0c02\u0c1a\u0c02\u0c32\u0c4b\u0c28\u0c47 \u0c05\u0c24\u0c3f\u0c2a\u0c46\u0c26\u0c4d\u0c26 \u0c1c\u0c48\u0c32\u0c4d \u0c2c\u0c4d\u0c30\u0c47\u0c15\u0c4d | The Impossible Alcatraz Escape",
+     "views": 2617531,
+     "minutes": 16.2,
+     "channel": "Think Deep",
+     "channel_id": "UCfPUSRpnCWPgWv3CEIoYf4A",
+     "subs": 2270000
+    },
+    {
+     "id": "7k_awsfDYss",
+     "title": "AI Just Solved the Alcatraz Escape After 64 Years \u2014 With Proof",
+     "views": 1941736,
+     "minutes": 9.6,
+     "channel": "First Humans ",
+     "channel_id": "UCAksyQw6LlPRw-rYhEPADMA",
+     "subs": 51100
+    },
+    {
+     "id": "ea16Ni0K8lI",
+     "title": "\u092f\u0947 Jail Break \u0926\u0947\u0916\u0915\u0930 \u0906\u092a\u0915\u0947 \u092a\u0938\u0940\u0928\u0947 \u091b\u0942\u091f \u091c\u093e\u090f\u0902\u0917\u0947 ||Impossible Escape Alcatraz - Survival Story",
+     "views": 1704956,
+     "minutes": 28.2,
+     "channel": "REVEALING EYES",
+     "channel_id": "UCv2_homR7I0qX8NtwwjK9Cw",
+     "subs": 6050000
+    },
+    {
+     "id": "VkK3WyngcxY",
+     "title": "Escape from Alcatraz | David Carradine (Kill Bill) | THRILLER, ACTION | Full Movie in English",
+     "views": 1562643,
+     "minutes": 95.6,
+     "channel": "Boxoffice | NEW Full Movies in English",
+     "channel_id": "UCGADft_i4N1U5nXlfr2424A",
+     "subs": 1410000
+    },
+    {
+     "id": "za34HuD8ca4",
+     "title": "The Genius Escape of Alcatraz Prison",
+     "views": 1433001,
+     "minutes": 26.4,
+     "channel": "Atrium ",
+     "channel_id": "UC7JNJKtjcFi6E0Akh5CwZLA",
+     "subs": 426000
+    },
+    {
+     "id": "Okogpxkum_I",
+     "title": "AI Just Solved the Alcatraz Mystery \u2014 What It Found After 55 Years Will Shock You",
+     "views": 1049983,
+     "minutes": 32.6,
+     "channel": "AI Discovery ",
+     "channel_id": "UCMdDfYB8ceTFpptV24crIsg",
+     "subs": 22800
+    },
+    {
+     "id": "BSaUGgb835c",
+     "title": "Die Flucht aus Alcatraz \u2013 Wie 3 M\u00e4nner Amerikas sicherstes Gef\u00e4ngnis besiegten",
+     "views": 1329740,
+     "minutes": 24.8,
+     "channel": "Auren",
+     "channel_id": "UCZLLaCcB-Fpe0L1CmEYwj2w",
+     "subs": 46500
+    },
+    {
+     "id": "Z4bs4qVmQzE",
+     "title": "The Impossible Escape From Alcatraz",
+     "views": 1116805,
+     "minutes": 21.5,
+     "channel": "Sagamo",
+     "channel_id": "UCoZBNMpDUj6xErV4Se--kxw",
+     "subs": 113000
+    },
+    {
+     "id": "uIyUV-8x1Nc",
+     "title": "| Impossible Escape Alcatraz - Survival Story",
+     "views": 1053953,
+     "minutes": 28.2,
+     "channel": "ADVENTURE WORLD",
+     "channel_id": "UCIzT1Zc38fbnR2X_08M7wsQ",
+     "subs": 2400000
+    }
+   ],
+   "month": [
+    {
+     "id": "9IEalwcoeVc",
+     "title": "Broke Into the World's Most Secure Jail With a Spoon (Escape from Alcatraz Explained in Hindi)",
+     "views": 320527,
+     "minutes": 24.6,
+     "channel": "PK Explain and Filmaya Hindi",
+     "channel_id": ""
+    },
+    {
+     "id": "qU83N8qtiWI",
+     "title": "IT WAS IMPOSSIBLE TO ESCAPE, but EVERYONE wanted TO GET IN - Alcatraz",
+     "views": 203184,
+     "minutes": 32.9,
+     "channel": "Secondo Alberto Naska",
+     "channel_id": "UCtEj8sqnI-ClWqY_a-CtEoA"
+    },
+    {
+     "id": "WcX_OLnpMag",
+     "title": "The Complete History of ALCATRAZ, the Prison on the Rock | Full Documentary",
+     "views": 149405,
+     "minutes": 56.8,
+     "channel": "Inside The Cell",
+     "channel_id": "UCCT2PEYh4od4pwF_90Niamw"
+    },
+    {
+     "id": "a8zMX1r9XuQ",
+     "title": "The Alcatraz Escape Mystery FINALLY Solved in 2026 Investigation!",
+     "views": 162609,
+     "minutes": 37.5,
+     "channel": "Sisi Duniayang Tak Dikenal",
+     "channel_id": "UClkCUUVNKsxlCiZWAnX4Exg"
+    },
+    {
+     "id": "JnmjmEgv4cU",
+     "title": "Alcatraz Escape | Who\u2019s in the Brazil Photo? | Dead or Alive? Ep. 1",
+     "views": 114552,
+     "minutes": 11.3,
+     "channel": "Alcatraz: The Final Chapter",
+     "channel_id": "UCb0O9951ahK8mtKWUVoghTg"
+    },
+    {
+     "id": "JJOZGJ5PrrU",
+     "title": "[FULL] He Escaped Alcatraz to Find His 7 Missing Sisters... But His Uncle Hid the Truth #Drama",
+     "views": 56901,
+     "minutes": 89.8,
+     "channel": "Dranova",
+     "channel_id": "UClBbe-_r9fOlSp-r0Y7y8MA"
+    }
+   ]
+  },
+  "earhart": {
+   "query": "amelia earhart plane",
+   "over_1m": 7,
+   "best": 15494825,
+   "median": 195983,
+   "year_over_300k": 13,
+   "year_best": 4179210,
+   "small_wins": 7,
+   "small_best": 3302057,
+   "month_over_50k": 5,
+   "month_uploads": 23,
+   "all": [
+    {
+     "id": "7A5U5Ar26lI",
+     "title": "IS THIS AMELIA EARHART'S PLANE?!",
+     "views": 979344,
+     "minutes": 36.2,
+     "channel": "Watcher",
+     "channel_id": "UCircJf-FlToBNjuy9xG-i5A"
+    },
+    {
+     "id": "wUNUZFea_V8",
+     "title": "Scientists Have FINALLY Found Amelia Earhart's Plane, Look At It Now",
+     "views": 123733,
+     "minutes": 38.7,
+     "channel": "The Unseen",
+     "channel_id": "UCIejG_j_cqMSvzdbt6JZrpA"
+    },
+    {
+     "id": "guVi9P5QJlI",
+     "title": "A Drone Searches for Amelia Earhart\u2019s Lost Plane After 88 Years \u2014 What It Captured Is Chilling",
+     "views": 42630,
+     "minutes": 29.0,
+     "channel": "Phantom Expedition",
+     "channel_id": "UCSbpymrTSgO1Y0uIfk_gpgA"
+    },
+    {
+     "id": "zzrwO7qFIRk",
+     "title": "What Divers Found Where Amelia Earhart's Plane Went MISSING",
+     "views": 70119,
+     "minutes": 25.2,
+     "channel": "Origins Explained",
+     "channel_id": "UCmLQqA5g62GIfQa9oME05wQ"
+    },
+    {
+     "id": "hInlDW0mXv0",
+     "title": "We Were WRONG About Amelia Earhart",
+     "views": 351896,
+     "minutes": 39.2,
+     "channel": "Heart Starts Pounding w/ Kaelyn Moore",
+     "channel_id": "UCR9md7CvNeB9YYGbSPebzwA"
+    },
+    {
+     "id": "LbSsQGBPKyM",
+     "title": "The Disturbing Truth About Amelia Earhart\u2019s Final Flight: The Mystery That Haunts History",
+     "views": 1050406,
+     "minutes": 54.2,
+     "channel": "Bailey Sarian",
+     "channel_id": "UCtNdVINwfYFTQEEZgMiQ8FA"
+    },
+    {
+     "id": "laY9jVk-TLk",
+     "title": "Drone Found Amelia Earhart's Lost Plane After 88 Years \u2014 What They Discovered Is Disturbing",
+     "views": 85230,
+     "minutes": 27.2,
+     "channel": "Ambrose Discovery and 5 more",
+     "channel_id": ""
+    },
+    {
+     "id": "6YLuVkls5Dk",
+     "title": "What Happened to Amelia Earhart? | COLOSSAL MYSTERIES",
+     "views": 2265598,
+     "minutes": 4.2,
+     "channel": "Colossal Cranium",
+     "channel_id": "UCPwiAPYRT1JCna3GYf-vkCg"
+    }
+   ],
+   "year": [
+    {
+     "id": "pEV0SE6WWiQ",
+     "title": "Amelia Earhart Didn't Crash. She Survived. Here's What the Evidence Shows.",
+     "views": 4179210,
+     "minutes": 79.5,
+     "channel": "Today I Learned Science",
+     "channel_id": "UCG9dpvZGXwH3juUUHykvR-Q",
+     "subs": 1080000
+    },
+    {
+     "id": "cN7_lEED5Uk",
+     "title": "They Found Amelia Earhart\u2019s Plane After 89 Years",
+     "views": 3302057,
+     "minutes": 13.4,
+     "channel": "Nick Jackson",
+     "channel_id": "UCY1dq_8GKrossTa84rMj6_Q",
+     "subs": 85500
+    },
+    {
+     "id": "kGIIPzvK9c0",
+     "title": "This New Clue Changes EVERYTHING We Knew About Amelia Earhart",
+     "views": 4085158,
+     "minutes": 94.5,
+     "channel": "National Geographic",
+     "channel_id": "UCpVm7bg6pXKo1Pr6k5kxG9A",
+     "subs": 26700000
+    },
+    {
+     "id": "3txgEqPMaWg",
+     "title": "Amelia Earhart Survived. Here's What the Evidence Shows.",
+     "views": 1254735,
+     "minutes": 26.0,
+     "channel": "Today I Learned Science",
+     "channel_id": "UCG9dpvZGXwH3juUUHykvR-Q",
+     "subs": 1080000
+    },
+    {
+     "id": "ZG7gr_bfn0g",
+     "title": "Drone Discovers Amelia Earhart's Lost Plane After 88 Years \u2014 What They Found Is Chilling\"",
+     "views": 1223605,
+     "minutes": 17.6,
+     "channel": "Gideon Discovery",
+     "channel_id": "UCKjLwjiKo-C4jK_ecKBWwcA",
+     "subs": 46700
+    },
+    {
+     "id": "t5JBzlbzqV0",
+     "title": "Amelia Earhart\u2019s Plane Was Finally Found?",
+     "views": 657148,
+     "minutes": 14.8,
+     "channel": "Nick Jackson",
+     "channel_id": "UCY1dq_8GKrossTa84rMj6_Q",
+     "subs": 85500
+    },
+    {
+     "id": "f6qFJyuz5G0",
+     "title": "Uncovering the mysterious fate of aviator Amelia Earhart",
+     "views": 1288918,
+     "minutes": 4.5,
+     "channel": "CBS Mornings",
+     "channel_id": "UC-SJ6nODDmufqBzPBwCvYvQ",
+     "subs": 3340000
+    },
+    {
+     "id": "7A5U5Ar26lI",
+     "title": "IS THIS AMELIA EARHART'S PLANE?!",
+     "views": 979344,
+     "minutes": 36.2,
+     "channel": "Watcher",
+     "channel_id": "UCircJf-FlToBNjuy9xG-i5A",
+     "subs": 3090000
+    },
+    {
+     "id": "Fi7fC70Nm_k",
+     "title": "Amelia Earhart Mystery Finally Solved in 2026 And It Isn't Good",
+     "views": 440544,
+     "minutes": 27.4,
+     "channel": "Top History",
+     "channel_id": "UCp4AYpuvGeZLOgvFeE6v6mw",
+     "subs": 31300
+    },
+    {
+     "id": "hInlDW0mXv0",
+     "title": "We Were WRONG About Amelia Earhart",
+     "views": 351895,
+     "minutes": 39.2,
+     "channel": "Heart Starts Pounding w/ Kaelyn Moore",
+     "channel_id": "UCR9md7CvNeB9YYGbSPebzwA",
+     "subs": 677000
+    },
+    {
+     "id": "ZsTRmMaSCd0",
+     "title": "The latest Amelia Earhart expedition and the mysterious object that sparked it",
+     "views": 739743,
+     "minutes": 8.5,
+     "channel": "CBS News and 2 more",
+     "channel_id": "",
+     "subs": null
+    },
+    {
+     "id": "Kxv826ju2Xo",
+     "title": "Drone Discovers Amelia Earhart's Lost Plane After 88 Years \u2014 What They Found Is Chilling\"",
+     "views": 548614,
+     "minutes": 17.5,
+     "channel": "Vault Unearthed",
+     "channel_id": "UCQCD7ck2dwyDsB9G_0JgvJA",
+     "subs": 1190
+    }
+   ],
+   "month": [
+    {
+     "id": "7A5U5Ar26lI",
+     "title": "IS THIS AMELIA EARHART'S PLANE?!",
+     "views": 979344,
+     "minutes": 36.2,
+     "channel": "Watcher",
+     "channel_id": "UCircJf-FlToBNjuy9xG-i5A"
+    },
+    {
+     "id": "y2RJAy53L4Q",
+     "title": "Bukti-Bukti Ini Memunculkan Teori Bahwa Amelia Earhart Selamat",
+     "views": 211785,
+     "minutes": 16.9,
+     "channel": "Calon Sarjana",
+     "channel_id": "UCkCa2NoZlJlfJlMKgZhtKOQ"
+    },
+    {
+     "id": "wUNUZFea_V8",
+     "title": "Scientists Have FINALLY Found Amelia Earhart's Plane, Look At It Now",
+     "views": 123733,
+     "minutes": 38.7,
+     "channel": "The Unseen",
+     "channel_id": "UCIejG_j_cqMSvzdbt6JZrpA"
+    },
+    {
+     "id": "RTQKFRLMp5A",
+     "title": "Amelia Earhart: What the Latest Expedition Finally Answered",
+     "views": 102754,
+     "minutes": 32.2,
+     "channel": "Hidden History and Rewind Studios",
+     "channel_id": ""
+    },
+    {
+     "id": "zzrwO7qFIRk",
+     "title": "What Divers Found Where Amelia Earhart's Plane Went MISSING",
+     "views": 70119,
+     "minutes": 25.2,
+     "channel": "Origins Explained",
+     "channel_id": "UCmLQqA5g62GIfQa9oME05wQ"
+    },
+    {
+     "id": "l7MTZs6Aedo",
+     "title": "Amelia Earhart's Plane Was \"Found\" Again. So Why Is It Still Missing?",
+     "views": 42612,
+     "minutes": 20.7,
+     "channel": "Sonar Shadow",
+     "channel_id": "UCwDZzm3bpLlMOD7Bi8mPeOg"
+    }
+   ]
+  },
+  "cooper": {
+   "query": "db cooper mystery",
+   "over_1m": 10,
+   "best": 27920853,
+   "median": 382931,
+   "year_over_300k": 6,
+   "year_best": 1020337,
+   "small_wins": 6,
+   "small_best": 1020337,
+   "month_over_50k": 5,
+   "month_uploads": 24,
+   "all": [
+    {
+     "id": "oHSehKtDyoI",
+     "title": "The Strange Disappearance of D.B. Cooper",
+     "views": 23960788,
+     "minutes": 20.0,
+     "channel": "BuzzFeed Unsolved Network",
+     "channel_id": "UCKijjvu6bN1c-ZHVwR7-5WA"
+    },
+    {
+     "id": "XKFkp5qppR4",
+     "title": "Hijacker Jumps Out of Plane With $200,000! | History's Greatest Mysteries (S4)",
+     "views": 222407,
+     "minutes": 9.6,
+     "channel": "HISTORY",
+     "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ"
+    },
+    {
+     "id": "1IiQ55hMxh0",
+     "title": "Who Was D.B. Cooper? | History's Greatest Mysteries (S1, E1) | Full Episode",
+     "views": 249834,
+     "minutes": 78.7,
+     "channel": "HISTORY",
+     "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ"
+    },
+    {
+     "id": "hSKRcuWml_E",
+     "title": "Brad Meltzer's Decoded: Unsolved Mystery of D.B. Cooper (S1, E6) | Full Episode | History",
+     "views": 1410039,
+     "minutes": 44.3,
+     "channel": "HISTORY",
+     "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ"
+    },
+    {
+     "id": "Eh0JKARWLV8",
+     "title": "After 54 Years, the D.B. Cooper Mystery May Finally Be Solved \u2014 His Identity Revealed",
+     "views": 382931,
+     "minutes": 28.3,
+     "channel": "Phantom Expedition",
+     "channel_id": "UCSbpymrTSgO1Y0uIfk_gpgA"
+    },
+    {
+     "id": "CbUjuwhQPKs",
+     "title": "The Search For D. B. Cooper",
+     "views": 24739808,
+     "minutes": 29.4,
+     "channel": "LEMMiNO",
+     "channel_id": "UCRcgy6GzDeccI7dkbbBna3Q"
+    },
+    {
+     "id": "zXMBou4aiuI",
+     "title": "The Most Credible D.B. Cooper Sighting Ever",
+     "views": 129692,
+     "minutes": 7.3,
+     "channel": "D.B. Cooper Sleuth",
+     "channel_id": "UCvsNcho_Iieg3F_5fnkDzZA"
+    },
+    {
+     "id": "UIkK1skhy9A",
+     "title": "Mystery of DB Cooper | Man who Vanished in the Sky! | Dhruv Rathee",
+     "views": 27920853,
+     "minutes": 25.6,
+     "channel": "Dhruv Rathee",
+     "channel_id": "UC-CSyyi47VX1lD9zyeABW3w"
+    }
+   ],
+   "year": [
+    {
+     "id": "wic9CnF7vro",
+     "title": "The D.B. Cooper Mystery Finally Solved \u2014 After 54 Years",
+     "views": 1020337,
+     "minutes": 11.7,
+     "channel": "First Humans ",
+     "channel_id": "UCAksyQw6LlPRw-rYhEPADMA",
+     "subs": 51100
+    },
+    {
+     "id": "bpIiicrFdQA",
+     "title": "They Finally Found D.B Cooper After 55 Years",
+     "views": 558614,
+     "minutes": 14.1,
+     "channel": "Nick Jackson",
+     "channel_id": "UCY1dq_8GKrossTa84rMj6_Q",
+     "subs": 85500
+    },
+    {
+     "id": "ltI7YkMFnD8",
+     "title": "DB Cooper: The Case the FBI Couldn't Close | Point of View",
+     "views": 380830,
+     "minutes": 22.7,
+     "channel": "Point of View",
+     "channel_id": "UCNE22OylcFlH2An56rqLwVw",
+     "subs": 4010000
+    },
+    {
+     "id": "Eh0JKARWLV8",
+     "title": "After 54 Years, the D.B. Cooper Mystery May Finally Be Solved \u2014 His Identity Revealed",
+     "views": 382931,
+     "minutes": 28.3,
+     "channel": "Phantom Expedition",
+     "channel_id": "UCSbpymrTSgO1Y0uIfk_gpgA",
+     "subs": 52100
+    },
+    {
+     "id": "BuFvv1Eozbk",
+     "title": "The Mysterious Hijacker Who Changed Modern Airport Security | D.B. Cooper",
+     "views": 211296,
+     "minutes": 29.0,
+     "channel": "Droomp Talks",
+     "channel_id": "UCXkfGwK6YkJrfMPx6tU-XFA",
+     "subs": 130000
+    },
+    {
+     "id": "wgsuLLz-bFU",
+     "title": "54 Year Mystery Is Over \u2014 D B Cooper's Real Identity Has Been Revealed",
+     "views": 393341,
+     "minutes": 31.1,
+     "channel": "Specter Expedition",
+     "channel_id": "UCbRczuY6SKh9rBiHJN9Vr-g",
+     "subs": 4840
+    },
+    {
+     "id": "-G3K1QEJxto",
+     "title": "54 Year Mystery Is Over \u2014 D B  Cooper's Real Identity Has Been Revealed",
+     "views": 296140,
+     "minutes": 30.8,
+     "channel": "Curious Explorer",
+     "channel_id": "UCjlkCzDmexMKYFhaVT72lAw",
+     "subs": 75800
+    },
+    {
+     "id": "-tFRijYqf_c",
+     "title": "Unsolved Mysteries: The Thames Torso Killer, D.B. Cooper & The Curious Case of the Somerton Man #Ep2",
+     "views": 180954,
+     "minutes": 69.2,
+     "channel": "Bach and Arthur Podcast",
+     "channel_id": "UCarq0l6XMR8qX3nYQjnlegg",
+     "subs": 182000
+    },
+    {
+     "id": "1IiQ55hMxh0",
+     "title": "Who Was D.B. Cooper? | History's Greatest Mysteries (S1, E1) | Full Episode",
+     "views": 249834,
+     "minutes": 78.7,
+     "channel": "HISTORY",
+     "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
+     "subs": 15600000
+    },
+    {
+     "id": "7u3RtUpeJcU",
+     "title": "He Hijacked a Plane, Jumped With Cash and Was Never Seen Again | D.B. Cooper Mystery",
+     "views": 396589,
+     "minutes": 21.2,
+     "channel": "Arun Surya Teja",
+     "channel_id": "UCdbeep4P2J9JErLw5cG0GJA",
+     "subs": 1770000
+    },
+    {
+     "id": "xIaG8apQkGo",
+     "title": "AI Just Solved DB Cooper Mystery \u2014 What It Found After 54 Years Shocked Everyone",
+     "views": 99567,
+     "minutes": 30.2,
+     "channel": "AI Discovery ",
+     "channel_id": "UCMdDfYB8ceTFpptV24crIsg",
+     "subs": 22800
+    },
+    {
+     "id": "9e14YQsI0CU",
+     "title": "DB Cooper's Identity Found After His Children Come Forward",
+     "views": 77720,
+     "minutes": 25.8,
+     "channel": "Top History",
+     "channel_id": "UCp4AYpuvGeZLOgvFeE6v6mw",
+     "subs": 31300
+    }
+   ],
+   "month": [
+    {
+     "id": "wgsuLLz-bFU",
+     "title": "54 Year Mystery Is Over \u2014 D B Cooper's Real Identity Has Been Revealed",
+     "views": 393341,
+     "minutes": 31.1,
+     "channel": "Specter Expedition",
+     "channel_id": "UCbRczuY6SKh9rBiHJN9Vr-g"
+    },
+    {
+     "id": "7u3RtUpeJcU",
+     "title": "He Hijacked a Plane, Jumped With Cash and Was Never Seen Again | D.B. Cooper Mystery",
+     "views": 396589,
+     "minutes": 21.2,
+     "channel": "Arun Surya Teja",
+     "channel_id": "UCdbeep4P2J9JErLw5cG0GJA"
+    },
+    {
+     "id": "tM9iK9u0NNI",
+     "title": "Missing for 55 Years\ud83d\ude33FBI Still Hasn't Found Him! | D.B. Cooper | Akshat Gupta | The Fact-Tree",
+     "views": 214147,
+     "minutes": 13.7,
+     "channel": "THE FACT-TREE and The 7c | Akshat Gupta",
+     "channel_id": ""
+    },
+    {
+     "id": "Qa9WoO3HDuw",
+     "title": "The Last Departure | The D.B. Cooper Mystery | Full Movie",
+     "views": 64568,
+     "minutes": 29.7,
+     "channel": "INTERCYTE",
+     "channel_id": "UCCCDEZKlxfeQMqENRPLPMoA"
+    },
+    {
+     "id": "R0M4ru7KwdA",
+     "title": "D.B Cooper Finally Found After 55 Years - Full Documentary - What You Did Not Know",
+     "views": 47587,
+     "minutes": 45.5,
+     "channel": "Best Crime Files",
+     "channel_id": "UC3VNQ8d6Sl9P8kSxPawZWvQ"
+    },
+    {
+     "id": "V8_OwGnh_Fs",
+     "title": "Man who jumped out of a plane with \u20b913 crores and disappeared | D.B. Cooper Mystery | Still missi...",
+     "views": 70809,
+     "minutes": 10.4,
+     "channel": "Osm Dhruva",
+     "channel_id": "UCPRkLDzmYDfNF4un8lkQstA"
+    }
+   ]
+  },
+  "oceangate": {
+   "query": "oceangate titan submersible",
+   "over_1m": 11,
+   "best": 8144861,
+   "median": 1198579,
+   "year_over_300k": 9,
+   "year_best": 2413146,
+   "small_wins": 6,
+   "small_best": 1087836,
+   "month_over_50k": 7,
+   "month_uploads": 21,
+   "all": [
+    {
+     "id": "xHnBZng0wHA",
+     "title": "Coast Guard Finally Reveals What Really Happened to OceanGate Titan Disaster",
+     "views": 3746829,
+     "minutes": 12.2,
+     "channel": "The Infographics Show",
+     "channel_id": "UCfdNM3NAhaBOXCafH7krzrA"
+    },
+    {
+     "id": "irlsrE3lG_M",
+     "title": "Fatal Flaws: The OceanGate Story | Full Documentary (2024)",
+     "views": 3446876,
+     "minutes": 40.5,
+     "channel": "7NEWS Australia",
+     "channel_id": "UC5T7D-Dh1eDGtsAFCuwv_Sw"
+    },
+    {
+     "id": "yKmK0ZnrW3M",
+     "title": "OceanGate Is Worse Than You Thought",
+     "views": 3337930,
+     "minutes": 26.8,
+     "channel": "The Fool",
+     "channel_id": "UCBmhDcQmctiuAwyqOuX7cag"
+    },
+    {
+     "id": "g1PlCdkYudQ",
+     "title": "OceanGate: From Innovation to Investigation | Full Documentary (Pt.1) Titan Sub Implosion",
+     "views": 127921,
+     "minutes": 110.9,
+     "channel": "JMH Films",
+     "channel_id": "UCZA8EhezUA-vwExIhAdrYZg"
+    },
+    {
+     "id": "1eObme9OUr8",
+     "title": "Inside the OceanGate Titan tragedy",
+     "views": 2930344,
+     "minutes": 10.0,
+     "channel": "CBS Sunday Morning",
+     "channel_id": "UCVT1tPkR-fUVlO652EcO3ow"
+    },
+    {
+     "id": "5XIyin68vEE",
+     "title": "James Cameron on 'fundamental flaw' in design of Titan submersible",
+     "views": 3726839,
+     "minutes": 10.2,
+     "channel": "CNN",
+     "channel_id": "UCupvZG-5ko_eiXAupbDfxWw"
+    },
+    {
+     "id": "gmfTRFt-WYw",
+     "title": "Why The Titan Sub Was ALWAYS Going To Fail",
+     "views": 2413146,
+     "minutes": 51.7,
+     "channel": "Mentour's Black Box",
+     "channel_id": "UCoftW9U27KfkNz5jFES7htg"
+    },
+    {
+     "id": "6LcGrLnzYuU",
+     "title": "The Questionable Engineering of Oceangate",
+     "views": 4954538,
+     "minutes": 15.2,
+     "channel": "Real Engineering",
+     "channel_id": "UCR1IuLEqb6UEA_zQ81kwXfg"
+    }
+   ],
+   "year": [
+    {
+     "id": "JGRjhfttZGg",
+     "title": "Oceangate Titan: It was WORSE Than We Thought",
+     "views": 1518781,
+     "minutes": 18.9,
+     "channel": "Two Bit da Vinci",
+     "channel_id": "UCEgYhf84VjXDz-W7a9-rdCQ",
+     "subs": 819000
+    },
+    {
+     "id": "gmfTRFt-WYw",
+     "title": "Why The Titan Sub Was ALWAYS Going To Fail",
+     "views": 2413146,
+     "minutes": 51.7,
+     "channel": "Mentour's Black Box",
+     "channel_id": "UCoftW9U27KfkNz5jFES7htg",
+     "subs": 174000
+    },
+    {
+     "id": "QyD4Nq3L758",
+     "title": "New report reveals deadliest design flaws that doomed the Titan submersible | About That",
+     "views": 614520,
+     "minutes": 13.2,
+     "channel": "CBC News",
+     "channel_id": "UCuFFtHWoLl5fauMMD5Ww2jA",
+     "subs": 4800000
+    },
+    {
+     "id": "YckLRVDky9Y",
+     "title": "Titan's Final Minutes Have Finally Been Reconstructed",
+     "views": 880501,
+     "minutes": 18.2,
+     "channel": "The Infographics Show",
+     "channel_id": "UCfdNM3NAhaBOXCafH7krzrA",
+     "subs": 15500000
+    },
+    {
+     "id": "T8CE0DC8qCc",
+     "title": "How the Titan Submarine Imploded (3D Animated)",
+     "views": 1087836,
+     "minutes": 9.3,
+     "channel": "Gapa Vision",
+     "channel_id": "UCxx5-pRjs2Ak7xd3fjUZQjw",
+     "subs": 8350
+    },
+    {
+     "id": "Ykx3iN4ewUI",
+     "title": "$250,000 Ki Ticket Aur Maut Ka Safar | Titan Submarine Real Story Hindi | OceanGate Tragedy 2023",
+     "views": 392196,
+     "minutes": 16.4,
+     "channel": "Deep Katha",
+     "channel_id": "UCyhP9OwPc62QcCpaxth3FIA",
+     "subs": 34600
+    },
+    {
+     "id": "XCKKd2xktGg",
+     "title": "NOW WE KNOW! This is what REALLY happened to the Titan submersible\u2026 \ud83d\ude28",
+     "views": 407871,
+     "minutes": 9.2,
+     "channel": "Astro-Tim",
+     "channel_id": "UCTkYT9IjUuhmkXbwYEohIwQ",
+     "subs": 433000
+    },
+    {
+     "id": "u5uapZZSC50",
+     "title": "The Robot That Found the Titan 1,600 Feet from the Titanic",
+     "views": 721285,
+     "minutes": 9.2,
+     "channel": "Lo Que Vio la M\u00e1quina",
+     "channel_id": "UCqCtrPdUmxfNrKdVqSRz9xQ",
+     "subs": 1460
+    },
+    {
+     "id": "nPdqWE7cFdQ",
+     "title": "What Caused The OceanGate Titan Sub Disaster?",
+     "views": 272696,
+     "minutes": 33.0,
+     "channel": "Historic Travels",
+     "channel_id": "UCXzVgptziJQeoMGXGMniUWA",
+     "subs": 191000
+    },
+    {
+     "id": "nAg-I_VYyw4",
+     "title": "Woman whose husband and son died on Titan submarine describes the moment she found out",
+     "views": 190574,
+     "minutes": 11.8,
+     "channel": "Good Morning Britain",
+     "channel_id": "UCq18eeL7D9Vd8DhjMcLh9QQ",
+     "subs": 1390000
+    },
+    {
+     "id": "14g5AUKJavA",
+     "title": "OCEANGATE: The TITAN SUBMARINE DISASTER VISITING THE TITANIC",
+     "views": 463929,
+     "minutes": 46.5,
+     "channel": "Miguel de Lys",
+     "channel_id": "UCECZvw1IC9gGE4Lz_MKYFhA",
+     "subs": 776000
+    },
+    {
+     "id": "S_onYij3LGo",
+     "title": "La Horrorosa Tragedia del Titan Submersible: \u00bfQu\u00e9 Ocurri\u00f3 a 4.000 Metros de Profundidad?",
+     "views": 123174,
+     "minutes": 24.1,
+     "channel": "Ciencia Salvaje ",
+     "channel_id": "UCLxla5y2rcdj6LwMuQ8nmJw",
+     "subs": 28800
+    }
+   ],
+   "month": [
+    {
+     "id": "T8CE0DC8qCc",
+     "title": "How the Titan Submarine Imploded (3D Animated)",
+     "views": 1087836,
+     "minutes": 9.3,
+     "channel": "Gapa Vision",
+     "channel_id": "UCxx5-pRjs2Ak7xd3fjUZQjw"
+    },
+    {
+     "id": "14g5AUKJavA",
+     "title": "OCEANGATE: The TITAN SUBMARINE DISASTER VISITING THE TITANIC",
+     "views": 463929,
+     "minutes": 46.5,
+     "channel": "Miguel de Lys",
+     "channel_id": "UCECZvw1IC9gGE4Lz_MKYFhA"
+    },
+    {
+     "id": "8rXO4Kn8zQI",
+     "title": "\u201cDo Not Get In\u201d The Chilling Request Before Titan Imploded | Victor Vescovo",
+     "views": 186066,
+     "minutes": 9.2,
+     "channel": "Danny Jones Clips",
+     "channel_id": "UCQ_piSR8gm-TfHZcDWOJciA"
+    },
+    {
+     "id": "avwyecY3x2U",
+     "title": "The Titan disaster was worse than you imagine",
+     "views": 153593,
+     "minutes": 17.8,
+     "channel": "Filo Norte",
+     "channel_id": "UCSq2aQHSAonx-I-0iVYdQgg"
+    },
+    {
+     "id": "Bo3xr6aWgBY",
+     "title": "Titan's Sensors Heard Its Hull Break. It Kept Diving",
+     "views": 148557,
+     "minutes": 28.8,
+     "channel": "Postal Silence",
+     "channel_id": "UCwuoO4kEWOMuL5XnirpeoZw"
+    },
+    {
+     "id": "zfn6QfG9r0M",
+     "title": "TITANIC \u0d28\u0d46 \u0d24\u0d47\u0d1f\u0d3f\u0d2a\u0d4d\u0d2a\u0d4b\u0d2f 5 \u0d2a\u0d47\u0d7c\u2026 \u0d0e\u0d28\u0d4d\u0d24\u0d4d \u0d38\u0d02\u0d2d\u0d35\u0d3f\u0d1a\u0d4d\u0d1a\u0d41? | The Final Journey of Titan\u2026 \ud83d\ude28\ud83c\udf0a",
+     "views": 114461,
+     "minutes": 20.8,
+     "channel": "KATHA VAULT",
+     "channel_id": "UCQgEGfKlP3Y92pBBi_61mWA"
+    }
+   ]
+  },
+  "backrooms": {
+   "query": "backrooms explained",
+   "over_1m": 8,
+   "best": 9740147,
+   "median": 706646,
+   "year_over_300k": 20,
+   "year_best": 6541059,
+   "small_wins": 2,
+   "small_best": 2848866,
+   "month_over_50k": 6,
+   "month_uploads": 20,
+   "all": [
+    {
+     "id": "5Lpc2nmziEQ",
+     "title": "Backrooms Movie Breakdown and Ending Explained",
+     "views": 2227654,
+     "minutes": 16.6,
+     "channel": "ScreenCrush",
+     "channel_id": "UCgMJGv4cQl8-q71AyFeFmtg"
+    },
+    {
+     "id": "TF7jLoA7AdQ",
+     "title": "BACKROOMS (2026) Ending Explained",
+     "views": 636266,
+     "minutes": 25.3,
+     "channel": "FoundFlix",
+     "channel_id": "UCVWifhNM3tx877Z7h3ovtRA"
+    },
+    {
+     "id": "bPGHIoPpO2w",
+     "title": "The Entire Backrooms Lore Explained: Async, the Monsters, Ivan Beck, and the Sun",
+     "views": 706646,
+     "minutes": 202.3,
+     "channel": "MrHunteru",
+     "channel_id": "UCxNMvP912mGGdnUL7x44AEw"
+    },
+    {
+     "id": "00J5zTZ8A-o",
+     "title": "A BREAKDOWN of ALL Symbols, Themes, & the Ending of Backrooms EXPLAINED",
+     "views": 570608,
+     "minutes": 37.4,
+     "channel": "Lucas Blue",
+     "channel_id": "UCXcTkcC_H4XeDGfJ7rQGJaw"
+    },
+    {
+     "id": "_RZLBeU3lxU",
+     "title": "The ENTIRE LORE of The Backrooms I guess",
+     "views": 3647421,
+     "minutes": 94.1,
+     "channel": "MA2",
+     "channel_id": "UCHNTZjnMgj1FEhY_0SR1JLA"
+    },
+    {
+     "id": "eIWI-uptjRk",
+     "title": "The Backrooms Movie Analysis - The Monsters We Make",
+     "views": 2467840,
+     "minutes": 109.9,
+     "channel": "Wendigoon",
+     "channel_id": "UC3cpN6gcJQqcCM6mxRUo_dA"
+    },
+    {
+     "id": "6j3XOjgpbLc",
+     "title": "Every Backrooms Movie Theory Explained in 9 Minutes",
+     "views": 998624,
+     "minutes": 9.5,
+     "channel": "Flop Guy",
+     "channel_id": "UCyYH7sWR4NzXDHJXCE3iMNg"
+    },
+    {
+     "id": "vPaHFh69ruc",
+     "title": "BACKROOMS Breakdown, Film Analysis And Ending Explained | Hidden Details, Easter Eggs And Making Of",
+     "views": 667083,
+     "minutes": 83.5,
+     "channel": "Heavy Spoilers",
+     "channel_id": "UCq3hT5JPPKy87JGbDls_5BQ"
+    }
+   ],
+   "year": [
+    {
+     "id": "zC_zQZSq6Pk",
+     "title": "I Built EVERY Backrooms Level in Lego!",
+     "views": 6541059,
+     "minutes": 11.9,
+     "channel": "Broke",
+     "channel_id": "UCJaFuhqmVo-3cfSIEiVV6bg",
+     "subs": 469000
+    },
+    {
+     "id": "ewZx0bnBb30",
+     "title": "Backrooms - Everything Must Go",
+     "views": 6098654,
+     "minutes": 16.1,
+     "channel": "Kane Pixels",
+     "channel_id": "UC8X4WT5_lUXqMjeN8bGFk9w",
+     "subs": 3730000
+    },
+    {
+     "id": "ezC0Z4S0I94",
+     "title": "The Backrooms: A Frontier of Fear -  Kane Pixels\u2019 Series & Movie Theories & Analysis",
+     "views": 5010050,
+     "minutes": 201.6,
+     "channel": "Wendigoon",
+     "channel_id": "UC3cpN6gcJQqcCM6mxRUo_dA",
+     "subs": 4760000
+    },
+    {
+     "id": "22a-Q2Q5X_4",
+     "title": "Final Fight Scene | BACKROOMS (2026) Movie CLIP 4K",
+     "views": 5048741,
+     "minutes": 8.3,
+     "channel": "JoBlo Movie Clips",
+     "channel_id": "UC6LDwTYRfjQwkakw5R95OyA",
+     "subs": 8930000
+    },
+    {
+     "id": "-GSyzo-94jE",
+     "title": "Is The Backrooms Movie Any Good",
+     "views": 3542644,
+     "minutes": 15.3,
+     "channel": "penguinz0",
+     "channel_id": "UCq6VFHwMzcMXbuKyG7SQYIg",
+     "subs": 18300000
+    },
+    {
+     "id": "31vFY3bX05Y",
+     "title": "The Backrooms Hate Situation",
+     "views": 3030905,
+     "minutes": 15.4,
+     "channel": "penguinz0",
+     "channel_id": "UCq6VFHwMzcMXbuKyG7SQYIg",
+     "subs": 18300000
+    },
+    {
+     "id": "OVa27sZ137s",
+     "title": "What are the BACKROOMS actually? | Story and Reflections",
+     "views": 3443145,
+     "minutes": 31.4,
+     "channel": "Farid Dieck",
+     "channel_id": "UC83J3suUsNnOacIkqOyKvhw",
+     "subs": 13900000
+    },
+    {
+     "id": "2xkXvYefscM",
+     "title": "\"Backrooms Movie\" Recap Cartoon",
+     "views": 2848866,
+     "minutes": 8.8,
+     "channel": "Hrundik",
+     "channel_id": "UCs5qMHEZjDpNa3WZFhHYU4Q",
+     "subs": 16600
+    },
+    {
+     "id": "YT1upwKW3f8",
+     "title": "Backrooms (2026) KILL COUNT",
+     "views": 4237961,
+     "minutes": 29.6,
+     "channel": "Dead Meat",
+     "channel_id": "UC2IYWWifoIht9T47z1Z5lJw",
+     "subs": 7080000
+    },
+    {
+     "id": "aUuWobg_R0Q",
+     "title": "Backrooms Absolutely Humiliates Modern Hollywood",
+     "views": 2388166,
+     "minutes": 7.2,
+     "channel": "The Critical Drinker",
+     "channel_id": "UCSJPFQdZwrOutnmSFYtbstA",
+     "subs": 2520000
+    },
+    {
+     "id": "eIWI-uptjRk",
+     "title": "The Backrooms Movie Analysis - The Monsters We Make",
+     "views": 2467840,
+     "minutes": 109.9,
+     "channel": "Wendigoon",
+     "channel_id": "UC3cpN6gcJQqcCM6mxRUo_dA",
+     "subs": 4760000
+    },
+    {
+     "id": "7Vnol6hT54I",
+     "title": "Film Theory: The Backrooms is Your WORST Nightmare",
+     "views": 2194724,
+     "minutes": 20.7,
+     "channel": "The Film Theorists",
+     "channel_id": "UC3sznuotAs2ohg_U__Jzj_Q",
+     "subs": 13400000
+    }
+   ],
+   "month": [
+    {
+     "id": "_UJDuOcFugQ",
+     "title": "The Secret Plot Twist In The Backrooms Movie",
+     "views": 976995,
+     "minutes": 28.3,
+     "channel": "Pheyden",
+     "channel_id": "UC6VClsgYGVOmExCotKuVeOg"
+    },
+    {
+     "id": "9Tume_pe2dI",
+     "title": "How To Beat THE HOSPITAL BACKROOMS in \"Infirmary\"",
+     "views": 650472,
+     "minutes": 32.6,
+     "channel": "How To Beat",
+     "channel_id": "UCfcQPMZg4tNk6tKUTHbAr0g"
+    },
+    {
+     "id": "YsAXrRcfyRo",
+     "title": "I Can't Stop Thinking About Backrooms",
+     "views": 434300,
+     "minutes": 49.5,
+     "channel": "WhittyGuy",
+     "channel_id": "UCoeaFjHnnOFhN5v_tPV7djw"
+    },
+    {
+     "id": "VXeQnLER0kM",
+     "title": "Explaining the Various Difficulty Classes in the Backrooms",
+     "views": 146755,
+     "minutes": 10.3,
+     "channel": "Med Dreamcore",
+     "channel_id": "UCxK-JP7q-KbCHKN7WoWRLMQ"
+    },
+    {
+     "id": "G9hVsGvYnUY",
+     "title": "The Backrooms \"Code Rot\" Explained",
+     "views": 121604,
+     "minutes": 14.4,
+     "channel": "Broogli",
+     "channel_id": "UC9Gt9zg0vsmh-21zwVN5epQ"
+    },
+    {
+     "id": "DUfxRgjnoSY",
+     "title": "THE BIGGEST MYSTERY OF BACKROOMS: FOUND FOOTAGE 3",
+     "views": 83744,
+     "minutes": 20.8,
+     "channel": "Drew115",
+     "channel_id": "UCUWH1WW3R6ij25wAzrKafkQ"
+    }
+   ]
+  },
+  "celeste": {
+   "query": "mary celeste ghost ship",
+   "over_1m": 3,
+   "best": 5598614,
+   "median": 171802,
+   "year_over_300k": 1,
+   "year_best": 419498,
+   "small_wins": 2,
+   "small_best": 419498,
+   "month_over_50k": 1,
+   "month_uploads": 23,
+   "all": [
+    {
+     "id": "dew4ZrTnMeE",
+     "title": "Ghost Ship Mary Celeste: The 150 Year Mystery",
+     "views": 3840303,
+     "minutes": 51.3,
+     "channel": "Part-Time Explorer",
+     "channel_id": "UC3l-MBGanXHD3UKJtkaQSAw"
+    },
+    {
+     "id": "687tBNS3hAk",
+     "title": "What most likely happened to the crew of ghost ship Mary Celeste",
+     "views": 71242,
+     "minutes": 15.2,
+     "channel": "Bad Things: True Crime",
+     "channel_id": "UCU1T3AMYHRBxWYhSewDDMjA"
+    },
+    {
+     "id": "K9BLkYyzUzU",
+     "title": "The Real Reason The Mary Celeste Became A Ghost Ship | Expedition Files",
+     "views": 71704,
+     "minutes": 8.7,
+     "channel": "Discovery UK",
+     "channel_id": "UC9cGX5x0_EXkdfmWlvPbu3g"
+    },
+    {
+     "id": "BuxstP3S1nU",
+     "title": "The Mary Celeste Ghost Ship Mystery Finally Solved - After 154 Years",
+     "views": 173032,
+     "minutes": 11.3,
+     "channel": "First Humans ",
+     "channel_id": "UCAksyQw6LlPRw-rYhEPADMA"
+    },
+    {
+     "id": "akzEcucvHNE",
+     "title": "They Found a Ghost Ship Still Sailing. 154 Years Later, We May Know Why Everyone Vanished.",
+     "views": 906049,
+     "minutes": 91.0,
+     "channel": "Brew",
+     "channel_id": "UCVQGtUcRjHTQLTTu-5s9_4Q"
+    },
+    {
+     "id": "6EPR4Ux-U6k",
+     "title": "The Maritime Mystery Of The Mary Celeste",
+     "views": 5598614,
+     "minutes": 23.6,
+     "channel": "BuzzFeed Unsolved Network",
+     "channel_id": "UCKijjvu6bN1c-ZHVwR7-5WA"
+    },
+    {
+     "id": "AaHMRI2N3z0",
+     "title": "Full Documentary: The Ghost Ship That Still Haunts The Seas",
+     "views": 14836,
+     "minutes": 30.9,
+     "channel": "History In Depth",
+     "channel_id": "UCVoivV9sxk6RZNOJIuOisag"
+    },
+    {
+     "id": "QQfGi7BNmIY",
+     "title": "The Mary Celeste | The Greatest Ghost Ship Mystery Ever Told | Maritime History",
+     "views": 63932,
+     "minutes": 91.8,
+     "channel": "Bedtime & Historian ",
+     "channel_id": "UC6LYB8YhQKo2H6EK3q6U6kw"
+    }
+   ],
+   "year": [
+    {
+     "id": "up7UjjwXYK0",
+     "title": "MARY CELESTE: THE GHOST SHIP IS REAL!",
+     "views": 171801,
+     "minutes": 12.0,
+     "channel": "Ei Nerd",
+     "channel_id": "UCt_4wzTQqmcUvemNkeO0plA",
+     "subs": 14700000
+    },
+    {
+     "id": "3qgixefjwjc",
+     "title": "The ship that has been scaring us for 150 years | Mary Celeste Ghost Ship Mystery | Hindi Horror ...",
+     "views": 129096,
+     "minutes": 22.0,
+     "channel": "Deep Sea Rahasya",
+     "channel_id": "UC1o-cy5USYLx9KigpUi6ABg",
+     "subs": 233000
+    },
+    {
+     "id": "lCRQnuFP4yQ",
+     "title": "The True History of the Mary Celeste Ghost Ship That Shocked the World",
+     "views": 419498,
+     "minutes": 19.8,
+     "channel": "Neutrix Vision \u0d2e\u0d32\u0d2f\u0d3e\u0d33\u0d02",
+     "channel_id": "UCEZGJH3D1HoGIaIFf8HUr0g",
+     "subs": 13000
+    },
+    {
+     "id": "dmK2ba7Bgh0",
+     "title": "EXPLAINED: What Really Happened to the Mary Celeste",
+     "views": 77280,
+     "minutes": 26.4,
+     "channel": "FORGOTTEN HISTORY",
+     "channel_id": "UCJ5kKhnQUbZmABUeJJvj9aw",
+     "subs": null
+    },
+    {
+     "id": "K9BLkYyzUzU",
+     "title": "The Real Reason The Mary Celeste Became A Ghost Ship | Expedition Files",
+     "views": 71704,
+     "minutes": 8.7,
+     "channel": "Discovery UK",
+     "channel_id": "UC9cGX5x0_EXkdfmWlvPbu3g",
+     "subs": null
+    },
+    {
+     "id": "BuxstP3S1nU",
+     "title": "The Mary Celeste Ghost Ship Mystery Finally Solved - After 154 Years",
+     "views": 173032,
+     "minutes": 11.3,
+     "channel": "First Humans ",
+     "channel_id": "UCAksyQw6LlPRw-rYhEPADMA",
+     "subs": 51100
+    },
+    {
+     "id": "QQfGi7BNmIY",
+     "title": "The Mary Celeste | The Greatest Ghost Ship Mystery Ever Told | Maritime History",
+     "views": 63926,
+     "minutes": 91.8,
+     "channel": "Bedtime & Historian ",
+     "channel_id": "UC6LYB8YhQKo2H6EK3q6U6kw",
+     "subs": null
+    },
+    {
+     "id": "fpiHRwMOdPk",
+     "title": "Mystery Of The Ghost Ship: Mary Celeste |\u00a0After Dark",
+     "views": 25377,
+     "minutes": 37.5,
+     "channel": "After Dark: Myths, Misdeeds and the Paranormal",
+     "channel_id": "UChFUoJtrdzwqbERk8XI3stQ",
+     "subs": null
+    },
+    {
+     "id": "N_whas33Cdg",
+     "title": "The ship was found, no trace of the crew. Empty barrels may explain the mystery of the Mary Celeste",
+     "views": 31823,
+     "minutes": 30.9,
+     "channel": "naTemat",
+     "channel_id": "UCH5UB8PulkZ75fOHgcSGt2g",
+     "subs": null
+    },
+    {
+     "id": "BfXcHxA2j7o",
+     "title": "The Mary Celeste Mystery: The Ghost Ship Found Empty at Sea | Conspiracy Theories + Rain Sounds",
+     "views": 11863,
+     "minutes": 106.7,
+     "channel": "Sleep Theories",
+     "channel_id": "UCVmOv-b-SDTEZOKsMaTpLBQ",
+     "subs": null
+    },
+    {
+     "id": "utdSxtG9t5Y",
+     "title": "Australia's Real-Life Mary Celeste Mystery Is Disturbing ",
+     "views": 10902,
+     "minutes": 25.0,
+     "channel": "Oz Camper",
+     "channel_id": "UCk3I7fGI1FG3SkHERewSiSg",
+     "subs": null
+    },
+    {
+     "id": "MCTqHeLjxvY",
+     "title": "Ghost Ship Mary Celeste \u2014 History Ki Sabse Badi Unsolved Mystery ?| 2D DOCUMANTERY ",
+     "views": 2339,
+     "minutes": 12.1,
+     "channel": "Knowvox ",
+     "channel_id": "UCPowsYNEgCSj_O3fOBD-KDw",
+     "subs": null
+    }
+   ],
+   "month": [
+    {
+     "id": "BuxstP3S1nU",
+     "title": "The Mary Celeste Ghost Ship Mystery Finally Solved - After 154 Years",
+     "views": 173032,
+     "minutes": 11.3,
+     "channel": "First Humans ",
+     "channel_id": "UCAksyQw6LlPRw-rYhEPADMA"
+    },
+    {
+     "id": "N_whas33Cdg",
+     "title": "The ship was found, no trace of the crew. Empty barrels may explain the mystery of the Mary Celeste",
+     "views": 31823,
+     "minutes": 30.9,
+     "channel": "naTemat",
+     "channel_id": "UCH5UB8PulkZ75fOHgcSGt2g"
+    },
+    {
+     "id": "BfXcHxA2j7o",
+     "title": "The Mary Celeste Mystery: The Ghost Ship Found Empty at Sea | Conspiracy Theories + Rain Sounds",
+     "views": 11863,
+     "minutes": 106.7,
+     "channel": "Sleep Theories",
+     "channel_id": "UCVmOv-b-SDTEZOKsMaTpLBQ"
+    },
+    {
+     "id": "utdSxtG9t5Y",
+     "title": "Australia's Real-Life Mary Celeste Mystery Is Disturbing ",
+     "views": 10902,
+     "minutes": 25.0,
+     "channel": "Oz Camper",
+     "channel_id": "UCk3I7fGI1FG3SkHERewSiSg"
+    },
+    {
+     "id": "iM7YOjhrG7k",
+     "title": "Mary Celeste: 10 People Suddenly Disappeared! Ship Found, But Where Did They Go? | Mysterious Truth",
+     "views": 956,
+     "minutes": 19.1,
+     "channel": "Words Khoj",
+     "channel_id": "UC6NCytP0cPBSQkHODmzlPXw"
+    },
+    {
+     "id": "xiM5d9nTpwU",
+     "title": "The Ghost Ship Mary Celeste Mystery | 10 People Vanished Without a Trace!",
+     "views": 842,
+     "minutes": 4.6,
+     "channel": "HistoryVault X",
+     "channel_id": "UCMw_pu-JLEOEk2gXlbNxxWQ"
+    }
+   ]
+  },
+  "mona": {
+   "query": "mona lisa stolen",
+   "over_1m": 4,
+   "best": 10829576,
+   "median": 41590,
+   "year_over_300k": 0,
+   "year_best": 243218,
+   "small_wins": 0,
+   "small_best": 0,
+   "month_over_50k": 1,
+   "month_uploads": 21,
+   "all": [
+    {
+     "id": "wkrpMtMZS0M",
+     "title": "The Theft of the Mona Lisa | History's Greatest Mysteries (S4)",
+     "views": 20419,
+     "minutes": 10.2,
+     "channel": "HISTORY",
+     "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ"
+    },
+    {
+     "id": "h0ZMhhquL8c",
+     "title": "The Greatest Art Heist In History",
+     "views": 4936694,
+     "minutes": 9.4,
+     "channel": "Primal Space",
+     "channel_id": "UClZbmi9JzfnB2CEb0fG8iew"
+    },
+    {
+     "id": "uYsPSL5XkV4",
+     "title": "Stealing the Mona Lisa - Art Theft of the Century - Full Documentary",
+     "views": 38526,
+     "minutes": 45.3,
+     "channel": "Wisdom Land",
+     "channel_id": "UCilFyTpjZYkQMtOdmcvUnrA"
+    },
+    {
+     "id": "HEfaVVC-Ang",
+     "title": "Mona Lisa is Missing - The Man Who Stole The Masterpiece | Full documentary - by Joe Medeiros (2013)",
+     "views": 19347,
+     "minutes": 86.3,
+     "channel": "First Hand Films",
+     "channel_id": "UCMhk7m_DuZLjByRqNfvVOXw"
+    },
+    {
+     "id": "QMXPjfq46Fk",
+     "title": "The Astonishing Theft of The Mona Lisa",
+     "views": 154037,
+     "minutes": 14.2,
+     "channel": "BuzzFeed Unsolved Network",
+     "channel_id": "UCKijjvu6bN1c-ZHVwR7-5WA"
+    },
+    {
+     "id": "a51n70HPDPI",
+     "title": "The Day Mona Lisa Disappeared!",
+     "views": 9740447,
+     "minutes": 13.1,
+     "channel": "Jamy - Epicurieux",
+     "channel_id": "UCG9G2dyRv04FDSH1FSYuLBg"
+    },
+    {
+     "id": "M5iBVUiZSeU",
+     "title": "The Mona Lisa Is Gone, and Every Clue Points to One Country",
+     "views": 51193,
+     "minutes": 10.3,
+     "channel": "EvoMaps",
+     "channel_id": "UCVt3Yg2wxUHNRE-a3LcgN9g"
+    },
+    {
+     "id": "F_BxNpvKBno",
+     "title": "The Man who stole the Mona Lisa... and hid it for 2 years !",
+     "views": 44655,
+     "minutes": 86.3,
+     "channel": "Best Documentary",
+     "channel_id": "UCmOCpBKeoBPp-HwarhIBA2g"
+    }
+   ],
+   "year": [
+    {
+     "id": "fvJqHdkLVaw",
+     "title": "[Miniforce Super Cops] \ud83d\udea8 Ep.05 Stolen Mona Lisa!",
+     "views": 243218,
+     "minutes": 11.7,
+     "channel": "MiniforceTV",
+     "channel_id": "UCmElsfgN0WY4ycwKHKWbTyg",
+     "subs": 5260000
+    },
+    {
+     "id": "M5iBVUiZSeU",
+     "title": "The Mona Lisa Is Gone, and Every Clue Points to One Country",
+     "views": 51193,
+     "minutes": 10.3,
+     "channel": "EvoMaps",
+     "channel_id": "UCVt3Yg2wxUHNRE-a3LcgN9g",
+     "subs": null
+    },
+    {
+     "id": "eiylpjr-bnI",
+     "title": "Mona In Paris - The Theft of Mona Lisa from the Louvre in Paris - cinematic pop video by Lynda Law",
+     "views": 55636,
+     "minutes": 5.6,
+     "channel": "LYNDA LAW | Singer \u2022 Songwriter \u2022 Radio Show Host",
+     "channel_id": "UCg1Vu3JSgjI_FdWv2GiGqAw",
+     "subs": null
+    },
+    {
+     "id": "nD3ceLmV_i0",
+     "title": "The Day the Mona Lisa Was Stolen\ud83d\udd75\ufe0f\u200d\u2642\ufe0f| True Listen & Learn English Story (B1\u2013C1) | With Questions",
+     "views": 21290,
+     "minutes": 11.2,
+     "channel": "Confident English with Kirsty",
+     "channel_id": "UC2nc2XFaVKoyQuk5RIA2lmw",
+     "subs": null
+    },
+    {
+     "id": "wkrpMtMZS0M",
+     "title": "The Theft of the Mona Lisa | History's Greatest Mysteries (S4)",
+     "views": 20419,
+     "minutes": 10.2,
+     "channel": "HISTORY",
+     "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
+     "subs": null
+    },
+    {
+     "id": "c0V_T9lH07w",
+     "title": "Vincenzo Peruggia: The Louvre Employee Who Stole The Mona Lisa",
+     "views": 11113,
+     "minutes": 85.9,
+     "channel": "Timeline - World History Documentaries",
+     "channel_id": "UC88lvyJe7aHZmcvzvubDFRg",
+     "subs": null
+    },
+    {
+     "id": "ZPBcpsbcQ5c",
+     "title": "They STOLE the MONA LISA and NOBODY NOTICED | Documentary",
+     "views": 22671,
+     "minutes": 10.9,
+     "channel": "Roberto Mtz",
+     "channel_id": "UCuyJTl3mDfdolxll5EIHejQ",
+     "subs": null
+    },
+    {
+     "id": "TZWg_LPqlJ8",
+     "title": "Who Stole the Mona Lisa? 12 Countries Are Suspects \ud83d\udd75\ufe0f Countryballs Mystery",
+     "views": 5652,
+     "minutes": 8.7,
+     "channel": "Bo Arena",
+     "channel_id": "UCZu1DgmU2zAFyNHsEwlIISQ",
+     "subs": null
+    },
+    {
+     "id": "VtZuGBQfQEk",
+     "title": "Who STOLE the Mona Lisa? 195 Suspects (Map Animation)",
+     "views": 6435,
+     "minutes": 17.0,
+     "channel": "Studded Planet",
+     "channel_id": "UCqPPYZhKLhAbsFojEvxfj0g",
+     "subs": null
+    },
+    {
+     "id": "4ffUVA3GosQ",
+     "title": "How Did the Mona Lisa Vanish for Two Years? \u2b50",
+     "views": 4236,
+     "minutes": 7.4,
+     "channel": "How They Got Caught \u2b50",
+     "channel_id": "UCMZys-lxjqEqmjAv83qQhjQ",
+     "subs": null
+    },
+    {
+     "id": "RhLzCAr8vfg",
+     "title": "How A Man Stole The Mona Lisa",
+     "views": 4070,
+     "minutes": 15.2,
+     "channel": "If You Wonder",
+     "channel_id": "UC_1kB0ZBdBYJ6M4kKWAHf4g",
+     "subs": null
+    },
+    {
+     "id": "t7Mp9b3sJFM",
+     "title": "The Louvre Heist of 1911 \u2014 The Theft of the Mona Lisa",
+     "views": 2970,
+     "minutes": 8.7,
+     "channel": "jayo.mp4",
+     "channel_id": "UCGWQ8FX0yf4SPlfE71Tymfg",
+     "subs": null
+    }
+   ],
+   "month": [
+    {
+     "id": "e3LIKJ-C8D8",
+     "title": "NEW Miniforce SUPER COPS \ud83d\udea8 Ep.05 The Mona Lisa Gets Stolen!",
+     "views": 13157,
+     "minutes": 11.7,
+     "channel": "Kids Pang TV English",
+     "channel_id": "UC6g-AGl050h6BBxnbKephSg"
+    },
+    {
+     "id": "ZPBcpsbcQ5c",
+     "title": "They STOLE the MONA LISA and NOBODY NOTICED | Documentary",
+     "views": 22673,
+     "minutes": 10.9,
+     "channel": "Roberto Mtz",
+     "channel_id": "UCuyJTl3mDfdolxll5EIHejQ"
+    },
+    {
+     "id": "TZWg_LPqlJ8",
+     "title": "Who Stole the Mona Lisa? 12 Countries Are Suspects \ud83d\udd75\ufe0f Countryballs Mystery",
+     "views": 5652,
+     "minutes": 8.7,
+     "channel": "Bo Arena",
+     "channel_id": "UCZu1DgmU2zAFyNHsEwlIISQ"
+    },
+    {
+     "id": "EExFhApNFYY",
+     "title": "Why Is the Mona Lisa So Famous?",
+     "views": 10821,
+     "minutes": 6.8,
+     "channel": "Johnny Facts",
+     "channel_id": "UCYugZsVL7jMyJOy9Htp4mnQ"
+    },
+    {
+     "id": "VtZuGBQfQEk",
+     "title": "Who STOLE the Mona Lisa? 195 Suspects (Map Animation)",
+     "views": 6420,
+     "minutes": 17.0,
+     "channel": "Studded Planet",
+     "channel_id": "UCqPPYZhKLhAbsFojEvxfj0g"
+    },
+    {
+     "id": "4ffUVA3GosQ",
+     "title": "How Did the Mona Lisa Vanish for Two Years? \u2b50",
+     "views": 4236,
+     "minutes": 7.4,
+     "channel": "How They Got Caught \u2b50",
+     "channel_id": "UCMZys-lxjqEqmjAv83qQhjQ"
+    }
+   ]
+  },
+  "mckinnon": {
+   "query": "gary mckinnon hacker ufo",
+   "over_1m": 0,
+   "best": 928759,
+   "median": 53193,
+   "year_over_300k": 7,
+   "year_best": 1047655,
+   "small_wins": 1,
+   "small_best": 461038,
+   "month_over_50k": 2,
+   "month_uploads": 15,
+   "all": [
+    {
+     "id": "_SOTGFj7BwI",
+     "title": "UFO Hacker Shares New Secrets | Gary McKinnon",
+     "views": 76737,
+     "minutes": 50.0,
+     "channel": "Tim Ventura",
+     "channel_id": "UCl1ewEFZwBOTU2I_f0XiSUA"
+    },
+    {
+     "id": "-6oDCuf3Pkk",
+     "title": "NASA Hacker: \"I Found Photos of UFOs!\"",
+     "views": 883710,
+     "minutes": 35.1,
+     "channel": "Jesse Michels Clips",
+     "channel_id": "UC8ZKTXN9trt5dhixz6b6l6w"
+    },
+    {
+     "id": "8_1DuqeU8hw",
+     "title": "Gary Mckinnon: The Hacker Who Found UFOs",
+     "views": 928759,
+     "minutes": 24.5,
+     "channel": "Thinker",
+     "channel_id": "UCn_xRMpw1ifOpVNN3AI3gVQ"
+    },
+    {
+     "id": "pbQg5P5qGhI",
+     "title": "\u201cI Found a List of Non-Terrestrial Officers\u201d \u2014 Gary McKinnon",
+     "views": 90572,
+     "minutes": 15.6,
+     "channel": "Jesse Michels Clips",
+     "channel_id": "UC8ZKTXN9trt5dhixz6b6l6w"
+    },
+    {
+     "id": "ZMPc2hFn7Qw",
+     "title": "Gary McKinnon  The Hacker Who Broke Into NASA Searching for UFO Evidence",
+     "views": 40804,
+     "minutes": 27.2,
+     "channel": "Optic Expedition",
+     "channel_id": "UCJ1SxEaxrC5RTLs8OPq0iuQ"
+    },
+    {
+     "id": "kWQIRTV5XhU",
+     "title": "Gary McKinnon The Hacker Who Breached NASA Searching for UFO Evidence",
+     "views": 1267,
+     "minutes": 29.3,
+     "channel": "Ancient Nexus",
+     "channel_id": "UCfa3eJaZdkiqdHvFZfm_lcQ"
+    },
+    {
+     "id": "yJsP7dmZsjg",
+     "title": "The UFO Hacker \u2013 The Unbelievable Story of Gary McKinnon",
+     "views": 7778,
+     "minutes": 7.4,
+     "channel": "astris",
+     "channel_id": "UCapd-epIfx73sgVRLiu0kdQ"
+    },
+    {
+     "id": "kr0oP3uA4jw",
+     "title": "UFO Hacker Gary McKinnon being interviewed about the NASA Hack",
+     "views": 532,
+     "minutes": 16.4,
+     "channel": "Best Ufo Sightings",
+     "channel_id": "UCrlNQVDGhTJ20N55jXDD9_g"
+    }
+   ],
+   "year": [
+    {
+     "id": "2ttdlCa5ZCI",
+     "title": "Meet The Hacker That Found NASA's Secret Space Program [SHOCKING]",
+     "views": 741719,
+     "minutes": 126.8,
+     "channel": "Jesse Michels",
+     "channel_id": "UCuG2KzrIMe3qoNcuDVpwnXw",
+     "subs": 811000
+    },
+    {
+     "id": "3WKH14bsdbU",
+     "title": "THE TRUE STORY OF THE ALIEN HACKER WHO HACKED THE ENTIRE USA.",
+     "views": 749381,
+     "minutes": 21.3,
+     "channel": "Baso",
+     "channel_id": "UC7WmfNw7BuJjkjV4hE2Edhg",
+     "subs": 669000
+    },
+    {
+     "id": "WyLRb7KI1Bk",
+     "title": "The Hacker Who Saw UFOs",
+     "views": 1047655,
+     "minutes": 28.4,
+     "channel": "Blackfiles",
+     "channel_id": "UCVVTthHLGBuNeKf5z6jGV2A",
+     "subs": 471000
+    },
+    {
+     "id": "v8pzP1SwEtU",
+     "title": "The Hacker Who Found UFOs",
+     "views": 533404,
+     "minutes": 30.7,
+     "channel": "Hardisk",
+     "channel_id": "UCA6rJQnIFgQOcjO-xtNV7lg",
+     "subs": 833000
+    },
+    {
+     "id": "-6oDCuf3Pkk",
+     "title": "NASA Hacker: \"I Found Photos of UFOs!\"",
+     "views": 883710,
+     "minutes": 35.1,
+     "channel": "Jesse Michels Clips",
+     "channel_id": "UC8ZKTXN9trt5dhixz6b6l6w",
+     "subs": 170000
+    },
+    {
+     "id": "6Ka4l7jdeQw",
+     "title": "The Most Dangerous File the Hacker Found on NASA Servers... (Aliens?!) \ud83d\udef8",
+     "views": 260814,
+     "minutes": 36.3,
+     "channel": "D7MAN l \u062f\u062d\u0645\u0627\u0646",
+     "channel_id": "UCTvzfWsSAHCM-cGx0_mQ4Lw",
+     "subs": 531000
+    },
+    {
+     "id": "4ZzjeGFPl1M",
+     "title": "The hacker who broke into the secret side of NASA and the PENTAGON | Gary McKinnon",
+     "views": 461038,
+     "minutes": 19.7,
+     "channel": "PeriodistaNoSoy",
+     "channel_id": "UCBmjfpJNUP64_ROMYHGI3Bg",
+     "subs": 16900
+    },
+    {
+     "id": "DgPxcCwvxvY",
+     "title": "NASA Hacker Who Found the Navy's SECRET Space Fleet!",
+     "views": 397762,
+     "minutes": 15.6,
+     "channel": "Jesse Michels Clips",
+     "channel_id": "UC8ZKTXN9trt5dhixz6b6l6w",
+     "subs": 170000
+    },
+    {
+     "id": "89MAQ7z8f70",
+     "title": "The Hacker Who Discovered UFOs Exist + Where are the aliens? \ud83d\udcfa Carola Reaction",
+     "views": 135896,
+     "minutes": 66.1,
+     "channel": "Carola VODS",
+     "channel_id": "UCDx7LCM63q77nrthdNbb4qg",
+     "subs": 124000
+    },
+    {
+     "id": "bU3GRARulhY",
+     "title": "The Hacker Who Saw the Alien Ship on NASA Servers",
+     "views": 189400,
+     "minutes": 17.1,
+     "channel": "Omega Click ",
+     "channel_id": "UCLrgUeP56dUPUwp4vCy6RIQ",
+     "subs": 345000
+    },
+    {
+     "id": "Bc9-ylRuHrw",
+     "title": "What a NASA Hacker Claims He Saw in Its Photo Files | Jay Anderson",
+     "views": 119314,
+     "minutes": 9.8,
+     "channel": "Danny Jones Clips",
+     "channel_id": "UCQ_piSR8gm-TfHZcDWOJciA",
+     "subs": 734000
+    },
+    {
+     "id": "J1nj8KiO9nk",
+     "title": "The hacker who found UFOs and talked about them\u2026",
+     "views": 42669,
+     "minutes": 11.0,
+     "channel": "Fatos Desconhecidos",
+     "channel_id": "UCbAiIkPobUFy71zlmwVw3jw",
+     "subs": null
+    }
+   ],
+   "month": [
+    {
+     "id": "-6oDCuf3Pkk",
+     "title": "NASA Hacker: \"I Found Photos of UFOs!\"",
+     "views": 883710,
+     "minutes": 35.1,
+     "channel": "Jesse Michels Clips",
+     "channel_id": "UC8ZKTXN9trt5dhixz6b6l6w"
+    },
+    {
+     "id": "DgPxcCwvxvY",
+     "title": "NASA Hacker Who Found the Navy's SECRET Space Fleet!",
+     "views": 397762,
+     "minutes": 15.6,
+     "channel": "Jesse Michels Clips",
+     "channel_id": "UC8ZKTXN9trt5dhixz6b6l6w"
+    },
+    {
+     "id": "SLIDtqgKNSQ",
+     "title": "This Hacker Saw a UFO on NASA Computers and Revealed What Was on the Screen",
+     "views": 4838,
+     "minutes": 28.8,
+     "channel": "Terra Incognita",
+     "channel_id": "UCdsfUF8eIZpTKxQt7I3ObpA"
+    },
+    {
+     "id": "LGF08-2L-ac",
+     "title": "The Hacker Who Revealed UFO Secrets    -   Millennium 3 in the Arctic",
+     "views": 4198,
+     "minutes": 104.0,
+     "channel": "Milenio 3 - En el \u00c1rtico",
+     "channel_id": "UCBMnEsGyEZmCUUvJGMC4hMQ"
+    },
+    {
+     "id": "ET4PdMm5jLo",
+     "title": "The Hacker Who Saw Too Much",
+     "views": 2443,
+     "minutes": 67.9,
+     "channel": "VOIDLINE",
+     "channel_id": "UCq54YvqBpFIyTa2J2zWS-FA"
+    },
+    {
+     "id": "A0eSBnwi2Lk",
+     "title": "HACKER-KII JABSADAY MILATARIGA MAREYKANKA : MA RUNBAA IN NASA UFO HEYSO?",
+     "views": 1787,
+     "minutes": 12.8,
+     "channel": "Mohamed Sanka",
+     "channel_id": "UCDg2TkZ3sU--kT3WlmD8uVQ"
+    }
+   ]
+  }
+ },
+ "wide": {
+  "troy": {
+   "query": "troy heinrich schliemann gold treasure",
+   "over_1m": 0,
+   "best": 223307,
+   "median": 29,
+   "year_over_300k": 0,
+   "year_best": 118433,
+   "month_over_50k": 0,
+   "month_uploads": 19
+  },
+  "mona": {
+   "query": "mona lisa stolen heist 1911",
+   "over_1m": 1,
+   "best": 4936694,
+   "median": 28,
+   "year_over_300k": 0,
+   "year_best": 20419,
+   "month_over_50k": 0,
+   "month_uploads": 21
+  },
+  "backrooms": {
+   "query": "backrooms real location origin documentary",
+   "over_1m": 11,
+   "best": 10482549,
+   "median": 1066277,
+   "year_over_300k": 5,
+   "year_best": 3202937,
+   "month_over_50k": 0,
+   "month_uploads": 9
+  },
+  "gta": {
+   "query": "gta 6 hacker teenager leak story",
+   "over_1m": 1,
+   "best": 2200965,
+   "median": 210,
+   "year_over_300k": 3,
+   "year_best": 788485,
+   "month_over_50k": 2,
+   "month_uploads": 24
+  },
+  "nvidia": {
+   "query": "nvidia chip smuggling china",
+   "over_1m": 1,
+   "best": 3919695,
+   "median": 24950,
+   "year_over_300k": 20,
+   "year_best": 13038422,
+   "month_over_50k": 21,
+   "month_uploads": 21
+  },
+  "worldcup": {
+   "query": "world cup trophy stolen dog pickles",
+   "over_1m": 0,
+   "best": 17215,
+   "median": 21,
+   "year_over_300k": 0,
+   "year_best": 59674,
+   "month_over_50k": 1,
+   "month_uploads": 20
+  },
+  "leeson": {
+   "query": "nick leeson barings bank collapse",
+   "over_1m": 2,
+   "best": 4276532,
+   "median": 14191,
+   "year_over_300k": 1,
+   "year_best": 535242,
+   "month_over_50k": 0,
+   "month_uploads": 21
+  },
+  "goldheist": {
+   "query": "toronto airport gold heist",
+   "over_1m": 2,
+   "best": 1434626,
+   "median": 1527,
+   "year_over_300k": 2,
+   "year_best": 1069315,
+   "month_over_50k": 1,
+   "month_uploads": 21
+  },
+  "eiffel": {
+   "query": "man who sold the eiffel tower",
+   "over_1m": 1,
+   "best": 1371371,
+   "median": 97,
+   "year_over_300k": 0,
+   "year_best": 231131,
+   "month_over_50k": 0,
+   "month_uploads": 21
+  },
+  "alcatraz": {
+   "query": "alcatraz escape 1962",
+   "over_1m": 7,
+   "best": 17276283,
+   "median": 463699,
+   "year_over_300k": 14,
+   "year_best": 2617498,
+   "month_over_50k": 4,
+   "month_uploads": 22
+  },
+  "titanic": {
+   "query": "titanic untold story survivor",
+   "over_1m": 9,
+   "best": 14390248,
+   "median": 286848,
+   "year_over_300k": 2,
+   "year_best": 1324002,
+   "month_over_50k": 0,
+   "month_uploads": 14
+  },
+  "dbcooper": {
+   "query": "db cooper hijacker mystery",
+   "over_1m": 8,
+   "best": 27920807,
+   "median": 268706,
+   "year_over_300k": 5,
+   "year_best": 1020337,
+   "month_over_50k": 4,
+   "month_uploads": 24
+  },
+  "antwerp": {
+   "query": "antwerp diamond heist",
+   "over_1m": 3,
+   "best": 3393030,
+   "median": 134203,
+   "year_over_300k": 1,
+   "year_best": 355717,
+   "month_over_50k": 0,
+   "month_uploads": 24
+  },
+  "louvre25": {
+   "query": "louvre heist 2025 jewels",
+   "over_1m": 0,
+   "best": 772053,
+   "median": 5816,
+   "year_over_300k": 0,
+   "year_best": 38998,
+   "month_over_50k": 0,
+   "month_uploads": 23
+  },
+  "concorde": {
+   "query": "concorde rise and fall",
+   "over_1m": 3,
+   "best": 18007107,
+   "median": 284,
+   "year_over_300k": 2,
+   "year_best": 1361163,
+   "month_over_50k": 0,
+   "month_uploads": 24
+  },
+  "kodak": {
+   "query": "kodak collapse digital camera",
+   "over_1m": 0,
+   "best": 695742,
+   "median": 28,
+   "year_over_300k": 2,
+   "year_best": 329694,
+   "month_over_50k": 0,
+   "month_uploads": 25
+  },
+  "blockbuster": {
+   "query": "blockbuster fall netflix",
+   "over_1m": 2,
+   "best": 2129156,
+   "median": 909,
+   "year_over_300k": 3,
+   "year_best": 4756867,
+   "month_over_50k": 0,
+   "month_uploads": 25
+  },
+  "nokia": {
+   "query": "nokia rise and fall",
+   "over_1m": 4,
+   "best": 6976652,
+   "median": 334,
+   "year_over_300k": 6,
+   "year_best": 6976652,
+   "month_over_50k": 2,
+   "month_uploads": 23
+  },
+  "koepcke": {
+   "query": "girl fell from plane survived jungle juliane koepcke",
+   "over_1m": 6,
+   "best": 19940857,
+   "median": 100408,
+   "year_over_300k": 4,
+   "year_best": 2530789,
+   "month_over_50k": 0,
+   "month_uploads": 21
+  },
+  "poonlim": {
+   "query": "survived alone at sea raft days",
+   "over_1m": 3,
+   "best": 459749293,
+   "median": 170,
+   "year_over_300k": 22,
+   "year_best": 9034191,
+   "month_over_50k": 6,
+   "month_uploads": 23
+  },
+  "harrison": {
+   "query": "survived underwater air pocket sunken ship",
+   "over_1m": 2,
+   "best": 13208881,
+   "median": 349,
+   "year_over_300k": 0,
+   "year_best": 138503,
+   "month_over_50k": 0,
+   "month_uploads": 22
+  },
+  "earhart": {
+   "query": "amelia earhart plane found",
+   "over_1m": 4,
+   "best": 15494819,
+   "median": 261314,
+   "year_over_300k": 14,
+   "year_best": 4179182,
+   "month_over_50k": 5,
+   "month_uploads": 25
+  },
+  "tutankhamun": {
+   "query": "tutankhamun tomb discovery curse",
+   "over_1m": 5,
+   "best": 11466223,
+   "median": 138102,
+   "year_over_300k": 5,
+   "year_best": 13943445,
+   "month_over_50k": 3,
+   "month_uploads": 25
+  },
+  "pompeii": {
+   "query": "pompeii last day",
+   "over_1m": 2,
+   "best": 33459502,
+   "median": 4383,
+   "year_over_300k": 7,
+   "year_best": 11359505,
+   "month_over_50k": 3,
+   "month_uploads": 23
+  },
+  "pyramids": {
+   "query": "how the pyramids were built",
+   "over_1m": 16,
+   "best": 25521415,
+   "median": 3532152,
+   "year_over_300k": 15,
+   "year_best": 11383675,
+   "month_over_50k": 19,
+   "month_uploads": 24
+  },
+  "fortknox": {
+   "query": "fort knox gold missing",
+   "over_1m": 1,
+   "best": 1723413,
+   "median": 23332,
+   "year_over_300k": 0,
+   "year_best": 86961,
+   "month_over_50k": 0,
+   "month_uploads": 11
+  },
+  "gold": {
+   "query": "gold price why rising",
+   "over_1m": 0,
+   "best": 583156,
+   "median": 123976,
+   "year_over_300k": 14,
+   "year_best": 1185186,
+   "month_over_50k": 16,
+   "month_uploads": 17
+  },
+  "mcdonalds": {
+   "query": "mcdonalds monopoly scam",
+   "over_1m": 6,
+   "best": 4619535,
+   "median": 151296,
+   "year_over_300k": 1,
+   "year_best": 380427,
+   "month_over_50k": 3,
+   "month_uploads": 14
+  },
+  "pepsi": {
+   "query": "pepsi harrier jet",
+   "over_1m": 3,
+   "best": 2714498,
+   "median": 31940,
+   "year_over_300k": 2,
+   "year_best": 1698741,
+   "month_over_50k": 0,
+   "month_uploads": 20
+  },
+  "fakecountry": {
+   "query": "man who created fake country",
+   "over_1m": 5,
+   "best": 22230878,
+   "median": 151295,
+   "year_over_300k": 1,
+   "year_best": 451882,
+   "month_over_50k": 0,
+   "month_uploads": 21
+  },
+  "fyre": {
+   "query": "fyre festival fraud",
+   "over_1m": 3,
+   "best": 21159655,
+   "median": 119805,
+   "year_over_300k": 0,
+   "year_best": 130676,
+   "month_over_50k": 1,
+   "month_uploads": 18
+  },
+  "lottery": {
+   "query": "lottery winner who cheated system",
+   "over_1m": 8,
+   "best": 7919846,
+   "median": 812498,
+   "year_over_300k": 7,
+   "year_best": 1085157,
+   "month_over_50k": 6,
+   "month_uploads": 12
+  },
+  "escape": {
+   "query": "prison escape genius",
+   "over_1m": 6,
+   "best": 34975398,
+   "median": 82455,
+   "year_over_300k": 9,
+   "year_best": 2313914,
+   "month_over_50k": 3,
+   "month_uploads": 23
+  },
+  "imposter": {
+   "query": "fake doctor imposter who fooled everyone",
+   "over_1m": 8,
+   "best": 222577066,
+   "median": 28131,
+   "year_over_300k": 0,
+   "year_best": 23,
+   "month_over_50k": 0,
+   "month_uploads": 1
+  },
+  "submarine": {
+   "query": "kursk submarine rescue",
+   "over_1m": 6,
+   "best": 11337685,
+   "median": 222381,
+   "year_over_300k": 5,
+   "year_best": 924391,
+   "month_over_50k": 4,
+   "month_uploads": 20
+  },
+  "antarctica": {
+   "query": "shackleton endurance survived",
+   "over_1m": 3,
+   "best": 1655682,
+   "median": 97795,
+   "year_over_300k": 2,
+   "year_best": 1230112,
+   "month_over_50k": 0,
+   "month_uploads": 16
+  },
+  "odyssey": {
+   "query": "the odyssey real history odysseus",
+   "over_1m": 3,
+   "best": 9944932,
+   "median": 250327,
+   "year_over_300k": 18,
+   "year_best": 2150762,
+   "month_over_50k": 1,
+   "month_uploads": 24
+  },
+  "trojan": {
+   "query": "trojan war real story",
+   "over_1m": 7,
+   "best": 4340120,
+   "median": 464249,
+   "year_over_300k": 9,
+   "year_best": 2072242,
+   "month_over_50k": 0,
+   "month_uploads": 19
+  },
+  "mansa": {
+   "query": "mansa musa richest man",
+   "over_1m": 6,
+   "best": 10134628,
+   "median": 175489,
+   "year_over_300k": 4,
+   "year_best": 894374,
+   "month_over_50k": 0,
+   "month_uploads": 25
+  },
+  "rothschild": {
+   "query": "rothschild family history",
+   "over_1m": 9,
+   "best": 9369951,
+   "median": 689277,
+   "year_over_300k": 16,
+   "year_best": 1288586,
+   "month_over_50k": 4,
+   "month_uploads": 20
+  },
+  "lego": {
+   "query": "lego almost bankrupt",
+   "over_1m": 0,
+   "best": 89894,
+   "median": 80,
+   "year_over_300k": 0,
+   "year_best": 94242,
+   "month_over_50k": 0,
+   "month_uploads": 23
+  },
+  "nintendo": {
+   "query": "nintendo history rise",
+   "over_1m": 2,
+   "best": 1896316,
+   "median": 29418,
+   "year_over_300k": 6,
+   "year_best": 931115,
+   "month_over_50k": 1,
+   "month_uploads": 17
+  },
+  "ferrari": {
+   "query": "lamborghini ferrari revenge story",
+   "over_1m": 2,
+   "best": 3007416,
+   "median": 78,
+   "year_over_300k": 1,
+   "year_best": 1225879,
+   "month_over_50k": 0,
+   "month_uploads": 22
+  },
+  "redbull": {
+   "query": "red bull origin story",
+   "over_1m": 7,
+   "best": 9829293,
+   "median": 97226,
+   "year_over_300k": 10,
+   "year_best": 2017324,
+   "month_over_50k": 0,
+   "month_uploads": 23
+  },
+  "bitcoinpizza": {
+   "query": "lost bitcoin hard drive landfill",
+   "over_1m": 0,
+   "best": 404932,
+   "median": 99,
+   "year_over_300k": 0,
+   "year_best": 170703,
+   "month_over_50k": 2,
+   "month_uploads": 19
+  },
+  "silkroad": {
+   "query": "silk road ross ulbricht",
+   "over_1m": 5,
+   "best": 13711712,
+   "median": 69773,
+   "year_over_300k": 2,
+   "year_best": 3806194,
+   "month_over_50k": 4,
+   "month_uploads": 17
+  },
+  "wikileaks": {
+   "query": "hacker who hacked nasa ufo gary mckinnon",
+   "over_1m": 1,
+   "best": 1047655,
+   "median": 51475,
+   "year_over_300k": 10,
+   "year_best": 1047655,
+   "month_over_50k": 4,
+   "month_uploads": 23
+  },
+  "piratebay": {
+   "query": "pirate bay founders",
+   "over_1m": 2,
+   "best": 6331894,
+   "median": 1300,
+   "year_over_300k": 1,
+   "year_best": 620373,
+   "month_over_50k": 1,
+   "month_uploads": 13
+  },
+  "napster": {
+   "query": "napster shawn fanning",
+   "over_1m": 0,
+   "best": 135652,
+   "median": 962,
+   "year_over_300k": 0,
+   "year_best": 114385,
+   "month_over_50k": 0,
+   "month_uploads": 21
+  },
+  "counterfeit": {
+   "query": "counterfeiter printed perfect dollars",
+   "over_1m": 13,
+   "best": 10094333,
+   "median": 1021231,
+   "year_over_300k": 5,
+   "year_best": 2219621,
+   "month_over_50k": 0,
+   "month_uploads": 5
+  },
+  "mckinnon": {
+   "query": "gary mckinnon hacker nasa ufo",
+   "over_1m": 1,
+   "best": 1047655,
+   "median": 44518,
+   "year_over_300k": 10,
+   "year_best": 1047655,
+   "month_over_50k": 4,
+   "month_uploads": 21
+  },
+  "selbee": {
+   "query": "retired couple lottery loophole selbee",
+   "over_1m": 3,
+   "best": 3577863,
+   "median": 31,
+   "year_over_300k": 0,
+   "year_best": 166459,
+   "month_over_50k": 0,
+   "month_uploads": 21
+  },
+  "kane": {
+   "query": "kane parsons backrooms teenager a24",
+   "over_1m": 0,
+   "best": 550106,
+   "median": 58547,
+   "year_over_300k": 1,
+   "year_best": 1123614,
+   "month_over_50k": 0,
+   "month_uploads": 3
+  },
+  "alcatraz2": {
+   "query": "alcatraz escape fake heads anglin brothers",
+   "over_1m": 1,
+   "best": 5192592,
+   "median": 54,
+   "year_over_300k": 7,
+   "year_best": 1941733,
+   "month_over_50k": 1,
+   "month_uploads": 25
+  },
+  "adrift": {
+   "query": "man adrift pacific ocean 438 days",
+   "over_1m": 2,
+   "best": 9021451,
+   "median": 2743,
+   "year_over_300k": 2,
+   "year_best": 616535,
+   "month_over_50k": 2,
+   "month_uploads": 23
+  },
+  "fenn": {
+   "query": "forrest fenn treasure hidden gold",
+   "over_1m": 2,
+   "best": 9464675,
+   "median": 19104,
+   "year_over_300k": 0,
+   "year_best": 125835,
+   "month_over_50k": 0,
+   "month_uploads": 15
+  },
+  "sanjose": {
+   "query": "san jose shipwreck billion gold",
+   "over_1m": 1,
+   "best": 1610196,
+   "median": 1029,
+   "year_over_300k": 0,
+   "year_best": 251698,
+   "month_over_50k": 0,
+   "month_uploads": 22
+  },
+  "oak": {
+   "query": "oak island treasure",
+   "over_1m": 0,
+   "best": 755817,
+   "median": 68440,
+   "year_over_300k": 12,
+   "year_best": 1079705,
+   "month_over_50k": 15,
+   "month_uploads": 24
+  },
+  "nazigold": {
+   "query": "nazi gold train lost",
+   "over_1m": 2,
+   "best": 2582073,
+   "median": 96947,
+   "year_over_300k": 6,
+   "year_best": 2582073,
+   "month_over_50k": 0,
+   "month_uploads": 18
+  },
+  "roswell": {
+   "query": "roswell area 51 whistleblower",
+   "over_1m": 10,
+   "best": 11095241,
+   "median": 1452972,
+   "year_over_300k": 3,
+   "year_best": 1292792,
+   "month_over_50k": 0,
+   "month_uploads": 1
+  },
+  "malaysia": {
+   "query": "mh370 found search",
+   "over_1m": 1,
+   "best": 3423459,
+   "median": 195042,
+   "year_over_300k": 21,
+   "year_best": 3423459,
+   "month_over_50k": 23,
+   "month_uploads": 23
+  },
+  "flight19": {
+   "query": "bermuda triangle flight 19",
+   "over_1m": 5,
+   "best": 30424665,
+   "median": 69437,
+   "year_over_300k": 6,
+   "year_best": 1290973,
+   "month_over_50k": 3,
+   "month_uploads": 24
+  },
+  "skype": {
+   "query": "skype rise and fall",
+   "over_1m": 2,
+   "best": 1749978,
+   "median": 154,
+   "year_over_300k": 0,
+   "year_best": 140961,
+   "month_over_50k": 0,
+   "month_uploads": 15
+  },
+  "toysrus": {
+   "query": "toys r us collapse",
+   "over_1m": 3,
+   "best": 2825793,
+   "median": 174492,
+   "year_over_300k": 1,
+   "year_best": 526780,
+   "month_over_50k": 0,
+   "month_uploads": 21
+  },
+  "blackberry": {
+   "query": "blackberry rise and fall",
+   "over_1m": 5,
+   "best": 1952411,
+   "median": 14927,
+   "year_over_300k": 5,
+   "year_best": 6976652,
+   "month_over_50k": 2,
+   "month_uploads": 22
+  },
+  "vine": {
+   "query": "vine app death",
+   "over_1m": 0,
+   "best": 323995,
+   "median": 3282,
+   "year_over_300k": 1,
+   "year_best": 380242,
+   "month_over_50k": 0,
+   "month_uploads": 2
+  },
+  "myspace": {
+   "query": "myspace rise and fall",
+   "over_1m": 2,
+   "best": 2513392,
+   "median": 1157,
+   "year_over_300k": 1,
+   "year_best": 480573,
+   "month_over_50k": 0,
+   "month_uploads": 20
+  },
+  "spirit": {
+   "query": "spirit airlines collapse",
+   "over_1m": 1,
+   "best": 1021145,
+   "median": 52736,
+   "year_over_300k": 4,
+   "year_best": 1808590,
+   "month_over_50k": 1,
+   "month_uploads": 15
+  },
+  "beanie": {
+   "query": "beanie babies bubble",
+   "over_1m": 1,
+   "best": 1435367,
+   "median": 50800,
+   "year_over_300k": 0,
+   "year_best": 70981,
+   "month_over_50k": 0,
+   "month_uploads": 16
+  },
+  "concorde2": {
+   "query": "why concorde stopped flying",
+   "over_1m": 14,
+   "best": 18007112,
+   "median": 1657197,
+   "year_over_300k": 1,
+   "year_best": 1887787,
+   "month_over_50k": 1,
+   "month_uploads": 22
+  },
+  "wework": {
+   "query": "wework adam neumann collapse",
+   "over_1m": 4,
+   "best": 5412889,
+   "median": 1043,
+   "year_over_300k": 3,
+   "year_best": 2813991,
+   "month_over_50k": 2,
+   "month_uploads": 24
+  },
+  "gopro": {
+   "query": "gopro collapse",
+   "over_1m": 1,
+   "best": 1478688,
+   "median": 734,
+   "year_over_300k": 3,
+   "year_best": 1478688,
+   "month_over_50k": 0,
+   "month_uploads": 8
+  },
+  "tupperware": {
+   "query": "tupperware bankruptcy",
+   "over_1m": 0,
+   "best": 452492,
+   "median": 49,
+   "year_over_300k": 2,
+   "year_best": 760415,
+   "month_over_50k": 2,
+   "month_uploads": 22
+  },
+  "segway": {
+   "query": "segway failure inventor",
+   "over_1m": 1,
+   "best": 1380046,
+   "median": 13,
+   "year_over_300k": 1,
+   "year_best": 427685,
+   "month_over_50k": 0,
+   "month_uploads": 17
+  },
+  "atlantis": {
+   "query": "atlantis found evidence",
+   "over_1m": 6,
+   "best": 12181371,
+   "median": 156440,
+   "year_over_300k": 8,
+   "year_best": 2381283,
+   "month_over_50k": 4,
+   "month_uploads": 25
+  },
+  "cleopatra": {
+   "query": "cleopatra tomb search",
+   "over_1m": 5,
+   "best": 8987056,
+   "median": 183144,
+   "year_over_300k": 8,
+   "year_best": 3666524,
+   "month_over_50k": 1,
+   "month_uploads": 25
+  },
+  "genghis": {
+   "query": "genghis khan tomb hidden",
+   "over_1m": 1,
+   "best": 1914145,
+   "median": 28712,
+   "year_over_300k": 3,
+   "year_best": 1239872,
+   "month_over_50k": 3,
+   "month_uploads": 18
+  },
+  "stonehenge": {
+   "query": "stonehenge mystery solved",
+   "over_1m": 2,
+   "best": 6556642,
+   "median": 224690,
+   "year_over_300k": 10,
+   "year_best": 6556642,
+   "month_over_50k": 0,
+   "month_uploads": 25
+  },
+  "titanicsub": {
+   "query": "titan submersible oceangate",
+   "over_1m": 9,
+   "best": 5362735,
+   "median": 500397,
+   "year_over_300k": 13,
+   "year_best": 3337930,
+   "month_over_50k": 9,
+   "month_uploads": 23
+  },
+  "chernobyl": {
+   "query": "chernobyl divers",
+   "over_1m": 13,
+   "best": 7035674,
+   "median": 1547824,
+   "year_over_300k": 1,
+   "year_best": 1663286,
+   "month_over_50k": 0,
+   "month_uploads": 18
+  },
+  "marycel": {
+   "query": "mary celeste ghost ship",
+   "over_1m": 3,
+   "best": 5598614,
+   "median": 140256,
+   "year_over_300k": 3,
+   "year_best": 2720579,
+   "month_over_50k": 1,
+   "month_uploads": 24
+  },
+  "dyatlov": {
+   "query": "dyatlov pass solved",
+   "over_1m": 9,
+   "best": 2352468,
+   "median": 515986,
+   "year_over_300k": 10,
+   "year_best": 2352468,
+   "month_over_50k": 1,
+   "month_uploads": 23
+  },
+  "crash": {
+   "query": "man who crashed stock market bedroom flash crash",
+   "over_1m": 2,
+   "best": 5841989,
+   "median": 23,
+   "year_over_300k": 0,
+   "year_best": 1533,
+   "month_over_50k": 0,
+   "month_uploads": 19
+  },
+  "casino": {
+   "query": "gambler who beat casino legally",
+   "over_1m": 10,
+   "best": 10730712,
+   "median": 667669,
+   "year_over_300k": 12,
+   "year_best": 2857776,
+   "month_over_50k": 1,
+   "month_uploads": 3
+  },
+  "airport": {
+   "query": "man lived in airport",
+   "over_1m": 5,
+   "best": 6057273,
+   "median": 40657,
+   "year_over_300k": 5,
+   "year_best": 15909564,
+   "month_over_50k": 0,
+   "month_uploads": 20
+  },
+  "fakeheir": {
+   "query": "fake heiress anna delvey",
+   "over_1m": 4,
+   "best": 8336532,
+   "median": 39128,
+   "year_over_300k": 0,
+   "year_best": 276017,
+   "month_over_50k": 0,
+   "month_uploads": 18
+  }
+ }
+}

@@ -70,16 +70,29 @@ person first, one number or one name the whole world knows, a second sentence th
 
 Then rank by thumbnail: could a stranger name the subject at 190 px in one second?
 
-## The slate
+## The slate, scored
 
-| # | Idea | Evidence | Gate |
-|---|---|---|---|
-| 1 | **He Stole the Mona Lisa. Then He Told the Police to Search His Room.** | Seven Mona Lisa films over 1M. On the theft: 4.9M in nine minutes and 0.84M in 23; the other long ones are under 160K. Lume's Louvre film: 815K | Passes. Ten 1911-1914 newspaper pages already read |
-| 2 | He Sold the Eiffel Tower. Then He Sold It Again. | MagnatesMedia 1.4M, Infographics Show 0.7M | Passes 1-4. Much of the legend is hard to source |
-| 3 | He Printed the Worst Fake $1 Bills in History. Nobody Could Catch Him. | "Printed money" is Lume's 886K theme. Films on this man: almost none | Sources not checked yet |
-| 4 | Three men, one spoon: the escape from Alcatraz | Five films over 1M, best 43.7M | Crowded. Needs a new angle |
-| 5 | The 1904 Olympic marathon, where the winner took a car | 3.0M and 1.5M | Lighter, funny. Sources not checked yet |
-| 6 | He Tricked the Real Banknote Printer Into Printing Him Money (Portugal, 1925) | Same money theme. Nobody has told it well | No famous name in it |
+About 90 subjects were measured with `ytscout/topics.py`; six finalists were scored on 24 December 2026.
+Data: `research/topic-scores-2026-12-24.json`. Formula: `research/topic_score.py`.
+
+| | Search /15 | Views this year /20 | Small channels winning /20 | Alive this month /10 | Room /15 | Hook /12 | Sources, safety /8 | Total |
+|---|---|---|---|---|---|---|---|---|
+| **Alcatraz, the 1962 escape** | 14.2 | 20.0 | 19.2 | 10 | 12.3 | 11 | 7 | **94** |
+| Amelia Earhart, "found" again | 12.7 | 16.8 | 18.2 | 10 | 2.7 | 10 | 8 | **78** |
+| D.B. Cooper | 14.5 | 9.0 | 14.5 | 10 | 10.7 | 10 | 6 | **75** |
+| The Backrooms photograph | 12.9 | 19.1 | 9.3 | 10 | 10.3 | 8 | 5 | **75** |
+| OceanGate | 11.3 | 12.9 | 14.6 | 10 | 6.3 | 10 | 4 | **69** |
+| Mary Celeste | 14.8 | 3.8 | 6.0 | 2 | 6.0 | 10 | 7 | **50** |
+
+The first five columns are calculated. The last two are judgement. A score ranks ideas against each other; it
+is not a chance of success.
+
+**Dropped on the numbers:** the Mona Lisa theft (no film over 300K this year, no small-channel win), the
+lottery couple, Barings Bank, Troy's gold, Concorde, Blockbuster, the World Cup dog. **Dropped on the gate:**
+Nvidia smuggling and the GTA VI hacker (open cases, living people), MH370 (a recent mass tragedy, very crowded).
+
+**A lesson in measuring.** The tool first counted recommended channels' subscribers as the channel's own, which
+invented small-channel wins. It is fixed and tested. Check any surprising number against a channel you know.
 
 **Trending topics.** News pays off when the film is out within days and the facts are settled. Ours takes
 about two days and needs sources, so most films should be evergreen stories with a famous name, and a news

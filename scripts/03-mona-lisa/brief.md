@@ -1,6 +1,6 @@
 # Brief: the man who hid the Mona Lisa
 
-**Slug:** `03-mona-lisa` **Status:** proposed, waiting for the owner's yes
+**Slug:** `03-mona-lisa` **Status:** parked, 24 December 2026. It lost on demand: see `docs/growth-playbook.md`
 
 ## Promise
 The most famous face in the world hung on nobody's wall for over two years. The man who took it was a decorator.
