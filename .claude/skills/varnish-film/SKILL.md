@@ -99,7 +99,7 @@ delivers it. If not, change the title, not the viewer's expectation.
 
 ## 6. Upload
 
-Tick **altered or synthetic content**. Upload the caption file rather than
+Set **AI use** to Yes (it was called "altered or synthetic content"). Upload the caption file rather than
 letting YouTube transcribe. Put the full source list in the description.
 Not made for kids. Schedule rather than publish at random hours.
 

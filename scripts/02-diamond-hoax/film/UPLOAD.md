@@ -17,7 +17,8 @@ How Two Prospectors Fooled Tiffany With a Fake Diamond Mine
 `thumb-a.jpg` first ("THE STONES / REAL"). `thumb-b.jpg` is the test variant, for Test & compare.
 
 ## Settings
-- Altered or synthetic content: **Yes**
+- AI use (under Attributes; it was called "Altered content"): **Yes**. YouTube says disclosing does not limit audience or earnings: https://support.google.com/youtube/answer/14328491
+- Visibility: **Private** first. The default is Public for anyone 18 or over
 - Made for kids: **No**
 - Category: Education. Language: English
 - Subtitles: upload `salted.srt`. The captions are also burned in, so leave YouTube's own off
