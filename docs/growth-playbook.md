@@ -94,6 +94,26 @@ Nvidia smuggling and the GTA VI hacker (open cases, living people), MH370 (a rec
 **A lesson in measuring.** The tool first counted recommended channels' subscribers as the channel's own, which
 invented small-channel wins. It is fixed and tested. Check any surprising number against a channel you know.
 
+### Second scoring: who clicks without looking for it?
+
+The owner asked for one more search aimed at Tier 1 viewers and at people who come across a film by chance. Search volume was left out,
+only English titles counted, and the channel behind every small-channel win was read by hand (`research/topic_score_tier1.py`).
+
+| | Small channels /30 | Views /20 | Alive /10 | Ceiling /10 | Hook /15 | Room /5 | Sources, safety /10 | Total |
+|---|---|---|---|---|---|---|---|---|
+| **Mariana Trench, the 1960 dive** | 25.0 | 18.1 | 10 | 10 | 14 | 4 | 9 | **90** |
+| Amelia Earhart | 21.9 | 16.1 | 6.7 | 6.0 | 12 | 3 | 9 | **75** |
+| D.B. Cooper | 16.8 | 9.0 | 6.7 | 9.0 | 12 | 3 | 7 | **64** |
+| Alcatraz | 0 | 20.0 | 10 | 7.0 | 13 | 3 | 8 | **61** |
+| Deepest hole on Earth | 9.1 | 13.2 | 5.0 | 8.0 | 12 | 3 | 5 | **55** |
+| Biosphere 2 | 15.2 | 6.8 | 0 | 2.0 | 12 | 4 | 6 | **46** |
+
+**Why Alcatraz fell from 94.** Its small-channel wins were Hindi, Telugu, Urdu and Russian films, film recaps, and "AI just solved it" clickbait.
+With the clickbait counted it reaches 80. YouTube also shows translated titles, so an English title does not prove an English film.
+
+**Not measured:** the share of trench viewers in Tier 1 countries. The vidIQ credits ran out first. English-language channels winning is a
+stand-in, not proof.
+
 **Trending topics.** News pays off when the film is out within days and the facts are settled. Ours takes
 about two days and needs sources, so most films should be evergreen stories with a famous name, and a news
 hook used only when it is free: the 2025 Louvre robbery makes the 1911 one current.

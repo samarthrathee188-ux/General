@@ -2768,5 +2768,1390 @@
    "month_over_50k": 0,
    "month_uploads": 18
   }
+ },
+ "tier1": {
+  "mariana": {
+   "query": "mariana trench",
+   "over_1m": 10,
+   "best": 22636609,
+   "median": 556274,
+   "year_over_300k": 13,
+   "year_best": 7623492,
+   "small_wins": 9,
+   "small_best": 6836027,
+   "month_over_50k": 9,
+   "month_uploads": 12,
+   "all": [
+    {
+     "id": "vZifPufY1P8",
+     "title": "Mariana Trench: What Victor Vescovo Found in 15 Dives",
+     "views": 1703678,
+     "minutes": 9.7,
+     "channel": "Uncharted Depths",
+     "channel_id": "UC8SebcMtzuzp_Ca9HQZUQ2g"
+    },
+    {
+     "id": "ZC0DxdjTjT8",
+     "title": "Inside the Marianas Trench: Earth's Deepest Point | How the Earth Was Made (S1, E2) | Full Episode",
+     "views": 3242299,
+     "minutes": 43.9,
+     "channel": "HISTORY",
+     "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ"
+    },
+    {
+     "id": "w9k7_wCUq_4",
+     "title": "The Deepest Dive Humanly Possible: A Trip to the Mariana Trench | How the Earth Was Made (S1)",
+     "views": 2996084,
+     "minutes": 14.3,
+     "channel": "HISTORY",
+     "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ"
+    },
+    {
+     "id": "kYxBPj1QGw0",
+     "title": "Mariana Trench: Earth\u2019s Deepest Abyss | Science Documentary for Sleep (4K)",
+     "views": 65744,
+     "minutes": 194.2,
+     "channel": "Boring Planet",
+     "channel_id": "UCwuGPqvDW3EvvK8AMsIpfMQ"
+    },
+    {
+     "id": "zI4x9D8jQtg",
+     "title": "Mariana Trench: What Exists at Earth\u2019s Deepest Point?",
+     "views": 326185,
+     "minutes": 215.9,
+     "channel": "Underwater Earth 4K and OCEANIDE",
+     "channel_id": ""
+    },
+    {
+     "id": "W5v_IrhO-1w",
+     "title": "Why the Mariana Trench Still Terrifies Scientists",
+     "views": 4204584,
+     "minutes": 32.4,
+     "channel": "Yesterday",
+     "channel_id": "UCE08yuKd8vfMhtC0YoUYBSw"
+    },
+    {
+     "id": "Zeql14XZrN0",
+     "title": "Soothing Facts About the Mariana Trench for Deep Sleep",
+     "views": 174169,
+     "minutes": 126.1,
+     "channel": "Sleepy Science ",
+     "channel_id": "UC9gVubKWjhePy-kgyDRPH6w"
+    },
+    {
+     "id": "JRZ1AvGpbI8",
+     "title": "The Deepest Place on Earth | How the Earth Was Made (S1, E2) | Full Episode | History",
+     "views": 2542124,
+     "minutes": 43.9,
+     "channel": "HISTORY",
+     "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ"
+    }
+   ],
+   "year": [
+    {
+     "id": "mQutXlTHCOU",
+     "title": "Mariana Trench: What They Found In The Deepest Place On Earth",
+     "views": 4125889,
+     "minutes": 18.2,
+     "channel": "Uncharted Depths",
+     "channel_id": "UC8SebcMtzuzp_Ca9HQZUQ2g",
+     "subs": 34400
+    },
+    {
+     "id": "Aarn1kRt0ig",
+     "title": "Why Does the Mariana Trench Still Terrify Scientists?",
+     "views": 7623492,
+     "minutes": 25.9,
+     "channel": "Homosapiens",
+     "channel_id": "UCnusCHicJfhJ1huoCWfYH_A",
+     "subs": 5540000
+    },
+    {
+     "id": "W5v_IrhO-1w",
+     "title": "Why the Mariana Trench Still Terrifies Scientists",
+     "views": 4204584,
+     "minutes": 32.4,
+     "channel": "Yesterday",
+     "channel_id": "UCE08yuKd8vfMhtC0YoUYBSw",
+     "subs": 230000
+    },
+    {
+     "id": "eS8S1iX5_NQ",
+     "title": "Mariana Trench: Journey to the Deepest Point on Earth",
+     "views": 2961140,
+     "minutes": 32.7,
+     "channel": "Ciencia Salvaje ",
+     "channel_id": "UCLxla5y2rcdj6LwMuQ8nmJw",
+     "subs": 28800
+    },
+    {
+     "id": "CHWPNGhLkLk",
+     "title": "The Mariana Trench: The Planet's Deepest Mystery",
+     "views": 2393991,
+     "minutes": 16.2,
+     "channel": "Naturaleza Secreta",
+     "channel_id": "UCrGua2D39Yktjh9b7jINuOw",
+     "subs": 4840
+    },
+    {
+     "id": "a1Dy-1RDTmA",
+     "title": "Mariana Trench: What We Found in the Deepest Place on Earth?",
+     "views": 2356992,
+     "minutes": 19.7,
+     "channel": "World Untangled",
+     "channel_id": "UCjxkSFIPOQxlc__B5ZnANCQ",
+     "subs": 5430
+    },
+    {
+     "id": "jzyAHsYqUm8",
+     "title": "Mariana Trench: What Really Exists 11 KM Below the Ocean?",
+     "views": 6836027,
+     "minutes": 13.7,
+     "channel": "Shivan Decode ",
+     "channel_id": "UCutYrnlsE_yETh5tpkEsLUw",
+     "subs": 6380
+    },
+    {
+     "id": "lOUP3kLiaV4",
+     "title": "Why NO SCIENTIST wants to go back inside The Mariana Trench",
+     "views": 2506598,
+     "minutes": 17.2,
+     "channel": "Gaurav Katare",
+     "channel_id": "UCX2IOB5QecICpfcb1GKHM_Q",
+     "subs": 2049999
+    },
+    {
+     "id": "snCdE24T-8w",
+     "title": "What Exists in the Deepest Place on Earth? | Mariana Trench",
+     "views": 2203959,
+     "minutes": 60.3,
+     "channel": "Deep Life Science",
+     "channel_id": "UCeR-3EgcthqGwQcR9VjRfow",
+     "subs": 14200
+    },
+    {
+     "id": "NJhosr6n1JU",
+     "title": "MARIANA TRENCH: they found something that shouldn't be here",
+     "views": 1548186,
+     "minutes": 14.9,
+     "channel": "Planeta F5",
+     "channel_id": "UCzlXBNvx88bQSFwW6fh2wxA",
+     "subs": 16900
+    },
+    {
+     "id": "vZifPufY1P8",
+     "title": "Mariana Trench: What Victor Vescovo Found in 15 Dives",
+     "views": 1703678,
+     "minutes": 9.7,
+     "channel": "Uncharted Depths",
+     "channel_id": "UC8SebcMtzuzp_Ca9HQZUQ2g",
+     "subs": 34400
+    },
+    {
+     "id": "qm-yxz6GijI",
+     "title": "Why the Mariana Trench Gets Weirder the Deeper You Go",
+     "views": 1423855,
+     "minutes": 40.1,
+     "channel": "Auralis and Natural World Facts",
+     "channel_id": "",
+     "subs": null
+    }
+   ],
+   "month": [
+    {
+     "id": "blqilNfYMCc",
+     "title": "The Leviathan Lab in the Mariana Trench",
+     "views": 896361,
+     "minutes": 15.3,
+     "channel": "Neko Studio",
+     "channel_id": "UCn2I10MlbY7jXhgB_lncTHg"
+    },
+    {
+     "id": "VCCSsqwQ5sw",
+     "title": "The \u201cLittle Weirdos\u201d We Found In The Mariana Trench",
+     "views": 501130,
+     "minutes": 32.1,
+     "channel": "Joe Scott",
+     "channel_id": "UC-2YHgc363EdcusLIBbgxzg"
+    },
+    {
+     "id": "2h8M7aeLSbc",
+     "title": "The WEIRDEST LEVIATHAN animation and ITS LABORATORY in THE MARIANA TRENCH \ud83d\ude28\ud83d\ude33",
+     "views": 154544,
+     "minutes": 17.4,
+     "channel": "Fir SSJ",
+     "channel_id": "UCSE_fe7NVO4tzpXHc7obLuQ"
+    },
+    {
+     "id": "HLhomBjzoXY",
+     "title": "The Mariana Trench Is Swallowing the Ocean - Where Does All That Water Go?",
+     "views": 230277,
+     "minutes": 9.8,
+     "channel": "BRIGHT SIDE",
+     "channel_id": "UC4rlAVgAK0SGk-yTfe48Qpw"
+    },
+    {
+     "id": "eBntCw9paC8",
+     "title": "TERRIFYING Mariana Trench CREATURES Caught on Camera \u2014 No One Was Supposed to See This!",
+     "views": 70821,
+     "minutes": 21.0,
+     "channel": "Mystery Files",
+     "channel_id": "UC3Sg3kxYP3KacoyVe7N7haQ"
+    },
+    {
+     "id": "lvH0PASpRaQ",
+     "title": "What if you were IMMORTAL and went down to the MARIANA Trench?",
+     "views": 82919,
+     "minutes": 14.6,
+     "channel": "E Se Voc\u00ea\u2026",
+     "channel_id": "UCy5W4gibaeUESLflKel8VYA"
+    }
+   ]
+  },
+  "alcatraz": {
+   "query": "alcatraz escape",
+   "over_1m": 7,
+   "best": 17276300,
+   "median": 248124,
+   "year_over_300k": 15,
+   "year_best": 11197020,
+   "small_wins": 8,
+   "small_best": 1941750,
+   "month_over_50k": 8,
+   "month_uploads": 21,
+   "all": [
+    {
+     "id": "s4iRCanCf4k",
+     "title": "How Three Inmates Escaped Alcatraz | | History's Greatest Mysteries (S5)",
+     "views": 5192683,
+     "minutes": 10.3,
+     "channel": "HISTORY",
+     "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ"
+    },
+    {
+     "id": "CbAXu0QCUe0",
+     "title": "Alcatraz Escape: The True Story Behind the 1962 Prison Break Mystery",
+     "views": 49744,
+     "minutes": 7.5,
+     "channel": "The Clever Crime",
+     "channel_id": "UCNNWMvwfdItupQGC75nstEw"
+    },
+    {
+     "id": "Tj51TunYiIA",
+     "title": "The 1962 Alcatraz Escape: An Unsolved Mystery | FULL DOCUMENTARY",
+     "views": 34594,
+     "minutes": 50.2,
+     "channel": "SLICE Full Doc",
+     "channel_id": "UCGDXj3vSgJ8MCbzbb_C9thA"
+    },
+    {
+     "id": "E1LXqDyfPvQ",
+     "title": "The Alcatraz Escape (2016) | Full Documentary",
+     "views": 401350,
+     "minutes": 55.3,
+     "channel": "PBS America",
+     "channel_id": "UC5HC4XFxoBK20yNiuzstcBA"
+    },
+    {
+     "id": "um92mYLYPuk",
+     "title": "What No One Realized About The Alcatraz Escape",
+     "views": 93858,
+     "minutes": 18.8,
+     "channel": "Untold Stories Network",
+     "channel_id": "UCxzbi8lX3gUYfs1tSAxF3fw"
+    },
+    {
+     "id": "qr4MSVxfYBE",
+     "title": "The Incredible Alcatraz Prison Break",
+     "views": 17276300,
+     "minutes": 23.3,
+     "channel": "BuzzFeed Unsolved Network",
+     "channel_id": "UCKijjvu6bN1c-ZHVwR7-5WA"
+    },
+    {
+     "id": "za34HuD8ca4",
+     "title": "The Genius Escape of Alcatraz Prison",
+     "views": 1433116,
+     "minutes": 26.4,
+     "channel": "Atrium ",
+     "channel_id": "UC7JNJKtjcFi6E0Akh5CwZLA"
+    },
+    {
+     "id": "GjWqqxkAiWc",
+     "title": "The ACTUAL Alcatraz Escape Attempt | Beneath Alcatraz | Documentary Central",
+     "views": 188336,
+     "minutes": 50.0,
+     "channel": "Documentary Central",
+     "channel_id": "UCp4wHZCrDhITkiUILOd4gRw"
+    }
+   ],
+   "year": [
+    {
+     "id": "uCoxtYhB-rA",
+     "title": "I EXPLORED THE WORLD'S MOST DANGEROUS PRISON... ALCATRAZ",
+     "views": 11197020,
+     "minutes": 23.7,
+     "channel": "Cellegrini",
+     "channel_id": "UCe_s_lvQPpCBsLYSkDLcXng",
+     "subs": 14800000
+    },
+    {
+     "id": "5kg7TJxIB1A",
+     "title": "WWII Marines vs Convicts - The Battle of Alcatraz",
+     "views": 3236253,
+     "minutes": 30.2,
+     "channel": "The Fat Electrician",
+     "channel_id": "UC_T3Zsw2257Ke-g3F20ZCRA",
+     "subs": 2410000
+    },
+    {
+     "id": "fE6-4ypAOoU",
+     "title": "I Snuck Into Alcatraz and Showed You How to Escape",
+     "views": 2785204,
+     "minutes": 8.2,
+     "channel": "Alexis Omman",
+     "channel_id": "UCC8DLho9GFOr-VNVLAe9-Bg",
+     "subs": 15400000
+    },
+    {
+     "id": "7k_awsfDYss",
+     "title": "AI Just Solved the Alcatraz Escape After 64 Years \u2014 With Proof",
+     "views": 1941750,
+     "minutes": 9.6,
+     "channel": "First Humans ",
+     "channel_id": "UCAksyQw6LlPRw-rYhEPADMA",
+     "subs": 51100
+    },
+    {
+     "id": "VkK3WyngcxY",
+     "title": "Escape from Alcatraz | David Carradine (Kill Bill) | THRILLER, ACTION | Full Movie in English",
+     "views": 1562767,
+     "minutes": 95.6,
+     "channel": "Boxoffice | NEW Full Movies in English",
+     "channel_id": "UCGADft_i4N1U5nXlfr2424A",
+     "subs": 1410000
+    },
+    {
+     "id": "za34HuD8ca4",
+     "title": "The Genius Escape of Alcatraz Prison",
+     "views": 1433116,
+     "minutes": 26.4,
+     "channel": "Atrium ",
+     "channel_id": "UC7JNJKtjcFi6E0Akh5CwZLA",
+     "subs": 426000
+    },
+    {
+     "id": "Okogpxkum_I",
+     "title": "AI Just Solved the Alcatraz Mystery \u2014 What It Found After 55 Years Will Shock You",
+     "views": 1049982,
+     "minutes": 32.6,
+     "channel": "AI Discovery ",
+     "channel_id": "UCMdDfYB8ceTFpptV24crIsg",
+     "subs": 22800
+    },
+    {
+     "id": "Z4bs4qVmQzE",
+     "title": "The Impossible Escape From Alcatraz",
+     "views": 1116826,
+     "minutes": 21.5,
+     "channel": "Sagamo",
+     "channel_id": "UCoZBNMpDUj6xErV4Se--kxw",
+     "subs": 113000
+    },
+    {
+     "id": "sxmXL8OKEo8",
+     "title": "Craziest Prison Escape In History - Alcatraz Prison Story",
+     "views": 823260,
+     "minutes": 35.3,
+     "channel": "SR PAY STORIES",
+     "channel_id": "UCPGNioeYrJq4nyAt-DVIHZg",
+     "subs": 877000
+    },
+    {
+     "id": "ADuYa0zSCp8",
+     "title": "This Man Escaped The World\u2019s Most Brutal Prison (Escape From Alcatraz Movie Explain In English)",
+     "views": 746381,
+     "minutes": 15.6,
+     "channel": "ExplainFlix",
+     "channel_id": "UCA_3udoQUCMRArqtG5iSUYA",
+     "subs": 8150
+    },
+    {
+     "id": "zTnee1iLAs8",
+     "title": "Khatarnak Jail Se Ye 3 Qaidi Kaise Nikal Gaye | Escape from Alcatraz Explained Hindi/Urdu",
+     "views": 555752,
+     "minutes": 16.9,
+     "channel": "FILMI VOX",
+     "channel_id": "UCLqf203ZKFn0LD3KiLz1Djg",
+     "subs": 63000
+    },
+    {
+     "id": "xxy4fOXZBUQ",
+     "title": "The Greatest Alcatraz Escape! What Happened to the Fugitives? DID THEY SURVIVE? The 1962 Escape",
+     "views": 1161172,
+     "minutes": 51.0,
+     "channel": "FRAME",
+     "channel_id": "UCBRT8AwS-5PGo3j_Z_fG3yw",
+     "subs": 1790
+    }
+   ],
+   "month": [
+    {
+     "id": "9IEalwcoeVc",
+     "title": "Broke Into the World's Most Secure Jail With a Spoon (Escape from Alcatraz Explained in Hindi)",
+     "views": 320564,
+     "minutes": 24.6,
+     "channel": "PK Explain and Filmaya Hindi",
+     "channel_id": ""
+    },
+    {
+     "id": "qU83N8qtiWI",
+     "title": "IT WAS IMPOSSIBLE TO ESCAPE, but EVERYONE wanted TO GET IN - Alcatraz",
+     "views": 203293,
+     "minutes": 32.9,
+     "channel": "Secondo Alberto Naska",
+     "channel_id": "UCtEj8sqnI-ClWqY_a-CtEoA"
+    },
+    {
+     "id": "WcX_OLnpMag",
+     "title": "The Complete History of ALCATRAZ, the Prison on the Rock | Full Documentary",
+     "views": 149405,
+     "minutes": 56.8,
+     "channel": "Inside The Cell",
+     "channel_id": "UCCT2PEYh4od4pwF_90Niamw"
+    },
+    {
+     "id": "a8zMX1r9XuQ",
+     "title": "The Alcatraz Escape Mystery FINALLY Solved in 2026 Investigation!",
+     "views": 162627,
+     "minutes": 37.5,
+     "channel": "Sisi Duniayang Tak Dikenal",
+     "channel_id": "UClkCUUVNKsxlCiZWAnX4Exg"
+    },
+    {
+     "id": "JnmjmEgv4cU",
+     "title": "Alcatraz Escape | Who\u2019s in the Brazil Photo? | Dead or Alive? Ep. 1",
+     "views": 114668,
+     "minutes": 11.3,
+     "channel": "Alcatraz: The Final Chapter",
+     "channel_id": "UCb0O9951ahK8mtKWUVoghTg"
+    },
+    {
+     "id": "JJOZGJ5PrrU",
+     "title": "[FULL] He Escaped Alcatraz to Find His 7 Missing Sisters... But His Uncle Hid the Truth #Drama",
+     "views": 56961,
+     "minutes": 89.8,
+     "channel": "Dranova",
+     "channel_id": "UClBbe-_r9fOlSp-r0Y7y8MA"
+    }
+   ]
+  },
+  "earhart": {
+   "query": "amelia earhart plane",
+   "over_1m": 6,
+   "best": 15494828,
+   "median": 273122,
+   "year_over_300k": 12,
+   "year_best": 4179227,
+   "small_wins": 7,
+   "small_best": 3302073,
+   "month_over_50k": 4,
+   "month_uploads": 21,
+   "all": [
+    {
+     "id": "7A5U5Ar26lI",
+     "title": "IS THIS AMELIA EARHART'S PLANE?!",
+     "views": 979753,
+     "minutes": 36.2,
+     "channel": "Watcher",
+     "channel_id": "UCircJf-FlToBNjuy9xG-i5A"
+    },
+    {
+     "id": "6YLuVkls5Dk",
+     "title": "What Happened to Amelia Earhart? | COLOSSAL MYSTERIES",
+     "views": 2265598,
+     "minutes": 4.2,
+     "channel": "Colossal Cranium",
+     "channel_id": "UCPwiAPYRT1JCna3GYf-vkCg"
+    },
+    {
+     "id": "zzrwO7qFIRk",
+     "title": "They Spotted Something IMPOSSIBLE Where Amelia Earhart Vanished",
+     "views": 70123,
+     "minutes": 25.2,
+     "channel": "Origins Explained",
+     "channel_id": "UCmLQqA5g62GIfQa9oME05wQ"
+    },
+    {
+     "id": "zTDFhWWPZ4Q",
+     "title": "What Actually Happened To Amelia Earhart?",
+     "views": 15494828,
+     "minutes": 36.6,
+     "channel": "Veritasium",
+     "channel_id": "UCHnyfMqiRRG1u-2MsSQLbXA"
+    },
+    {
+     "id": "y__v0aEgzO0",
+     "title": "The Odd Vanishing of Amelia Earhart",
+     "views": 15074696,
+     "minutes": 20.9,
+     "channel": "BuzzFeed Unsolved Network",
+     "channel_id": "UCKijjvu6bN1c-ZHVwR7-5WA"
+    },
+    {
+     "id": "3txgEqPMaWg",
+     "title": "Amelia Earhart Survived. Here's What the Evidence Shows.",
+     "views": 1254735,
+     "minutes": 26.0,
+     "channel": "Today I Learned Science",
+     "channel_id": "UCG9dpvZGXwH3juUUHykvR-Q"
+    },
+    {
+     "id": "hInlDW0mXv0",
+     "title": "We Were WRONG About Amelia Earhart",
+     "views": 351896,
+     "minutes": 39.2,
+     "channel": "Heart Starts Pounding w/ Kaelyn Moore",
+     "channel_id": "UCR9md7CvNeB9YYGbSPebzwA"
+    },
+    {
+     "id": "1dLLGIs6Gms",
+     "title": "Why They Don't Want You to Know the Truth About Amelia Earhart",
+     "views": 194349,
+     "minutes": 64.3,
+     "channel": "Today I Learned Science",
+     "channel_id": "UCG9dpvZGXwH3juUUHykvR-Q"
+    }
+   ],
+   "year": [
+    {
+     "id": "pEV0SE6WWiQ",
+     "title": "Amelia Earhart Didn't Crash. She Survived. Here's What the Evidence Shows.",
+     "views": 4179227,
+     "minutes": 79.5,
+     "channel": "Today I Learned Science",
+     "channel_id": "UCG9dpvZGXwH3juUUHykvR-Q",
+     "subs": 1080000
+    },
+    {
+     "id": "cN7_lEED5Uk",
+     "title": "They Found Amelia Earhart\u2019s Plane After 89 Years",
+     "views": 3302073,
+     "minutes": 13.4,
+     "channel": "Nick Jackson",
+     "channel_id": "UCY1dq_8GKrossTa84rMj6_Q",
+     "subs": 85600
+    },
+    {
+     "id": "kGIIPzvK9c0",
+     "title": "This New Clue Changes EVERYTHING We Knew About Amelia Earhart",
+     "views": 4085243,
+     "minutes": 94.5,
+     "channel": "National Geographic",
+     "channel_id": "UCpVm7bg6pXKo1Pr6k5kxG9A",
+     "subs": 26700000
+    },
+    {
+     "id": "3txgEqPMaWg",
+     "title": "Amelia Earhart Survived. Here's What the Evidence Shows.",
+     "views": 1254735,
+     "minutes": 26.0,
+     "channel": "Today I Learned Science",
+     "channel_id": "UCG9dpvZGXwH3juUUHykvR-Q",
+     "subs": 1080000
+    },
+    {
+     "id": "ZG7gr_bfn0g",
+     "title": "Drone Discovers Amelia Earhart's Lost Plane After 88 Years \u2014 What They Found Is Chilling\"",
+     "views": 1223612,
+     "minutes": 17.6,
+     "channel": "Gideon Discovery",
+     "channel_id": "UCKjLwjiKo-C4jK_ecKBWwcA",
+     "subs": 46700
+    },
+    {
+     "id": "t5JBzlbzqV0",
+     "title": "Amelia Earhart\u2019s Plane Was Finally Found?",
+     "views": 657184,
+     "minutes": 14.8,
+     "channel": "Nick Jackson",
+     "channel_id": "UCY1dq_8GKrossTa84rMj6_Q",
+     "subs": 85600
+    },
+    {
+     "id": "f6qFJyuz5G0",
+     "title": "Uncovering the mysterious fate of aviator Amelia Earhart",
+     "views": 1288918,
+     "minutes": 4.5,
+     "channel": "CBS Mornings",
+     "channel_id": "UC-SJ6nODDmufqBzPBwCvYvQ",
+     "subs": 3340000
+    },
+    {
+     "id": "7A5U5Ar26lI",
+     "title": "IS THIS AMELIA EARHART'S PLANE?!",
+     "views": 979753,
+     "minutes": 36.2,
+     "channel": "Watcher",
+     "channel_id": "UCircJf-FlToBNjuy9xG-i5A",
+     "subs": 3090000
+    },
+    {
+     "id": "Fi7fC70Nm_k",
+     "title": "Amelia Earhart Mystery Finally Solved in 2026 And It Isn't Good",
+     "views": 440545,
+     "minutes": 27.4,
+     "channel": "Top History",
+     "channel_id": "UCp4AYpuvGeZLOgvFeE6v6mw",
+     "subs": 31300
+    },
+    {
+     "id": "ZsTRmMaSCd0",
+     "title": "The latest Amelia Earhart expedition and the mysterious object that sparked it",
+     "views": 739743,
+     "minutes": 8.5,
+     "channel": "CBS News and 2 more",
+     "channel_id": "",
+     "subs": null
+    },
+    {
+     "id": "Kxv826ju2Xo",
+     "title": "Drone Discovers Amelia Earhart's Lost Plane After 88 Years \u2014 What They Found Is Chilling\"",
+     "views": 548614,
+     "minutes": 17.5,
+     "channel": "Vault Unearthed",
+     "channel_id": "UCQCD7ck2dwyDsB9G_0JgvJA",
+     "subs": 1190
+    },
+    {
+     "id": "SEgmd9eqGAI",
+     "title": "The Amelia Earhart Mystery Solved - With Proof",
+     "views": 223575,
+     "minutes": 14.9,
+     "channel": "First Humans ",
+     "channel_id": "UCAksyQw6LlPRw-rYhEPADMA",
+     "subs": 51100
+    }
+   ],
+   "month": [
+    {
+     "id": "7A5U5Ar26lI",
+     "title": "IS THIS AMELIA EARHART'S PLANE?!",
+     "views": 979753,
+     "minutes": 36.2,
+     "channel": "Watcher",
+     "channel_id": "UCircJf-FlToBNjuy9xG-i5A"
+    },
+    {
+     "id": "wUNUZFea_V8",
+     "title": "Scientists Have FINALLY Found Amelia Earhart's Plane, Look At It Now",
+     "views": 123733,
+     "minutes": 38.7,
+     "channel": "The Unseen",
+     "channel_id": "UCIejG_j_cqMSvzdbt6JZrpA"
+    },
+    {
+     "id": "RTQKFRLMp5A",
+     "title": "Amelia Earhart: What the Latest Expedition Finally Answered",
+     "views": 102758,
+     "minutes": 32.2,
+     "channel": "Hidden History and Rewind Studios",
+     "channel_id": ""
+    },
+    {
+     "id": "zzrwO7qFIRk",
+     "title": "What Divers Found Where Amelia Earhart's Plane Went MISSING",
+     "views": 70123,
+     "minutes": 25.2,
+     "channel": "Origins Explained",
+     "channel_id": "UCmLQqA5g62GIfQa9oME05wQ"
+    },
+    {
+     "id": "l7MTZs6Aedo",
+     "title": "Amelia Earhart's Plane Was \"Found\" Again. So Why Is It Still Missing?",
+     "views": 42612,
+     "minutes": 20.7,
+     "channel": "Sonar Shadow",
+     "channel_id": "UCwDZzm3bpLlMOD7Bi8mPeOg"
+    },
+    {
+     "id": "IdwdlA3bA5A",
+     "title": "They Found Amelia Earhart\u2019s Plane After 89 Years?",
+     "views": 16546,
+     "minutes": 36.8,
+     "channel": "Best Crime Files",
+     "channel_id": "UC3VNQ8d6Sl9P8kSxPawZWvQ"
+    }
+   ]
+  },
+  "cooper": {
+   "query": "db cooper mystery",
+   "over_1m": 9,
+   "best": 24739858,
+   "median": 296142,
+   "year_over_300k": 6,
+   "year_best": 1020360,
+   "small_wins": 6,
+   "small_best": 1020360,
+   "month_over_50k": 4,
+   "month_uploads": 23,
+   "all": [
+    {
+     "id": "CbUjuwhQPKs",
+     "title": "The Search For D. B. Cooper",
+     "views": 24739858,
+     "minutes": 29.4,
+     "channel": "LEMMiNO",
+     "channel_id": "UCRcgy6GzDeccI7dkbbBna3Q"
+    },
+    {
+     "id": "R0M4ru7KwdA",
+     "title": "D.B Cooper Finally Found After 55 Years - Full Documentary - What You Did Not Know",
+     "views": 47595,
+     "minutes": 45.5,
+     "channel": "Best Crime Files",
+     "channel_id": "UC3VNQ8d6Sl9P8kSxPawZWvQ"
+    },
+    {
+     "id": "zXMBou4aiuI",
+     "title": "The Most Credible D.B. Cooper Sighting Ever",
+     "views": 129692,
+     "minutes": 7.3,
+     "channel": "D.B. Cooper Sleuth",
+     "channel_id": "UCvsNcho_Iieg3F_5fnkDzZA"
+    },
+    {
+     "id": "Eh0JKARWLV8",
+     "title": "After 54 Years, the D.B. Cooper Mystery May Finally Be Solved \u2014 His Identity Revealed",
+     "views": 382958,
+     "minutes": 28.3,
+     "channel": "Phantom Expedition",
+     "channel_id": "UCSbpymrTSgO1Y0uIfk_gpgA"
+    },
+    {
+     "id": "wic9CnF7vro",
+     "title": "The D.B. Cooper Mystery Finally Solved \u2014 After 54 Years",
+     "views": 1020360,
+     "minutes": 11.7,
+     "channel": "First Humans ",
+     "channel_id": "UCAksyQw6LlPRw-rYhEPADMA"
+    },
+    {
+     "id": "M3HiGFo4YXM",
+     "title": "After 54 Years, The D.B. Cooper Mystery Solved \u2014 Identity Finally Revealed",
+     "views": 113877,
+     "minutes": 33.7,
+     "channel": "Beyond The Record",
+     "channel_id": "UCS2eSlge5Xj-iRw343XG4RQ"
+    },
+    {
+     "id": "bpIiicrFdQA",
+     "title": "They Finally Found D.B Cooper After 55 Years",
+     "views": 558620,
+     "minutes": 14.1,
+     "channel": "Nick Jackson",
+     "channel_id": "UCY1dq_8GKrossTa84rMj6_Q"
+    },
+    {
+     "id": "cp2LNCTnHcU",
+     "title": "Why D.B Cooper Was Never Found",
+     "views": 1245363,
+     "minutes": 24.6,
+     "channel": "If You Wonder",
+     "channel_id": "UC_1kB0ZBdBYJ6M4kKWAHf4g"
+    }
+   ],
+   "year": [
+    {
+     "id": "wic9CnF7vro",
+     "title": "The D.B. Cooper Mystery Finally Solved \u2014 After 54 Years",
+     "views": 1020360,
+     "minutes": 11.7,
+     "channel": "First Humans ",
+     "channel_id": "UCAksyQw6LlPRw-rYhEPADMA",
+     "subs": 51100
+    },
+    {
+     "id": "bpIiicrFdQA",
+     "title": "They Finally Found D.B Cooper After 55 Years",
+     "views": 558620,
+     "minutes": 14.1,
+     "channel": "Nick Jackson",
+     "channel_id": "UCY1dq_8GKrossTa84rMj6_Q",
+     "subs": 85600
+    },
+    {
+     "id": "ltI7YkMFnD8",
+     "title": "DB Cooper: The Case the FBI Couldn't Close | Point of View",
+     "views": 380830,
+     "minutes": 22.7,
+     "channel": "Point of View",
+     "channel_id": "UCNE22OylcFlH2An56rqLwVw",
+     "subs": 4010000
+    },
+    {
+     "id": "Eh0JKARWLV8",
+     "title": "After 54 Years, the D.B. Cooper Mystery May Finally Be Solved \u2014 His Identity Revealed",
+     "views": 382958,
+     "minutes": 28.3,
+     "channel": "Phantom Expedition",
+     "channel_id": "UCSbpymrTSgO1Y0uIfk_gpgA",
+     "subs": 52100
+    },
+    {
+     "id": "BuFvv1Eozbk",
+     "title": "The Mysterious Hijacker Who Changed Modern Airport Security | D.B. Cooper",
+     "views": 211296,
+     "minutes": 29.0,
+     "channel": "Droomp Talks",
+     "channel_id": "UCXkfGwK6YkJrfMPx6tU-XFA",
+     "subs": 130000
+    },
+    {
+     "id": "wgsuLLz-bFU",
+     "title": "54 Year Mystery Is Over \u2014 D B Cooper's Real Identity Has Been Revealed",
+     "views": 393411,
+     "minutes": 31.1,
+     "channel": "Specter Expedition",
+     "channel_id": "UCbRczuY6SKh9rBiHJN9Vr-g",
+     "subs": 4840
+    },
+    {
+     "id": "-G3K1QEJxto",
+     "title": "54 Year Mystery Is Over \u2014 D B  Cooper's Real Identity Has Been Revealed",
+     "views": 296142,
+     "minutes": 30.8,
+     "channel": "Curious Explorer",
+     "channel_id": "UCjlkCzDmexMKYFhaVT72lAw",
+     "subs": 75800
+    },
+    {
+     "id": "-tFRijYqf_c",
+     "title": "Unsolved Mysteries: The Thames Torso Killer, D.B. Cooper & The Curious Case of the Somerton Man #Ep2",
+     "views": 180954,
+     "minutes": 69.2,
+     "channel": "Bach and Arthur Podcast",
+     "channel_id": "UCarq0l6XMR8qX3nYQjnlegg",
+     "subs": 182000
+    },
+    {
+     "id": "1IiQ55hMxh0",
+     "title": "Who Was D.B. Cooper? | History's Greatest Mysteries (S1, E1) | Full Episode",
+     "views": 249834,
+     "minutes": 78.7,
+     "channel": "HISTORY",
+     "channel_id": "UC9MAhZQQd9egwWCxrwSIsJQ",
+     "subs": 15600000
+    },
+    {
+     "id": "7u3RtUpeJcU",
+     "title": "He Hijacked a Plane, Jumped With Cash and Was Never Seen Again | D.B. Cooper Mystery",
+     "views": 396689,
+     "minutes": 21.2,
+     "channel": "Arun Surya Teja",
+     "channel_id": "UCdbeep4P2J9JErLw5cG0GJA",
+     "subs": 1770000
+    },
+    {
+     "id": "xIaG8apQkGo",
+     "title": "AI Just Solved DB Cooper Mystery \u2014 What It Found After 54 Years Shocked Everyone",
+     "views": 99567,
+     "minutes": 30.2,
+     "channel": "AI Discovery ",
+     "channel_id": "UCMdDfYB8ceTFpptV24crIsg",
+     "subs": 22800
+    },
+    {
+     "id": "9e14YQsI0CU",
+     "title": "DB Cooper's Identity Found After His Children Come Forward",
+     "views": 77720,
+     "minutes": 25.8,
+     "channel": "Top History",
+     "channel_id": "UCp4AYpuvGeZLOgvFeE6v6mw",
+     "subs": 31300
+    }
+   ],
+   "month": [
+    {
+     "id": "wgsuLLz-bFU",
+     "title": "54 Year Mystery Is Over \u2014 D B Cooper's Real Identity Has Been Revealed",
+     "views": 393411,
+     "minutes": 31.1,
+     "channel": "Specter Expedition",
+     "channel_id": "UCbRczuY6SKh9rBiHJN9Vr-g"
+    },
+    {
+     "id": "7u3RtUpeJcU",
+     "title": "He Hijacked a Plane, Jumped With Cash and Was Never Seen Again | D.B. Cooper Mystery",
+     "views": 396689,
+     "minutes": 21.2,
+     "channel": "Arun Surya Teja",
+     "channel_id": "UCdbeep4P2J9JErLw5cG0GJA"
+    },
+    {
+     "id": "tM9iK9u0NNI",
+     "title": "Missing for 55 Years\ud83d\ude33FBI Still Hasn't Found Him! | D.B. Cooper | Akshat Gupta | The Fact-Tree",
+     "views": 214257,
+     "minutes": 13.7,
+     "channel": "THE FACT-TREE and The 7c | Akshat Gupta",
+     "channel_id": ""
+    },
+    {
+     "id": "Qa9WoO3HDuw",
+     "title": "The Last Departure | The D.B. Cooper Mystery | Full Movie",
+     "views": 64789,
+     "minutes": 29.7,
+     "channel": "INTERCYTE",
+     "channel_id": "UCCCDEZKlxfeQMqENRPLPMoA"
+    },
+    {
+     "id": "R0M4ru7KwdA",
+     "title": "D.B Cooper Finally Found After 55 Years - Full Documentary - What You Did Not Know",
+     "views": 47595,
+     "minutes": 45.5,
+     "channel": "Best Crime Files",
+     "channel_id": "UC3VNQ8d6Sl9P8kSxPawZWvQ"
+    },
+    {
+     "id": "hEI3HQTikkk",
+     "title": "D.B. Cooper Vanished 55 Years Ago. Tonight He Boarded My Flight \u2708\ufe0f | The Last Jump (Full Movie)",
+     "views": 13073,
+     "minutes": 9.5,
+     "channel": "NightLore",
+     "channel_id": "UCkIvxSIlYwjOVqtQ6bXMAAg"
+    }
+   ]
+  },
+  "kola": {
+   "query": "deepest hole on earth kola borehole",
+   "over_1m": 8,
+   "best": 12172831,
+   "median": 489548,
+   "year_over_300k": 7,
+   "year_best": 4991835,
+   "small_wins": 5,
+   "small_best": 4991835,
+   "month_over_50k": 3,
+   "month_uploads": 12,
+   "all": [
+    {
+     "id": "zz6v6OfoQvs",
+     "title": "The Deepest Hole in the World, And What We've Learned From It",
+     "views": 12172831,
+     "minutes": 4.0,
+     "channel": "SciShow",
+     "channel_id": "UCZYTClx2T1of7BRZ86-8fow"
+    },
+    {
+     "id": "61MrW3vfkfE",
+     "title": "The deepest hole on Earth: the scientific aspects of the Kola Well in Russia, with 3D animations",
+     "views": 160979,
+     "minutes": 11.4,
+     "channel": "Geopop, everyday science",
+     "channel_id": "UCQgQZdC52kP5V1XI3o5ux4g"
+    },
+    {
+     "id": "cEAK2GJUCfc",
+     "title": "The deepest hole we have ever dug | The Kola Superdeep Borehole",
+     "views": 489548,
+     "minutes": 8.2,
+     "channel": "One Minute Explore",
+     "channel_id": "UC-CY9zpVm2vOcie6RLOdtSA"
+    },
+    {
+     "id": "6gjshtzwo_0",
+     "title": "The Deepest Hole on Earth Is Less Than 9 Inches Wide",
+     "views": 97411,
+     "minutes": 29.3,
+     "channel": "Construction Legends and Construction Kings",
+     "channel_id": ""
+    },
+    {
+     "id": "n7PSUOk9Nq0",
+     "title": "The Deepest Human-Made Hole on Earth | Mysteries of the Abandoned | Science Channel",
+     "views": 1509357,
+     "minutes": 10.3,
+     "channel": "Science Channel",
+     "channel_id": "UCvJiYiBUbw4tmpRSZT2r1Hw"
+    },
+    {
+     "id": "I5yh6ggSLP0",
+     "title": "What did the Soviets discover in the Kola Superdeep well at a depth of 12,262 meters?",
+     "views": 4976381,
+     "minutes": 20.8,
+     "channel": "ReYOUniverse",
+     "channel_id": "UCcxQHI0pPuOQWLaTJJZoBIQ"
+    },
+    {
+     "id": "25LRy_5kEqE",
+     "title": "What Russia Found Drilling 7 Miles Underground (And Why They Welded It Shut)",
+     "views": 131824,
+     "minutes": 32.5,
+     "channel": "Mystral Geo TV and Mystral",
+     "channel_id": ""
+    },
+    {
+     "id": "VTzBevGNqPM",
+     "title": "Why Russia Sealed the Deepest Hole on Earth",
+     "views": 2107673,
+     "minutes": 16.2,
+     "channel": "Zem TV",
+     "channel_id": "UCs_ineLBnNTGjrArNzjSLZg"
+    }
+   ],
+   "year": [
+    {
+     "id": "BZNwsMnliJo",
+     "title": "The DEEPEST Hole Ever Drilled... And What They Found",
+     "views": 1878066,
+     "minutes": 24.9,
+     "channel": "Math and Science",
+     "channel_id": "UCYgL81lc7DOLNhnel1_J6Vg",
+     "subs": 1870000
+    },
+    {
+     "id": "qb6VGr_65cU",
+     "title": "The Deepest Hole on Earth (And Why It Was Sealed)",
+     "views": 1470920,
+     "minutes": 17.1,
+     "channel": "GoDocs",
+     "channel_id": "UC771k8zqZmmIsRTvENq-voA",
+     "subs": 84200
+    },
+    {
+     "id": "Hi11fPkHAHg",
+     "title": "Why Scientists Were Forced to Seal Earth\u2019s Deepest Hole | Kola Superdeep Borehole",
+     "views": 4991835,
+     "minutes": 11.5,
+     "channel": "Akash Arora",
+     "channel_id": "UCSsp6bG4EZCbXtnD3KCNndw",
+     "subs": 16700
+    },
+    {
+     "id": "jy95mci9egU",
+     "title": "The Real Reason Why the Soviets Abandoned Earth\u2019s Deepest Hole",
+     "views": 3211567,
+     "minutes": 8.6,
+     "channel": "Zoufry",
+     "channel_id": "UCSTAsRH85wPdUHYeBNDaf7A",
+     "subs": 101000
+    },
+    {
+     "id": "VTzBevGNqPM",
+     "title": "Why Russia Sealed the Deepest Hole on Earth",
+     "views": 2107673,
+     "minutes": 16.2,
+     "channel": "Zem TV",
+     "channel_id": "UCs_ineLBnNTGjrArNzjSLZg",
+     "subs": 6150000
+    },
+    {
+     "id": "yc9p17hzQgw",
+     "title": "Why Scientists Were Forced to Seal the World's Deepest Hole | The World's Deepest Hole",
+     "views": 393778,
+     "minutes": 8.2,
+     "channel": "\u0986\u09ae\u09c7\u099c\u09bf\u0982 \u09a6\u09c1\u09a8\u09bf\u09df\u09be",
+     "channel_id": "UCuyJWEll8DKEC6xE9bebbeQ",
+     "subs": 1280000
+    },
+    {
+     "id": "gPGM_586ZZM",
+     "title": "Deepest Hole on Earth Explained",
+     "views": 311445,
+     "minutes": 15.5,
+     "channel": "Kaushik STORIES",
+     "channel_id": "UC_JRvXSHNoVTl1I7mqzYWDg",
+     "subs": 690000
+    },
+    {
+     "id": "yvK5czzsXKo",
+     "title": "How Deep Has Humanity Drilled Underground? (The Kola Superdeep Borehole)",
+     "views": 187090,
+     "minutes": 34.0,
+     "channel": "Paso a Paso",
+     "channel_id": "UCri28z7D1Xbgy2WDoq45QYw",
+     "subs": 1550
+    },
+    {
+     "id": "ZFWAB0joOjQ",
+     "title": "The Borehole Incident: Why We Sealed The Deepest Hole",
+     "views": 127012,
+     "minutes": 54.9,
+     "channel": "Twilight Rex",
+     "channel_id": "UCr8Np1ippwBehhswfD4iIQg",
+     "subs": 13200
+    },
+    {
+     "id": "m4joDZLtI84",
+     "title": "The Real Reason Why the Soviets Abandoned Earth\u2019s Deepest Hole",
+     "views": 121422,
+     "minutes": 23.2,
+     "channel": "Sabin Civil Engineering",
+     "channel_id": "UCqZQJ4600a9wIfMPbYc60OQ",
+     "subs": 6960000
+    },
+    {
+     "id": "NsbDLTZlPuM",
+     "title": "They Drilled a Hole to Hell. Here's What Was Really Down There.",
+     "views": 136572,
+     "minutes": 11.9,
+     "channel": "Case Unclosed",
+     "channel_id": "UCJzdYTnt5M_vaTwpiVGB7gQ",
+     "subs": 247
+    },
+    {
+     "id": "6gjshtzwo_0",
+     "title": "The Deepest Hole on Earth Is Less Than 9 Inches Wide",
+     "views": 97411,
+     "minutes": 29.3,
+     "channel": "Construction Legends and Construction Kings",
+     "channel_id": "",
+     "subs": null
+    }
+   ],
+   "month": [
+    {
+     "id": "VTzBevGNqPM",
+     "title": "Why Russia Sealed the Deepest Hole on Earth",
+     "views": 2107673,
+     "minutes": 16.2,
+     "channel": "Zem TV",
+     "channel_id": "UCs_ineLBnNTGjrArNzjSLZg"
+    },
+    {
+     "id": "6gjshtzwo_0",
+     "title": "The Deepest Hole on Earth Is Less Than 9 Inches Wide",
+     "views": 97411,
+     "minutes": 29.3,
+     "channel": "Construction Legends and Construction Kings",
+     "channel_id": ""
+    },
+    {
+     "id": "tfT4ChKCqiU",
+     "title": "How Deep Can We Go Underground? The Truth About the Kola Borehole",
+     "views": 100964,
+     "minutes": 20.7,
+     "channel": "discovstudioz",
+     "channel_id": "UCx_11kJOqJdh-e0v0B8pewQ"
+    },
+    {
+     "id": "2U4SA4YUaQU",
+     "title": "Why Russia Sealed the Deepest Hole on Earth",
+     "views": 11161,
+     "minutes": 16.2,
+     "channel": "Suno Sach",
+     "channel_id": "UChIUQSXJlT3R63Km_G3C79Q"
+    },
+    {
+     "id": "A6xEehzOwpE",
+     "title": "The Deepest Hole on Earth: What Russia Found 12 KM Underground",
+     "views": 7820,
+     "minutes": 13.9,
+     "channel": "SM Createx",
+     "channel_id": "UCzgFEJs33g1qx3Qg7zqK_kA"
+    },
+    {
+     "id": "IubqRYBtddY",
+     "title": "The Deepest Hole on Earth: What the Kola Borehole Really Found",
+     "views": 3782,
+     "minutes": 8.1,
+     "channel": "The Curious Atlas ",
+     "channel_id": "UCrvPM8L6IDQDgC2e5cuml-w"
+    }
+   ]
+  },
+  "biosphere": {
+   "query": "biosphere 2 sealed glass dome",
+   "over_1m": 2,
+   "best": 7510288,
+   "median": 62,
+   "year_over_300k": 2,
+   "year_best": 1255479,
+   "small_wins": 1,
+   "small_best": 1255479,
+   "month_over_50k": 0,
+   "month_uploads": 8,
+   "all": [
+    {
+     "id": "96HP_waLWPw",
+     "title": "This Is The Largest Earth Science Experiment. What Went Wrong?",
+     "views": 998784,
+     "minutes": 16.0,
+     "channel": "Destiny",
+     "channel_id": "UCIFtADcWrOApqrsinzPoOfA"
+    },
+    {
+     "id": "Vh4O04Bpovw",
+     "title": "I Explored A $200,000,000 Forgotten Space Colony",
+     "views": 7510288,
+     "minutes": 16.1,
+     "channel": "Yes Theory",
+     "channel_id": "UCvK4bOhULCpmLabd2pDMtnA"
+    },
+    {
+     "id": "htZ8op7Rsr4",
+     "title": "The Inside Biosphere 2: The Hidden Truth Behind America\u2019s Sealed Eco-Dome",
+     "views": 16,
+     "minutes": 10.3,
+     "channel": "Legend Of The Past",
+     "channel_id": "UCbKK2GN8cn5EdAp6om3X_zQ"
+    },
+    {
+     "id": "uCsgDSY2b3M",
+     "title": "How 8 People Lived 2 Years Sealed Inside a Glass World (Biosphere 2, 1991)",
+     "views": 56,
+     "minutes": 17.1,
+     "channel": "Sealed Lives",
+     "channel_id": "UCXi6_wthzz8R98zEG3xskiA"
+    },
+    {
+     "id": "czslkMKi6aI",
+     "title": "Biosphere - Eight People Sealed Themselves Inside a Fake Earth for 2 Years",
+     "views": 130,
+     "minutes": 6.8,
+     "channel": "So Much Info Bro",
+     "channel_id": "UCwlHzBdzDBOfzc5lLzDs_kA"
+    },
+    {
+     "id": "ZeGowWP3URc",
+     "title": "Friends Sealed in a Dome for 2 Years Became Enemies. The Dark Side of Confinement (Biosphere 2)",
+     "views": 63,
+     "minutes": 15.4,
+     "channel": "Barely Sapiens",
+     "channel_id": "UCcMdh0u1EHwNjlOIaoBz2Ww"
+    },
+    {
+     "id": "pz-7R6Nld5Y",
+     "title": "Biosphere 2: The Sealed World Where the Air Ran Out",
+     "views": 312,
+     "minutes": 19.9,
+     "channel": "Oddly Sited",
+     "channel_id": "UC2axLlDOWE7zobQedoAZ_mw"
+    },
+    {
+     "id": "ZBBBoiFr3ms",
+     "title": "8 People Were Sealed Inside a Glass World. Then the Oxygen Vanished \ud83e\udec1",
+     "views": 1,
+     "minutes": 8.4,
+     "channel": "Dark Experiments",
+     "channel_id": "UCwmRPR_e3KaMKCqmQATu7ZQ"
+    }
+   ],
+   "year": [
+    {
+     "id": "vcs_3uO3hHU",
+     "title": "8 People Sealed Themselves Inside a Glass Dome for 2 Years. It Didn't Go as Planned \u2014 Biosphere 2",
+     "views": 1255479,
+     "minutes": 8.3,
+     "channel": "Doomed Archive",
+     "channel_id": "UC6TvEbf7cPT9_E5GMZ6MXLg",
+     "subs": 2450
+    },
+    {
+     "id": "nFk1PGh6oYo",
+     "title": "They Tried to Build Earth in the Arizona Desert - Exploring Biosphere 2",
+     "views": 596614,
+     "minutes": 20.4,
+     "channel": "Sidetrack Adventures",
+     "channel_id": "UCdueDRFYPVgzPAAOM_bxVWA",
+     "subs": 402000
+    },
+    {
+     "id": "KTlcW9e40Ng",
+     "title": "Biosphere 2:  The Experiment That Was Supposed to Save Humanity...",
+     "views": 5198,
+     "minutes": 51.3,
+     "channel": "Armchair Investigator ",
+     "channel_id": "UCcGictWEYwdITgZa3jaLu9Q",
+     "subs": null
+    },
+    {
+     "id": "Xw8KRCrn80Q",
+     "title": "The $150,000,000 Experiment That Went Horribly Wrong | Biosphere 2",
+     "views": 709,
+     "minutes": 9.4,
+     "channel": "Economy",
+     "channel_id": "UCgKMzTLlayX7mi7Isq5crhg",
+     "subs": null
+    },
+    {
+     "id": "M5HxbO_Q_Io",
+     "title": "8 Scientists Lived in Fake World For 2 Years Which Got FAILED | Biosphere 2 Structural Collapse",
+     "views": 177,
+     "minutes": 11.9,
+     "channel": "Mystery Axiom",
+     "channel_id": "UCkTGDi_qWqm0YbVfc02l6cw",
+     "subs": null
+    },
+    {
+     "id": "s3Jh6T_RH6g",
+     "title": "Scientists Sealed 8 People Inside a Glass Biosphere for 2 Years \u2014 The Result Stunned NASA",
+     "views": 166,
+     "minutes": 8.7,
+     "channel": "The Wild Secrets ",
+     "channel_id": "UCWxOPHbB9z1AWndxbgwQLow",
+     "subs": null
+    },
+    {
+     "id": "GTndgoi1RGw",
+     "title": "8 People Were Sealed in a Glass Dome \u2014 Here's What Happened | Biosphere 2",
+     "views": 174,
+     "minutes": 6.7,
+     "channel": "GizemLabTR ",
+     "channel_id": "UC4av-2iXDSCB_MAl76CIdLQ",
+     "subs": null
+    }
+   ],
+   "month": [
+    {
+     "id": "zeM69NdTb7Q",
+     "title": "They built a second Earth for 8 people. What really happened behind the glass of Biosphere 2?",
+     "views": 85,
+     "minutes": 18.9,
+     "channel": "Mroczny \u015alad",
+     "channel_id": "UCxJ768QpYx9-T3bh2lzbhcQ"
+    },
+    {
+     "id": "ZeGowWP3URc",
+     "title": "Friends Sealed in a Dome for 2 Years Became Enemies. The Dark Side of Confinement (Biosphere 2)",
+     "views": 63,
+     "minutes": 15.4,
+     "channel": "Barely Sapiens",
+     "channel_id": "UCcMdh0u1EHwNjlOIaoBz2Ww"
+    },
+    {
+     "id": "XJTauMdbk3w",
+     "title": "8 People, 2 Years Under Glass \u2014 and Half of Them Stopped Speaking Biosphere 2",
+     "views": 57,
+     "minutes": 15.3,
+     "channel": "Smarti Animations",
+     "channel_id": "UC9Le1QIGYIv7tw7CHhS5rRw"
+    },
+    {
+     "id": "nFpLm5hw-h4",
+     "title": "The Biosphere 2 Experiment: When 8 Scientists Locked Themselves Inside an Artificial Earth",
+     "views": 67,
+     "minutes": 9.6,
+     "channel": "Veritanaut",
+     "channel_id": "UCa88nsEJQ5ZIMNeUE42HYeA"
+    },
+    {
+     "id": "GqQjXUZ8vnA",
+     "title": "Biosphere 2: Eight People Sealed Inside, Then the Air Ran Out",
+     "views": 42,
+     "minutes": 15.1,
+     "channel": "History\u2019s Wildest Channel",
+     "channel_id": "UCGOpQBASd07fy28ugPXn9Dw"
+    },
+    {
+     "id": "kJ5LE14qwRo",
+     "title": "Biosphere 2: The $200M Experiment That Turned Into a Living Nightmare",
+     "views": 24,
+     "minutes": 4.0,
+     "channel": "Feed Your Curiosity",
+     "channel_id": "UCgz-vhL5aYpWlzWRwpaZXZw"
+    }
+   ]
+  }
  }
 }

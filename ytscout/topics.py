@@ -53,6 +53,14 @@ def on_topic(rows: list[dict], words: str, must: str = "") -> list[dict]:
     return [r for r in rows if any(k in r["title"].lower() for k in keys)]
 
 
+def english(title: str) -> bool:
+    """Plain Latin letters and at least one common English word. Rough, but it drops Hindi, Telugu, Spanish and Russian films."""
+    if re.search(r"[^\x00-\x7f\u2010-\u2026\u20ac£’‘“”|–—]", re.sub(r"[\U0001F000-\U0001FAFF\u2600-\u27bf\ufe0f]", "", title)):
+        return False
+    return bool(set(re.findall(r"[a-z']+", title.lower())) & ENGLISH)
+
+
+ENGLISH = set("the of and to a in is was how why what who that his her he she they it this from with on for you when never most world's after out into inside".split())
 STOP = set("the and who how why what story true documentary history man of for with that was his her stolen real".split())
 
 
@@ -67,6 +75,7 @@ def summarise(all_, year, month, subs) -> dict:
 
 def main(argv=None):
     a = argparse.ArgumentParser(); a.add_argument("ideas"); a.add_argument("--out", default="topics.json"); a.add_argument("--jobs", type=int, default=6)
+    a.add_argument("--english", action="store_true", help="count English titles only, a rough stand-in for Tier 1 viewers")
     a = a.parse_args(argv)
     ideas = [(l.strip().split("|") + [""])[:3] for l in open(a.ideas, encoding="utf8") if "|" in l and not l.startswith("#")]
     with ThreadPoolExecutor(a.jobs) as ex:
@@ -74,7 +83,7 @@ def main(argv=None):
         got = {k: f.result() for k, f in jobs.items()}
         for s, q, must in ideas:
             for k in ("year", "month"):
-                got[s, k] = on_topic(got[s, k], q, must)
+                got[s, k] = [r for r in on_topic(got[s, k], q, must) if not a.english or english(r["title"])]
         ids = {r["channel_id"] for s, _, _ in ideas for r in got[s, "year"] if r["views"] >= 100_000 and r["channel_id"]}
         subs = dict(zip(ids, ex.map(subscribers, ids)))
     out = {}

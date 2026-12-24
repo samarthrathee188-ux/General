@@ -25,3 +25,10 @@ def test_unknown_subscriber_count_is_never_a_small_channel():
     row = dict(views=900_000, channel_id="x", title="t")
     assert T.summarise([row], [row], [], {"x": None})["small_wins"] == 0
     assert T.summarise([row], [row], [], {"x": 5_000})["small_wins"] == 1
+
+
+def test_english_filter():
+    assert T.english("The Genius Escape of Alcatraz Prison") and T.english("How Red Bull Built Its Empire 😱")
+    assert not T.english("El Hombre que Hackeó al Pentágono")
+    assert not T.english("अल्काट्राज: The Impossible Alcatraz Escape")
+    assert not T.english("IMPERIOS OLVIDADOS")

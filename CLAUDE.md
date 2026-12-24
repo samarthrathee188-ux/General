@@ -11,9 +11,10 @@ This file is the handover. Read the linked docs before acting on anything here.
   film on the 1872 diamond hoax, **live since 24 December 2026** as "The Fake
   Diamond Mine That Fooled Tiffany" (`SCG-EwoxuCE`). The De Beers film (`01`) was
   built and rejected by the owner.
-- **Next film:** five ideas scored in `docs/growth-playbook.md`; Alcatraz leads with
-  94 of 100. Waiting for the owner's choice. `scripts/03-mona-lisa/` is parked: it lost
-  on demand, but its production prompt is a good example of the agent's output.
+- **Next film: `scripts/04-mariana-trench/`**, the 1960 dive to the deepest place on
+  Earth. It beat Alcatraz 90 to 61 on an English-only test (`docs/growth-playbook.md`).
+  Lines marked LEAD in its `sources.md` must be confirmed before they are spoken.
+  `scripts/03-mona-lisa/` is parked; its production prompt shows the agent's output.
 - Nothing is monetised yet. YPP needs 1,000 subscribers and 8,000 watch hours
   (from 1 Feb 2027, up from 4,000).
 
@@ -106,7 +107,7 @@ python ytscout/topics.py ideas.txt --out out.json
 python ytscout/scout.py channel @SomeChannel --sample 60 --dates 12
 ```
 
-Tests: `python -m pytest clipkit/tests studio/tests ytscout/tests -q` (369 tests; the
+Tests: `python -m pytest clipkit/tests studio/tests ytscout/tests -q` (370 tests; the
 two halves of `studio/tests` take 6.5 minutes each beside a render).
 
 ## Measured, not estimated
