@@ -9,12 +9,12 @@ Pages: `https://www.loc.gov/resource/sn83045462/<date>/ed-1/?sp=<page>`
 
 | Id | Page | What it says |
 |---|---|---|
-| T1 | 23 Jan 1960, p.1 | The Navy announced a 37,800-foot dive by the bathyscaph Trieste, with Jacques Piccard and Navy Lt. Don Walsh aboard. It surfaced shortly before 1 a.m. EST |
-| T2 | 23 Jan 1960, p.1 | Until then the trench was thought to be 36,198 feet deep, from Russian soundings in 1957 |
-| T3 | 23 Jan 1960, p.1 | Pressure on the hull at that depth: 16,883 pounds per square inch |
-| T4 | 23 Jan 1960, p.1 | **"no difficulties were encountered during the dive"**, from the two men's first report to the Navy |
-| T5 | 23 Jan 1960, p.1 | Earlier dives: 18,600 feet in November, 24,000 feet six weeks later |
-| T6 | 23 Jan 1960, p.1 | The Navy's stated purpose: to show that the United States "now possesses the capability for manned exploration of the sea down to the deepest part of its floor" |
+| T1 | 23 Jan 1960, p.1, **eye-checked** | The Navy announced a 37,800-foot dive by the bathyscaph Trieste, with Jacques Piccard and Navy Lt. Don Walsh aboard. It surfaced shortly before 1 a.m. EST |
+| T2 | 23 Jan 1960, p.1, **eye-checked** | Until then the trench was thought to be 36,198 feet deep, from Russian soundings in 1957 |
+| T3 | 23 Jan 1960, p.1, **eye-checked** | Pressure on the hull at that depth: 16,883 pounds per square inch |
+| T4 | 23 Jan 1960, p.1, **eye-checked** | **"no difficulties were encountered during the dive"**, from the two men's first report to the Navy |
+| T5 | 23 Jan 1960, p.1, **eye-checked** | Earlier dives: 18,600 feet in November, 24,000 feet six weeks later |
+| T6 | 23 Jan 1960, p.1, **eye-checked** | The Navy's stated purpose: to show that the United States "now possesses the capability for manned exploration of the sea down to the deepest part of its floor" |
 | T7 | 24 Jan 1960, p.3, **eye-checked** | "It was very cold at the bottom. Both were wet when they came out of the Trieste and their teeth were chattering." Navy experts said they did not take this to mean the craft had leaked |
 | T8 | 24 Jan 1960, p.3, **eye-checked** | They spent about half an hour on the bottom and "could see living and moving objects at 37,800 feet" |
 | T9 | 24 Jan 1960, p.3, **eye-checked** | The bottom was very soft; landing stirred up silt, "what they termed 'dust'". The lights went on, but it was a few minutes before they could see anything |
@@ -25,6 +25,20 @@ Pages: `https://www.loc.gov/resource/sn83045462/<date>/ed-1/?sp=<page>`
 | T14 | 24 Jan 1960, p.3, **eye-checked** | Built by Piccard and his father Auguste, bought by the Navy. Weighs 75 tons. Gasoline gives lift; tons of shot are dropped at the bottom to come back up |
 | T15 | 24 Jan 1960, p.3, **eye-checked** | After surfacing, Walsh dropped a plastic container with an American flag on the spot |
 | T16 | 4 Feb 1960, p.6 | President Eisenhower decorated Walsh, Piccard, Andreas Rechnitzer and Lt. Lawrence Shumaker at the White House |
+| T17 | 24 Jan 1960, p.3, **eye-checked** | "deeper than any man has gone before". The dive was 210 miles southwest of Apra Harbor, Guam, in the Pacific |
+| T18 | 24 Jan 1960, p.3, **eye-checked** | T7 to T12 and T15 are the words of a Navy statement: "The Navy relayed the following description, based on an early report from the two men" |
+| T19 | 24 Jan 1960, p.3, **eye-checked** | Why they were wet, according to Navy experts: "probably" from boarding, "or perhaps from condensation". On the way out they climbed a shaft "still dripping from the water that had filled it during the dive" |
+| T20 | 24 Jan 1960, p.3, **eye-checked** | The weight they dropped was "tons of buckshot" |
+| T21 | 24 Jan 1960, p.3, **eye-checked** | Voice contact came back on the bottom and lasted until about half way up |
+| T22 | 23 Jan 1960, p.1, **eye-checked** | Two Navy ships worked with them: the destroyer escort Lewis and the transport Wandank |
+| T23 | 23 Jan p.1 and 24 Jan p.3, both read in full | **Neither story mentions a bang or a crack.** Say only that these two reports do not mention it. Never say that it was hidden |
+
+**Where the paper disagrees with itself.** 23 Jan calls Auguste Piccard the "brother"; 24 Jan says "father". Use father. 23 Jan puts the 24,000-foot dive "six
+weeks" after the November one; 24 Jan says it was "only a few days ago". Both can be true, so give no date for it.
+
+**Rights.** The Library of Congress says that newspapers in this collection from the last 95 years are "believed to be in the public domain, but may contain some
+copyrighted third party materials". Both stories are bylined **Associated Press**, and so is the photograph on 24 Jan. We have not checked whether AP
+renewed. So: no scan of either story and no wire photo on screen. Set the short quotations in our own type and name the paper and the date.
 
 ## Don Walsh, interviewed by IEEE Spectrum, 29 February 2012. Read in full, 25 December 2026
 
@@ -54,6 +68,7 @@ Eliza Strickland, "Don Walsh Describes the Trip to the Bottom of the Mariana Tre
 |---|---|
 | P1 | **"The bottom appeared light and clear, a waste of snuff-colored ooze."** |
 | P2 | The depth gauge read 6,300 fathoms, 37,800 feet. The time, 1306 hours |
+| **P8** | **When he saw it: "as we were settling this final fathom, I saw a wonderful thing."** This comes straight before P3, so before the landing |
 | P3 | "Lying on the bottom just beneath us was some type of flatfish, resembling a sole, about 1 foot long and 6 inches across" |
 | P4 | **"his two round eyes on top of his head spied us, a monster of steel, invading his silent realm"** |
 | P5 | "The floodlight that bathed him was the first real light ever to enter this hadal realm" |
@@ -63,9 +78,11 @@ Eliza Strickland, "Don Walsh Describes the Trip to the Bottom of the Mariana Tre
 
 Quote briefly and name the book. It may still be in copyright.
 
-**The heart of the film.** Piccard: "light and clear", with a fish looking back {P1 P4}. Walsh: "a bowl of milk" for the whole stay {W10}. The two men sat
-within reach of each other and both remember the handshake {W9 P7}. T8 says they "could see living and moving objects". W10 says they could see nothing but milk. Both come from the
-same two men and the same window. The script must set these side by side and let the viewer feel it. It must not decide who was right.
+**The heart of the film, corrected 25 December 2026.** An earlier version of this file said that the two men contradict each other. That was wrong:
+P8 had been left out of the notes. Piccard saw the fish *before* they touched down {P8}. Walsh's "bowl of milk" is after the landing had stirred up
+the silt {W10}. **Both can be true.** The turn is that the only clear look anyone had came in the last moments of the fall, then the landing
+itself hid the sea floor. Never write that the two accounts contradict, that either man was wrong, or that they shared one window (no source yet, R2).
+T8 reports living, moving things seen after a few minutes of dust {T9}, which does not sit easily with W10. That difference is real: give both.
 
 ## Leads to open and confirm
 
@@ -74,6 +91,8 @@ same two men and the same window. The script must set these side by side and let
 | L1 | **Confirmed**, see W4 to W7. Say plainly that it was the tunnel window, not the one they looked through | Done |
 | L2 | **Confirmed**, see P1 to P7 | Done |
 | L3 | Jamieson and Yancey (2012) argue it cannot have been a fish: too deep by thousands of metres, too little time to see, and no camera since has found one there | *Biological Bulletin* 222, "On the Validity of the Trieste Flatfish: Dispelling the Myth" |
+| L9 | Walsh himself later said that the animal may not have been a fish, and that Piccard was the one who saw it. Several later retellings put the sighting after touchdown, against P8 | Search summary, 25 December: Bend Bulletin 2010, Divernet, Live Science. Open and read. P8 is Piccard's own book and wins until then |
+| L10 | The fish paper's own words: "either a misidentification or entirely erroneous". Flatfish are not known within 7,916 metres of that depth. The Trieste carried no bait and no camera | Jamieson and Yancey, *Biological Bulletin* 222(3), 171-175, June 2012, through a search summary. The page itself is still unopened |
 | L4 | Most biologists think it was a swimming sea cucumber or similar | Yancey's pages, Whitman College |
 | L5 | Nobody went back for 52 years, until James Cameron in 2012. By July 2022, 27 people had been | A primary list, or Guinness World Records |
 | L6 | **Confirmed**, see N1. W9 gives 10,912 metres | Done |
