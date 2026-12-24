@@ -4,7 +4,7 @@
 viewers would click without looking for it
 
 ## Promise
-On 23 January 1960 two men sat in a steel ball and sank for nearly five hours to the deepest place on Earth {T1 T10}. Something cracked on the way {L1}. They
+On 23 January 1960 two men sat in a steel ball and sank for nearly five hours to the deepest place on Earth {T1 T10}. Something cracked on the way {W4}. They
 kept going. At the bottom they saw something alive {T8}. Science now says it cannot have been what they said it was {L3}.
 
 **Working title:** What Two Men Saw at the Bottom of the Mariana Trench (52 characters)
@@ -21,14 +21,15 @@ films of 4.1M, 2.4M, 2.2M and 1.7M views on the trench this year. **Warning:** v
 The trench sells the click; the crack holds the viewer. The words "Mariana Trench" stay in the title.
 
 ## The story
-1. A bang in the dark, almost six miles down {L1}. Two men, one steel ball, no way for anyone to reach them.
+1. A bang in the dark, almost six miles down {W4}. Two men, one steel ball, no way for anyone to reach them.
 2. How it works: a balloon filled with gasoline, a ball hung beneath it, tons of iron shot {T14}.
 3. The descent, by depth. Contact with the surface is lost half way {T11}.
 4. The crack. Go on or go up.
 5. The bottom: silt like smoke, minutes of blindness {T9}, then something alive {T8}.
 6. **Midpoint or later reversal:** the first report says "no difficulties" {T4}.
 7. They come up cold and wet with their teeth chattering {T7}. The President decorates them {T16}. Then nobody goes back for half a century {L5}.
-8. **Last reveal:** the famous fish. Two witnesses, no known photograph {L7}, and a paper that says it was never a fish {L3}.
+8. **Last reveal:** two men, one window, two stories. The first report has living, moving things {T8}. Walsh remembers "a bowl of milk"
+   for the entire stay {W10}. Piccard's famous fish {L2} and the paper that says it cannot have been one {L3} sit between them.
 
 **Planted object:** the chocolate bar, one an hour {T12}. **Device:** a depth gauge that never leaves the screen on the way down.
 
