@@ -30,11 +30,15 @@ made in three.js, scene by scene. SALTED is the worked example:
 Look at a still of every shot and scan the preview for jumps **before** the
 full render. It costs about 2.5 hours; the checks cost ten minutes.
 
-## 1. Research and sources
+## 0. Choose the idea
 
-The owner studies finance and their family is in the diamond trade. That
-access is the edge. Push for **specific, checkable observations** from it —
-what changed in orders, pricing or staffing, and when — not opinion.
+Run it through the six-part gate in `docs/growth-playbook.md`. Demand comes
+first; the owner's own background is not a criterion. Write
+`scripts/<slug>/brief.md` and a first `sources.md`, get the owner's yes, then
+run the `prompt-director` agent. Its `production-prompt.md` governs the script
+and the build.
+
+## 1. Research and sources
 
 Build `~/varnish/videos/<slug>/sources.md` before any script line exists.
 Every figure that will be spoken gets a line here first: the number, the

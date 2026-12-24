@@ -1,0 +1,85 @@
+# Craft library
+
+What good films do with motion, light, texture, graphics and sound, written so it can be turned into
+instructions. Read by the `prompt-director` agent. Each entry says where it comes from:
+
+- **[read]** we read the transcript or measured the file
+- **[frames]** we looked at still frames of it
+- **[AI]** vidIQ's model described the video to us; not checked by eye
+
+House rules live in `varnish-craft.md`. If the two disagree, that file wins.
+
+## The four clips the owner sent (December 2026) [frames]
+
+**1. A miniature railway, "coded shorts".** A complete toy world in one frame: station, water tower,
+timber, forest, smoke. Then the camera pulls back and shows the scene is a set, with its own camera rig.
+- Fill the frame: near, middle and far each hold something. The eye always has a second thing to find.
+- One saturated hero (a teal engine) in a muted, warm world.
+- Something always moves on its own: smoke, a flag, a figure.
+- Captions of one to three words, with the key word in colour.
+
+**2. The reindeer, "directed" against "one prompt".** The same idea shown cheap, then made well. It names
+its three laws on screen:
+- **Timing.** A body gathers before it leaps, lands on an eased curve, and loose parts (the bells) keep
+  swinging. Linear motion looks like a robot.
+- **Light.** One warm source on the subject, the rest in shadow, so you know where to look.
+- **Sound.** A hit on every move, and a beat of silence before the jump.
+
+**3. One tower in four tools.** Same scene, same camera, slow push-in. What makes it rich in all four:
+- Cloud and birds pass **between** the camera and the tower.
+- Lit windows against a cooler world: warm on cool, never warm on warm.
+- Roofs repeat with small differences in height, colour and angle.
+
+**4. One fantasy scene from three models.** The strongest versions share:
+- A foreground that slides past quickly (flowers, a fence) while mountains barely move.
+- Light you can see in the air.
+- A full change of palette when the story turns, from gold to violet, in one move.
+
+## fern [read] [AI]
+
+- Opens inside a moment, leaves it before it resolves, goes back to the start. [read]
+- Points at the picture: "this man", "down here". The image must exist before the line. [read]
+- Pictures look like evidence: surveillance frames, scan lines, maps, cards. Red is the one accent. [frames]
+- Three viewpoints on one clock; a reversal halfway that changes what the first half meant. [read]
+
+## Lume [read] [frames]
+
+- Script notes are in `growth-playbook.md`.
+- Thumbnails: one subject, one colour doing the work, zero to four words. The best documented change was a
+  busy slot machine replaced by one glowing red figure, an arrow and four words.
+- We have not studied its motion or sound yet.
+
+## MagnatesMedia, James Jani [read] [frames]
+
+- A real face, cut out, on one strong colour. The brand's name behind the head.
+- Trouble is signposted at the end of each section.
+
+## Texture and finish
+
+- Nothing is one flat colour: wood has grain and wear at the edges, plaster has stains, cloth has folds.
+- Edges are rounded so they catch light.
+- Every object touches the ground with a soft dark contact shadow.
+- Fine grain, light bloom on real light sources only, shallow focus on close shots, deep focus on wide.
+- Glass, brass and varnish give small moving highlights. Use one per shot.
+
+## Faces and bodies
+
+- Eyes lead, then the head, then the body, about a tenth of a second apart.
+- A look away is worth more than a gesture. A held breath is a body rising and stopping.
+- Every figure has a walk and a silhouette you can tell apart in black.
+- Brows and eyelids carry the feeling. Mouths can stay simple.
+
+## Shots
+
+- SALTED: a new camera setup about every five seconds. Vary it: quick in a chase, long when a number lands.
+- Change the size of the shot by at least two steps between neighbours: wide to close, not wide to medium.
+- Move the camera for a reason: closer for feeling, wider for scale, across to reveal.
+- Cut on movement or on a sound. Match a shape from one shot to the next when a chapter turns.
+- Never more than two scenes in a row at a table.
+
+## Attention
+
+- Something the viewer did not expect every 20 to 40 seconds: a new place, a document, a number, a silence.
+- One open thread at all times. Close one only after the next is open.
+- A real document or photograph at least once in each chapter. It proves the reconstruction.
+- The largest silence comes just before the largest reveal.

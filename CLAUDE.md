@@ -8,20 +8,31 @@ This file is the handover. Read the linked docs before acting on anything here.
 - Channel is **live**: **@watchvarnish**, named Varnish. Branding uploaded,
   settings done, tools installed, narration voice approved.
 - **First upload: SALTED** (`scripts/02-diamond-hoax/`), an 18-minute animated
-  film on the 1872 diamond hoax. Title, description and settings are in its
-  `film/UPLOAD.md`. The De Beers film (`01`) was built and rejected by the owner.
+  film on the 1872 diamond hoax, **live since 24 December 2026** as "The Fake
+  Diamond Mine That Fooled Tiffany" (`SCG-EwoxuCE`). The De Beers film (`01`) was
+  built and rejected by the owner.
+- **Next: `scripts/03-mona-lisa/`**, proposed, waiting for the owner's yes.
 - Nothing is monetised yet. YPP needs 1,000 subscribers and 8,000 watch hours
   (from 1 Feb 2027, up from 4,000).
 
 ## The lane
 
-> **Varnish strips the shine off things that look valuable — and shows what they
-> actually are, what they cost, and who is lying about it.**
+**Changed by the owner on 24 December 2026: views and monetisation first.** Topics
+are true stories with mass appeal, anchored on something the whole world knows. A
+personal link to the topic is not a criterion.
 
-Seven sub-niches, diamonds first because the owner's family works in the trade
-and studies finance. That pairing is the only edge here that the dozens of
-near-identical AI documentary channels cannot copy. Full reasoning and the
-measured data behind it: `docs/varnish-launch.md`, `docs/varnish-brand.md`.
+> **One ordinary person quietly beats something enormous. Varnish shows how, and
+> what the story hides.**
+
+Every idea must pass the six-part gate in **`docs/growth-playbook.md`**, which holds
+the evidence, the title form, the slate and the lessons of film one. The topics
+roam; the look, the voice and the way we handle evidence stay the same. The older
+seven-sub-niche plan is in `docs/varnish-launch.md` and `docs/varnish-brand.md`; the
+brand assets there still stand.
+
+**Order of work:** gate, brief and first sources, owner's yes, the `prompt-director`
+agent (`.claude/agents/`) writes the production prompt, title and thumbnail, full
+sources, script, build, `--probe`, render.
 
 ## Rules that are not style preferences
 
@@ -42,7 +53,9 @@ measured data behind it: `docs/varnish-launch.md`, `docs/varnish-brand.md`.
 ## Layout
 
 ```
-docs/     varnish-launch.md     the lane, title formula, first twelve videos
+docs/     growth-playbook.md    start here: what gets views now, the idea gate, the slate
+          craft-library.md      motion, light, texture, faces, attention; feeds prompt-director
+          varnish-launch.md     the first lane, title formula, first twelve videos
           varnish-brand.md      palette, asset specs, seven sub-niches
           varnish-checklist.md  the 84-step build checklist
           first-video-a-to-z.md research method and the measured patterns
@@ -142,7 +155,7 @@ two halves of `studio/tests` take 6.5 minutes each beside a render).
 ## Settled — do not reopen without new evidence
 
 - Long-form over paid clipping. Clipping was built, costed and set aside.
-- Diamonds are one of seven sub-niches, not the whole channel.
+- Topics are chosen by demand, not by the owner's background (24 Dec 2026).
 - Synthetic narration (free, local) over ElevenLabs until revenue covers it.
 - **Narrator: Kokoro-82M `am_fenrir`** (Apache-2.0, so commercial use is
   allowed), picked by the owner by ear on 23 Dec 2026. Its pace comes from the

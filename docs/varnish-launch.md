@@ -1,5 +1,8 @@
 # Varnish — launch document
 
+> **Superseded in part, 24 December 2026.** Topics are now chosen by demand: see `growth-playbook.md`.
+> The brand, voice and evidence rules here still apply.
+
 Decided 14 December 2026. Every number measured from live data on that date.
 
 ---
