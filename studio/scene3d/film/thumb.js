@@ -5,6 +5,7 @@ import {rubyShape,diamondShape,gem,gems} from "/film/gem.js";
 import {person,stand,crouch,hand,head} from "/film/cast.js";
 import {cam,dolly,wp} from "/film/cams.js";
 import {text,F,RED} from "/film/type.js";
+import {flatfish,ooze,porthole} from "/film/deep.js";
 const N=PI/2;
 const back=(D,c1,c2)=>{const m=new THREE.Mesh(new THREE.SphereGeometry(60,32,20),new THREE.ShaderMaterial({side:THREE.BackSide,depthWrite:false,fog:false,uniforms:{a:{value:new THREE.Color(c1)},b:{value:new THREE.Color(c2)}},vertexShader:`varying vec3 p;void main(){p=normalize(position);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`,fragmentShader:`uniform vec3 a,b;varying vec3 p;void main(){vec3 d=normalize(p);float k=smoothstep(.75,.0,length(d.xy-vec2(.10,.02)));gl_FragColor=vec4(mix(b,a,k*k),1.);}`}));D.add(m);};
 const spot=(D,c,p,x,y,z,tx,ty,tz,a=.6)=>{const l=new THREE.SpotLight(c,p,30,a,.9,1.2);l.position.set(x,y,z);l.target.position.set(tx,ty,tz);l.castShadow=true;l.shadow.mapSize.set(2048,2048);l.shadow.bias=-.0004;l.shadow.radius=4;D.add(l,l.target);return l;};
@@ -31,4 +32,14 @@ function planted(env,b){ // one glowing red figure, and the stones he is putting
  const o={key:V(-.5,.8,.6),keyColor:"#FFFFFF",keyPower:9,sky:"#BFE8FF",skyPower:1.4,ground:"#2A6A7A",groundPower:.8,gain:1.6,glow:.10};gems(D,"diamond",diamondShape(4),it,o);const g=gem(D,"diamond",diamondShape(4),.105,o);
  const l=new THREE.PointLight("#9FE8FF",1.5,2.6,1.4);l.position.set(.15,.38,1.25);D.add(l);spot(D,"#BFE6FF",7,-1.4,1.9,2.8,.8,.9,.9,.7);spot(D,"#2FA8D8",60,2.6,2.6,-2.2,.8,1,.8,.7);spot(D,"#38B4E0",30,-2.6,2.4,2.0,.1,.1,.9,.8);
  return{scene:D,norecon:1,draw(s){U.aim(0,.5);crouch(m,1,0,{lean:.72});hand(m,m.right,.70,.33,.0);head(m,0,.22);const h=wp(m.right.hand);g.position.set(h.x-.115,h.y-.035,h.z+.03);g.rotation.set(.4,.8,.2);dolly([-.40,.66,2.30],[0,0,0],[.27,.56,.70],[0,0,0],42,{...s,u:0},0);return{focus:cam.position.distanceTo(g.position),ap:4,ex:1.05,vig:.7,bloom:.45,grain:0,sat:1.1,nocap:1};}};}
-export const make=(env,b)=>({tagged,plant,offer,stone,planted})[b.mode](env,b);
+function look(env,b){ // "his two round eyes on top of his head spied us": the window, the floodlight, and what Piccard said was there
+ const D=new THREE.Scene();D.environment=env;D.environmentIntensity=.16;D.background=new THREE.Color("#02090E");
+ const c=document.createElement("canvas");c.width=c.height=512;const x=c.getContext("2d"),gr=x.createRadialGradient(256,300,10,256,280,300);gr.addColorStop(0,"#1C7F90");gr.addColorStop(.30,"#0A4657");gr.addColorStop(.62,"#031C27");gr.addColorStop(1,"#01090F");x.fillStyle=gr;x.fillRect(0,0,512,512);const bt=new THREE.CanvasTexture(c);bt.colorSpace=THREE.SRGBColorSpace;const bg=mesh(D,new THREE.PlaneGeometry(9,9),new THREE.MeshBasicMaterial({map:bt}),0,.2,-5.2);bg.castShadow=false;
+ porthole(D,{c:"#59666D"});const B=group(D,0,-.70,0),fl=ooze(B,{a:"#8E7A5C",b:"#5C4A32"});fl.position.set(0,0,-7.15);mesh(B,new THREE.BoxGeometry(6,3,.6),new THREE.MeshStandardMaterial({color:"#2E261A",roughness:1}),0,-1.53,-.46);const f=flatfish(B,{gp:1.05,eye:.050,nomouth:1});f.root.rotation.order="YXZ";f.root.position.set(.05,.02,-1.62);f.root.rotation.set(0,-N+.05,.03);f.root.scale.setScalar(3.3);
+ const r=rng(8),it=[];for(let i=0;i<420;i++)it.push({x:lerp(-1.9,1.9,r()),y:lerp(-.7,1.2,r()),z:lerp(-4.4,-.6,r()),s:lerp(.002,.009,r()**4)});scatter(D,new THREE.SphereGeometry(1,8,6),new THREE.MeshBasicMaterial({color:"#A8D8D4",transparent:true,opacity:.45}),it,false);
+ spot(D,"#CFF7EE",3.6,.15,.75,.55,0,-.35,-1.2,.50);const w=new THREE.PointLight("#FF9040",11,7,1.5);w.position.set(-1.9,-1.1,1.5);D.add(w);const w2=new THREE.PointLight("#6FD8E8",5,6,1.5);w2.position.set(1.7,1.5,1.1);D.add(w2);
+ // one of the two men, from behind, dark against the window
+ const men=[];for(const[n,x,ry,sc]of[["blind",.80,.62,2.35]]){const m=person(D,n,0,0,0,{hat:0,blind:0,beard:0,specs:0,hair:"#15100C",coat:"#1B2126"});m.root.scale.setScalar(sc);m.root.rotation.y=N+ry;m.root.position.set(x,-4.02,.62);m.root.traverse(o=>{if(o.isMesh){o.material=o.material.clone();o.material.color.multiplyScalar(.35);}});stand(m,0,{});head(m,0,.16);men.push(m);}
+ const rim=new THREE.PointLight("#58D8E4",1.5,2.6,1.3);rim.position.set(-.05,.18,.16);D.add(rim);
+ return{scene:D,norecon:1,draw(s){dolly([b.ox||0,.02,2.75],[0,0,0],[b.ox||0,-.02,0],[0,0,0],b.fov||46,{...s,u:0},0);D.updateMatrixWorld(true);f.look(V((b.ox||0)*.3,.02,2.4));return{focus:3.7,ap:3,maxBlur:7,ex:1.15,vig:.35,bloom:.75,grain:0,sat:1.12,nocap:1};}};}
+export const make=(env,b)=>({tagged,plant,offer,stone,planted,look})[b.mode](env,b);
