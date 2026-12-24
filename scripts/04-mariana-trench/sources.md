@@ -46,7 +46,25 @@ Eliza Strickland, "Don Walsh Describes the Trip to the Bottom of the Mariana Tre
 | W11 | They expected others to follow in "two or three years". When the article ran, nobody had been back |
 | W12 | The Navy later limited the craft to depths above 6,000 metres, citing safety |
 
-**The heart of the film:** T8 says they "could see living and moving objects". W10 says they could see nothing but milk. Both come from the
+## Jacques Piccard, *Seven Miles Down* (1961), pp. 172-174, as quoted by NOAA Ocean Exploration. Read 25 December 2026
+
+<https://oceanexplorer.noaa.gov/history/quotes-soundings/> (entry "1960, Man at the Deepest Depth")
+
+| Id | What it says |
+|---|---|
+| P1 | **"The bottom appeared light and clear, a waste of snuff-colored ooze."** |
+| P2 | The depth gauge read 6,300 fathoms, 37,800 feet. The time, 1306 hours |
+| P3 | "Lying on the bottom just beneath us was some type of flatfish, resembling a sole, about 1 foot long and 6 inches across" |
+| P4 | **"his two round eyes on top of his head spied us, a monster of steel, invading his silent realm"** |
+| P5 | "The floodlight that bathed him was the first real light ever to enter this hadal realm" |
+| P6 | "Slowly, extremely slowly, this flatfish swam away... he disappeared into his night" |
+| P7 | "Slowly too, perhaps everything is slow at the bottom of the sea, Walsh and I shook hands" |
+| N1 | NOAA's own note: the gauge's 37,800 feet was later corrected to 35,800, by Dr John Knauss and Dr John Lyman |
+
+Quote briefly and name the book. It may still be in copyright.
+
+**The heart of the film.** Piccard: "light and clear", with a fish looking back {P1 P4}. Walsh: "a bowl of milk" for the whole stay {W10}. The two men sat
+within reach of each other and both remember the handshake {W9 P7}. T8 says they "could see living and moving objects". W10 says they could see nothing but milk. Both come from the
 same two men and the same window. The script must set these side by side and let the viewer feel it. It must not decide who was right.
 
 ## Leads to open and confirm
@@ -54,11 +72,11 @@ same two men and the same window. The script must set these side by side and let
 | Id | Lead | Where it should be confirmed |
 |---|---|---|
 | L1 | **Confirmed**, see W4 to W7. Say plainly that it was the tunnel window, not the one they looked through | Done |
-| L2 | Piccard reported a flatfish on the bottom | Piccard's own account |
+| L2 | **Confirmed**, see P1 to P7 | Done |
 | L3 | Jamieson and Yancey (2012) argue it cannot have been a fish: too deep by thousands of metres, too little time to see, and no camera since has found one there | *Biological Bulletin* 222, "On the Validity of the Trieste Flatfish: Dispelling the Myth" |
 | L4 | Most biologists think it was a swimming sea cucumber or similar | Yancey's pages, Whitman College |
 | L5 | Nobody went back for 52 years, until James Cameron in 2012. By July 2022, 27 people had been | A primary list, or Guinness World Records |
-| L6 | The announced depth was wrong; later figures are about 35,800 feet | US Navy history site |
+| L6 | **Confirmed**, see N1. W9 gives 10,912 metres | Done |
 | L7 | Whether any photograph was taken at the bottom | Walsh's own accounts |
 | L8 | Time at the bottom: about 30 minutes in T8 and T10, 20 in W10 | **Confirmed** as a real difference. Say both |
 

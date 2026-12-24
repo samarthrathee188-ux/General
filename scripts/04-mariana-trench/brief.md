@@ -28,8 +28,9 @@ The trench sells the click; the crack holds the viewer. The words "Mariana Trenc
 5. The bottom: silt like smoke, minutes of blindness {T9}, then something alive {T8}.
 6. **Midpoint or later reversal:** the first report says "no difficulties" {T4}.
 7. They come up cold and wet with their teeth chattering {T7}. The President decorates them {T16}. Then nobody goes back for half a century {L5}.
-8. **Last reveal:** two men, one window, two stories. The first report has living, moving things {T8}. Walsh remembers "a bowl of milk"
-   for the entire stay {W10}. Piccard's famous fish {L2} and the paper that says it cannot have been one {L3} sit between them.
+8. **Last reveal:** two men, one window, two stories. The first report has living, moving things {T8}. Piccard writes that
+   the bottom was "light and clear" and that a fish with "two round eyes" looked back {P1 P4}. Walsh remembers "a bowl of milk" for the entire
+   stay {W10}. The paper that says it cannot have been a fish {L3} sits between them. The film does not decide.
 
 **Planted object:** the chocolate bar, one an hour {T12}. **Device:** a depth gauge that never leaves the screen on the way down.
 
