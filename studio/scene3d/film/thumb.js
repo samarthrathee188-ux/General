@@ -21,4 +21,14 @@ function plant(env,b){ // the moment the trick is done: a ruby going into an ant
 function offer(env,b){ // the salesman and the stone
  const D=new THREE.Scene();D.environment=env;D.environmentIntensity=.12;back(D,"#7A2A1E","#0C0606");const m=person(D,"arnold",.42,-.25,-N+.10,{hat:1});const g=gem(D,"diamond",diamondShape(4),.30,{key:V(-.5,.8,.6),keyColor:"#FFF4E4",keyPower:7,sky:"#8A98B0",skyPower:.9,ground:"#A03A28",groundPower:1.4,gain:1.5});spot(D,"#FFDCB0",20,-2.4,2.2,3.2,.4,1.3,0);spot(D,"#FF4A34",130,3.2,2.6,-2.6,.4,1.4,0);spot(D,"#8AB0FF",60,-3,2.4,-2.4,.4,1.4,0);D.add(new THREE.HemisphereLight("#A8B4C8","#3A1610",.5));
  return{scene:D,norecon:1,draw(s){stand(m,0,{});hand(m,m.right,.62,1.36,.30);head(m,0,.02);g.position.set(-.38,1.50,.62);g.rotation.set(.3,.6,.15);const f=dolly([0,1.52,2.35],[0,0,0],[.02,1.50,0],[0,0,0],34,{...s,u:0},0);return{focus:2.1,ap:5,ex:1.05,vig:.65,bloom:.9,grain:0,sat:1.08,nocap:1};}};}
-export const make=(env,b)=>({tagged,plant,offer})[b.mode](env,b);
+function stone(env,b){ // one diamond on flat black or white; the pair gives a clean cut-out
+ const D=new THREE.Scene();D.environment=env;D.background=new THREE.Color(b.bg);const g=gem(D,"diamond",diamondShape(b.seed||4),1.0,{key:V(-.5,.8,.6),keyColor:"#FFFFFF",keyPower:12,sky:"#8FC4EE",skyPower:.62,ground:"#0C2A48",groundPower:.55,gain:1.35,rough:.012});g.rotation.set(...(b.rot||[.30,.62,.12]));
+ return{scene:D,norecon:1,draw(s){dolly([0,.05,6.0],[0,.05,6.0],[0,0,0],[0,0,0],24,{...s,u:0},0);return{focus:6,ap:0,maxBlur:0,ex:1.0,vig:0,bloom:0,grain:0,sat:1.05,nocap:1};}};}
+function planted(env,b){ // one glowing red figure, and the stones he is putting in the ground
+ const D=world(env,"night"),U=D.userData,H=U.H;D.environmentIntensity=.10;const m=person(D,"arnold",1.02,.95,0,{});m.root.rotation.y=Math.atan2(-(HZ2-.95),HX2-1.02);
+ m.root.traverse(o=>{if(!o.isMesh)return;o.material=new THREE.MeshStandardMaterial({color:"#D0141E",emissive:"#FF1420",emissiveIntensity:.50,roughness:.55});});
+ const r=rng(5),it=[];for(let i=0;i<34;i++){const a=r()*TAU,d=.06+.50*Math.sqrt(r()),x=.17+Math.cos(a)*d,z=1.02+Math.sin(a)*d*.42,s=lerp(.026,.056,r());it.push({x,z,y:H(x,z)+s*.7,s,rx:r()*6,ry:r()*6,rz:r()*6});}
+ const o={key:V(-.5,.8,.6),keyColor:"#FFFFFF",keyPower:9,sky:"#BFE8FF",skyPower:1.4,ground:"#2A6A7A",groundPower:.8,gain:1.6,glow:.10};gems(D,"diamond",diamondShape(4),it,o);const g=gem(D,"diamond",diamondShape(4),.105,o);
+ const l=new THREE.PointLight("#9FE8FF",1.5,2.6,1.4);l.position.set(.15,.38,1.25);D.add(l);spot(D,"#BFE6FF",7,-1.4,1.9,2.8,.8,.9,.9,.7);spot(D,"#2FA8D8",60,2.6,2.6,-2.2,.8,1,.8,.7);spot(D,"#38B4E0",30,-2.6,2.4,2.0,.1,.1,.9,.8);
+ return{scene:D,norecon:1,draw(s){U.aim(0,.5);crouch(m,1,0,{lean:.72});hand(m,m.right,.70,.33,.0);head(m,0,.22);const h=wp(m.right.hand);g.position.set(h.x-.115,h.y-.035,h.z+.03);g.rotation.set(.4,.8,.2);dolly([-.40,.66,2.30],[0,0,0],[.27,.56,.70],[0,0,0],42,{...s,u:0},0);return{focus:cam.position.distanceTo(g.position),ap:4,ex:1.05,vig:.7,bloom:.45,grain:0,sat:1.1,nocap:1};}};}
+export const make=(env,b)=>({tagged,plant,offer,stone,planted})[b.mode](env,b);

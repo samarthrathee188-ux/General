@@ -295,3 +295,7 @@ renderer is three.js (MIT) and the typeface is Inter (SIL Open Font Licence).
 Where a face is needed and none exists, use the newspaper column that names the
 person. A real 1872 column with "Gen. Colton's Report" set in it is a better
 documentary image than a stand-in portrait, and it carries no risk.
+
+## Thumbnail portrait
+
+- `29-tiffany-portrait-new-york-tribune-1902-02-19.jpg`: Charles L. Tiffany, halftone portrait captioned "CHARLES L. TIFFANY, Who died yesterday. (Photograph by Pach Bros.)", New-York Tribune, 19 February 1902, p. 3. Library of Congress, Chronicling America, <https://www.loc.gov/resource/sn83030214/1902-02-19/ed-1/?sp=3>. Published in the United States before 1931, so public domain there. Used in the thumbnails only, not in the film.

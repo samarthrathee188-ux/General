@@ -79,6 +79,24 @@ huge words. Strong, but the opposite of our palette.
 Our cinematic thumbnail is close to fern, but it is a portrait with a caption.
 It should look like something found in a file.
 
+### What was breaking out in December 2026
+
+Looked at on 24 December 2026: 28 breakout videos from the last three months (vidIQ outliers), the
+28 most viewed on fern, James Jani and MagnatesMedia, and 28 on diamonds, Tiffany and this hoax.
+
+- **21 of the 28 breakouts show a face**, 19 have four words or fewer. fern is the exception: 2 of
+  its top 10 show a face.
+- **The nearest model is MagnatesMedia's Rockefeller film (7.8M):** a real black and white portrait
+  from the 1800s, cut out large, on one strong colour, with two words.
+- **A changed thumbnail, same video:** Lume's card-shuffler film went from 353 to about 1,200 views
+  an hour after a cluttered slot machine became one glowing red figure, an arrow and four words. The
+  change came before the rise; that does not prove it caused all of it.
+- **The hoax's own name does not sell.** The best "Great Diamond Hoax" video has about 38,800 views
+  and most have under 1,500. They are brown, wordy and full of invented prospectors. Diamond scam
+  videos reach 0.4M to 14M. Lead with Tiffany and the con.
+- **Red is crowded.** In a mock feed of these videos, teal was the only one of its colour.
+- Test every design at 190 px beside real competitors before choosing.
+
 ## Applied to the Diamond Hoax
 
 - **Open:** King studying an ant hill, present tense, finding a hole made by a
