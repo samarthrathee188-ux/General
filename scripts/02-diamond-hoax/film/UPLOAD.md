@@ -14,7 +14,7 @@ How Two Prospectors Fooled Tiffany With a Fake Diamond Mine
 "How Two Cousins Fooled..." scored 91 and is not usable: no source we read says they were cousins.
 
 ## Thumbnail
-Main: `thumbs/thumb-1-tiffany-teal.jpg`. A/B test it against `thumb-2-tiffany-red.jpg` and
+Main: `thumbnails/thumb-1-tiffany-teal.jpg`. A/B test it against `thumb-2-tiffany-red.jpg` and
 `thumb-3-planted.jpg`. YouTube tests up to three, picks the winner by watch time, and needs a
 computer, advanced features, and a video that is not private:
 https://support.google.com/youtube/answer/16391400

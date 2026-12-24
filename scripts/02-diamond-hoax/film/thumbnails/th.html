@@ -1,0 +1,31 @@
+<!doctype html><meta charset=utf8><style>
+@font-face{font-family:Anton;src:url(fonts/anton-5.3.1/files/anton-latin-400-normal.woff2)}@font-face{font-family:AB;src:url(fonts/archivo-black-5.3.1/files/archivo-black-latin-400-normal.woff2)}
+*{margin:0;box-sizing:border-box}body{width:1280px;height:720px;overflow:hidden;position:relative;font-family:Anton;color:#fff}div,img,svg{position:absolute}
+.name{white-space:nowrap;line-height:1;transform-origin:0 0}.box{white-space:nowrap;line-height:1;padding:.10em .22em .13em}
+</style><body></body><script>
+const v=new URLSearchParams(location.search).get('v'),B=document.body,add=(h)=>B.insertAdjacentHTML('beforeend',h);
+const dots=(c,o)=>`<div style="inset:0;opacity:${o};background-image:radial-gradient(${c} 1.6px,transparent 1.9px);background-size:9px 9px"></div>`;
+const gem=(x,y,w,r,g='#9fe0ff')=>`<img src=gem.png style="left:${x}px;top:${y}px;width:${w}px;transform:rotate(${r}deg);filter:drop-shadow(0 0 18px ${g}) drop-shadow(0 14px 18px rgba(0,0,0,.55))">`;
+const arrow=(d,c,w,head)=>`<svg width=1280 height=720 style="filter:drop-shadow(0 4px 6px rgba(0,0,0,.6))"><path d="${d}" fill=none stroke="${c}" stroke-width=${w} stroke-linecap=round stroke-linejoin=round /><path d="${head}" fill=none stroke="${c}" stroke-width=${w} stroke-linecap=round stroke-linejoin=round /></svg>`;
+if(v=='a'||v=='b'){const teal=v=='b';
+ add(`<div style="inset:0;background:${teal?'radial-gradient(85% 105% at 52% 48%,#A9EDE7 0%,#55CFC8 48%,#17938F 100%)':'radial-gradient(85% 105% at 52% 48%,#F2323C 0%,#D01822 45%,#7E0810 100%)'}"></div>`);
+ add(`<div class=name style="left:30px;top:6px;font-size:312px;letter-spacing:-2px;color:${teal?'#0A0A0A':'#fff'};transform:scaleX(1.375)">TIFFANY</div>`);
+ add(`<div class=name style="left:972px;top:312px;font-size:112px;color:${teal?'#0A0A0A':'#fff'};transform:scaleX(1.15)">&amp; CO.</div>`);
+ add(`<img src=tif_cut.png style="left:372px;top:92px;width:740px;filter:drop-shadow(0 0 3px #fff) drop-shadow(0 0 3px #fff) drop-shadow(-16px 10px 26px rgba(0,0,0,.5))">`);
+ add(`<div class=box style="left:28px;top:500px;font-size:152px;background:${teal?'#D81E28':'#0A0A0A'};color:${teal?'#fff':'#FFE21A'};transform:rotate(-4deg);box-shadow:0 12px 26px rgba(0,0,0,.45)">FELL FOR IT</div>`);
+ add(gem(982,440,226,6,teal?'#ffffff':'#9fe0ff'));}
+if(v=='c'){add(`<img src=red.jpg style="left:0;top:0;width:1280px;filter:contrast(1.08) saturate(1.1)">`);
+ add(`<div style="inset:0;background:linear-gradient(90deg,rgba(2,10,24,.55),transparent 55%)"></div>`);
+ add(`<div class=name style="left:44px;top:34px;font-size:208px;text-shadow:0 6px 18px rgba(0,0,0,.7)">PLANTED</div>`);
+ add(arrow('M 380 296 C 398 356 462 398 566 408','#fff',15,'M 512 366 L 562 409 L 506 442'));}
+if(v=='d'||v=='e'){const red=v=='d';
+ add(`<div style="inset:0;background:${red?'radial-gradient(80% 110% at 74% 45%,#EE2A35 0%,#B8121C 50%,#4A0408 100%)':'radial-gradient(80% 110% at 74% 45%,#A9EDE7 0%,#4CC9C2 50%,#0F7F7C 100%)'}"></div>`);
+ add(`<img src=tif_cut.png style="left:590px;top:8px;width:830px;filter:drop-shadow(0 0 3px #fff) drop-shadow(0 0 3px #fff) drop-shadow(-14px 10px 26px rgba(0,0,0,.55))">`);
+ add(`<div class=name style="left:36px;top:22px;font-size:250px;letter-spacing:-1px;color:${red?'#fff':'#0A0A0A'}">TIFFANY</div>`);
+ add(`<div class=name style="left:40px;top:282px;font-size:128px;color:${red?'#fff':'#0A0A0A'}">&amp; CO.</div>`);
+ add(gem(352,248,206,-8,'#ffffff'));
+ add(`<div class=box style="left:26px;top:462px;font-size:160px;background:${red?'#0A0A0A':'#D81E28'};color:${red?'#FFE21A':'#fff'};transform:rotate(-3deg);box-shadow:0 12px 26px rgba(0,0,0,.45)">FELL FOR IT</div>`);}
+if(v[0]=='m'){add(`<img src=look.jpg style="left:0;top:0;width:1280px;filter:contrast(1.10) saturate(1.12)">`);
+ if(v=='m2'){add(`<div class=name style="left:34px;top:40px;font-size:190px;text-shadow:0 6px 20px rgba(0,0,0,.8)">7 MILES</div>`);add(`<div class=box style="left:26px;top:262px;font-size:150px;background:#D81E28;color:#fff;transform:rotate(-3deg);box-shadow:0 12px 26px rgba(0,0,0,.5)">DOWN</div>`);}
+ if(v=='m1'){add(`<div class=name style="left:34px;top:34px;font-size:178px;text-shadow:0 6px 20px rgba(0,0,0,.8)">IT</div>`);add(`<div class=name style="left:34px;top:226px;font-size:178px;text-shadow:0 6px 20px rgba(0,0,0,.8)">LOOKED</div>`);add(`<div class=box style="left:26px;top:432px;font-size:190px;background:#FFE21A;color:#0A0A0A;transform:rotate(-3deg);box-shadow:0 12px 26px rgba(0,0,0,.5)">BACK</div>`);}}
+</script>
