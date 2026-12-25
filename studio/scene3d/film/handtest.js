@@ -1,0 +1,5 @@
+import {THREE,PI,group,mat} from "/kit.js";import {dolly} from "/film/cams.js";import {hand60,grip} from "/film/hands.js";import {sleeve,shake} from "/film/clasp.js";
+export async function make(env,b){const D=new THREE.Scene();D.environment=env;D.environmentIntensity=.25;D.background=new THREE.Color("#12181C");const sk=mat("#DDBE9E",.55),L=[];
+ for(let i=0;i<4;i++){const g=group(D,(i-1.5)*.17,.08,0);g.rotation.set(0,i===3?PI/2:-PI/2+.5,0);const l={};hand60(g,1,sk,l);L.push(l);grip(l,[0,.35,1,.6][i]);}
+ const c=shake(D,{});c.root.position.set(0,-.13,.05);const k=new THREE.SpotLight("#FFD2A0",3,4,.9,.8,1.4);k.position.set(-.6,.6,.8);k.castShadow=true;k.shadow.mapSize.set(1024,1024);k.shadow.bias=-.0004;k.shadow.normalBias=.003;D.add(k,k.target);const f=new THREE.PointLight("#5AB8C8",.5,3,1.4);f.position.set(.7,.2,.5);D.add(f);
+ return{scene:D,norecon:1,draw(s){c.set(1,0);dolly([0,.02,.95],[0,.02,.95],[0,-.01,0],[0,-.01,0],32,{...s,u:0},0);return{focus:.95,ap:0,ex:1.1,nocap:1,vig:.3};}};}
