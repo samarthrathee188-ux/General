@@ -4,8 +4,9 @@ Update this file whenever something important changes, and push. Newest state on
 
 **Updated:** 25 December 2026
 
-**Now:** film two, `scripts/04-mariana-trench/`, is **finished and with the owner to watch** (25 December 2026): 11:48, 1080p, 17,008 frames, -14.1 LUFS, peak -1.0 dBFS, voice in sync to 4 ms.
-Next: the owner watches it, uploads it with `film/UPLOAD.md`, and tells us the link. The video itself is not in this repository; it can be rebuilt from here (see below).
+**Now:** film two, `scripts/04-mariana-trench/`, **second cut**. The owner watched the first cut on 25 December and asked for four changes: no still scenes, real texture (the sea above all),
+a believable handshake, a story that ties together, and no "watch next" at the end. All are built (what and how: the last table in `docs/craft-library.md`). The full render of the second cut is
+running or done; then check, assemble, and send **everything** again: phone copy, laptop parts, three thumbnails, captions, `film/UPLOAD.md`. **Do not upload the first cut.**
 
 **Film one, SALTED:** live since 24 December (`SCG-EwoxuCE`). The owner's early numbers show viewers leaving in the first minutes (the figures stay out of this public file).
 Too few views to prove anything, but its second minute stops the story to introduce two men nobody clicked for. **No film of ours does that again.**

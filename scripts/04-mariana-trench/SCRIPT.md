@@ -128,7 +128,7 @@ In nineteen sixty-three, a submarine called the Thresher is lost, and the Triest
 
 But a year goes by, and then two, and then ten, and nobody goes back to the bottom.
 
-Twelve people walk on the moon. A robot goes, and it stays on the bottom for ten hours, filming. And then it's been fifty-two years.
+Twelve people walk on the moon. A robot goes, and it stays on the bottom for ten hours, filming. And then it's been fifty-two years, and the question is still down there.
 
 In twenty twelve, a film director called James Cameron goes down on his own. He's in a little steel ball too, and it gets so cold that he's wearing a woollen hat. He gets there with lights and cameras, and he says there's not a critter in sight.
 
@@ -146,17 +146,35 @@ So what does live at the bottom? Mostly, three things. There are single cells, t
 
 ## The other man
 
-So it all comes down to one man. By twenty ten, Jacques Piccard has been dead for two years. Don Walsh is seventy-eight, and he's sitting in a hotel room in Washington, telling it again. And when he gets to the bottom, he tells what he could see from there.
+So it all comes down to the other man in the ball. By twenty ten, Jacques Piccard has been dead for two years. Don Walsh is seventy-eight, and he's sitting in a hotel room in Washington, telling it again. And when he gets to the bottom, he tells what he could see from there.
 
-*(3 seconds with no words)* *(6 seconds with no words)* "It was like looking at a bowl of milk." The mud had started to come up before they'd even touched it, and Walsh could see very little.
+*(3 seconds with no words)* *(3 seconds with no words)*
+
+"It was like looking at a bowl of milk."
+
+The mud had started to come up before they'd even touched it,
+
+and Walsh could see very little.
 
 In nineteen sixty, the first report said that they'd seen "living and moving objects".
 
 Fifty years on, he remembers milk.
 
-So the only other man on Earth who could have seen it, didn't. And everything that we know about the fish comes from one man, and one window.
+So the only other man on Earth who could have seen it, didn't.
 
-But there's one moment that each of them describes, and it's the same moment. "Walsh and I shook hands," writes Piccard. "We shook hands," says Walsh, "and said, well, we did it."
+So this is what came back up with them. A depth that was wrong,
+
+a report that leaves out a broken window,
+
+two round eyes,
+
+and a bowl of milk.
+
+But there's one moment that both of them tell, and they tell it the same way.
+
+*(0 seconds with no words)* "Walsh and I shook hands," writes Piccard. "We shook hands," says Walsh, "and said, well, we did it."
+
+*(2 seconds with no words)* Two men went down there together, and only one of them says that something was looking back. So what do you think it was?
 
 ## End
 

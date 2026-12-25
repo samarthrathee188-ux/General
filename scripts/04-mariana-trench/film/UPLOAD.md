@@ -19,7 +19,7 @@ https://support.google.com/youtube/answer/16391400
 - Category: Education. Language: English
 - Subtitles: upload `mariana.srt`. The captions are also burned in, so leave YouTube's own off
 - Paid promotion: No
-- End screen: the last 14 seconds are built for it. Put "best for viewer" on the empty frame at the right, and the subscribe button under the question at the left
+- End screen: the last 14 seconds are the fish on the sea floor and the question for the comments, with nothing else on the picture. If you want a clean ending, add no end screen. A subscribe button fits in the dark middle on the right
 - Pinned comment: "Two men were down there. One of them saw it. What do you think it was?"
 
 ## Tags
@@ -40,11 +40,11 @@ CHAPTERS
 3:30 Thirty-one thousand feet
 4:33 What broke
 5:18 The floor
-6:22 Seven seconds
+6:23 Seven seconds
 7:05 No difficulties
 8:09 Fifty-two years
-9:28 The fish hunter
-10:24 The other man
+9:31 The fish hunter
+10:26 The other man
 
 HOW THIS FILM WAS MADE
 The narration is an AI voice. The scenes are 3D reconstructions, labelled on screen, and the faces are drawings, not likenesses. The words in quotation marks are from the sources below. Where the accounts differ, the label at the top right says whose account you are watching.

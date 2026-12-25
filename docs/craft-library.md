@@ -83,3 +83,16 @@ its three laws on screen:
 - One open thread at all times. Close one only after the next is open.
 - A real document or photograph at least once in each chapter. It proves the reconstruction.
 - The largest silence comes just before the largest reveal.
+
+## The owner's notes on the first cut of the Mariana film (25 December 2026), and what answered them
+
+These are standing rules now. Check every film against them **before** the full render.
+
+| The note | What was wrong | The rule, and where it lives |
+|---|---|---|
+| "Removal of stillness from scenes where it is too plain" | The milk was one pale card for 15 seconds; the fish sat like a stone; quotations stood on black | **No shot may be a card.** Something in the world moves in every shot: rolling silt (`murk.js`), drifting silt and stones (`haze`, `litter` in `deep.js`), an animal that looks about (`flatfish.alive`), a lamp that swings. Quotations stand over a moving sea (`@ quote bg=sea`, `dusk`, `murk`). Measure it: draw the film small at 2 fps and list the stillest shots |
+| "Better texture throughout" | Every surface was one flat colour | `surface.js` dresses every set by itself: cloth, skin, metal, hull, sand, wood. Set `userData:{kind:"..."}` on a material to choose. Water is `ocean()` in `sea.js` |
+| "When they shake hands it is a very unrealistic motion" | Two loose hands, clasped and still, with nobody attached | **A gesture belongs to a whole body.** Turn, offer, meet, move, settle. Hands meet at waist height with the elbow at the side. See `shake` and `grip` in `ball.js` |
+| "Better tie together of the whole story" | The last minutes added new things and never gathered the old ones | **The ending collects what the film planted**, in one sentence with a picture for each, then answers with the one thing nobody disputes, then asks the opening's question again |
+| "Removal of the watch next in the end" | An empty frame waiting for a video | No "watch next" box. End on the story's own picture and the question for the comments |
+
