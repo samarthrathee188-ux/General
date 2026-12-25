@@ -18,6 +18,7 @@ export function actor(parent,name,x=0,z=0,ry=0,o={}){
  if(L.bust)for(const s of[m.left,m.right]){s.hip.visible=false;if(L.bust>1)s.elbow.visible=false;}
  const skin=m.head.children[0].material;skin.color.set(L.skin);skin.roughness=.58;m.skin=skin;m.head.scale.set(1.10,1.10*L.long,1.10);
  for(const c of m.head.children)if(c.isMesh&&c.geometry.type==="CapsuleGeometry"&&c.geometry.parameters.radius===.010)c.visible=false; // the old one-piece brow
+ m.dress=()=>{const hc=new THREE.Color(L.hair).getHexString();m.root.traverse(q=>{const k=q.material;if(!q.isMesh||!k?.isMeshStandardMaterial||k.userData.kind)return;k.userData.kind=k===skin?"skin":k.color.getHexString()===hc?"hair":k.metalness>.2?"metal":k.roughness>=.75?"cloth":k.roughness<.35?null:"rough";if(!k.userData.kind)k.userData.plain=1;});};
  const nose=m.head.children.find(c=>c.isMesh&&c.geometry.type==="SphereGeometry"&&Math.abs(c.scale.x-.020)<1e-6);if(nose)nose.visible=false;
  // a nose with a bridge, a tip and wings, lofted so the light runs down it
  const nz=mesh(m.head,loft([[-.050,0,0,.108],[-.049,.012,.013,.110],[-.041,.021,.0175,.114],[-.030,.0215,.0150,.115],[-.012,.0170,.0125,.112],[.010,.0125,.0122,.108],[.026,.009,.0150,.106],[.034,0,0,.106]],26),skin);nz.scale.set(1,1,L.nose||1);
@@ -40,7 +41,7 @@ export function actor(parent,name,x=0,z=0,ry=0,o={}){
  // mouth: one soft ring of lip round a dark opening, reshaped every frame
  const mo=group(m.head,.1205,-.0700,0),dark=mesh(mo,new THREE.SphereGeometry(1,28,18),mat("#2A100E",.9)),RN=44,TN=10,lg=new THREE.BufferGeometry(),li=[];for(let i=0;i<RN;i++)for(let k=0;k<TN;k++){const a=i*TN+k,b=((i+1)%RN)*TN+k,c=i*TN+(k+1)%TN,d=((i+1)%RN)*TN+(k+1)%TN;li.push(a,b,c,c,b,d);}lg.setAttribute("position",new THREE.Float32BufferAttribute(new Float32Array(RN*TN*3),3));lg.setIndex(li);
  const lip=mesh(mo,lg,mat("#B4806C",.58));lip.material.side=THREE.DoubleSide;lip.frustumCulled=false;
- m.face={E,mo,dark,lip,RN,TN};face(m,{});return m;}
+ m.face={E,mo,dark,lip,RN,TN};face(m,{});m.dress();return m;}
 // lid 0 shut, .78 at rest, 1 wide. brow in millimetres up, tilt + worried / - angry. eyes yaw + to his left, pitch + up
 export function face(m,o){const F=m.face,L=o.lid??.78,shut=o.shut??0;for(const e of F.E){
   const yaw=clamp(o.yaw||0,-.46,.46),pit=clamp(o.pitch||0,-.45,.45);e.ball.rotation.set(0,yaw+e.s*.175,pit,"YXZ");e.pu.scale.set(1,o.pupil??1,o.pupil??1);e.pu.scale.set(o.pupil??1,1,o.pupil??1);

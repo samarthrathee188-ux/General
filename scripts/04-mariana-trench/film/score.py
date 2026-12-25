@@ -64,7 +64,17 @@ for i, b in enumerate(M.B):
     by = lambda c, k=0: [l for l in ls if l.get("cam") == c][k]
     if st == "ball" and not b.get("mute"): hum(a, z, d0)
     elif st in ("floor", "tunnel", "jamieson", "cukes", "dent") and m not in ("mirror",): water(a, z, .055 if m != "top" else .10, 340 if m != "top" else 900)
-    if st == "floor" and m == "window":
+    if st == "floor" and m == "settle":                        # mud: a low roll, coming towards you
+        dn = b.get("down"); q = T_(D); e = np.minimum(q / (.95 if dn else 1.6), 1) ** 2 * np.minimum((D - q) / .8, 1); add(fx, norm(filt(noise(len(q)), 35, 480)) * e * (1 + .4 * np.sin(q * 2.3)), a, .20, -.2); add(fx, norm(filt(noise(len(q)), 300, 1700)) * e, a, .045, .3)
+        if dn: add(fx, low(30, 2.6, .05), a + .95, .60); add(fx, low(52, .9, .3), a + .95, .30); creak(a + 1.5, .13, 104, 1.6); bubbles(a + 1, z, 26, .03)
+    elif st == "floor" and m == "pane" and b.get("milk"):      # a hand on wet glass, and nothing to hear outside
+        hum(a, z, 35800, .055); q = T_(D); add(fx, norm(filt(noise(len(q)), 60, 700)) * fade(q, D, .5, .5) * (1 + .3 * np.sin(q * 2)), a, .05)
+        if b.get("wipe"):
+            for k in range(int(max(0, D - 1.0) / .75)): q = T_(.42); f = 640 + 260 * np.sin(np.pi * q / .42) + 40 * (k % 2); add(fx, norm(filt(np.sin(TAU * np.cumsum(f) / SR) + .7 * noise(len(q)), 400, 2600)) * np.sin(np.pi * q / .42) ** 2, a + .7 + k * .75, .035, -.3)
+            breath(a + .3, .05); breath(a + 1.9, .04, 0)
+    elif st == "floor" and m == "alone":                       # and then smaller, and smaller
+        q = T_(D); water(a, z, .06); pads(a, a + D * .72, (38, 50, 57, 62, 66), .075, 1500, 2.0); [add(mus, piano(n, 6.0), a + .6 + k * 1.7, .13, .2 * (-1) ** k) for k, n in enumerate((62, 60, 57, 53))]; add(mus, bell(86, 5), at(L[-1], .1), .05, .3); add(mus, strings(88, z - L[-1]["t0"] + 1.5, 4200), L[-1]["t0"], .035, .15)
+    elif st == "floor" and m == "window":
         hum(a, z, 35800, .07); t = a + .78 if i == 0 else L[1]["t0"]
         if i == 0: add(fx, low(36, 3.4, .1), a + .02, .55)
         swell(a, D + 1.0, 38, .16, 420); swell(a + .5, D + .8, 45, .07, 600, .3)
@@ -90,11 +100,13 @@ for i, b in enumerate(M.B):
     elif st == "floor" and m == "lift":
         shot(a + .2, z - .1, .17); add(fx, low(33, 3.4, .1), a + .3, .5); pads(a, z + .8, (43, 50, 59, 62, 67), .09, 1500); whoosh(a + 2.2, 2.6, .16, 60, 700)
     elif st == "floor" and m == "split":
-        half = z - D * .5; [add(mus, pizz(n, .8), a + .3 + k * .52, .10, -.7) for k, n in enumerate((74, 73, 74, 70, 69))]; q = T_(D); add(fx, norm(filt(noise(len(q)), 200, 1500)) * fade(q, D, .4, .8), a, .035, .75); swell(a, D, 38, .08, 420); add(mus, piano(57, 4), at(L[1], .45), .13, -.4); add(mus, piano(53, 4.5), at(L[1], .92), .14, -.4)
-    elif st == "floor" and m == "mirror":                      # the lamp goes off, and the window looks back. The fifth note is kept for here.
-        c = by("clasp"); hum(a, z, 35800, .08); click(a + .3, .22, 900); pads(a + .8, c["t0"] + .4, (50, 57, 62), .07, 900); q = T_(.5); t = c["t0"] + .42
-        add(fx, norm(filt(noise(len(q)), 90, 1500)) * np.exp(-q * 16), t, .22); add(fx, low(58, .7, .1), t, .22); last = [l for l in L if l.get("cam") == "clasp"][-1]
-        [add(mus, piano(n, 5.0), t + .10 + k * .74, .17, .12 * (-1) ** k) for k, n in enumerate(THEME)]; e = t + .10 + 4 * .74 + .1; add(mus, piano(50, 6.0), e, .22); add(mus, piano(38, 6.0), e, .16); pads(e - .1, z + 1.6, (38, 50, 57, 62, 66), .095, 1700)
+        half = z - D * .5; [add(mus, pizz(n, .8), a + .3 + k * .52, .10, -.7) for k, n in enumerate((74, 73, 74, 70, 69))]; q = T_(D); add(fx, norm(filt(noise(len(q)), 200, 1500)) * fade(q, D, .4, .8), a, .035, .75); swell(a, D, 38, .08, 420); add(mus, piano(57, 4), at(L[-1], .45), .13, -.4); add(mus, piano(53, 4.5), at(L[-1], .92), .14, -.4)
+    elif st == "floor" and m == "mirror":                      # the lamp goes off, and the window looks back
+        hum(a, z, 35800, .08); click(a + .15, .22, 900); pads(a + .4, z + .3, (50, 57, 62), .08, 900); add(mus, strings(74, D, 1800), a + .5, .035, .2)
+    elif st == "ball" and "shake" in cams:                     # the fifth note of the theme has been kept for this
+        t = a + 1.25; q = T_(.5); [add(fx, norm(filt(noise(int(.55 * SR)), 300, 3200)) * np.hanning(int(.55 * SR)), a + .25 + k * .38, .06, .3 * (-1) ** k) for k in range(2)]; add(fx, norm(filt(noise(len(q)), 90, 1700)) * np.exp(-q * 18), t, .26); add(fx, low(62, .6, .1), t, .24)
+        for k in range(4): add(fx, norm(filt(noise(int(.24 * SR)), 150, 1500)) * np.hanning(int(.24 * SR)), t + .16 + k * .54, .045 * .8 ** k, .1)
+        g = by("grip"); pads(a, g["t0"] + .4, (50, 57, 62, 65), .085, 1200); e = at(g, .86); [add(mus, piano(n, 5.0), t + .4 + k * (e - t - .4) / 4, .17, .12 * (-1) ** k) for k, n in enumerate(THEME)]; add(mus, piano(50, 6.0), e, .24); add(mus, piano(38, 6.0), e, .18); pads(g["t0"], z + 1.8, (38, 50, 57, 62, 66), .105, 1700)
     elif st == "floor" and "star" in cams:                     # one light, a very long way up, coming down to us
         for k, (n, g, hi) in enumerate(((38, .13, 400), (50, .10, 700), (57, .075, 1000), (62, .065, 1400), (66, .055, 1900), (69, .045, 2400))): swell(a + k * 1.35, D - k * 1.35 + .5, n, g, hi, .3 * (-1) ** k)
         add(mus, bell(93, 4), a + .4, .045, .2); [add(mus, bell(n, 3), a + 6.2 + k * .8, .035, .4 * (-1) ** k) for k, n in enumerate((81, 86, 90, 93))]
@@ -102,6 +114,7 @@ for i, b in enumerate(M.B):
         k = next(l for l in ls if l.get("cam") == "milk"); hum(a, k["t0"] + .6, 35800, .06); swell(a, k["t0"] - a + .8, 38, .11, 420); [add(mus, pizz(n, .8), a + .5 + j * .52, .09, .1) for j, n in enumerate((74, 73, 74, 70))]
         q = T_(3.6); add(fx, norm(filt(noise(len(q)), 40, 520)) * np.sin(np.pi * q / 3.6) ** 1.4, k["t0"] - .5, .30); M.hush(amb, k["t0"] + 1.2, z, .10, 1.4)
     elif st == "floor" and not m:
+        if cams == {"stare"}: add(mus, piano(THEME[2], 5), at(L[0], .6), .19)
         for l in L:
             c = l.get("cam")
             if c in ("eyes", "stare", "up"): swell(l["t0"], l["t1"] - l["t0"] + .4, 50 if c != "stare" else 53, .11, 520); [add(mus, pizz(n, .8), l["a"] + k * .52, .11, .2) for k, n in enumerate((74, 73, 74, 70, 69) if c != "stare" else (77, 76, 77, 74, 72))]
@@ -113,6 +126,7 @@ for i, b in enumerate(M.B):
         add(fx, tock(1500, .06), a + .05, .22); my = next((l for l in L if l.get("do") == "myth"), None)
         if my and not b.get("hunt"): t = at(my, .62); add(fx, tock(700, .1), t, .35); add(fx, low(44, 2.2, .5), t, .60); M.hush(mus, t, z, .12, .05)
         elif my: add(fx, tock(700, .1), at(my, .42), .22)
+    elif st == "tunnel" and b.get("up") and len(L) == 1: glass(a + .15, .20); creak(a + .5, .12, 190, 1.0); add(mus, piano(THEME[1], 5), at(L[0], .72), .19)
     elif st == "tunnel" and b.get("up"):
         c = by("crack"); glass(a + .25, .20); creak(a + .7, .15, 190, 1.2); swell(a, D + .4, 38, .13, 420); add(mus, strings(75, 4.0, 2400), a + .2, .045, .2); glass(at(by("crack", 1), .30), .09); bubbles(a, z, 24, .03)
         l = by("climb"); [add(fx, tock(230 + 30 * (k % 2), .14), l["t0"] + .1 + k * .34, .20, .2 * (-1) ** k) for k in range(int((z - l["t0"]) / .34))]; theme(l["t0"] - 4.4, .9, .13)
@@ -170,6 +184,8 @@ for i, b in enumerate(M.B):
     elif st == "quote":
         l = next(l for l in ls if l.get("q")); W = l["q"].split(); t0 = at(l, float(b.get("at", .12))); w = (l["b"] - t0) / len(W); r = np.random.default_rng(3); [click(t0 + k * w + j * w / 4 + .02 * r.random(), .13, 1200 + 500 * r.random()) for k in range(len(W)) for j in range(4)]
         swell(a, D, 38, .15, 420); add(mus, strings(62, D, 900), a, .055, .2)
+        if b.get("bg") in ("sea", "dusk"): sea(a, z, .09)
+        elif b.get("bg"): q = T_(D); add(fx, norm(filt(noise(len(q)), 40, 520)) * fade(q, D, .4, .5) * (1 + .4 * np.sin(q * 1.7)), a, .10)
         if b.get("mark"): add(mus, bell(93, 1.6), l["b"] + .1, .05, .4); whoosh(l["b"] + .15, .4, .12, 600, 4000); M.hush(mus, l["b"] + .3, z, 0, .1)
     elif st == "radio":                                        # a voice, and then the place where it was
         c = by("cloth"); u = c["a"] + (c["b"] - c["a"]) * .72; d = c["b"] - .05; static(a, d + .1, .085, lambda q: np.clip(1 - (a + q - u) / max(.05, d - u), 0, 1) ** .7); click(d, .20, 600); sea(d, z, .035); room(a, z, 60, .016); add(mus, piano(57, 5), by("sea")["t0"] + .3, .12); add(mus, piano(53, 5.5), at(by("sea"), .8), .13)
@@ -185,6 +201,7 @@ for i, b in enumerate(M.B):
     elif st == "house60":                                      # polished floors
         n_ = by("news"); room(a, n_["t0"], 60, .010); pads(a, by("ask")["t0"], (50, 57, 62, 66), .085, 1500); pads(by("ask")["t0"], by("walsh")["t0"], (55, 59, 62, 67), .075, 1500); pads(by("walsh")["t0"], n_["t0"], (45, 57, 61, 64), .075, 1500); groove(a, n_["t0"], (62, None, 66, None, 69, None, 66, None), .36, g=.09)
         swell(n_["t0"], z - n_["t0"], 38, .10, 420); q = T_(.5); add(fx, norm(filt(noise(len(q)), 1200, 7000)) * np.exp(-q * 11), n_["t0"] + .05, .12); [(whoosh(l["b"] + .08, .35, .14, 500, 4500), add(fx, low(44, 1.6, .5), l["b"] + .10, .42)) for l in ls if l.get("cam") == "news"]
+    elif st == "gaugewrong" and b.get("recap"): swell(a, D + 6.5, 38, .10, 420); [click(a + .2 + k * .5, .09, 1500) for k in range(int(D / .5))]; add(mus, piano(THEME[0], 5), at(L[0], .72), .19); add(fx, low(44, 1.8, .4), at(L[0], .72), .36)
     elif st == "gaugewrong": swell(a, D, 38, .10, 420); [click(a + .2 + k * .5, .09, 1500) for k in range(int(D / .5))]; t = at(L[1], .72); q = T_(.9); add(fx, np.sin(TAU * np.cumsum(420 - 190 * q / .9) / SR) * np.sin(np.pi * q / .9), t, .06); add(fx, low(44, 1.8, .4), t + .88, .42); groove(a, t, (50, None, 53, None, 57, None, 53, None), .43, g=.09)
     elif st == "cradle" and m == "lost": water(a, z, .05); swell(a, D + .6, 38, .13, 420); swell(a + .4, D, 45, .06, 600, .3); add(mus, bell(62, 6.0), a + .8, .10); add(mus, bell(62, 6.0), a + 4.0, .06)
     elif st == "cradle" and b.get("years"): sea(a, z, .025); [click(a + .15 + D * (1 - (1 - k / 22) ** 1.6), .10, 1300 + 200 * (k % 2)) for k in range(22)]; pads(a, z + .4, (41, 48, 57), .075, 900); theme(a + .4, 1.05, .14)
@@ -216,11 +233,15 @@ for i, b in enumerate(M.B):
         t = hold["t0"] + (.40 if hold is not ls[0] else .62); M.hush(mus, a - .02, z + .02, 0, .03); M.hush(amb, t - 1.1, z, .16, .2); bang(t); creak(t + 3.1, .17, 150, 1.3); drop(t + 2.35, .13, -.3)
         if hold["t1"] - t > 9: [breath(t + 8.6, .08), breath(t + 10.3, .05, 0), drop(t + 6.8, .15)]
 
-for b in M.B:                                                  # written silences, after everything that could spill into them
-    if b["set"] == "floor" and "touch" in {l.get("cam") for l in b["lines"]}: M.hush(mus, b["t0"] - .05, b["t1"] + .02, 0, .5)
-    if b["set"] == "floor" and b.get("again"): k = next(l for l in b["lines"] if l.get("cam") == "milk"); M.hush(mus, k["t0"] + 1.2, b["t1"] + .02, 0, 1.2)
-    if b["set"] == "floor" and b.get("m") == "ping": M.hush(mus, b["t0"] + 2.6, b["t1"] + 2.4, 0, .4)
-    if b["set"] == "ball" and b.get("mute"): M.hush(mus, b["t0"] - .02, b["t1"], 0, .04); M.hush(amb, b["t0"] - .02, b["t1"], 0, .04)
+first = next(k for k, b in enumerate(M.B) if b.get("again"))    # written silences, after everything that could spill into them
+for i, b in enumerate(M.B):
+    st, m, a, z = b["set"], b.get("m", ""), b["t0"], b["t1"]; L = [l for l in b["lines"] if l["text"]]
+    if m == "settle" and b.get("down"): M.hush(mus, a - .05, z + .02, 0, .5)
+    if b.get("again"): k = next(l for l in b["lines"] if l.get("cam") == "milk"); M.hush(mus, k["t0"] + 1.2, z + .5, 0, 1.2)
+    if i > first and i < first + 4 and m in ("pane", "settle"): M.hush(mus, a - .5, z + .3, 0, .4)
+    if m == "ping": M.hush(mus, a + 2.6, z + 2.4, 0, .4)
+    if st == "ball" and b.get("mute"): M.hush(mus, a - .02, z, 0, .04); M.hush(amb, a - .02, z, 0, .04)
+    if m == "pane" and b.get("milk") and i > first + 4: add(mus, piano(THEME[3], 5), at(L[0], .75), .19); swell(a, z - a + .5, 38, .10, 420)
 
 M.verb(mus, 2.8, 2.2, 160, 5200, .34); M.verb(fx, 1.7, 3.6, 120, 4200, .20)
 M.finish(sys.argv[3])

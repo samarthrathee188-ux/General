@@ -59,7 +59,7 @@
 @ sputnik
 [cam=orbit gap=.6] And this is nineteen sixty. The Russians have already put Sputnik over everybody's heads. {B22}
 [cam=orbit gap=.5] So the Navy doesn't hide what this dive is for. {T6}
-@ quote src="THE EVENING STAR, WASHINGTON|23 JANUARY 1960" at=.52
+@ quote src="THE EVENING STAR, WASHINGTON|23 JANUARY 1960" at=.52 bg=sea
 [cam=q gap=.9 q="down to the deepest part of its floor"] It's to show that the United States can now explore the sea "down to the deepest part of its floor." {T6}
 @ ball d0=4300 d1=9800 v0=.107 v1=.245 n=1
 [cam=two gap=.4] So they sink, and they don't know how far they've got to go.
@@ -133,9 +133,9 @@
 [cam=stare gap=.6] And here was the answer, looking at him. {P4 P9}
 [cam=eyes gap=.8] He even says what kind of thing it was. "Here, apparently, was a true, bony" fish, he writes, "very close to man himself." {P11}
 [cam=away gap=.7] Then it swims away. {P6}
-@ floor d0=35798 d1=35800 acct=papers h0=1.4
-~ 3.4 [cam=touch]
-[cam=touch gap=1.2] They're down. {T10 T9}
+@ floor m=settle down=1 d0=35798 d1=35800 acct=papers
+~ 3.4 [cam=wide]
+[cam=wide gap=1.4] They're down. {T10 T9}
 
 == Seven seconds
 @ ball d0=35800 d1=35800 v0=.945 v1=.945 acct=both
@@ -169,7 +169,7 @@
 [cam=float gap=.45] And while they wait for the ships, they try to work out who'll be next, and how soon. {W11 B16}
 [cam=float gap=1.0] "A year?" says Walsh. "Two years?" {B16}
 [cam=teeth gap=.5] Then they make their report to the Navy. {T4}
-@ quote src="THE EVENING STAR, WASHINGTON|23 JANUARY 1960" mark=1
+@ quote src="THE EVENING STAR, WASHINGTON|23 JANUARY 1960" mark=1 bg=dusk
 [cam=q gap=.5 q="no difficulties were encountered during the dive"] It says that no difficulties were encountered during the dive. {T4}
 @ ball v0=.77 v1=.77 mute=1
 ~ 2.4 [cam=bangface]
@@ -193,7 +193,7 @@
 @ dent
 [cam=moon gap=.9] Twelve people walk on the moon. {B17}
 [cam=robot gap=.7] A robot goes, and it stays on the bottom for ten hours, filming. {V11}
-[cam=fill gap=.9] And then it's been fifty-two years. {V5 W11}
+[cam=fill gap=.9] And then it's been fifty-two years, and the question is still down there. {V5 W11}
 @ cameron d0=35787 d1=35787
 [cam=sub gap=.45 sub="JAMES CAMERON|2012"] In twenty twelve, a film director called James Cameron goes down on his own. {V5}
 [cam=hat gap=.5] He's in a little steel ball too, and it gets so cold that he's wearing a woollen hat. {V15}
@@ -224,28 +224,44 @@
 
 == The other man
 @ hotel60
-[cam=wide gap=.45] So it all comes down to one man.
+[cam=wide gap=.45] So it all comes down to the other man in the ball.
 [cam=chair gap=.6] By twenty ten, Jacques Piccard has been dead for two years. {B23}
 [cam=wide gap=.5 sub="DON WALSH|2010"] Don Walsh is seventy-eight, and he's sitting in a hotel room in Washington, telling it again. {B20}
 [cam=face gap=.9] And when he gets to the bottom, he tells what he could see from there. {B12}
 @ floor d0=35796 d1=35800 acct=walsh h0=1.72 again=1
 ~ 3.0 [cam=up]
-~ 5.5 [cam=milk]
-[cam=milk gap=2.0] "It was like looking at a bowl of milk." {B12}
-[cam=milk gap=.5] The mud had started to come up before they'd even touched it, {B11}
-[cam=milk gap=.9] and Walsh could see very little. {B12}
-@ quote src="THE SUNDAY STAR, WASHINGTON|24 JANUARY 1960, PAGE 3" at=.52
+~ 3.4 [cam=milk]
+@ floor m=pane milk=1 d0=35800 d1=35800 acct=walsh
+[cam=pane gap=1.7] "It was like looking at a bowl of milk." {B12}
+@ floor m=settle d0=35796 d1=35800 acct=walsh
+[cam=wide gap=.5] The mud had started to come up before they'd even touched it, {B11}
+@ floor m=pane milk=1 wipe=1 d0=35800 d1=35800 acct=walsh
+[cam=pane gap=1.5] and Walsh could see very little. {B12}
+@ quote src="THE SUNDAY STAR, WASHINGTON|24 JANUARY 1960, PAGE 3" at=.52 bg=murk
 [cam=q gap=.6 q="living and moving objects"] In nineteen sixty, the first report said that they'd seen "living and moving objects". {T8}
 @ hotel60 late=1
 [cam=face gap=1.0] Fifty years on, he remembers milk. {B12}
 @ floor m=split d0=35800 d1=35800 acct=both
-[cam=split gap=.5] So the only other man on Earth who could have seen it, didn't. {B12 B17}
-[cam=split gap=1.2] And everything that we know about the fish comes from one man, and one window. {P3 P4 B4}
+[cam=split gap=1.3] So the only other man on Earth who could have seen it, didn't. {B12 B17}
+@ gaugewrong recap=1
+[cam=dial gap=.35] So this is what came back up with them. A depth that was wrong, {N1 P2}
+@ tunnel up=1
+[cam=crack gap=.35] a report that leaves out a broken window, {T4 W7}
+@ floor d0=35800 d1=35800 acct=book
+[cam=stare gap=.35] two round eyes, {P4}
+@ floor m=pane milk=1 d0=35800 d1=35800 acct=walsh
+[cam=pane gap=1.1] and a bowl of milk. {B12}
 @ floor m=mirror d0=35800 d1=35800 acct=both
-[cam=mirror gap=.6] But there's one moment that each of them describes, and it's the same moment. {P7 W9}
-[cam=mirror gap=.7] "Walsh and I shook hands," writes Piccard. {P7}
-[cam=clasp gap=.4] "We shook hands," says Walsh, {W9}
-[cam=clasp gap=4.0] "and said, well, we did it." {W9}
+[cam=mirror gap=.7] But there's one moment that both of them tell, and they tell it the same way. {P7 W9}
+@ ball d0=35800 d1=35800 v0=.945 v1=.945 acct=both wet=.9
+~ .5 [cam=shake]
+[cam=shake gap=.8] "Walsh and I shook hands," writes Piccard. {P7}
+[cam=shake gap=.45] "We shook hands," says Walsh, {W9}
+[cam=grip gap=1.6] "and said, well, we did it." {W9}
+@ floor m=alone d0=35800 d1=35800
+~ 1.6 [cam=f]
+[cam=f gap=1.0] Two men went down there together, and only one of them says that something was looking back. {W2 P4 B12}
+[cam=f gap=2.4] So what do you think it was?
 
 == End
 @ endcard
