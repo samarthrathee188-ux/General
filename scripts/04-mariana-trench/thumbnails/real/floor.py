@@ -1,7 +1,8 @@
-# THEY WEREN'T ALONE: the craft comes down between the walls, and something on the floor is already watching
+# The first dive, from the floor: the craft comes down between the walls, and something is already watching
 R = rock(); G = floor(-16, 16, -4, 46, amp=.20); g = ground(G)
-wall(-1, -3, 60, 34, 7.0, 5.0, R, seed=1); wall(1, -3, 60, 34, 9.4, 5.5, R, seed=2)
+wall(-1, -3, 60, 34, 13.0, 7.0, R, seed=1); wall(1, -3, 60, 34, 12.5, 6.5, R, seed=2)
 stones(g, 260, (-7, 8, 1.6, 20), R, .28)
+title('MARIANA TRENCH', (.42, 8.4, 4.12), 15.4, FONT, depth=.02, power=2.1)
 T, L = trieste((2.75, 9.2, 1.45), .50, .74)
 for i, p in enumerate(L): lamp('SPOT', p, [26000, 14000, 26000][i], (.78, .95, 1), (p.x + [-2.6, 1.5, -.9][i], p.y - [2.4, 2.0, 2.8][i], -.1), .03, 27, .25)
 lamp('AREA', (-.6, 5.2, 3.4), 170, (.55, .85, 1), (2.75, 9.2, 1.6), 1.2).visible_camera = False      # so the hull reads as a hull

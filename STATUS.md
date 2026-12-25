@@ -19,7 +19,7 @@ Too few views to prove anything, but its second minute stops the story to introd
 | Demo of the opening | **Approved by the owner on 25 December 2026:** the animation style and the audio stay as they are |
 | Full script | Fourth draft, with the new ending. `film/milk.film.txt`, readable copy `SCRIPT.md` |
 | Length and title | Decided 25 December 2026 from data: 12 to 17 minutes for one story, never "Explained in 8 minutes". Evidence in `docs/growth-playbook.md`. Title A: "Mariana Trench: What the First Two Men Saw at the Bottom". Title B for the A/B test: "Mariana Trench Mystery: The Fish That Shouldn't Be There" |
-| Thumbnails | **Third set**, realistic, path traced in Blender: `real-1-alone.jpg` (first choice), `real-2-window.jpg`, `real-3-crack.jpg`. The owner rejected the older `thumb-...` files. How and why: `thumbnails/README.md` |
+| Thumbnails | **Fourth set**, realistic, path traced in Blender: `dive-1-trench.jpg` (first choice), `dive-2-trieste.jpg`, `dive-3-floor.jpg`. The owner rejected the older ones, and every one-line teaser. How and why: `thumbnails/README.md` |
 | Channel description | New text in `docs/channel-description.md`; the owner pastes it into Studio |
 | Full build | **All 68 beats drawn and looked at.** New modules in `studio/scene3d/film/`: `hands.js`, `clasp.js`, `sea.js` (deck, radio room, the climbing voice), `props.js` (tank, elephant, Sputnik, chart, quote, dial, end card), `yard.js`, `modern.js` (moon, robot, Cameron, snailfish, sea-floor animals), `rooms60.js` (White House, hotel) |
 | Score | `film/score.py`, every beat timed; -14.1 LUFS, peak -1.2 dBFS on the finished film |

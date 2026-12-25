@@ -96,12 +96,14 @@ These are standing rules now. Check every film against them **before** the full 
 | "Better tie together of the whole story" | The last minutes added new things and never gathered the old ones | **The ending collects what the film planted**, in one sentence with a picture for each, then answers with the one thing nobody disputes, then asks the opening's question again |
 | "Removal of the watch next in the end" | An empty frame waiting for a video | No "watch next" box. End on the story's own picture and the question for the comments |
 
-## The owner's note on thumbnails (25 December 2026)
+## The owner's notes on thumbnails (25 December 2026)
 
-> "It should be enough that the title is not even needed to make someone click."
+> "It should be enough that the title is not even needed to make someone click." And then: "Please move on from single liners like they weren't alone and what did he see."
 
-- **The subject's name is the largest thing on the picture**, then a hook of two to four words that a stranger understands. "It looked back" fails: what looked, and at whom? "They weren't alone" passes, because the place is named above it.
-- **It looks like a photograph.** Path trace one still in Blender (`scripts/04-mariana-trench/thumbnails/real/sea.py`); minutes, not hours, and free.
-- One thing close and huge, one thing far and small. A cartoon eye reads as a frog; one real eye, cropped by the frame, reads as a threat.
-- A person is a silhouette against a light. That is where our faces cannot compete with real ones.
-- The hook must be something the film shows. A realistic thumbnail on an animated film is a risk: watch the first 30 seconds of retention.
+- **Show the place, name the place, name the event.** The subject's name is the largest thing on the picture; under it, what happened ("The first dive", a year, a number). No teasing sentences.
+- **It looks like a photograph.** Path trace one still in Blender (`scripts/04-mariana-trench/thumbnails/real/sea.py`): minutes, not hours, and free.
+- **The title can be a thing in the scene**, lit by the scene's own light. That alone made ours look unlike every video beside it.
+- Use the real object. Rivals invent submarines and monsters; the real Trieste is stranger than any of them.
+- One bright subject, a dark world, one warm colour for the event line. Judge it at 168 px beside the live search results.
+- A cartoon eye reads as a frog; one real eye, cropped by the frame, reads as a threat.
+- The picture must be something the film shows. A realistic thumbnail on an animated film is a risk: watch the first 30 seconds of retention.

@@ -85,9 +85,9 @@ def water(density, col, lo, hi, aniso=.55):
     lo, hi = Vector(lo), Vector(hi); q = prim('cube', m, loc=(lo + hi) / 2, size=1); q.scale = hi - lo; return q
 
 # ---- the sea floor, the walls, the drifting bits -------------------------------
-def rock():
-    m = Mat('rock', (.05, .055, .06), .82); a, b = m.noise(.5, 10, .62), m.noise(5, 12, .7)
-    return m.color(a, [(.30, (.018, .022, .026)), (.52, (.075, .080, .082)), (.72, (.15, .145, .13))]).bump((m.noise(1.6, 12, .68, .4), .9, .35), (b, .8, .06)).m
+def rock(k=1.0, wet=.82):
+    m = Mat('rock', (.05, .055, .06), wet); a, b = m.noise(.5, 10, .62), m.noise(5, 12, .7); c = lambda *v: tuple(k * x for x in v)
+    return m.color(a, [(.30, c(.018, .022, .026)), (.52, c(.075, .080, .082)), (.72, c(.15, .145, .13))]).bump((m.noise(1.6, 12, .68, .4), .9, .35), (b, .8, .06)).m
 def floor(x0, x1, y0, y1, n=520, amp=.35, dents=0):
     u, v = np.meshgrid(np.linspace(0, 1, n), np.linspace(0, 1, n) ** 1.8); x = x0 + (x1 - x0) * u.ravel(); y = y0 + (y1 - y0) * v.ravel(); p = np.stack([x, y, 0 * x], 1)
     z = amp * fbm(p * .22, 4) + .06 * fbm(p * .9 + 9, 4) + .012 * fbm(p * 6, 3) + .006 * np.sin(9 * x + 5 * fbm(p * .8, 3) * 3 + 2 * y)
@@ -223,6 +223,15 @@ def man(at, turn, k=1.0, hand=True):
     for p in me.polygons: q = list(p.vertices); p.material_index = 2 if cl[q].mean() > .5 else 1 if hair[q].mean() > .5 else 0
     q = D.objects.new('man', me); S.collection.objects.link(q); q.location = at; q.rotation_euler = (0, 0, turn); q.scale = (k,) * 3; return q
 
+def title(text, at, width, font, turn=0, depth=.10, power=.9, tint=(.80, .93, 1), seed=0):
+    """Words as solid things standing in the water: worn white faces, darker cut sides, lit by whatever light is there."""
+    c = D.curves.new('t', 'FONT'); c.body = text; c.font = D.fonts.load(font); c.align_x = 'CENTER'; c.align_y = 'CENTER'; c.extrude = depth; c.bevel_depth = .004; c.bevel_resolution = 1; c.size = 1; c.space_character = 1.08
+    o = D.objects.new('t', c); S.collection.objects.link(o); C.view_layer.update(); k = width / o.dimensions.x; o.scale = (k,) * 3; o.location = at; o.rotation_euler = (math.pi / 2, 0, turn)
+    m = Mat('letters', (.75, .80, .82), .7); g = m.noise(3.2, 12, .78, .5); g2 = m.noise(14, 8, .8); mx = m.n('MixRGB', blend_type='MULTIPLY'); mx.inputs[0].default_value = 1
+    m.l(m.ramp(g, [(.36, (.10, .16, .20)), (.46, (.72, .80, .84)), (.60, (1, 1, 1))]), mx.inputs[1]); m.l(m.ramp(g2, [(.30, (.35, .42, .46)), (.44, (1, 1, 1))]), mx.inputs[2]); m.l(mx.outputs[0], m.b.inputs['Base Color'])
+    e = m.n('MixRGB', blend_type='MULTIPLY'); e.inputs[0].default_value = 1; m.l(mx.outputs[0], e.inputs[1]); e.inputs[2].default_value = (*tint, 1); m.l(e.outputs[0], m.b.inputs['Emission Color']); m.b.inputs['Emission Strength'].default_value = power; m.bump((g2, .5, .02), (g, .4, .04))
+    sd = Mat('sides', (.05, .08, .10), .6); c.materials.append(m.m); o2 = o; return o2
+
 def render():
     r = S.render; r.engine = 'CYCLES'; c = S.cycles; c.device = 'CPU'; c.samples = SPP; c.use_adaptive_sampling = True; c.adaptive_threshold = .02; c.use_denoising = True; c.denoiser = 'OPENIMAGEDENOISE'; c.max_bounces = 6; c.volume_bounces = 1; c.transparent_max_bounces = 8; c.caustics_reflective = c.caustics_refractive = False; c.sample_clamp_indirect = 4; c.sample_clamp_direct = 0
     r.resolution_x = W; r.resolution_y = W * 9 // 16; r.resolution_percentage = 100; r.image_settings.file_format = 'PNG'; r.image_settings.color_depth = '16'; r.filepath = OUT
@@ -230,5 +239,6 @@ def render():
     S.view_settings.view_transform = 'AgX'; S.view_settings.look = 'AgX - Medium High Contrast'; S.view_settings.exposure = opt('ev', 0.0)
     w = D.worlds.new('w'); S.world = w; w.use_nodes = True; w.node_tree.nodes['Background'].inputs[0].default_value = (0, 0, 0, 1); bpy.ops.render.render(write_still=True)
 
+FONT = opt('font', '')
 exec(open(__file__.replace('sea.py', SHOT + '.py')).read())
 render()
