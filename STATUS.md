@@ -4,7 +4,7 @@ Update this file whenever something important changes, and push. Newest state on
 
 **Updated:** 25 December 2026
 
-**Now:** film two, `scripts/04-mariana-trench/`, **second cut, 12:06, drawn on 25 December 2026** now being joined, checked and sent to the owner with everything the upload needs: phone copy, laptop parts, three thumbnails, captions,
+**Now:** film two, `scripts/04-mariana-trench/`, **second cut, 12:06, finished, checked and sent to the owner on 25 December 2026** with everything the upload needs: phone copy, laptop parts, three thumbnails, captions,
 `film/UPLOAD.md`. The owner's four notes on the first cut (no still scenes, real texture, a believable handshake, a story that ties together, no "watch next") are answered; what and how is the last table
 in `docs/craft-library.md`. **Do not upload the first cut (11:48).** Next: the owner watches it and uploads it.
 
