@@ -10,7 +10,7 @@ The files sent to you end in `v2`. The film to upload is `mariana-v2.mp4`. **Do 
 Both put "Mariana Trench" first, because that is what people type. Why this length and these titles: `docs/growth-playbook.md`.
 
 ## Thumbnail
-Main: `thumb-3-eyes-and-face-v2.jpg`. Test it against `thumb-4-it-cracked-v2.jpg` and `thumb-5-only-one-saw-it-v2.jpg`. (In the repository: `../thumbnails/`, without the `-v2`.)
+Main: `real-1-alone.jpg`. Test it against `real-2-window.jpg` and `real-3-crack.jpg`. (In the repository: `../thumbnails/`.) Do not use the older `thumb-...` files.
 YouTube tests up to three, picks the winner by watch time, and needs a computer, advanced features, and a video that is not private:
 https://support.google.com/youtube/answer/16391400
 

@@ -1,0 +1,12 @@
+<!doctype html><meta charset=utf8><style>
+@font-face{font-family:Anton;src:url(../../../../studio/scene3d/node_modules/@fontsource/anton/files/anton-latin-400-normal.woff2)}
+body{margin:0;background:#000}#c{position:relative;width:1280px;height:720px;overflow:hidden}#c>*{position:absolute}
+.t{font-family:Anton;color:#fff;line-height:1;white-space:nowrap;left:0;width:1280px;text-align:center;text-shadow:0 0 34px rgba(0,8,16,.9),0 5px 10px rgba(0,8,16,.75)}</style><div id=c></div><script>
+const q=new URLSearchParams(location.search),c=document.getElementById("c"),add=h=>c.insertAdjacentHTML("beforeend",h),T={
+ alone:{top:"MARIANA TRENCH",hook:"THEY WEREN'T ALONE",col:"#FFC73A"},window:{top:"MARIANA TRENCH",hook:"WHAT DID<br>HE SEE?",col:"#FFC73A",left:1,hw:520},crack:{top:"MARIANA TRENCH",hook:"THE WINDOW BROKE",col:"#FF4438"}}[q.get("v")];
+add(`<img src="${q.get("src")}" style="left:0;top:0;width:1280px;height:720px;filter:contrast(1.10) saturate(1.10)">`);
+add(`<div style="left:0;top:0;width:1280px;height:360px;background:linear-gradient(rgba(0,6,14,.72),rgba(0,6,14,.35) 60%,rgba(0,6,14,0))"></div>`);
+add(`<div class=t id=a style="top:20px;letter-spacing:2px">${T.top}</div>`);add(`<div class=t id=b style="top:216px;color:${T.col}">${T.hook}</div>`);
+const fit=(id,w)=>{const e=document.getElementById(id);e.style.width="auto";e.style.fontSize="100px";const s=100*w/e.getBoundingClientRect().width;e.style.fontSize=s+"px";e.style.left=(1280-w)/2+"px";return s};
+document.fonts.load("20px Anton").then(()=>{fit("a",1180);const h=document.getElementById("a").getBoundingClientRect().height;const s=fit("b",+(q.get("hw")||T.hw||760)),B=document.getElementById("b");B.style.top=(20+h+(T.left?34:4))+"px";if(T.left){B.style.left="54px";B.style.textAlign="left";B.style.lineHeight=1.12}document.body.dataset.ok=1});
+</script>
