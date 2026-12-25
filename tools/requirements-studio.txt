@@ -1,0 +1,8 @@
+# What the voice, score, thumbnails and research tools need. Versions as measured working on 25 December 2026.
+kokoro-onnx==0.6.1
+onnxruntime==1.32.0
+numpy==2.5.5
+soundfile==0.14.0
+pillow==13.0.0
+yt-dlp>=2026.12.6
+pytest>=8.0

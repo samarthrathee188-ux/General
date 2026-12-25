@@ -1,0 +1,13 @@
+{
+  "name": "varnish-studio",
+  "private": true,
+  "description": "What the 3D film renderer and the thumbnails need. three.js is found here by film/render.js without --threeDir.",
+  "dependencies": {
+    "@fontsource/anton": "5.3.1",
+    "@fontsource/archivo-black": "5.3.1",
+    "three": "0.170.0"
+  },
+  "optionalDependencies": {
+    "playwright": "1.63.0"
+  }
+}

@@ -80,9 +80,60 @@ Quote briefly and name the book. It may still be in copyright.
 
 **The heart of the film, corrected 25 December 2026.** An earlier version of this file said that the two men contradict each other. That was wrong:
 P8 had been left out of the notes. Piccard saw the fish *before* they touched down {P8}. Walsh's "bowl of milk" is after the landing had stirred up
-the silt {W10}. **Both can be true.** The turn is that the only clear look anyone had came in the last moments of the fall, then the landing
-itself hid the sea floor. Never write that the two accounts contradict, that either man was wrong, or that they shared one window (no source yet, R2).
+the silt {W10}. **Both can be true.** See B11 and B12 below for the order. Never write that the two accounts contradict, that either man was wrong, . There was one main window {B4 V1}.
 T8 reports living, moving things seen after a few minutes of dust {T9}, which does not sit easily with W10. That difference is real: give both.
+
+## Don Walsh, interviewed in Washington for the 50th anniversary, The Bulletin (Bend, Oregon), 16 April 2010. Read in full, 25 December 2026
+
+<https://bendbulletin.com/2010/04/16/the-journey-to-earths-last-extreme-nearly-7-miles-below-the-sea/>
+
+| Id | What it says |
+|---|---|
+| B1 | He was "just a young Naval officer trying to leave a dull job on a submarine tender". 28 years old on the dive |
+| B2 | First sight of the Trieste, in pieces on a barge: "It looked like an explosion in a boiler factory" |
+| B3 | The hull had to stand eight tons on every square inch, "roughly the same as an elephant standing on a quarter", and 200,000 tons in all. It was 5 inches thick |
+| B4 | **One main window**, cone-shaped, of Plexiglas 7 inches thick |
+| B5 | They had a change of clothes, because theirs got wet, and **15 chocolate bars**. The descent began at 8:23 a.m. (from Piccard's book) |
+| B6 | The light: "You go to shades of gray, and finally it's just black" |
+| B7 | The hiss of oxygen, the hum of electronics (Piccard). The structure "kind of groans and creaks as it's adjusting to the increasing pressure" (Walsh) |
+| B8 | Small leaks "came and went" (Piccard) |
+| B9 | At 31,000 feet they sent a sound down to find the bottom. "There was no return" |
+| B10 | At 32,400 feet the window cracked. It was a **secondary** window. "A great big bang. Shook the whole thing." "So we decided just to continue" |
+| B11 | Near the bottom the water grew brighter, their own floodlights coming back off the floor. **Then a cloud of sediment began rising, and it stayed** |
+| B12 | **"Piccard spotted a flatfish that swam away. Walsh could see little."** "It was like looking at a bowl of milk." Then the Trieste settled on the floor |
+| B13 | They shook hands and took photographs **of each other** |
+| B14 | Walsh phoned the surface: "This is Trieste. We are on the bottom of Challenger Deep... Over" |
+| B15 | They had to be up before nightfall, so that the ships could find them |
+| B16 | On the surface they wondered how soon somebody would come back. "A year? Two years?" Walsh, on the ascent: "The big moment had passed" |
+| B17 | In 2010, 12 people had walked on the moon, thousands had climbed Everest, and two had been here |
+
+**The depth of the bang differs by source:** about 9,400 metres, 30,800 feet {W4}, or 32,400 feet {B10}. Say "past thirty thousand feet".
+
+**What this does to the ending.** B11 and B12 put Piccard's fish and Walsh's milk in the same last moments, at one main window {B4}. The two do not contradict each
+other, but **nobody can back Piccard up**: the only other man on Earth who was there could see little. That is the last turn of the film.
+
+## Live Science. Read 25 December 2026
+
+| Id | Page | What it says |
+|---|---|---|
+| V1 | /29534 (Trieste) | Nearly 60 feet long. To see out they relied on "a window made of a single cone-shaped block of Plexiglas". Nine tons of iron pellets |
+| V2 | /29534 | A voice message took about seven seconds to climb from the bottom to the ship |
+| V3 | /29534 | 45 degrees Fahrenheit in the cabin |
+| V4 | /29534 | An outer window pane cracked "after passing about 27,000 feet", "violently shaking the entire vessel" |
+| V5 | /47214 | James Cameron, 2012: the first visitor since 1960, and alone. **"Not a critter in sight."** Later, 68 new species of bacteria were found in his samples |
+| V6 | /did-explorer-reach-deepest-part-ocean | Cameron calls the Challenger Deep "flat" and "featureless" |
+| V7 | /deepest-dwelling-fish-ever-seen... | **The deepest fish ever filmed: 27,349 feet, 8,336 metres,** a snailfish, off Japan. The expedition's lead scientist was **Alan Jamieson** |
+| V8 | /23387 | On Cameron's video, small sea cucumbers were "relatively abundant" near the bottom of the trench |
+
+**Our sum:** Trieste's floor at 35,800 feet {N1} less 27,349 {V7} is 8,451 feet, about a mile and a half. Say "more than a mile and a half" (8,451 / 5,280 = 1.60).
+
+## The paper, from the Semantic Scholar index. Read 25 December 2026
+
+| Id | What it says |
+|---|---|
+| J1 | A. Jamieson and P. Yancey, "**On the Validity of the Trieste Flatfish: Dispelling the Myth**", *The Biological Bulletin*, 2012. The index confirms the title, authors, journal and year. The publisher withholds the abstract, and the page blocks automated readers |
+
+So the film may say who wrote it, when, where and its title. Its reasons are still a LEAD {L10}.
 
 ## Leads to open and confirm
 
@@ -94,7 +145,7 @@ T8 reports living, moving things seen after a few minutes of dust {T9}, which do
 | L9 | Walsh himself later said that the animal may not have been a fish, and that Piccard was the one who saw it. Several later retellings put the sighting after touchdown, against P8 | Search summary, 25 December: Bend Bulletin 2010, Divernet, Live Science. Open and read. P8 is Piccard's own book and wins until then |
 | L10 | The fish paper's own words: "either a misidentification or entirely erroneous". Flatfish are not known within 7,916 metres of that depth. The Trieste carried no bait and no camera | Jamieson and Yancey, *Biological Bulletin* 222(3), 171-175, June 2012, through a search summary. The page itself is still unopened |
 | L4 | Most biologists think it was a swimming sea cucumber or similar | Yancey's pages, Whitman College |
-| L5 | Nobody went back for 52 years, until James Cameron in 2012. By July 2022, 27 people had been | A primary list, or Guinness World Records |
+| L5 | **Confirmed**, see V5: nobody between 1960 and Cameron in 2012. How many have been since is still open | Done |
 | L6 | **Confirmed**, see N1. W9 gives 10,912 metres | Done |
 | L7 | Whether any photograph was taken at the bottom | Walsh's own accounts |
 | L8 | Time at the bottom: about 30 minutes in T8 and T10, 20 in W10 | **Confirmed** as a real difference. Say both |

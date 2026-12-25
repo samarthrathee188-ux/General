@@ -3,6 +3,14 @@
 A faceless long-form YouTube documentary channel, and the toolkit that builds it.
 This file is the handover. Read the linked docs before acting on anything here.
 
+## First, every session
+
+1. Read **`STATUS.md`**: what we are doing right now.
+2. If a tool, voice or skill is missing, read **`docs/toolbox.md`** and run its installer. Everything needed is in this repository or fetched by it.
+3. **Save as you go (the owner's standing rule, 25 December 2026).** When something important exists, a tool, a skill, a decision, a source or a
+   lesson, write it into this repository, update `STATUS.md` and push at once, so that any session on any device can carry on. The repository is public:
+   no personal details, keys or private figures.
+
 ## Where things stand
 
 - Channel is **live**: **@watchvarnish**, named Varnish. Branding uploaded,
