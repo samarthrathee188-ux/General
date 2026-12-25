@@ -3,7 +3,7 @@ import {THREE,PI,TAU,clamp,lerp,ease,V,noise,mat,mesh,group,loft,gentleman} from
 const HEAD=[[-.132,0,0,.055],[-.126,.045,.046,.055],[-.105,.07,.068,.045],[-.065,.1,.086,.02],[-.012,.116,.1,.007],[.04,.122,.104,0],[.08,.115,.1,-.004],[.117,.093,.086,-.006],[.15,.03,.03,-.008],[.153,0,0,-.008]];
 const rowAt=y=>{for(let i=1;i<HEAD.length;i++)if(y<=HEAD[i][0]){const a=HEAD[i-1],b=HEAD[i],k=(y-a[0])/(b[0]-a[0]);return[lerp(a[1],b[1],k),lerp(a[2],b[2],k),lerp(a[3],b[3],k)];}return[0,0,0];};
 // hair and beards are a second skin over the skull, raised only where hair grows
-function shell(head,m,y0,y1,grow){const n=48,rows=34,p=[],ix=[];for(let j=0;j<=rows;j++){const y=lerp(y0,y1,j/rows),[rx,rz,ox]=rowAt(y);for(let i=0;i<n;i++){const a=TAU*i/n,c=Math.cos(a),s=Math.sin(a),g=grow(c,s,y),k=lerp(.93,1.0,clamp(g*3))+g*.17+ (g>0?noise(c*9,s*9,y*60)*.018:0);p.push(ox+rx*c*k,y+(g<0?0:0)+(y<-.07?-g*.26*S(-.07,-.125,y):0)+(y>.13?g*.014:0),rz*s*k);if(j){const o=(j-1)*n+i,q=(j-1)*n+(i+1)%n;ix.push(o,o+n,q,q,o+n,q+n);}}}const g=new THREE.BufferGeometry();g.setAttribute("position",new THREE.Float32BufferAttribute(p,3));g.setIndex(ix);g.computeVertexNormals();return mesh(head,g,m);}
+export function shell(head,m,y0,y1,grow){const n=48,rows=34,p=[],ix=[];for(let j=0;j<=rows;j++){const y=lerp(y0,y1,j/rows),[rx,rz,ox]=rowAt(y);for(let i=0;i<n;i++){const a=TAU*i/n,c=Math.cos(a),s=Math.sin(a),g=grow(c,s,y),k=lerp(.93,1.0,clamp(g*3))+g*.17+ (g>0?noise(c*9,s*9,y*60)*.018:0);p.push(ox+rx*c*k,y+(g<0?0:0)+(y<-.07?-g*.26*S(-.07,-.125,y):0)+(y>.13?g*.014:0),rz*s*k);if(j){const o=(j-1)*n+i,q=(j-1)*n+(i+1)%n;ix.push(o,o+n,q,q,o+n,q+n);}}}const g=new THREE.BufferGeometry();g.setAttribute("position",new THREE.Float32BufferAttribute(p,3));g.setIndex(ix);g.computeVertexNormals();return mesh(head,g,m);}
 const S=(a,b,x)=>{const u=clamp((x-a)/(b-a));return u*u*(3-2*u);};
 export const LOOK={
  king:{coat:"#4A3A2C",vest:"#7A3B2E",trouser:"#3A3733",hair:"#8A6A42",beard:1,hat:1},
@@ -35,7 +35,7 @@ export function person(parent,name,x=0,z=0,ry=0,o={}){
   // a nose and a brow, so light has something to land on
   const nose=mesh(m.head,new THREE.SphereGeometry(1,16,12),skin,.122,-.018,0);nose.scale.set(.020,.027,.015);nose.rotation.z=.25;
   const brow=mesh(m.head,new THREE.CapsuleGeometry(.010,.085,4,10),skin,.112,.028,0);brow.rotation.x=PI/2;
-  if(!L.bald)shell(m.head,hm,-.10,.153,(c,s,y)=>S(.045,.085,y+(-c)*.075+Math.abs(s)*.028)*(c>.55&&y<.075?0:1));
+  if(L.nohair);else if(!L.bald)shell(m.head,hm,-.10,.153,(c,s,y)=>S(.045,.085,y+(-c)*.075+Math.abs(s)*.028)*(c>.55&&y<.075?0:1));
   else shell(m.head,hm,-.10,.06,(c,s,y)=>S(.15,-.25,c)*S(-.10,-.05,y)*S(.055,.02,y));
   if(L.beard)shell(m.head,hm,-.13,.045,(c,s,y)=>{const top=lerp(.035,-.068,S(.15,.80,c));return S(-.22,.10,c)*S(top,top-.030,y)*L.beard*(1.0+.5*S(-.06,-.12,y));});
   if(L.side)shell(m.head,hm,-.10,.03,(c,s,y)=>S(.62,.98,Math.abs(s))*S(-.115,-.06,y)*S(.03,.0,y)*.62);

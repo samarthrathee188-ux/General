@@ -1,0 +1,5 @@
+import {THREE,PI} from "/kit.js";import {dolly} from "/film/cams.js";import {sit,head} from "/film/cast.js";import {actor,face} from "/film/face.js";
+export async function make(env,b){const D=new THREE.Scene();D.environment=env;D.environmentIntensity=.12;D.background=new THREE.Color("#0A1014");const a=actor(D,"piccard",-.27,0,-PI/2,{}),w=actor(D,"walsh",.27,0,-PI/2,{});
+ const k=new THREE.SpotLight("#FFCB92",8,6,.8,.7,1.6);k.position.set(-.9,.75,1.3);k.target.position.set(0,1.1,0);k.castShadow=true;k.shadow.mapSize.set(1024,1024);k.shadow.bias=-.0004;k.shadow.normalBias=.006;D.add(k,k.target);const f=new THREE.PointLight("#5AA8B8",1.6,5,1.5);f.position.set(1.2,1.5,.9);D.add(f);
+ const P=[[{},{}],[{lid:1,brow:7,tilt:.25,pupil:1.4,pitch:.25,jaw:.25},{lid:1,brow:5,tilt:.3,yaw:.4,jaw:.15}],[{shut:1},{lid:.5,brow:-3,tilt:-.25,yaw:-.4}]];
+ return{scene:D,norecon:1,draw(s){const p=P[Math.floor(s.t)%3];for(const[m,q]of[[a,p[0]],[w,p[1]]]){sit(m,0,{seat:.30,arms:0});head(m,0,0);face(m,q);}dolly([0,1.06,1.22],[0,1.06,1.22],[0,1.06,0],[0,1.06,0],30,{...s,u:0},0);return{focus:1.2,ap:1,maxBlur:4,ex:1.1,nocap:1,vig:.4};}};}
