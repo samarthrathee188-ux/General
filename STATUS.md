@@ -15,7 +15,7 @@ Too few views to prove anything, but its second minute stops the story to introd
 | Sources | Good. Still unopened: the fish paper's own page |
 | Structure | Changed from the production prompt: the film **is** the dive. The depth gauge never stops, and backstory arrives in short pieces on the way down |
 | Faces with eyes and brows, the ball inside and out, sea floor, fish | Built: `studio/scene3d/film/face.js`, `ball.js`, `floor.js`, `deep.js` |
-| Demo of the opening | **Delivered 25 December 2026.** 62 seconds, 1080p, with voice, score and captions. Waiting for the owner's verdict |
+| Demo of the opening | **Approved by the owner on 25 December 2026:** the animation style and the audio stay as they are |
 | Full script | Second draft done: `film/milk.film.txt`, readable copy `SCRIPT.md`. About 8 min 50 s, 59 sources, tests in `studio/tests/test_milk_film.py` |
 | Thumbnails | Five made. First choice `thumb-3-eyes-and-face.jpg` |
 | Channel description | New text in `docs/channel-description.md`; the owner pastes it into Studio |
@@ -27,6 +27,7 @@ Better hands come first for anything close up.
 
 **Next for us:** read SALTED's retention with vidIQ once YouTube has data (`docs/toolbox.md`, Connectors).
 
-**The main branch holds only a README.** All work is on `ccr-daaf9999-1k5x5z`; the owner has been asked whether to copy it to main.
+**`main` holds everything since 25 December 2026,** at the owner's request. Work on `ccr-daaf9999-1k5x5z` if the session gives that branch, and at every milestone
+bring `main` up to it with a plain fast-forward: `git push origin HEAD:main`. Never force it.
 
 **Never edit `studio/scene3d/film/` while a render runs from it.** Copy the folder and render from the copy.

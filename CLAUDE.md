@@ -88,12 +88,12 @@ Working files live outside the repo, in `~/varnish/` (Windows:
 
 ```bash
 # 3D films. DATA holds timing.json, the voice track and the archive images
-python scripts/<slug>/film/voice.py <kokoro.onnx> <voices.bin> $DATA --jobs 3
+python studio/scene3d/film/voice.py scripts/<slug>/film/<name>.film.txt <kokoro.onnx> <voices.bin> $DATA --jobs 3   # --first N: only the first N chapters
 node studio/scene3d/film/render.js $DATA <dir> --stills 12.5,40 --threeDir <three>
 node studio/scene3d/film/render.js $DATA probe.json --probe --rw 320 --w 320 --threeDir <three>  # one-frame snaps, no drawing
 python studio/scene3d/film/snaps.py $DATA/timing.json probe.json  # run both before the full render
 bash studio/scene3d/film/render_all.sh $DATA <out dir> <three>     # resumable
-python studio/scene3d/film/score.py $DATA/timing.json $DATA/vo.wav mix.wav
+python scripts/<slug>/film/score.py $DATA/timing.json $DATA/vo.wav mix.wav   # built on studio/scene3d/film/synth.py; SALTED's is studio/scene3d/film/score.py
 bash studio/scene3d/film/master.sh mix.wav master.wav
 bash studio/scene3d/film/assemble.sh <out dir> master.wav <film name>  # upload copy and phone copy
 

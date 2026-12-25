@@ -9,7 +9,7 @@ Read this when a tool, skill or file seems to be missing. What we are doing righ
 | New cloud session | `bash tools/setup-studio.sh` (measured: 16 s from an empty folder, 25 December 2026) |
 | Windows laptop, once | `git clone https://github.com/samarthrathee188-ux/General.git`, then in that folder `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass` and `.\tools\setup-studio.ps1`. **Not yet run on Windows** |
 | Windows laptop, after that | `git pull`, then start `claude` in the folder. Skills, the agent and `CLAUDE.md` load by themselves |
-| Branch | Work is on `ccr-daaf9999-1k5x5z`. On a fresh clone: `git checkout ccr-daaf9999-1k5x5z` |
+| Branch | `main` has everything. A plain `git clone` is enough |
 
 The installers put big files in `~/varnish` (Windows: `C:\Users\<you>\varnish`), never in git.
 
