@@ -230,7 +230,10 @@ def title(text, at, width, font, turn=0, depth=.10, power=.9, tint=(.80, .93, 1)
     m = Mat('letters', (.75, .80, .82), .7); g = m.noise(3.2, 12, .78, .5); g2 = m.noise(14, 8, .8); mx = m.n('MixRGB', blend_type='MULTIPLY'); mx.inputs[0].default_value = 1
     m.l(m.ramp(g, [(.36, (.10, .16, .20)), (.46, (.72, .80, .84)), (.60, (1, 1, 1))]), mx.inputs[1]); m.l(m.ramp(g2, [(.30, (.35, .42, .46)), (.44, (1, 1, 1))]), mx.inputs[2]); m.l(mx.outputs[0], m.b.inputs['Base Color'])
     e = m.n('MixRGB', blend_type='MULTIPLY'); e.inputs[0].default_value = 1; m.l(mx.outputs[0], e.inputs[1]); e.inputs[2].default_value = (*tint, 1); m.l(e.outputs[0], m.b.inputs['Emission Color']); m.b.inputs['Emission Strength'].default_value = power; m.bump((g2, .5, .02), (g, .4, .04))
-    sd = Mat('sides', (.05, .08, .10), .6); c.materials.append(m.m); o2 = o; return o2
+    C.view_layer.update(); me = D.meshes.new_from_object(o.evaluated_get(C.evaluated_depsgraph_get())); q = D.objects.new('title', me); q.matrix_world = o.matrix_world.copy(); S.collection.objects.link(q); D.objects.remove(o)
+    sd = Mat('sides', (.012, .045, .075), .6); me.materials.clear(); me.materials.append(m.m); me.materials.append(sd.m)          # dark sides keep the gaps in N, C and H open at phone size
+    for p in me.polygons: p.material_index = 0 if p.normal.z > .5 else 1
+    return q
 
 def render():
     r = S.render; r.engine = 'CYCLES'; c = S.cycles; c.device = 'CPU'; c.samples = SPP; c.use_adaptive_sampling = True; c.adaptive_threshold = .02; c.use_denoising = True; c.denoiser = 'OPENIMAGEDENOISE'; c.max_bounces = 6; c.volume_bounces = 1; c.transparent_max_bounces = 8; c.caustics_reflective = c.caustics_refractive = False; c.sample_clamp_indirect = 4; c.sample_clamp_direct = 0
