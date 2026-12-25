@@ -20,7 +20,7 @@ This file is the handover. Read the linked docs before acting on anything here.
   Diamond Mine That Fooled Tiffany" (`SCG-EwoxuCE`). The De Beers film (`01`) was
   built and rejected by the owner.
 - **Film two: `scripts/04-mariana-trench/`**, the 1960 dive to the deepest place on
-  Earth, 11:48, **finished on 25 December 2026** and with the owner to watch and upload. It beat Alcatraz 90 to 61 on an English-only test (`docs/growth-playbook.md`).
+  Earth. **Second cut, 12:06, finished on 25 December 2026** and with the owner to watch and upload; never upload the first cut (11:48). It beat Alcatraz 90 to 61 on an English-only test (`docs/growth-playbook.md`).
   Lines marked LEAD in its `sources.md` must be confirmed before they are spoken.
   `scripts/03-mona-lisa/` is parked; its production prompt shows the agent's output.
 - Nothing is monetised yet. YPP needs 1,000 subscribers and 8,000 watch hours
@@ -93,6 +93,7 @@ node studio/scene3d/film/render.js $DATA <dir> --stills 12.5,40 --threeDir <thre
 node studio/scene3d/film/render.js $DATA probe.json --probe --rw 320 --w 320 --threeDir <three>  # one-frame snaps, no drawing
 python studio/scene3d/film/snaps.py $DATA/timing.json probe.json  # run both before the full render
 bash studio/scene3d/film/render_all.sh $DATA <out dir> <three>     # resumable
+bash studio/scene3d/film/splice.sh <pieces> <patches> <out> NN <frame> <patch>...   # put a redrawn shot back into a piece
 python scripts/<slug>/film/score.py $DATA/timing.json $DATA/vo.wav mix.wav   # built on studio/scene3d/film/synth.py; SALTED's is studio/scene3d/film/score.py
 bash studio/scene3d/film/master.sh mix.wav master.wav
 bash studio/scene3d/film/assemble.sh <out dir> master.wav <film name>  # upload copy and phone copy
