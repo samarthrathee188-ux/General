@@ -22,7 +22,7 @@ Too few views to prove anything, but its second minute stops the story to introd
 | Thumbnails | Five made. First choice `thumb-3-eyes-and-face.jpg` |
 | Channel description | New text in `docs/channel-description.md`; the owner pastes it into Studio |
 | Full build | **All 68 beats drawn and looked at.** New modules in `studio/scene3d/film/`: `hands.js`, `clasp.js`, `sea.js` (deck, radio room, the climbing voice), `props.js` (tank, elephant, Sputnik, chart, quote, dial, end card), `yard.js`, `modern.js` (moon, robot, Cameron, snailfish, sea-floor animals), `rooms60.js` (White House, hotel) |
-| Score | `film/score.py`, every beat timed; mastered at -14.1 LUFS, peak -1.5 dBFS |
+| Score | `film/score.py`, every beat timed; -14.1 LUFS, peak -1.2 dBFS on the finished film |
 | Render | Second cut: about 1 h 30 min of drawing for 12:06 with four processes (0.87-1.38 s a frame; the surface texture costs the extra). Four shots were redrawn after looking at the pieces and put back with `splice.sh` |
 
 **To rebuild it from nothing:** `tools/setup-studio.sh`, then the commands in `CLAUDE.md`: voice, `score.py`, `master.sh`, probe and `snaps.py`, copy the **whole** `studio/scene3d/film/` folder

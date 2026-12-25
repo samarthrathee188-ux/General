@@ -1,4 +1,6 @@
-# Upload sheet: film two, the Mariana Trench
+# Upload sheet: film two, the Mariana Trench (second cut, 12:06)
+
+The files sent to you end in `v2`. The film to upload is `mariana-v2.mp4`. **Do not upload the first cut** (`mariana.mp4`, 11:48).
 
 ## Title
 **A (publish with this):** Mariana Trench: What the First Two Men Saw at the Bottom
@@ -8,7 +10,7 @@
 Both put "Mariana Trench" first, because that is what people type. Why this length and these titles: `docs/growth-playbook.md`.
 
 ## Thumbnail
-Main: `../thumbnails/thumb-3-eyes-and-face.jpg`. Test it against `thumb-4-it-cracked.jpg` and `thumb-5-only-one-saw-it.jpg`.
+Main: `thumb-3-eyes-and-face-v2.jpg`. Test it against `thumb-4-it-cracked-v2.jpg` and `thumb-5-only-one-saw-it-v2.jpg`. (In the repository: `../thumbnails/`, without the `-v2`.)
 YouTube tests up to three, picks the winner by watch time, and needs a computer, advanced features, and a video that is not private:
 https://support.google.com/youtube/answer/16391400
 
@@ -17,7 +19,7 @@ https://support.google.com/youtube/answer/16391400
 - Visibility: **Private** first, then Public when every check is green
 - Made for kids: **No**
 - Category: Education. Language: English
-- Subtitles: upload `mariana.srt`. The captions are also burned in, so leave YouTube's own off
+- Subtitles: upload `mariana-v2.srt`. The captions are also burned in, so leave YouTube's own off
 - Paid promotion: No
 - End screen: the last 14 seconds are the fish on the sea floor and the question for the comments, with nothing else on the picture. If you want a clean ending, add no end screen. A subscribe button fits in the dark middle on the right
 - Pinned comment: "Two men were down there. One of them saw it. What do you think it was?"
