@@ -24,7 +24,7 @@ Pages: `https://www.loc.gov/resource/sn83045462/<date>/ed-1/?sp=<page>`
 | T13 | 24 Jan 1960, p.3, **eye-checked** | Admiral Burke: "There is no whale in the world who has been so deep as you have" |
 | T14 | 24 Jan 1960, p.3, **eye-checked** | Built by Piccard and his father Auguste, bought by the Navy. Weighs 75 tons. Gasoline gives lift; tons of shot are dropped at the bottom to come back up |
 | T15 | 24 Jan 1960, p.3, **eye-checked** | After surfacing, Walsh dropped a plastic container with an American flag on the spot |
-| T16 | 4 Feb 1960, p.6 | President Eisenhower decorated Walsh, Piccard, Andreas Rechnitzer and Lt. Lawrence Shumaker at the White House |
+| T16 | 4 Feb 1960, p.6, **eye-checked** | President Eisenhower decorated Walsh, Piccard, Andreas Rechnitzer and Lt. Lawrence Shumaker at the White House |
 | T17 | 24 Jan 1960, p.3, **eye-checked** | "deeper than any man has gone before". The dive was 210 miles southwest of Apra Harbor, Guam, in the Pacific |
 | T18 | 24 Jan 1960, p.3, **eye-checked** | T7 to T12 and T15 are the words of a Navy statement: "The Navy relayed the following description, based on an early report from the two men" |
 | T19 | 24 Jan 1960, p.3, **eye-checked** | Why they were wet, according to Navy experts: "probably" from boarding, "or perhaps from condensation". On the way out they climbed a shaft "still dripping from the water that had filled it during the dive" |
@@ -32,6 +32,7 @@ Pages: `https://www.loc.gov/resource/sn83045462/<date>/ed-1/?sp=<page>`
 | T21 | 24 Jan 1960, p.3, **eye-checked** | Voice contact came back on the bottom and lasted until about half way up |
 | T22 | 23 Jan 1960, p.1, **eye-checked** | Two Navy ships worked with them: the destroyer escort Lewis and the transport Wandank |
 | T23 | 23 Jan p.1 and 24 Jan p.3, both read in full | **Neither story mentions a bang or a crack.** Say only that these two reports do not mention it. Never say that it was hidden |
+| T24 | 4 Feb 1960, p.6, **eye-checked**, the Star's own story, no agency byline | Eisenhower pinned on the decorations himself and asked questions. Piccard told him that the pressure at that depth is 16,000 pounds per square inch. Walsh told him that "it is dark in the daytime at about 1,000 feet". Walsh received the Legion of Merit, Piccard the Navy's Distinguished Public Service Award. **The story mentions neither the bang nor the fish** |
 
 **Where the paper disagrees with itself.** 23 Jan calls Auguste Piccard the "brother"; 24 Jan says "father". Use father. 23 Jan puts the 24,000-foot dive "six
 weeks" after the November one; 24 Jan says it was "only a few days ago". Both can be true, so give no date for it.
@@ -59,6 +60,8 @@ Eliza Strickland, "Don Walsh Describes the Trip to the Bottom of the Mariana Tre
 | W10 | **The silt never settled. "It was like looking into a bowl of milk", for the entire 20 minutes** |
 | W11 | They expected others to follow in "two or three years". When the article ran, nobody had been back |
 | W12 | The Navy later limited the craft to depths above 6,000 metres, citing safety |
+| W13 | Only two of these craft existed in the world. "It was like the first two airplanes in the world. Who are you going to get to fly them?" |
+| W14 | The TNT gave them a target area 1.6 kilometres wide and 11 kilometres long: about one mile by seven |
 
 ## Jacques Piccard, *Seven Miles Down* (1961), pp. 172-174, as quoted by NOAA Ocean Exploration. Read 25 December 2026
 
@@ -75,6 +78,8 @@ Eliza Strickland, "Don Walsh Describes the Trip to the Bottom of the Mariana Tre
 | P6 | "Slowly, extremely slowly, this flatfish swam away... he disappeared into his night" |
 | P7 | "Slowly too, perhaps everything is slow at the bottom of the sea, Walsh and I shook hands" |
 | P9 | "Here, in an instant, was the answer that biologists had asked for the decades. Could life exist in the greatest depths of the ocean? It could!" |
+| P10 | "Eyes? Why should he have eyes? Merely to see phosphorescence?" |
+| P11 | "here apparently, was a true, bony teleost fish... a highly evolved vertebrate, in time's arrow very close to man himself" |
 | N1 | NOAA's own note: the gauge's 37,800 feet was later corrected to 35,800, by Dr John Knauss and Dr John Lyman |
 
 Quote briefly and name the book. It may still be in copyright.
@@ -110,6 +115,8 @@ T8 reports living, moving things seen after a few minutes of dust {T9}, which do
 
 | B18 | The glowing "snowfall": "You're passing through them. They're not moving. You are" |
 | B21 | "But their moment faded, and the world's gaze was soon fixed on the heavens" |
+| B22 | The background: Sputnik had gone into orbit in 1957, and exploration was "manic" |
+| B23 | Jacques Piccard died two years before this 2010 interview, at 86. Walsh "is the only person alive who has been to Challenger Deep" |
 | B19 | Assembled, the Trieste "didn't look much better". Both men were invited to the White House to meet President Eisenhower |
 | B20 | He was 78 when he gave this interview, in a Washington hotel room |
 
@@ -130,6 +137,13 @@ other, but **nobody can back Piccard up**: the only other man on Earth who was t
 | V6 | /did-explorer-reach-deepest-part-ocean | Cameron calls the Challenger Deep "flat" and "featureless" |
 | V7 | /deepest-dwelling-fish-ever-seen... | **The deepest fish ever filmed: 27,349 feet, 8,336 metres,** a snailfish, off Japan. The expedition's lead scientist was **Alan Jamieson** |
 | V8 | /23387 | On Cameron's video, small sea cucumbers were "relatively abundant" near the bottom of the trench |
+| V9 | /47211 | **Don Walsh "was on the boat to congratulate James Cameron"** after his dive in 2012 |
+| V10 | /23387 | The three most common living things at the bottom of the trench are xenophyophores (single cells that look like giant amoebas), amphipods (shrimp-like scavengers) and small sea cucumbers |
+| V11 | /23387 | Robots went first: Kaiko in 1995, and Nereus in 2009, which stayed on the floor of the Challenger Deep for 10 hours, recording video |
+| V12 | /29534 | In 1963 the Trieste was used to find the sunken submarine Thresher |
+| V13 | /deepest-dwelling-fish-ever-seen... | The record before that was a snailfish from the Mariana Trench itself, at 26,831 feet |
+| V14 | /47214 | Cameron made nine test dives first. He reached the bottom on 26 March 2012 |
+| V15 | /47211 | His sphere was small and got so cold at the bottom that he wore a knit cap |
 
 **Our sum:** Trieste's floor at 35,800 feet {N1} less 27,349 {V7} is 8,451 feet, about a mile and a half. Say "more than a mile and a half" (8,451 / 5,280 = 1.60).
 

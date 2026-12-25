@@ -7,8 +7,8 @@ viewers would click without looking for it
 On 23 January 1960 two men sat in a steel ball and sank for nearly five hours to the deepest place on Earth {T1 T10}. Something cracked on the way {W4}. They
 kept going. They reported living, moving things at the bottom {T8}. Piccard called one of them a fish {P3}, and a 2012 paper says it cannot have been {L3}.
 
-**Title:** Mariana Trench: What the First Two Men Saw at the Bottom (56 characters). Second for the A/B test: What Two Men Saw at the Bottom of the
-Mariana Trench (52).
+**Title:** Mariana Trench: What the First Two Men Saw at the Bottom (56 characters). Second for the A/B test: Mariana Trench Mystery: The Fish
+That Shouldn't Be There (56). "Shouldn't" is the 2012 paper's view (J1), and searches for "mariana trench fish" are up 90%.
 
 **Thumbnail:** `thumbnails/thumb-1-it-looked-back.jpg`. No cracked window with a face behind it: the window that cracked was in the flooded tunnel {W7}.
 
@@ -36,7 +36,7 @@ The trench sells the click; the crack holds the viewer. The words "Mariana Trenc
 **Planted object:** the chocolate bar, one an hour {T12}. **Device:** a depth gauge that never leaves the screen on the way down.
 
 ## Must have
-- 16 to 20 minutes, 1920x1080, our usual labels, captions and narrator
+- About 12 minutes (measured, see `docs/growth-playbook.md`), 1920x1080, our usual labels, captions and narrator
 - Darkness used as a set: the smallest lit thing in the largest black
 - Working eyes and brows on both men; most of the film is two faces and a window
 - The surface ship, the shipyard, the White House and the sea floor, so it is never one room for more than two minutes

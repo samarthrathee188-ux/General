@@ -163,7 +163,8 @@ two halves of `studio/tests` take 6.5 minutes each beside a render).
   falls back to software OpenGL. `docs/production-and-earn-plan.md`.
 - Length: the earlier claim that winners run 8-12 minutes is **wrong for this
   corpus**. 36 measured videos have a median of 19.5 minutes; fern 27.0 and
-  MagnatesMedia 39.9. How fern and MagnatesMedia build a film, a title and a
+  MagnatesMedia 39.9. **For a small channel telling one true story, aim for 12 to 17 minutes**
+  (26 hits read by hand, median 17.5; `docs/growth-playbook.md`, 25 Dec 2026). How fern and MagnatesMedia build a film, a title and a
   thumbnail: `docs/reverse-engineering.md`.
 
 ## Settled — do not reopen without new evidence

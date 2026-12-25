@@ -140,3 +140,30 @@ Look at 48 hours and at 7 days, in this order: click-through rate, share still w
 view duration, where the traffic comes from. Low clicks: change the thumbnail. Good clicks and a fall
 before 0:30: the opening broke the promise. Good retention and few impressions: publish the next one.
 Never judge a topic on fewer than about 1,000 impressions.
+
+## How long should a film be? Measured 25 December 2026
+
+**Decision: 12 to 17 minutes for a one-story film. Stop when the story runs out. Never pad, and never under 8 minutes** (YouTube allows ads inside a video from 8).
+
+`research/length_study.py`, data in `research/length-study-2026-12-25.json`: 440 English-titled videos ranked by views this year on true-story searches, against 446 ordinary recent
+uploads, because long videos look like winners partly because so many are made. "Ratio" is the share of small-channel wins (over 100K views, under 100K subscribers, non-English
+channels taken out by hand) divided by the share of uploads. Above 1 means that length wins more often than it should.
+
+| Minutes | 4-8 | 8-12 | 12-20 | 20-30 | 30-45 | 45-70 | 70+ |
+|---|---|---|---|---|---|---|---|
+| Small-channel wins | 1 | 11 | 23 | 20 | 14 | 12 | 15 |
+| Ratio | 0.40 | **2.21** | **1.79** | 1.01 | 0.98 | 0.55 | 0.75 |
+
+- **On ocean and Mariana Trench searches, 12 to 20 minutes wins most** (ratio 2.45, 12 small-channel wins, median 1.95M; counted before the hand check).
+- **One real story, narrated, small channel:** 26 films read by hand. 19 run 10 to 22 minutes, the median is 17.5, one is over 35.
+- **The same story at different lengths:** 22 men under two boats: 17:23 got 1.3M, 17:30 got 464K, 33:28 got 257K. Six boys on an island: 10:58 got 1.3M, 20:24 got 1.12M, 57:40 got 905K.
+- The 40 to 60 minute hits are mostly nature films, sleep films, full films and big channels.
+- YouTube Help (answer 141805): "make your videos the appropriate length depending on the content"; relative watch time matters more for short videos, absolute watch time for longer ones.
+- **What we cannot see:** other channels' retention. Our own curve should overrule all of this once it exists.
+
+**"Explained in 8 minutes" is a list format.** It wins for "Every X explained in N minutes" (viruses, GPU features, war tactics). For a single disaster it had 27K. It also promises
+an answer, and our film's honest answer is that nobody knows.
+
+**Tier 1 demand** (vidIQ, 23 December 2026): "mariana trench" has about 933,000 searches a month. The US is the biggest single market with 17%, then Pakistan 14% and Vietnam 13%. "mariana trench explained"
+is 40% US but down 51%. **"mariana trench dive" is up 102% and "mariana trench fish" up 90%.** "mariana trench documentary" is 25% India, so keep the word documentary out of the title.
+

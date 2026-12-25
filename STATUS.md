@@ -16,12 +16,13 @@ Too few views to prove anything, but its second minute stops the story to introd
 | Structure | Changed from the production prompt: the film **is** the dive. The depth gauge never stops, and backstory arrives in short pieces on the way down |
 | Faces with eyes and brows, the ball inside and out, sea floor, fish | Built: `studio/scene3d/film/face.js`, `ball.js`, `floor.js`, `deep.js` |
 | Demo of the opening | **Approved by the owner on 25 December 2026:** the animation style and the audio stay as they are |
-| Full script | Second draft done: `film/milk.film.txt`, readable copy `SCRIPT.md`. About 8 min 50 s, 59 sources, tests in `studio/tests/test_milk_film.py` |
+| Full script | **Third draft, 11 min 44 s with the real voice** (1,780 words, 152 wpm overall). `film/milk.film.txt`, readable copy `SCRIPT.md`. With the owner to read |
+| Length and title | Decided 25 December 2026 from data: 12 to 17 minutes for one story, never "Explained in 8 minutes". Evidence in `docs/growth-playbook.md`. Title A: "Mariana Trench: What the First Two Men Saw at the Bottom". Title B for the A/B test: "Mariana Trench Mystery: The Fish That Shouldn't Be There" |
 | Thumbnails | Five made. First choice `thumb-3-eyes-and-face.jpg` |
 | Channel description | New text in `docs/channel-description.md`; the owner pastes it into Studio |
-| Full build | Waits for the owner's word on the demo |
+| Full build | Starts when the owner says go on the script |
 
-**Sets the script still needs:** `yard`, `tank`, `deck`, `snow`, `radio`, `scale`, `voice`, `rise`, `paperwork`, `quote` for this film, `house60`, `dent`, `cameron`, `jamieson`, `cukes`,
+**Sets the script still needs:** `yard`, `tank`, `deck`, `sputnik`, `snow`, `radio`, `scale`, `voice`, `rise`, `paperwork`, `quote` for this film, `house60`, `gaugewrong`, `cradle`, `dent`, `cameron`, `jamieson`, `cukes`,
 `hotel60`, `endcard`; in `floor.js` the modes `lift` and `split` and the shots `star` and `milk`; in `ball.js` the shots `hiss`, `leak`, `ping`, `release`, `phone`, `photo`, `bars`, `mirror`, `clasp`, `bangface`.
 Better hands come first for anything close up.
 
