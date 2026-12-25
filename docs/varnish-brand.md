@@ -14,6 +14,9 @@ page on that date.
 
 ### Bio
 
+**Replaced on 25 December 2026 by `docs/channel-description.md`.** The text below is the old one, kept for history.
+
+
 ```
 Varnish
 

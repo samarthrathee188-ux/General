@@ -42,13 +42,15 @@ Not copied: ToggleOps' `youtube-script-writer`. Its terms are "for this job only
 | Playwright and Chromium | 1.63.0 | Draws the frames. Already in cloud sessions |
 | ffmpeg | 6.1.1 here | Joins, masters |
 | Fonts Anton, Archivo Black (OFL) | 5.3.1 | npm, for thumbnails |
+| Voice, sound and thumbnails for any film | ours | `studio/scene3d/film/voice.py` (takes the script as its first argument), `synth.py`, `scripts/<slug>/film/score.py`, `thumbnails/th.html` with `shot.js` |
 | Library of Congress newspaper search | ours | `research/evening_star.py` |
 | Topic scoring | ours | `ytscout/topics.py` |
 
 ## Connectors
 
 These belong to the owner's Claude account, not to this repository, so each place has to be connected once: vidIQ (150 credits a month, next refill 21 January
-2027), ToggleOps (free tier), Canva, Google Drive. **The YouTube channel is not connected to vidIQ**, so retention can only be read from a Studio export.
+2027), ToggleOps (free tier), Canva, Google Drive. The YouTube channel has been connected to vidIQ
+since 25 December 2026 (channel `UChHgarZXE7gWLTFcDqoihIg`). `vidiq_channel_analytics` with report `audience_retention` reads the curve for 5 credits; on day one YouTube had no data yet.
 
 ## Not in git, and how to get it back
 

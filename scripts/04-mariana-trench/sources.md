@@ -74,6 +74,7 @@ Eliza Strickland, "Don Walsh Describes the Trip to the Bottom of the Mariana Tre
 | P5 | "The floodlight that bathed him was the first real light ever to enter this hadal realm" |
 | P6 | "Slowly, extremely slowly, this flatfish swam away... he disappeared into his night" |
 | P7 | "Slowly too, perhaps everything is slow at the bottom of the sea, Walsh and I shook hands" |
+| P9 | "Here, in an instant, was the answer that biologists had asked for the decades. Could life exist in the greatest depths of the ocean? It could!" |
 | N1 | NOAA's own note: the gauge's 37,800 feet was later corrected to 35,800, by Dr John Knauss and Dr John Lyman |
 
 Quote briefly and name the book. It may still be in copyright.
@@ -106,6 +107,10 @@ T8 reports living, moving things seen after a few minutes of dust {T9}, which do
 | B15 | They had to be up before nightfall, so that the ships could find them |
 | B16 | On the surface they wondered how soon somebody would come back. "A year? Two years?" Walsh, on the ascent: "The big moment had passed" |
 | B17 | In 2010, 12 people had walked on the moon, thousands had climbed Everest, and two had been here |
+
+| B18 | The glowing "snowfall": "You're passing through them. They're not moving. You are" |
+| B19 | Assembled, the Trieste "didn't look much better". Both men were invited to the White House to meet President Eisenhower |
+| B20 | He was 78 when he gave this interview, in a Washington hotel room |
 
 **The depth of the bang differs by source:** about 9,400 metres, 30,800 feet {W4}, or 32,400 feet {B10}. Say "past thirty thousand feet".
 

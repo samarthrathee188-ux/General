@@ -1,0 +1,2 @@
+// node shot.js 3 4 5  -> v3.jpg ...  Needs `npm install` in studio/scene3d (tools/setup-studio does it).
+const{chromium}=require('playwright');(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1280,height:720},deviceScaleFactor:1.5});for(const v of process.argv.slice(2)){await p.goto(`file://${__dirname}/th.html?v=${v}`);await p.evaluate(()=>document.fonts.load("20px Anton").then(()=>document.fonts.ready));await p.waitForTimeout(400);await p.screenshot({path:`${__dirname}/v${v}.jpg`,type:'jpeg',quality:92});}await b.close()})();

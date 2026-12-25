@@ -1,0 +1,21 @@
+<!doctype html><meta charset=utf8><style>
+@font-face{font-family:Anton;src:url(../../../studio/scene3d/node_modules/@fontsource/anton/files/anton-latin-400-normal.woff2)}
+body{margin:0;background:#000}#c{position:relative;width:1280px;height:720px;overflow:hidden;background:#04070a}#c>*{position:absolute}
+.w{font-family:Anton;color:#fff;line-height:.98;letter-spacing:.5px;white-space:nowrap;text-shadow:0 0 26px rgba(0,0,0,.85),0 6px 10px rgba(0,0,0,.7)}
+.b{font-family:Anton;line-height:1;white-space:nowrap;padding:10px 26px 16px}</style><div id=c></div><script>
+const v=new URLSearchParams(location.search).get("v"),c=document.getElementById("c"),add=h=>c.insertAdjacentHTML("beforeend",h);
+if(v=="3"){ // the creature and the man who met it
+ add(`<div style="inset:0;clip-path:polygon(0 0,742px 0,590px 720px,0 720px)"><img src=src-eyes.jpg style="position:absolute;height:800px;left:-352px;top:-4px;filter:contrast(1.12) saturate(1.15)"></div>`);
+ add(`<div style="inset:0;clip-path:polygon(758px 0,1280px 0,1280px 720px,606px 720px)"><img src=src-face.jpg style="position:absolute;height:1010px;left:52px;top:-168px;filter:contrast(1.14) saturate(1.12) brightness(1.08)"></div>`);
+ add(`<div style="inset:0;clip-path:polygon(738px 0,762px 0,610px 720px,586px 720px);background:#FFE21A"></div>`);
+ add(`<div class=w style="left:34px;top:22px;font-size:158px">IT LOOKED</div>`);add(`<div class=b style="left:30px;top:192px;font-size:158px;background:#FFE21A;color:#0A0A0A;transform:rotate(-3deg)">BACK</div>`);}
+if(v=="4"){ // the bang
+ add(`<img src=src-two-men.jpg style="width:1900px;left:-330px;top:-160px;filter:contrast(1.12) saturate(1.15) brightness(1.06)">`);
+ add(`<div style="left:0;top:0;width:1280px;height:300px;background:linear-gradient(rgba(0,0,0,.82),rgba(0,0,0,0))"></div>`);
+ add(`<div class=w style="left:40px;top:10px;font-size:172px">IT</div>`);add(`<div class=b style="left:176px;top:18px;font-size:160px;background:#D81E28;color:#fff;transform:rotate(-2deg)">CRACKED</div>`);
+ add(`<div class=w style="right:36px;top:36px;font-size:76px;text-align:right;color:#FFE21A">6 MILES DOWN</div>`);}
+if(v=="5"){ // two men, one of them saw it
+ add(`<img src=src-two-men.jpg style="width:1900px;left:-330px;top:-150px;filter:contrast(1.12) saturate(1.15) brightness(1.06)">`);
+ add(`<div style="left:0;top:0;width:1280px;height:270px;background:linear-gradient(rgba(0,0,0,.90),rgba(0,0,0,0))"></div>`);
+ add(`<div class=w style="left:50%;transform:translateX(-50%);top:6px;font-size:150px">ONLY <span style="color:#FFE21A">ONE</span> SAW IT</div>`);}
+</script>

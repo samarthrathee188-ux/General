@@ -37,15 +37,18 @@ export function actor(parent,name,x=0,z=0,ry=0,o={}){
   const up=mesh(g,new THREE.SphereGeometry(EYE*1.105,34,18,0,TAU,0,PI/2),lidm),lo=mesh(g,new THREE.SphereGeometry(EYE*1.09,34,18,0,TAU,PI/2,PI/2),lidm);up.material.side=THREE.DoubleSide;
   const brow=group(m.head,.1185,.0375,s*EZ);const bb=mesh(brow,new THREE.CapsuleGeometry(L.brow,.032,6,14),bm);bb.rotation.x=PI/2;bb.scale.set(.62,1,1);
   E.push({s,g,ball,pu,hi,up,lo,brow});}
- // mouth: a lower lip and a dark line that can open
- const mo=group(m.head,.1185,-.0700,0),dark=mesh(mo,new THREE.SphereGeometry(1,24,16),mat("#3A1C18",.8),0,0,0);const lips=mat("#B98370",.6),ul=mesh(mo,new THREE.CapsuleGeometry(.0030,.040,6,14),lips),ll=mesh(mo,new THREE.CapsuleGeometry(.0044,.030,6,14),lips);ul.rotation.x=ll.rotation.x=PI/2;
- m.face={E,mo,dark,ul,ll};face(m,{});return m;}
+ // mouth: one soft ring of lip round a dark opening, reshaped every frame
+ const mo=group(m.head,.1205,-.0700,0),dark=mesh(mo,new THREE.SphereGeometry(1,28,18),mat("#2A100E",.9)),RN=44,TN=10,lg=new THREE.BufferGeometry(),li=[];for(let i=0;i<RN;i++)for(let k=0;k<TN;k++){const a=i*TN+k,b=((i+1)%RN)*TN+k,c=i*TN+(k+1)%TN,d=((i+1)%RN)*TN+(k+1)%TN;li.push(a,b,c,c,b,d);}lg.setAttribute("position",new THREE.Float32BufferAttribute(new Float32Array(RN*TN*3),3));lg.setIndex(li);
+ const lip=mesh(mo,lg,mat("#B4806C",.58));lip.material.side=THREE.DoubleSide;lip.frustumCulled=false;
+ m.face={E,mo,dark,lip,RN,TN};face(m,{});return m;}
 // lid 0 shut, .78 at rest, 1 wide. brow in millimetres up, tilt + worried / - angry. eyes yaw + to his left, pitch + up
 export function face(m,o){const F=m.face,L=o.lid??.78,shut=o.shut??0;for(const e of F.E){
   const yaw=clamp(o.yaw||0,-.46,.46),pit=clamp(o.pitch||0,-.45,.45);e.ball.rotation.set(0,yaw+e.s*.21,pit,"YXZ");e.pu.scale.set(1,o.pupil??1,o.pupil??1);e.pu.scale.set(o.pupil??1,1,o.pupil??1);
   const op=lerp(L,0,shut);e.up.rotation.z=lerp(-.30,.86,op)+pit*.42*op;e.lo.rotation.z=lerp(-.02,-.52,clamp(L*1.05)*(1-shut*.45))+pit*.20;e.hi.visible=op>.25;
   const up=(o.brow||0)+(e.s<0?(o.browR||0):(o.browL||0));e.brow.position.y=.0385+up*.001;e.brow.position.x=.1185-Math.max(0,up)*.00022;e.brow.rotation.x=e.s*(o.tilt||0)+e.s*-.10;}
- const j=o.jaw||0,w=o.wide??1;F.dark.scale.set(.004,.0012+.010*j,.0205*w);F.dark.position.set(-.001,-.004*j,0);F.ul.position.y=.0022+.0035*j;F.ll.position.y=-.0036-.012*j;F.ul.scale.set(1,w,1);F.ll.scale.set(1,w,1);F.mo.position.y=-.0700-(o.press||0)*.001;F.mo.rotation.x=o.skew||0;}
+ const j=o.jaw||0,w=(o.wide??1)*(1-.16*j),A=.0195*w,B=.0010+.0125*j,p=F.lip.geometry.attributes.position,cur=o.curl??-1.1;
+ for(let i=0;i<F.RN;i++){const a=TAU*i/F.RN,cz=Math.cos(a)*A,cy=Math.sin(a)*B,bend=cur*cz*cz*14,dep=-cz*cz*9.5,tr=(Math.sin(a)>0?.0030:.0042)*(1-.62*Math.abs(Math.cos(a))**3);for(let k=0;k<F.TN;k++){const q=TAU*k/F.TN,r=Math.cos(q)*tr;p.setXYZ(i*F.TN+k,dep+Math.sin(q)*tr*.9+.001,cy+Math.sin(a)*r*1.0+bend+(Math.sin(a)>=0?.0016:-.0016),cz+Math.cos(a)*r*.6);}}
+ p.needsUpdate=true;F.lip.geometry.computeVertexNormals();F.dark.scale.set(.0045,B+.0006,A*.96);F.dark.position.set(-.0030,-.0002,0);F.mo.position.y=-.0700-(o.press||0)*.001-.004*j;F.mo.rotation.set(o.skew||0,0,-.14);}
 // fixed per name: a blink every 2.6 to 5 s, .16 s long
 export function blink(t,seed){const r=rng(seed*977+13);let a=r()*2.2+.6;while(a<t+.2){const u=(t-a)/.17;if(u>=0&&u<=1)return Math.sin(PI*u)**.6;a+=2.6+2.4*r();}return 0;}
 // keys: [[time, value(s)...], ...]. Eyes jump in about three frames and then rest; d sets how long a move takes.

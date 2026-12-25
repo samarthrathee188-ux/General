@@ -15,9 +15,12 @@ Too few views to prove anything, but its second minute stops the story to introd
 | Sources | Good. Still unopened: the fish paper's own page |
 | Structure | Changed from the production prompt: the film **is** the dive. The depth gauge never stops, and backstory arrives in short pieces on the way down |
 | Faces with eyes and brows, the ball inside and out, sea floor, fish | Built: `studio/scene3d/film/face.js`, `ball.js`, `floor.js`, `deep.js` |
-| Demo of the opening | In progress |
-| Full script | In progress |
-| Thumbnails | Two made, more in progress |
+| Demo of the opening | Voice, sound and picture built; rendering |
+| Full script | First full draft, `film/milk.film.txt`: about 8 minutes, every line sourced. Being deepened |
+| Thumbnails | Five made. First choice `thumb-3-eyes-and-face.jpg` |
+| Channel description | New text in `docs/channel-description.md`; the owner pastes it into Studio |
 | Full build | Waits for the owner's word on the demo |
 
-**Next for the owner:** the retention graph for SALTED (Studio, the video, Analytics, Engagement, download). `yt-retention` reads it.
+**Next for us:** read SALTED's retention with vidIQ once YouTube has data (`docs/toolbox.md`, Connectors).
+
+**Never edit `studio/scene3d/film/` while a render runs from it.** Copy the folder and render from the copy.
