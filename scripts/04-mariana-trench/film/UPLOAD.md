@@ -1,6 +1,6 @@
 # Upload sheet: film two, the Mariana Trench (second cut, 12:06)
 
-The files sent to you end in `v2`. The film to upload is `mariana-v2.mp4`. **Do not upload the first cut** (`mariana.mp4`, 11:48).
+The film, the captions and this sheet end in `v2`; the thumbnails are the three `dive-...` files. The film to upload is `mariana-v2.mp4`. **Do not upload the first cut** (`mariana.mp4`, 11:48).
 
 ## Title
 **A (publish with this):** Mariana Trench: What the First Two Men Saw at the Bottom
