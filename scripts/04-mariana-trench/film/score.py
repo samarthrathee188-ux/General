@@ -61,9 +61,9 @@ for i, b in enumerate(M.B):
         add(fx, tock(1500, .06), a + .05, .22); my = next((l for l in L if l.get("do") == "myth"), None)
         if my: t = at(my, .62); add(fx, tock(700, .1), t, .35); add(fx, low(44, 2.2, .5), t, .60); M.hush(mus, t, z, .12, .05); add(fx, whoosh(at(my, .42), .4, .16, 600, 5000) or np.zeros(1, np.float32), 0, 0)
     elif st == "tunnel":
-        fl = next((l for l in ls if l.get("cam") == "fill"), None); add(fx, low(52, 1.6, .9), a + .03, .55); q = T_(1.4); add(fx, norm(sum(np.sin(TAU * f * q) * np.exp(-q * (3 + k)) for k, f in enumerate((142, 311, 505, 823)))) * np.minimum(q / .002, 1), a + .03, .30)
+        fl = next((l for l in ls if l.get("cam") == "fill"), None); whoosh(a + .75, 1.0, .10, 90, 700); add(fx, low(52, 1.6, .9), a + 1.15, .60); [add(fx, tock(340 + 40 * (k % 3), .12), a + 1.45 + k * .31, .09, .1) for k in range(7)]; q = T_(1.4); add(fx, norm(sum(np.sin(TAU * f * q) * np.exp(-q * (3 + k)) for k, f in enumerate((142, 311, 505, 823)))) * np.minimum(q / .002, 1), a + 1.15, .32)
         if fl:
-            t0, d = fl["t0"], z - fl["t0"]; q = T_(d); n = noise(len(q)); w = np.clip(q / (d * .42), 0, 1); y = filt(n, 300, 4200) * (1 - w) ** .5 + filt(n, 60, 420) * 1.6 * w; add(fx, norm(y) * np.minimum(q / .5, 1) * np.minimum((d - q) / .3, 1), t0, .26); bubbles(t0 + d * .3, z, 60, .06)
+            t0, d = fl["t0"], z - fl["t0"]; q = T_(d); n = noise(len(q)); w = np.clip((q - d * .45) / (d * .27), 0, 1); y = filt(n, 300, 4200) * (1 - w) ** .5 + filt(n, 60, 420) * 1.6 * w; add(fx, norm(y) * np.minimum(q / .5, 1) * np.minimum((d - q) / .3, 1), t0, .26); bubbles(t0 + d * .62, z, 60, .06)
             add(mus, strings(50, d + 6, 700), t0, .10)
     elif st == "ball" and b.get("dying"):
         for k, n in enumerate(THEME): add(mus, strings(n, z - a - k * 1.5 + 1.2, 1500 - 300 * k), a + k * 1.55, .085, .25 * (-1) ** k); add(mus, piano(n, 4.2), a + k * 1.55, .13, .1)
