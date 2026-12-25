@@ -4,8 +4,8 @@ Update this file whenever something important changes, and push. Newest state on
 
 **Updated:** 25 December 2026
 
-**Now:** film two, `scripts/04-mariana-trench/`. The owner approved the title, thumbnail and opening on 25 December, and asked for a **small demo first**, so they
-can decide whether to change direction, then the full script and film, and a few better thumbnails.
+**Now:** film two, `scripts/04-mariana-trench/`. The owner approved the demo, the length and the script on 25 December and said **"build it"**. Every set is built, the score is
+written, and the full render is running. Then: check, deliver, upload sheet `film/UPLOAD.md`.
 
 **Film one, SALTED:** live since 24 December (`SCG-EwoxuCE`). The owner's early numbers show viewers leaving in the first minutes (the figures stay out of this public file).
 Too few views to prove anything, but its second minute stops the story to introduce two men nobody clicked for. **No film of ours does that again.**
@@ -20,11 +20,12 @@ Too few views to prove anything, but its second minute stops the story to introd
 | Length and title | Decided 25 December 2026 from data: 12 to 17 minutes for one story, never "Explained in 8 minutes". Evidence in `docs/growth-playbook.md`. Title A: "Mariana Trench: What the First Two Men Saw at the Bottom". Title B for the A/B test: "Mariana Trench Mystery: The Fish That Shouldn't Be There" |
 | Thumbnails | Five made. First choice `thumb-3-eyes-and-face.jpg` |
 | Channel description | New text in `docs/channel-description.md`; the owner pastes it into Studio |
-| Full build | Starts when the owner says go on the script |
+| Full build | **All 68 beats drawn and looked at.** New modules in `studio/scene3d/film/`: `hands.js`, `clasp.js`, `sea.js` (deck, radio room, the climbing voice), `props.js` (tank, elephant, Sputnik, chart, quote, dial, end card), `yard.js`, `modern.js` (moon, robot, Cameron, snailfish, sea-floor animals), `rooms60.js` (White House, hotel) |
+| Score | `film/score.py`, every beat timed; mastered at -14.1 LUFS, peak -1.5 dBFS |
+| Render | `render_all.sh` from a frozen copy, 18 pieces of 40 s, resumable. Not finished when this was written |
 
-**Sets the script still needs:** `yard`, `tank`, `deck`, `sputnik`, `snow`, `radio`, `scale`, `voice`, `rise`, `paperwork`, `quote` for this film, `house60`, `gaugewrong`, `cradle`, `dent`, `cameron`, `jamieson`, `cukes`,
-`hotel60`, `endcard`; in `floor.js` the modes `lift` and `split` and the shots `star` and `milk`; in `ball.js` the shots `hiss`, `leak`, `ping`, `release`, `phone`, `photo`, `bars`, `mirror`, `clasp`, `bangface`.
-Better hands come first for anything close up.
+**To rebuild it from nothing:** `tools/setup-studio.sh`, then the commands in `CLAUDE.md`: voice, `score.py`, `master.sh`, probe and `snaps.py`, copy the **whole** `studio/scene3d/film/` folder
+(the page needs its HTML as well as its `.js`), `render_all.sh`, `assemble.sh`.
 
 **Next for us:** read SALTED's retention with vidIQ once YouTube has data (`docs/toolbox.md`, Connectors).
 

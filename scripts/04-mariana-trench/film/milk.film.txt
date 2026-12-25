@@ -61,7 +61,7 @@
 [cam=orbit gap=.5] So the Navy doesn't hide what this dive is for. {T6}
 @ quote src="THE EVENING STAR, WASHINGTON|23 JANUARY 1960" at=.52
 [cam=q gap=.9 q="down to the deepest part of its floor"] It's to show that the United States can now explore the sea "down to the deepest part of its floor." {T6}
-@ ball d0=4300 d1=9800 v0=.107 v1=.245 n=2
+@ ball d0=4300 d1=9800 v0=.107 v1=.245 n=1
 [cam=two gap=.4] So they sink, and they don't know how far they've got to go.
 [cam=bars gap=.6] They've got fifteen chocolate bars, and they eat one every hour. {B5 T12}
 @ floor m=pane d0=9800 d1=12000 acct=walsh
@@ -129,8 +129,8 @@
 [cam=piccard gap=.5] "Eyes?" he writes. "Why should he have eyes?" {P10}
 [cam=piccard gap=.7] There isn't any light down here. He thinks that their lamp is the first that has ever shone on this place. {P5}
 @ floor d0=35796 d1=35797 acct=book
-[cam=eyes gap=.5] For decades, he says, biologists had been asking if anything could live this deep. {P9}
-[cam=eyes gap=.6] And here was the answer, looking at him. {P4 P9}
+[cam=up gap=.5] For decades, he says, biologists had been asking if anything could live this deep. {P9}
+[cam=stare gap=.6] And here was the answer, looking at him. {P4 P9}
 [cam=eyes gap=.8] He even says what kind of thing it was. "Here, apparently, was a true, bony" fish, he writes, "very close to man himself." {P11}
 [cam=away gap=.7] Then it swims away. {P6}
 @ floor d0=35798 d1=35800 acct=papers h0=1.4
@@ -149,9 +149,9 @@
 @ ball d0=35800 d1=35800 acct=both
 [cam=photo gap=.45] They take photographs, {B13}
 [cam=photo gap=1.0] of each other. {B13}
-@ ball d0=35800 d1=35800 acct=both n=5
+@ ball d0=35800 d1=35800 acct=both n=4
 [cam=bars gap=.5] They've been down there for twenty minutes, or thirty, if you go by the newspaper. {W10 B15 T10}
-[cam=bars gap=.6] But they've got to be up before dark, or the ships won't be able to spot them. {B15}
+[cam=piccard gap=.6] But they've got to be up before dark, or the ships won't be able to spot them. {B15}
 @ floor d0=35800 d1=35600 m=lift
 [cam=drop gap=1.2] So they let the buckshot go, and the floor falls away. {T14 T20 W10}
 
@@ -181,7 +181,7 @@
 [cam=news gap=1.1] and there's nothing about a fish. {T24}
 
 == Fifty-two years
-@ gaugewrong d0=37800 d1=35800
+@ gaugewrong
 [cam=dial gap=.45] Then it turns out that even the number was wrong. Their gauge had said thirty-seven thousand, eight hundred feet, {P2 T1}
 [cam=dial gap=.9] and when two scientists work it out again, they have to take off two thousand. {N1}
 @ cradle d0=19700 d1=19700
@@ -198,6 +198,7 @@
 [cam=sub gap=.45 sub="JAMES CAMERON|2012"] In twenty twelve, a film director called James Cameron goes down on his own. {V5}
 [cam=hat gap=.5] He's in a little steel ball too, and it gets so cold that he's wearing a woollen hat. {V15}
 [cam=empty gap=.8] He gets there with lights and cameras, and he says there's not a critter in sight. {V5}
+@ cameron
 [cam=mud gap=.6] But he does bring back some mud, and in that mud they find sixty-eight kinds of bacteria that nobody has seen before. {V5}
 [cam=eyes gap=.9] So it isn't dead down there. But that's a long way from two round eyes. {V5 P4}
 [cam=ship gap=.5] When he gets back to the ship, there's a man on board to congratulate him. {V9}
@@ -233,8 +234,10 @@
 [cam=milk gap=2.0] "It was like looking at a bowl of milk." {B12}
 [cam=milk gap=.5] The mud had started to come up before they'd even touched it, {B11}
 [cam=milk gap=.9] and Walsh could see very little. {B12}
-[cam=milk gap=.5] In nineteen sixty, the first report said that they'd seen "living and moving objects". {T8}
-[cam=milk gap=.9] Fifty years on, he remembers milk. {B12}
+@ quote src="THE SUNDAY STAR, WASHINGTON|24 JANUARY 1960, PAGE 3" at=.52
+[cam=q gap=.6 q="living and moving objects"] In nineteen sixty, the first report said that they'd seen "living and moving objects". {T8}
+@ hotel60 late=1
+[cam=face gap=1.0] Fifty years on, he remembers milk. {B12}
 @ floor m=split d0=35800 d1=35800 acct=both
 [cam=split gap=.5] So the only other man on Earth who could have seen it, didn't. {B12 B17}
 [cam=split gap=1.2] And everything that we know about the fish comes from one man, and one window. {P3 P4 B4}

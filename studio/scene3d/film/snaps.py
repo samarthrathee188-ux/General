@@ -1,7 +1,7 @@
 """snaps.py <timing.json> <probe.json> ...   Lists one-frame jumps and pop-ins found by `render.js <data> <probe.json> --probe`.
 
-Smoke, dust and embers are sprites that recycle, so they are left out, and so are things that pop on cue
-(coins, map pins, stamps). What remains is worth a look at the frame before and the frame after."""
+Smoke, dust and embers are sprites that recycle, so they are left out, and so are blinking eyes and things that pop
+on cue (coins, map pins, stamps). What remains is worth a look at the frame before and the frame after."""
 import collections, json, sys
 
 
@@ -14,7 +14,12 @@ def pops(marks):
         if kind in ("appears", "vanishes") and set_ not in ON_CUE:
             q = (round(t, 3), beat, set_, cam, kind)
             seen[q] = seen.get(q, 0) + 1
-    return [(*k, n) for k, n in seen.items()]
+    rows = [(*k, n) for k, n in seen.items()]
+    blinks = set()  # eyes that shut and open again within a quarter of a second
+    for t, beat, set_, cam, kind, n in rows:
+        if kind == "vanishes" and any(k2 == "appears" and b2 == beat and 0 < t2 - t <= .26 for t2, b2, s2, c2, k2, n2 in rows):
+            blinks |= {(t, beat)} | {(r[0], r[1]) for r in rows if r[4] == "appears" and r[1] == beat and 0 < r[0] - t <= .26}
+    return [r for r in rows if (r[0], r[1]) not in blinks]
 
 
 def snaps(marks, size=.012):

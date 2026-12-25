@@ -51,3 +51,22 @@ def test_the_gauge_never_jumps_back_up_during_the_dive():
 def test_captions_are_short():
     for l in LINES:
         c = V.chunks(l["text"]); assert " ".join(c).split() == l["text"].split() and max(map(len, c)) <= 44
+
+
+def test_every_set_in_the_script_has_a_module_that_draws_it():
+    """`@ snow` was in the script with nothing to draw it, and only a render found out."""
+    film = (ROOT / "studio/scene3d/film/film.js").read_text(encoding="utf-8")
+    known = dict(re.findall(r'(\w+):"(\w+)"', film.split("const MOD={", 1)[1].split("}", 1)[0]))
+    for b in BEATS:
+        assert b["set"] in known, b["set"]
+        assert (ROOT / f"studio/scene3d/film/{known[b['set']]}.js").exists()
+
+
+def test_a_blink_is_not_reported_as_a_jump():
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("snaps", ROOT / "studio/scene3d/film/snaps.py")
+    m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
+    blink = [["vanishes", 10.0, 0, 4, "ball", "two", ""], ["appears", 10.12, 0, 4, "ball", "two", ""]]
+    gone = [["vanishes", 20.0, 0, 5, "ball", "two", ""]]
+    assert m.pops(blink) == []
+    assert [r[0] for r in m.pops(blink + gone)] == [20.0]

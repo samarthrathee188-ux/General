@@ -34,13 +34,19 @@ What they built is a balloon. The big part is full of gasoline, which is lighter
 
 ## How deep is it
 
-But there's a problem, and the crew has spent a couple of days on it. They don't really know where the bottom is. The ship's sounder can't reach that far, so they've been lighting blocks of TNT, throwing them over the side, and counting the seconds until the echo comes back. *(3 seconds with no words)* "Twelve seconds is deeper than seven seconds," says Walsh. What they end up with is a patch of sea a mile wide and seven miles long, and somewhere underneath it is the deepest place on Earth. The best number that anybody's got for it is thirty-six thousand feet, and it comes from a Russian ship.
+But there's a problem, and the crew has spent a couple of days on it. They don't really know where the bottom is. The ship's sounder can't reach that far, so they've been lighting blocks of TNT, throwing them over the side, and counting the seconds until the echo comes back. *(3 seconds with no words)* "Twelve seconds is deeper than seven seconds," says Walsh.
 
-And this is nineteen sixty. The Russians have already put Sputnik over everybody's heads. So the Navy doesn't hide what this dive is for. It's to show that the United States can now explore the sea "down to the deepest part of its floor."
+What they end up with is a patch of sea a mile wide and seven miles long, and somewhere underneath it is the deepest place on Earth. The best number that anybody's got for it is thirty-six thousand feet, and it comes from a Russian ship.
+
+And this is nineteen sixty. The Russians have already put Sputnik over everybody's heads. So the Navy doesn't hide what this dive is for.
+
+It's to show that the United States can now explore the sea "down to the deepest part of its floor."
 
 So they sink, and they don't know how far they've got to go. They've got fifteen chocolate bars, and they eat one every hour.
 
-Outside, it starts to snow, and the snow is going up. It's alive. These are tiny creatures, and they make their own light. "They're not moving," says Walsh. "You are."
+Outside, it starts to snow, and the snow is going up.
+
+It's alive. These are tiny creatures, and they make their own light. "They're not moving," says Walsh. "You are."
 
 Inside, it's getting down towards forty-five degrees, and their clothes are wet. The ball groans, and creaks, and little leaks start in the wall, and then they stop again.
 
@@ -52,7 +58,9 @@ They've been working up to this. In November, they went down to eighteen thousan
 
 The steel around them is five inches thick, and what they look out of is a cone of plexiglass, seven inches of it. And the sea is leaning on all of that. When they get to the bottom, it's going to push on every square inch with eight tons. That's an elephant, standing on a quarter.
 
-At thirty-one thousand feet, they send a sound down to find the floor. *(3 seconds with no words)* Nothing comes back.
+At thirty-one thousand feet, they send a sound down to find the floor. *(3 seconds with no words)*
+
+Nothing comes back.
 
 *(12 seconds with no words)*
 
@@ -84,9 +92,13 @@ For decades, he says, biologists had been asking if anything could live this dee
 
 They shake hands, and then Walsh tries the phone, which has been dead for hours. "This is Trieste. We are on the bottom of Challenger Deep."
 
-It takes seven seconds for his voice to get to the ship. *(7 seconds with no words)* And up there, after all that silence, somebody hears him.
+It takes seven seconds for his voice to get to the ship. *(7 seconds with no words)*
 
-They take photographs, of each other. They've been down there for twenty minutes, or thirty, if you go by the newspaper. But they've got to be up before dark, or the ships won't be able to spot them.
+And up there, after all that silence, somebody hears him.
+
+They take photographs, of each other.
+
+They've been down there for twenty minutes, or thirty, if you go by the newspaper. But they've got to be up before dark, or the ships won't be able to spot them.
 
 So they let the buckshot go, and the floor falls away.
 
@@ -94,11 +106,11 @@ So they let the buckshot go, and the floor falls away.
 
 It was a window that broke. It wasn't the one that they'd been looking through. It was another one, in the tunnel over their heads, and that tunnel is how they get out.
 
-It takes them three hours and seventeen minutes to get back up, and all the way, Walsh has the feeling that "the big moment had passed."
+It takes them three hours and seventeen minutes to get back up,
 
-They come out into the daylight soaking wet, with their teeth chattering. And while they wait for the ships, they try to work out who'll be next, and how soon. "A year?" says Walsh. "Two years?"
+and all the way, Walsh has the feeling that "the big moment had passed."
 
-Then they make their report to the Navy.
+They come out into the daylight soaking wet, with their teeth chattering. And while they wait for the ships, they try to work out who'll be next, and how soon. "A year?" says Walsh. "Two years?" Then they make their report to the Navy.
 
 It says that no difficulties were encountered during the dive.
 
@@ -110,11 +122,17 @@ Twelve days later, they're at the White House, and President Eisenhower is pinni
 
 Then it turns out that even the number was wrong. Their gauge had said thirty-seven thousand, eight hundred feet, and when two scientists work it out again, they have to take off two thousand.
 
-The Navy decides that it isn't safe, and keeps the Trieste above twenty thousand feet. In nineteen sixty-three, a submarine called the Thresher is lost, and the Trieste helps to find it. But a year goes by, and then two, and then ten, and nobody goes back to the bottom.
+The Navy decides that it isn't safe, and keeps the Trieste above twenty thousand feet.
+
+In nineteen sixty-three, a submarine called the Thresher is lost, and the Trieste helps to find it.
+
+But a year goes by, and then two, and then ten, and nobody goes back to the bottom.
 
 Twelve people walk on the moon. A robot goes, and it stays on the bottom for ten hours, filming. And then it's been fifty-two years.
 
-In twenty twelve, a film director called James Cameron goes down on his own. He's in a little steel ball too, and it gets so cold that he's wearing a woollen hat. He gets there with lights and cameras, and he says there's not a critter in sight. But he does bring back some mud, and in that mud they find sixty-eight kinds of bacteria that nobody has seen before. So it isn't dead down there. But that's a long way from two round eyes. When he gets back to the ship, there's a man on board to congratulate him. It's Don Walsh.
+In twenty twelve, a film director called James Cameron goes down on his own. He's in a little steel ball too, and it gets so cold that he's wearing a woollen hat. He gets there with lights and cameras, and he says there's not a critter in sight.
+
+But he does bring back some mud, and in that mud they find sixty-eight kinds of bacteria that nobody has seen before. So it isn't dead down there. But that's a long way from two round eyes. When he gets back to the ship, there's a man on board to congratulate him. It's Don Walsh.
 
 ## The fish hunter
 
@@ -130,7 +148,11 @@ So what does live at the bottom? Mostly, three things. There are single cells, t
 
 So it all comes down to one man. By twenty ten, Jacques Piccard has been dead for two years. Don Walsh is seventy-eight, and he's sitting in a hotel room in Washington, telling it again. And when he gets to the bottom, he tells what he could see from there.
 
-*(3 seconds with no words)* *(6 seconds with no words)* "It was like looking at a bowl of milk." The mud had started to come up before they'd even touched it, and Walsh could see very little. In nineteen sixty, the first report said that they'd seen "living and moving objects". Fifty years on, he remembers milk.
+*(3 seconds with no words)* *(6 seconds with no words)* "It was like looking at a bowl of milk." The mud had started to come up before they'd even touched it, and Walsh could see very little.
+
+In nineteen sixty, the first report said that they'd seen "living and moving objects".
+
+Fifty years on, he remembers milk.
 
 So the only other man on Earth who could have seen it, didn't. And everything that we know about the fish comes from one man, and one window.
 
