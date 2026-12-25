@@ -46,10 +46,11 @@
 
 == How deep is it
 @ deck
-[cam=fuse gap=.4] But there's a problem, and the crew has spent two days on it. They don't really know where the bottom is. {W3 B9}
+[cam=fuse gap=.4] But there's a problem, and the crew has spent a couple of days on it. They don't really know where the bottom is. {W3 B9}
 [cam=throw gap=.5] The ship's sounder can't reach that far, so they've been lighting blocks of TNT, throwing them over the side, and counting the seconds until the echo comes back. {W3}
 ~ 3.0 [cam=wait]
-[cam=wait gap=.9] "Twelve seconds is deeper than seven seconds," says Walsh. {W3} And that was the map.
+[cam=wait gap=.5] "Twelve seconds is deeper than seven seconds," says Walsh. {W3}
+[cam=wait gap=.9] And that was the map.
 @ ball d0=4300 d1=9800 v0=.107 v1=.245
 [cam=chew gap=.4] So they sink, and they don't know how far they've got to go.
 [cam=bars gap=.6] They've got fifteen chocolate bars, and they eat one every hour. {B5 T12}
@@ -59,7 +60,7 @@
 [cam=out gap=.5] It's alive. These are tiny creatures, and they make their own light. {W8}
 [cam=out gap=.9] "They're not moving," says Walsh. "You are." {B18}
 @ ball d0=15200 d1=18000 v0=.38 v1=.45 wet=.6 acct=both
-[cam=leak gap=.4] Inside, it's forty-five degrees, and their clothes are wet. {V3 B5 T7}
+[cam=leak gap=.4] Inside, it's getting down towards forty-five degrees, and their clothes are wet. {V3 B5 T7}
 [cam=listen gap=.6] The ball groans, and creaks, and little leaks start in the wall, and then they stop again. {B7 B8}
 @ radio d0=18000 d1=19000
 [cam=cloth gap=.5] And about half way down, the voice from the ship goes dead. {T11}
@@ -68,7 +69,8 @@
 == Thirty-one thousand feet
 @ ball d0=19000 d1=24000 v0=.475 v1=.60 wet=.75
 [cam=dials gap=.4] At twenty-four thousand feet, they pass the deepest that anybody has ever been. {T5 T17}
-[cam=two gap=.8] That was also them, a few days ago. {T5}
+[cam=two gap=.9] That was also them. {T5}
+[cam=hiss gap=.5] After that there's nothing to do. They sit there, and listen to the oxygen hiss. {B7}
 @ scale d0=24000 d1=29000
 [cam=coin gap=.45] And the sea is leaning on them. When they get to the bottom, it's going to push on every square inch of that ball with eight tons. {B3}
 [cam=foot gap=.9] That's an elephant, standing on a quarter. {B3}
@@ -103,7 +105,7 @@
 [cam=w gap=.35] And Jacques Piccard, at the window, sees it. {P8}
 [cam=w gap=.6] "I saw a wonderful thing," he writes. {P8}
 @ floor d0=35780 d1=35795 acct=book
-[cam=up gap=.4] "Lying on the bottom, just beneath us, was some type of flatfish." {P3}
+[cam=up gap=.4] "Lying on the bottom just beneath us was some type of flatfish." {P3}
 [cam=eyes gap=.5] It's about a foot long, {P3}
 [cam=eyes gap=.9] and "his two round eyes on top of his head spied us, a monster of steel, invading his silent realm." {P4}
 @ ball d0=35795 d1=35796 acct=book
@@ -122,7 +124,7 @@
 @ voice d0=35800 d1=35800
 [cam=rise gap=.4] It takes seven seconds for his voice to get to the ship. {V2}
 ~ 7.0 [cam=rise count=7]
-[cam=ship gap=1.0] And up there, somebody sits up. {T11}
+[cam=ship gap=1.0] And up there, after all that silence, somebody hears him. {T11 B14}
 @ ball d0=35800 d1=35800 acct=both
 [cam=photo gap=.45] They take photographs, {B13}
 [cam=photo gap=1.0] of each other. {B13}
@@ -136,34 +138,43 @@
 [cam=crack gap=.6] It was a window. {W7 B10}
 [cam=crack gap=.5] It wasn't the one that they'd been looking through. It was another one, in the tunnel over their heads, {W7 B10}
 [cam=climb gap=.9] and that tunnel is how they get out. {T19}
+@ rise d0=9000 d1=0
+[cam=blue gap=.5] It takes them three hours and seventeen minutes to get back up, {T10}
+[cam=blue gap=.9] and all the way, Walsh has the feeling that "the big moment had passed." {B16}
 @ deck wet=1
-[cam=teeth gap=.5] They come up into the daylight, soaking wet, with their teeth chattering, {T7}
-[cam=teeth gap=.5] and they make their report to the Navy. {T4}
+[cam=teeth gap=.7] They come out into the daylight soaking wet, with their teeth chattering. {T7}
+[cam=float gap=.45] And while they wait for the ships, they try to work out who'll be next, and how soon. {W11 B16}
+[cam=float gap=1.0] "A year?" says Walsh. "Two years?" {B16}
+@ paperwork
+[cam=desk gap=.4] Then they make their report to the Navy. {T4}
 @ quote src="THE EVENING STAR, WASHINGTON|23 JANUARY 1960"
 [gap=.5 q="no difficulties were encountered during the dive"] It says that no difficulties were encountered during the dive. {T4}
 @ ball v0=.77 v1=.77 mute=1
 ~ 2.4 [cam=bangface]
 @ house60
-[cam=row gap=.5] So they're invited to the White House, {B19}
-[cam=row gap=.45] and everybody wonders who'll be next, and how soon.
-[cam=walsh gap=.9] "A year?" says Walsh. "Two years?" {B16}
+[cam=row gap=.5] So they get invited to the White House, to meet the President, {B19}
+[cam=walsh gap=1.1] and then everybody looks up, at space. {B21}
 
 == Fifty-two years
 @ dent
-[cam=fill gap=.6] It takes fifty-two. {V5 W11}
-[cam=fill gap=.8] Twelve people walk on the moon before a third one comes back here. {B17 V5}
+[cam=fill gap=.6] It isn't a year, and it isn't two. It's fifty-two. {V5 W11}
+[cam=fill gap=.9] Twelve people walk on the moon before anybody else comes down here. {B17 V5}
 @ cameron d0=35787 d1=35787
 [cam=sub gap=.45 sub="JAMES CAMERON|2012"] He's a film director, James Cameron, and in twenty twelve he goes down on his own. {V5}
-[cam=empty gap=.9] He looks at that same floor, and he says that there's not a critter in sight. {V5}
+[cam=empty gap=.6] He gets down there with lights and cameras, and he says there's not a critter in sight. {V5}
+[cam=mud gap=.8] But he does bring back some mud, and in that mud they find sixty-eight kinds of bacteria that nobody has seen before. {V5}
+[cam=mud gap=.8] So it isn't dead down there. But that's a long way from two round eyes. {V5 P4}
 @ specimen
 [cam=s gap=.5] And that's the year when the paper comes out. Dispelling the Myth. {J1}
-[cam=label gap=.6] One of the two scientists who wrote it is called Alan Jamieson, and he doesn't leave it there. {J1 V7}
+[cam=label gap=.6] One of the two scientists who wrote it is called Alan Jamieson, and he doesn't leave it at that. {J1 V7}
 @ jamieson d0=20000 d1=27349
-[cam=cage gap=.5] He spends years lowering cameras, with bait on them, into the deepest places in the sea, {V7}
-[cam=cage gap=.5] and in twenty twenty-three his team shows the world the deepest fish that anybody has ever filmed. {V7}
+[cam=cage gap=.5] He goes looking. His team lowers cameras, with bait on them, into the deepest places in the sea, {V7}
+[cam=cage gap=.5] and in twenty twenty-three, they show the world the deepest fish that anybody has ever filmed. {V7}
 [cam=snail gap=.9 sub="A SNAILFISH|27,349 FEET"] It's a little snailfish, at twenty-seven thousand feet. {V7}
 @ floor m=far d0=27349 d1=35800 v=3 d=40
-[cam=f gap=1.2] Piccard's fish was more than a mile and a half below that. {V7 N1}
+[cam=f gap=1.0] Piccard's fish was more than a mile and a half below that. {V7 N1}
+@ cukes d0=35700 d1=35700
+[cam=slow gap=1.0] What the cameras do find, near the bottom, is small sea cucumbers, lying on the mud, and quite a lot of them. {V8}
 
 == The other man
 @ hotel60
@@ -175,7 +186,9 @@
 ~ 5.5 [cam=milk]
 [cam=milk gap=2.0] "It was like looking at a bowl of milk." {B12}
 [cam=milk gap=.5] The mud had started to come up before they'd even touched it, {B11}
-[cam=milk gap=1.0] and Walsh could see very little. {B12}
+[cam=milk gap=.9] and Walsh could see very little. {B12}
+[cam=milk gap=.5] In nineteen sixty, the first report said that they'd seen "living and moving objects". {T8}
+[cam=milk gap=.9] Fifty years on, he remembers milk. {B12}
 @ floor m=split d0=35800 d1=35800 acct=both
 [cam=split gap=.5] So the only other man on Earth who could have seen it, didn't. {B12 B17}
 [cam=split gap=1.2] And everything that we know about the fish comes from one man, and one window. {P3 P4 B4}

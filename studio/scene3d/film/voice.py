@@ -30,7 +30,7 @@ def parse(text):
             m = re.match(r"~\s+([\d.]+)\s*\[(.*)\]$", l); assert m, (n, l)
             beats[-1]["lines"].append({"text": "", "hold": float(m[1]), **attrs(m[2])}); continue
         if l.startswith("["):
-            m = re.match(r'\[((?:[^\]"]|"[^"]*")*)\]\s*(.*?)\s*(?:\{(.*?)\})?$', l); assert m and m[2], (n, l)
+            m = re.match(r'\[((?:[^\]"]|"[^"]*")*)\]\s*(.*?)\s*(?:\{(.*?)\})?$', l); assert m and m[2] and "{" not in m[2], (n, "a source tag must come last, or it is read aloud", l)
             a = attrs(m[1]); beats[-1]["lines"].append({**a, "gap": float(a.get("gap", .4)) * (.6 if m[2].strip().endswith(",") and float(a.get("gap", .4)) <= .5 else 1), "text": m[2].strip(), "src_ids": (m[3] or "").split()}); continue
         if beats or chapter: raise SystemExit(f"line {n}: {l}")
     return beats

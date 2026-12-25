@@ -49,7 +49,7 @@ Eliza Strickland, "Don Walsh Describes the Trip to the Bottom of the Mariana Tre
 |---|---|
 | W1 | Two years of modifications and tests. Walsh was one of only two men who answered the Navy's call for pilots. "I just thought it would be fun" |
 | W2 | The crew cabin was a steel sphere about 2 metres across, hung beneath a tank of about 130,000 litres of gasoline |
-| W3 | The ship's sounder could not measure such depths, so they threw lit blocks of TNT overboard and timed the echo with stopwatches. "Boys like to play with firecrackers." "Twelve seconds is deeper than seven seconds" |
+| W3 | "We went back and forth for a couple of days, blowing up TNT." The ship's sounder could not measure such depths, so they threw lit blocks of TNT overboard and timed the echo with stopwatches. "Boys like to play with firecrackers." "Twelve seconds is deeper than seven seconds" |
 | W4 | At about 9,400 metres "a loud bang reverberated through the cabin, shaking the two" men |
 | W5 | "We looked at all of our indicators... and everything was normal." "So we just decided to continue on down, hoping that we'd made the right decision" |
 | W6 | Outside pressure then: about 15,000 pounds per square inch. "We'd have been dead before we knew we were dead" |
@@ -109,6 +109,7 @@ T8 reports living, moving things seen after a few minutes of dust {T9}, which do
 | B17 | In 2010, 12 people had walked on the moon, thousands had climbed Everest, and two had been here |
 
 | B18 | The glowing "snowfall": "You're passing through them. They're not moving. You are" |
+| B21 | "But their moment faded, and the world's gaze was soon fixed on the heavens" |
 | B19 | Assembled, the Trieste "didn't look much better". Both men were invited to the White House to meet President Eisenhower |
 | B20 | He was 78 when he gave this interview, in a Washington hotel room |
 
