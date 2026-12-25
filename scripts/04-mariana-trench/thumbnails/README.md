@@ -21,7 +21,7 @@ standing in the water, lit by the same lamps. No layout was copied.
 
 ```bash
 python sea.py first out.png --w 1600 --spp 56 --ev 0.5 --font anton.ttf      # also hero, floor; test with --w 640 --spp 20 (about 25 s)
-node lay.js out.png dive-1-trench.jpg w=112 y=318                            # hero: mid=1 x=600 y=604 w=92 small=   floor: x=560 y=470 w=104
+node lay.js out.png dive-1-trench.jpg w=118 y=312                            # hero: mid=1 x=600 y=604 w=92 small=   floor: x=560 y=470 w=104
 ```
 
 `anton.ttf` is `@fontsource/anton` (SIL Open Font License) converted from woff2 with fonttools. `sea.py` holds the parts to use again: `rock`, `floor`, `wall`, `stones`, `snow`, `water` (light you can see),
