@@ -4,8 +4,8 @@ Update this file whenever something important changes, and push. Newest state on
 
 **Updated:** 25 December 2026
 
-**Now:** film two, `scripts/04-mariana-trench/`. The owner approved the demo, the length and the script on 25 December and said **"build it"**. Every set is built, the score is
-written, and the full render is running. Then: check, deliver, upload sheet `film/UPLOAD.md`.
+**Now:** film two, `scripts/04-mariana-trench/`, is **finished and with the owner to watch** (25 December 2026): 11:48, 1080p, 17,008 frames, -14.1 LUFS, peak -1.0 dBFS, voice in sync to 4 ms.
+Next: the owner watches it, uploads it with `film/UPLOAD.md`, and tells us the link. The video itself is not in this repository; it can be rebuilt from here (see below).
 
 **Film one, SALTED:** live since 24 December (`SCG-EwoxuCE`). The owner's early numbers show viewers leaving in the first minutes (the figures stay out of this public file).
 Too few views to prove anything, but its second minute stops the story to introduce two men nobody clicked for. **No film of ours does that again.**
@@ -22,7 +22,7 @@ Too few views to prove anything, but its second minute stops the story to introd
 | Channel description | New text in `docs/channel-description.md`; the owner pastes it into Studio |
 | Full build | **All 68 beats drawn and looked at.** New modules in `studio/scene3d/film/`: `hands.js`, `clasp.js`, `sea.js` (deck, radio room, the climbing voice), `props.js` (tank, elephant, Sputnik, chart, quote, dial, end card), `yard.js`, `modern.js` (moon, robot, Cameron, snailfish, sea-floor animals), `rooms60.js` (White House, hotel) |
 | Score | `film/score.py`, every beat timed; mastered at -14.1 LUFS, peak -1.5 dBFS |
-| Render | `render_all.sh` from a frozen copy, 18 pieces of 40 s, resumable. Not finished when this was written |
+| Render | Done, checked and delivered. 1 h 17 min of drawing for 11:48 with four processes (0.56-1.17 s a frame), then 14 min to join |
 
 **To rebuild it from nothing:** `tools/setup-studio.sh`, then the commands in `CLAUDE.md`: voice, `score.py`, `master.sh`, probe and `snaps.py`, copy the **whole** `studio/scene3d/film/` folder
 (the page needs its HTML as well as its `.js`), `render_all.sh`, `assemble.sh`.

@@ -19,8 +19,8 @@ This file is the handover. Read the linked docs before acting on anything here.
   film on the 1872 diamond hoax, **live since 24 December 2026** as "The Fake
   Diamond Mine That Fooled Tiffany" (`SCG-EwoxuCE`). The De Beers film (`01`) was
   built and rejected by the owner.
-- **Next film: `scripts/04-mariana-trench/`**, the 1960 dive to the deepest place on
-  Earth. It beat Alcatraz 90 to 61 on an English-only test (`docs/growth-playbook.md`).
+- **Film two: `scripts/04-mariana-trench/`**, the 1960 dive to the deepest place on
+  Earth, 11:48, **finished on 25 December 2026** and with the owner to watch and upload. It beat Alcatraz 90 to 61 on an English-only test (`docs/growth-playbook.md`).
   Lines marked LEAD in its `sources.md` must be confirmed before they are spoken.
   `scripts/03-mona-lisa/` is parked; its production prompt shows the agent's output.
 - Nothing is monetised yet. YPP needs 1,000 subscribers and 8,000 watch hours
