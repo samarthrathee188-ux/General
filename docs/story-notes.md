@@ -27,8 +27,8 @@ were read from sample frames, so quotations are close, not perfect.
 
 ## Limits, checked or not
 
-- Video 3 shows a real-looking citation: Fiorillo, Tobler and Schultz, "Discrete coding of reward probability and uncertainty by dopamine neurons", *Science*, 21 March 2003. PubMed blocked the check on 26 December 2026, so
-  **unconfirmed here**. Even if exact, it is about reward signals in neurons, not about people watching videos. "Scientifically impossible to skip" does not follow from it. Never repeat it in a film.
+- Video 3 shows a real-looking citation: Fiorillo, Tobler and Schultz, "Discrete coding of reward probability and uncertainty by dopamine neurons", *Science*, 21 March 2003. it is real,
+  but it recorded neurons in two monkeys waiting for a reward (see `docs/long-form-script-research.md`). It is not about people watching videos, so "scientifically impossible to skip" does not follow. Never repeat it in a film.
 - Video 2's proof (about 300 views to 34,451 after changing the first line) is one post from one account. It is an example, not evidence.
 - All three are adverts for something: a document, a skill, a posting plugin.
 - They teach videos of about a minute. For twelve minutes the four parts must repeat, and the size of the question must grow.

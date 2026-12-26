@@ -8,7 +8,7 @@ Update this file whenever something important changes, and push. Newest state on
 `film/UPLOAD.md`. The owner's four notes on the first cut (no still scenes, real texture, a believable handshake, a story that ties together, no "watch next") are answered; what and how is the last table
 in `docs/craft-library.md`. **Do not upload the first cut (11:48).** Next: the owner watches it and uploads it.
 
-**Also in progress (26 December 2026):** the owner is giving material, one step at a time, to be turned into helpers that run in order. Step 1 is storytelling and script writing. Nothing is built yet; what has been studied is in `docs/story-notes.md`. Wait for the owner's instructions.
+**Also in progress (26 December 2026):** the owner is giving material, one step at a time, to be turned into helpers that run in order. Step 1 is storytelling and script writing. **No script and no helper is built yet, on purpose: the owner wants to go step by step.** Studied so far: `docs/long-form-script-research.md` (evidence, with strengths) and `docs/story-notes.md`. Waiting for the owner to run `python studio/transcripts.py research` on the laptop and send `research/private/varnish-study.txt`; then compare hits with weak films and update the research file.
 
 **Film one, SALTED:** live since 24 December (`SCG-EwoxuCE`). The owner's early numbers show viewers leaving in the first minutes (the figures stay out of this public file).
 Too few views to prove anything, but its second minute stops the story to introduce two men nobody clicked for. **No film of ours does that again.**
