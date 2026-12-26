@@ -41,9 +41,10 @@ roam; the look, the voice and the way we handle evidence stay the same. The olde
 seven-sub-niche plan is in `docs/varnish-launch.md` and `docs/varnish-brand.md`; the
 brand assets there still stand.
 
-**Order of work:** `/varnish-script` runs the script room, five agents in `.claude/agents/`: topic scout, owner's yes,
-researcher, architect, writer, judge. When the judge says SHIP, `prompt-director` turns the script into the production
-prompt, then title and thumbnail, build, `--probe`, render. `research/story-ledger.json` lists every subject, shape and
+**Order of work:** `/varnish-script` (or, on a laptop, `claude --agent showrunner`) runs the script room, agents in `.claude/agents/`:
+topic scout, owner's yes, researcher, architect, writer, fact-checker, three blind viewers, judge, then `prompt-director`,
+which turns the script into the production prompt. **`python studio/storygate.py <slug>` says what is done, what is missing and who is next;
+a step it stops is not finished.** Then title and thumbnail, build, `--probe`, render. `research/story-ledger.json` lists every subject, shape and
 ending already used.
 
 ## Rules that are not style preferences
@@ -66,6 +67,7 @@ ending already used.
 
 ```
 docs/     growth-playbook.md    start here: what gets views now, the idea gate, the slate
+          rulebook.md           22 rules from marketing and psychology, each with its evidence
           craft-library.md      motion, light, texture, faces, attention; feeds prompt-director
           varnish-launch.md     the first lane, title formula, first twelve videos
           varnish-brand.md      palette, asset specs, seven sub-niches
@@ -116,6 +118,9 @@ python ytscout/outliers.py --channels 90 --out wins.json
 # is an idea in demand, crowded, winnable? one "slug|search words|must-have word" per line
 python ytscout/topics.py ideas.txt --english --score --out out.json
 
+# the script room: is every step good enough, and who works next?
+python studio/storygate.py <slug>        # --topic for the topic sheet, --freeze to keep a draft
+
 # does the script turn, hold together, keep its sources, sound human, and direct the voice?
 python studio/scriptcheck.py scripts/<slug>/script.md
 
@@ -123,7 +128,7 @@ python studio/scriptcheck.py scripts/<slug>/script.md
 python ytscout/scout.py channel @SomeChannel --sample 60 --dates 12
 ```
 
-Tests: `python -m pytest clipkit/tests studio/tests ytscout/tests -q` (416 tests;
+Tests: `python -m pytest clipkit/tests studio/tests ytscout/tests -q` (431 tests;
 in four parallel parts it takes two and a half minutes. `KOKORO_DIR=<voices folder>` adds the one that listens to the voice).
 
 ## Measured, not estimated

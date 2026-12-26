@@ -8,8 +8,8 @@ Update this file whenever something important changes, and push. Newest state on
 `film/UPLOAD.md`. The owner's four notes on the first cut (no still scenes, real texture, a believable handshake, a story that ties together, no "watch next") are answered; what and how is the last table
 in `docs/craft-library.md`. **Do not upload the first cut (11:48).** Next: the owner watches it and uploads it.
 
-**The script room is built (27 December 2026).** Say `/varnish-script`, or "next script". Five agents in `.claude/agents/` run in order: `topic-scout`, `story-researcher`, `story-architect`, `script-writer`, `script-judge`; the rules of the relay are in
-`.claude/skills/varnish-script/SKILL.md`, the script format in `format.md` beside it. Then `prompt-director`, as before. `studio/scriptcheck.py` measures every script; `studio/scene3d/film/delivery.py` makes the narrator obey voice marks (stress, pauses, tones).
+**The script room is built (27 December 2026).** Say `/varnish-script`, or "next film". Agents in `.claude/agents/` run in order: `topic-scout`, `story-researcher`, `story-architect`, `script-writer`, `fact-checker`, three `cold-viewer`s, `script-judge`, `prompt-director`. `studio/storygate.py` stops any step whose file does not show the rules at work (`docs/rulebook.md`, and the skills named in each agent). A rehearsal is in `docs/examples/script-room-rehearsal/`. The rules of the relay are in
+`.claude/skills/varnish-script/SKILL.md`, the script format in `format.md` beside it. `studio/scriptcheck.py` measures every script; `studio/scene3d/film/delivery.py` makes the narrator obey voice marks (stress, pauses, tones).
 **Film three is not chosen.** The scout's first real run is `research/topics/2026-12-26.md`; the owner picks. The next helper in the chain has not been named yet: the owner is going step by step.
 **Still wanted from the laptop:** the study run stopped after one video (`python studio/transcripts.py research`, run again until it says it is done). It improves the evidence and blocks nothing.
 

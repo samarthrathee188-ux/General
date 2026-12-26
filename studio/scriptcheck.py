@@ -3,6 +3,7 @@
 
     python studio/scriptcheck.py scripts/<slug>/script.md            # a report, exit 1 if anything FAILS
     python studio/scriptcheck.py <file> --json                       # the same, for an agent to read
+    python studio/scriptcheck.py <file> --read                       # the film as a viewer meets it: no marks, no ids
     python studio/scriptcheck.py --bands                             # what the hits measure
 
 It reads script.md (the format in .claude/skills/varnish-script/format.md) and the older film/*.film.txt.
@@ -35,8 +36,14 @@ TELLS = {                       # what readers name as machine writing; each is 
     "em dash": r"—",
     "trailer talk": r"\b(?:little did (?:he|she|they|anyone) know|what happened next|nothing would ever be the same|would never be the same|changed everything|chang(?:e|ed) the world forever|the rest is history|in a world where|buckle up|you won't believe|stay (?:tuned|with me)|but here'?s (?:the thing|where it gets)|let that sink in)\b",
     "borrowed grandeur": r"\b(?:testament to|tapestry|delve|realm|pivotal|crucial|intricate|unprecedented|shrouded in|chilling|haunting|relentless|a stark reminder|echoes? (?:of|through)|beacon|unravel(?:s|ed|ing)?|journey of|dance (?:of|between)|the very fabric)\b",
+    "explains itself": r"\b(?:what (?:nobody|no one) tells you|what most people (?:miss|don't know)|this is where it gets|here'?s (?:where|why|the (?:twist|kicker|catch|best part|strange part|crazy part))|the (?:truth|reality) is|make no mistake|and that'?s when (?:it|everything)|the obvious question|you might be wondering|you may be asking|picture this|imagine a world|what if i told you|read that again|little by little)\b",
+    "asks and answers itself": r"\b(?:the (?:result|reason|answer|problem|catch|twist|cost|price)|why|how|and then|the best part)\?\s+[A-Z]",
+    "label instead of a fact": r"\b(?:surprisingly|remarkably|incredibly|astonishingly|interestingly|ironically|tragically|unbelievably|shockingly|mind-blowing|game.?changer|jaw-dropping|unimaginable|unthinkable)\b",
+    "unnamed witness": r"\b(?:studies show|experts (?:say|agree|believe)|many believe|it is said that|legend has it|some say (?:that|he|she|it|they)|historians agree|according to (?:some|many|experts))\b",
+    "wise last line": r"\b(?:and maybe,? just maybe|perhaps that is the real|the real (?:treasure|mystery|lesson|question) (?:is|was)|only time will tell|some (?:secrets|mysteries|stories) are|a story (?:of|about) (?:greed|hope|courage|human))\b",
     "hedge": r"\b(?:it could be argued|some might say|arguably|in many ways|needless to say|it'?s (?:worth|important) (?:noting|to note))\b",
 }
+ALLOWED = {"label instead of a fact": 2}        # even the hits say "incredibly" now and then
 ADVICE = re.compile(r"\byou should (?:buy|sell|hold|invest)|\b(?:will|is going to) (?:rise|fall|crash|double|be worth)\b", re.I)
 
 
@@ -213,7 +220,10 @@ def check(path: Path) -> list[dict]:
     runs = [sents[i] for i in range(2, len(sents)) if words(sents[i])[:1] == words(sents[i - 1])[:1] == words(sents[i - 2])[:1] != []]
     add("openings vary", not runs, "no three sentences in a row begin with the same word", [r[:100] for r in runs])
 
-    hits = [f"{l['no']}: {name}: {l['text'][:110]}" for l in L for name, p in TELLS.items() if re.search(p, QUOTED.sub(" ", l["text"]), re.I)]
+    hits = []
+    for name, p in TELLS.items():
+        found = [f"{l['no']}: {name}: {l['text'][:110]}" for l in L if re.search(p, QUOTED.sub(" ", l["text"]), re.I)]
+        hits += found if len(found) > ALLOWED.get(name, 0) else []
     add("machine tells", not hits, "phrases people hear as AI", hits)
 
     ids = source_ids(path.parent)
@@ -238,14 +248,34 @@ def check(path: Path) -> list[dict]:
     return out
 
 
+def reading_copy(path: Path) -> str:
+    """What a viewer gets: the words, the pictures and the clock. No turn marks, no question names, no ids: those would tell
+    a blind reader what to feel."""
+    raw = path.read_text(encoding="utf-8"); f = parse(raw); at = {l["no"]: l for l in f["lines"]}; out, minute = [f["title"]], -1
+    for no, line in enumerate(raw.splitlines(), 1):
+        x = line.strip()
+        if no in at:
+            m = int(at[no]["t"] // 60)
+            if m != minute:
+                minute = m; out.append(f"\n--- minute {m + 1} ---")
+            out.append(f"{no}: {at[no]['text']}")
+        elif x.startswith(">"):
+            out.append(f"      (picture: {x[1:].strip()})")
+        elif re.fullmatch(r"\[hold ([\d.]+)\]", x):
+            out.append(f"      (nobody speaks for {x[6:-1]} seconds)")
+    return "\n".join(out)
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("script", nargs="?"); ap.add_argument("--json", action="store_true"); ap.add_argument("--bands", action="store_true"); a = ap.parse_args(argv)
+    ap.add_argument("script", nargs="?"); ap.add_argument("--json", action="store_true"); ap.add_argument("--bands", action="store_true"); ap.add_argument("--read", action="store_true", help="print the film as a viewer meets it, for a blind reader"); a = ap.parse_args(argv)
     if a.bands:
         print(json.dumps(bands(), indent=1)); return 0
     try:
         if not a.script or not Path(a.script).is_file():
             raise CheckError(f"script not found: {a.script}")
+        if a.read:
+            print(reading_copy(Path(a.script))); return 0
         r = check(Path(a.script))
     except (CheckError, S.StatsError) as e:
         print(f"scriptcheck: {e}", file=sys.stderr); return 2

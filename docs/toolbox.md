@@ -28,7 +28,12 @@ no invented facts, no "you won't believe", nothing spoken without a source id.
 | `creating-story-foundations`, `revising-stories` | jackterror/writers-room-story-engine @ f146ab0 | Finding what is really wrong with a story, in the right order |
 | `humanizer` | blader/humanizer @ 772ddef | Taking the AI sound out of a script |
 | `varnish-script` | ours | **The script room.** Topic, facts, plan, script, judge, in that order, one file handed to the next |
-| agents `topic-scout`, `story-researcher`, `story-architect`, `script-writer`, `script-judge` | ours (`.claude/agents/`) | The five specialists of the script room |
+| `beta-reader-panel`, `developmental-editor`, `line-editor` | Calliope-Editor/writing-skills @ 2fad031 | Blind viewers; the shape of a story; weak lines |
+| `made-to-stick`, `contagious` | wondelai/skills @ 5702729 | One idea, made concrete; what people pass on |
+| `copy-editing` | coreyhaines31/marketingskills @ 52e78c7 | One editing pass, one job |
+| `ai-slop-detector` | FeedHive/ai-slop-detector @ 95d5507 | 120 patterns that read as machine-made. The spoken ones are also in `studio/scriptcheck.py` |
+| agents `topic-scout`, `story-researcher`, `story-architect`, `script-writer`, `fact-checker`, `cold-viewer`, `script-judge` | ours (`.claude/agents/`) | The script room. Each one's `skills:` line loads its skills in full when it starts |
+| agent `showrunner` | ours (`.claude/agents/`) | Runs the whole room. On a laptop: `claude --agent showrunner` |
 | agent `prompt-director` | ours (`.claude/agents/`) | The production prompt, once per film, after the judge says SHIP |
 
 `hookscore.py` says of itself that it hardly separates a creator's hits from their misses. Use it to catch a bad hook, never to prove a good one.
@@ -47,6 +52,7 @@ Not copied: ToggleOps' `youtube-script-writer`. Its terms are "for this job only
 | Voice, sound and thumbnails for any film | ours | `studio/scene3d/film/voice.py` (takes the script as its first argument), `synth.py`, `scripts/<slug>/film/score.py`, `thumbnails/th.html` with `shot.js` |
 | Library of Congress newspaper search | ours | `research/evening_star.py` |
 | Topic scoring; films beating their own channel | ours | `ytscout/topics.py --score`; `ytscout/outliers.py` with `outlier-seeds.txt` |
+| The gatekeeper | ours | `studio/storygate.py`: what is done, what is missing, who is next |
 | Script checker | ours | `studio/scriptcheck.py` (format: `.claude/skills/varnish-script/format.md`) |
 | Directed voice: stress, pauses, tones | ours, needs `onnx` | `studio/scene3d/film/delivery.py`, used by `voice.py` |
 
