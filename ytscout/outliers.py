@@ -9,7 +9,7 @@ signal that a STORY is working, not a brand. Subjects already in research/story-
 Search pages are a sample, not a census, and YouTube shows translated titles: open a win before trusting it.
 """
 from __future__ import annotations
-import argparse, json, re, statistics as st, subprocess, sys
+import argparse, json, statistics as st, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -19,8 +19,7 @@ import topics as T  # noqa: E402
 
 LEDGER = ROOT / "research" / "story-ledger.json"
 SEEDS = ROOT / "ytscout" / "outlier-seeds.txt"
-# Not stories we could tell: other people's footage, recaps, live news, sermons, sleep and children's videos.
-SKIP = re.compile(r"\b(full movie|movie recap|recap(?:ped)?|trailer|episode \d+|s\d+e\d+|live|news|podcast|asmr|sleep|kids|cartoon|nursery|reaction|bodycam|compilation|hours? of|marathon|audiobook|sermon|gameplay|gaming|game|roblox|minecraft|gta|vlog|doku|hindi|interview|tells all|christmas|full episode)\b", re.I)
+SKIP = T.SKIP
 
 
 def ledger(path: Path | None = None) -> list[dict]:

@@ -14,6 +14,10 @@ YEAR, MONTH = "CAMSBAgFEAE%3D", "CAMSBAgEEAE%3D"       # sorted by views; upload
 UA = {"User-Agent": "Mozilla/5.0", "Accept-Language": "en-US,en;q=0.9", "Cookie": "CONSENT=YES+1"}
 
 
+# Not stories we could tell: other people's footage, recaps, live news, sermons, sleep and children's videos.
+SKIP = re.compile(r"\b(full movie|movie recap|recap(?:ped)?|trailer|episode \d+|s\d+e\d+|live|news|podcast|asmr|sleep|kids|cartoon|nursery|reaction|bodycam|compilation|hours? of|marathon|audiobook|sermon|gameplay|gaming|game|roblox|minecraft|gta|vlog|doku|hindi|interview|tells all|christmas|full episode|official video|official audio|lyrics?|soundtrack|song|clip|scene|movie|trailer reaction|karaoke|concert)\b", re.I)
+
+
 def search(words: str, sp: str = "", n: int = 25) -> list[dict]:
     url = f"https://www.youtube.com/results?search_query={urllib.parse.quote_plus(words)}" + (f"&sp={sp}" if sp else "")
     r = subprocess.run([sys.executable, "-m", "yt_dlp", "--flat-playlist", "--no-warnings", "-J", "--socket-timeout", "15",
@@ -77,7 +81,7 @@ def measured(d: dict) -> tuple[float, dict]:
     """Up to 70 points from what viewers did this year; the scout adds up to 30 by judgement. The same sums as
     research/topic_score_tier1.py. It ranks ideas against each other; it is not a chance of success."""
     c, L = (lambda x: max(0, min(1, x))), (lambda x: math.log10(max(x, 1)))
-    small = [r["views"] for r in d["year"] if r["views"] >= 1e5 and (r.get("subs") or 9e9) < 1e5]
+    small = [r["views"] for r in d["year"] if r["views"] >= 1e5 and (r.get("subs") or 9e9) < 1e5 and not SKIP.search(r["title"])]
     parts = {"small channels /30": 15 * c(len(small) / 6) + (15 * c((L(st.median(small)) - 5) / 1.3) if small else 0),
              "views /20": 10 * c(d["year_over_300k"] / 15) + 10 * c((L(d["year_best"]) - 5) / 2),
              "alive /10": 10 * c(d["month_over_50k"] / 6), "ceiling /10": 10 * c(d["over_1m"] / 10)}
@@ -116,7 +120,7 @@ def main(argv=None):
         print("\nmeasured, of 70. Read the small-channel wins by hand before you trust it")
         for k, r in sorted(out.items(), key=lambda x: -x[1]["measured"]):
             print(f"{r['measured']:5.1f}  {k:14}", "  ".join(f"{n} {v}" for n, v in r["parts"].items()))
-            for w in [w for w in r["year"] if w["views"] >= 1e5 and (w.get("subs") or 9e9) < 1e5][:6]:
+            for w in [w for w in r["year"] if w["views"] >= 1e5 and (w.get("subs") or 9e9) < 1e5 and not SKIP.search(w["title"])][:8]:
                 print(f"         {w['views']:>10,}  {w['subs']:>7,} subs  {w['title'][:70]}  [{w['channel'][:20]}]")
 
 if __name__ == "__main__":

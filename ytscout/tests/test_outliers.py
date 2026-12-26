@@ -26,6 +26,13 @@ def test_a_hit_is_measured_against_its_own_channel(monkeypatch):
 
 def test_the_measured_score_rewards_small_channels():
     d = dict(year_over_300k=0, year_best=150_000, month_over_50k=0, over_1m=0)
-    many = T.measured({**d, "year": [dict(views=2_000_000, subs=5_000)] * 6})[0]
-    big = T.measured({**d, "year": [dict(views=2_000_000, subs=5_000_000)] * 6})[0]
+    many = T.measured({**d, "year": [dict(views=2_000_000, subs=5_000, title="a")] * 6})[0]
+    big = T.measured({**d, "year": [dict(views=2_000_000, subs=5_000_000, title="a")] * 6})[0]
     assert many - big == 30.0
+
+
+def test_songs_and_clips_on_a_famous_name_are_not_demand():
+    d = dict(year_over_300k=0, year_best=1, month_over_50k=0, over_1m=0)
+    v = lambda t: dict(views=2_000_000, subs=5_000, title=t)
+    assert T.measured({**d, "year": [v("Bastille - Pompeii (Official Video)"), v("Pompeii movie clip")]})[0] == 0
+    assert T.measured({**d, "year": [v("The last day of Pompeii")]})[0] > 15
