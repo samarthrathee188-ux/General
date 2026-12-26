@@ -123,8 +123,8 @@ python studio/scriptcheck.py scripts/<slug>/script.md
 python ytscout/scout.py channel @SomeChannel --sample 60 --dates 12
 ```
 
-Tests: `python -m pytest clipkit/tests studio/tests ytscout/tests -q` (370 tests; the
-two halves of `studio/tests` take 6.5 minutes each beside a render).
+Tests: `python -m pytest clipkit/tests studio/tests ytscout/tests -q` (416 tests;
+in four parallel parts it takes two and a half minutes. `KOKORO_DIR=<voices folder>` adds the one that listens to the voice).
 
 ## Measured, not estimated
 

@@ -14,7 +14,7 @@ Then answer from memory: what was it about, in one sentence? What would I tell a
 Run `python studio/scriptcheck.py scripts/<slug>/script.md`. Any FAIL means FIX. Then look for ways it was beaten: "but" where nothing turns, a `[turn]` mark on something that changes nothing, a question marked closed that was not answered, voice marks that fight the feeling of the line.
 
 # 3. The facts
-Open `sources.md`. For every line with an id, compare what is said with what the source says. Report anything stronger, rounder, more certain or more dramatic than its source, sums that do not add up, two lines that contradict each other, and any claim about a person's thoughts that they did not record. Check that no line rests on a LEAD.
+Open `sources.md`. For every line with an id, compare what is said with what the source says. Report anything stronger, rounder, more certain or more dramatic than its source, sums that do not add up, two lines that contradict each other, and any claim about a person's thoughts that they did not record. Then look the other way: search `sources.md` for the fact that would embarrass the ending, and see whether the film says it. Check that no line rests on a LEAD.
 
 # 4. The promise
 Now read `plan.md`, `facts.md` and the last two films in `research/story-ledger.json`. Does the first 40 seconds keep the promise of the title? Which planned turn did not land on the page? Is a fact scored 5 missing or wasted? Does the film open, move or end like either of the last two? Does the ending answer the question it has carried from the first minute, or say honestly that nobody can?

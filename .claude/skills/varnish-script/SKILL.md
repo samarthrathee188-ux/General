@@ -19,7 +19,7 @@ Five specialists, one after another. Each writes a file that the next one reads,
 1. Look at which files already exist and start at the first missing one. Tell the owner in one line where you are starting.
 2. Start each agent with the slug, the paths it must read, and nothing else: no opinions, no summary of an earlier step. For the judge, do not mention what the plan intended.
 3. If an agent type is not available, start a `general-purpose` agent with: "Read `.claude/agents/<name>.md` and follow it exactly", then the slug.
-4. FIX goes back to `script-writer` with `review.md`. When the judge blames the plan, it goes back to `story-architect`. After three rounds stop, and show the owner the best version and what is still wrong.
+4. One at a time: start the judge only after the writer has replied, never while `script.md` is still changing. FIX goes back to `script-writer` with `review.md`. When the judge blames the plan, `story-architect` goes first, then the writer. Every round gets a new judge: nobody can read the same story cold twice. Move the old `review.md` to `review-1.md` before a new one is written. After three rounds stop, and show the owner the best version and what is still wrong.
 5. **One stop: the topic.** Show the five in a small table with your pick, and wait. If the owner already named a topic or said to go straight through, do not stop.
 6. After SHIP: add the film to `research/story-ledger.json` (`status: scripted`, and how it opens, its shape and how it ends), update `STATUS.md`, commit, push. Then `prompt-director` turns the script into the production prompt.
 

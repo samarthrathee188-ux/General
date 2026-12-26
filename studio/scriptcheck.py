@@ -22,7 +22,7 @@ import delivery as V  # noqa: E402
 SPEAK = 196                     # Fenrir while speaking, words a minute, measured on SALTED; 160 with his pauses
 PACE = (150, 178)               # the whole film, silences left out; the owner found slower dull
 TURN = re.compile(r"\b(but|however|yet|except|instead|until|although|though|only then|suddenly|turns? out|unfortunately)\b", re.I)
-LIST = re.compile(r"\b(and then|also|next|another|in addition|then)\b", re.I)
+LIST = re.compile(r"\b(and then|also|next(?! (?:morning|day|night|week|month|year|to)\b)|another|in addition|then)\b", re.I)
 SHORT, LONG = (.10, .30), (.20, .50)     # share of sentences of 6 words or fewer, of 15 or more; fern's six films, widened a little
 MAX_GAP = 120                   # seconds without a turn of fortune
 BIG_TURN_FROM = .50             # models put the big setback too early (EMNLP 2024)
