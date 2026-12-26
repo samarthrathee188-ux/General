@@ -41,9 +41,10 @@ roam; the look, the voice and the way we handle evidence stay the same. The olde
 seven-sub-niche plan is in `docs/varnish-launch.md` and `docs/varnish-brand.md`; the
 brand assets there still stand.
 
-**Order of work:** gate, brief and first sources, owner's yes, the `prompt-director`
-agent (`.claude/agents/`) writes the production prompt, title and thumbnail, full
-sources, script, build, `--probe`, render.
+**Order of work:** `/varnish-script` runs the script room, five agents in `.claude/agents/`: topic scout, owner's yes,
+researcher, architect, writer, judge. When the judge says SHIP, `prompt-director` turns the script into the production
+prompt, then title and thumbnail, build, `--probe`, render. `research/story-ledger.json` lists every subject, shape and
+ending already used.
 
 ## Rules that are not style preferences
 
@@ -109,8 +110,14 @@ python studio/film.py build <script>.film.md \
 # thumbnails - pick on the 168px tile, nothing else
 python studio/thumb.py ab "Variant A" "Variant B" --brand varnish --bg hero.jpg
 
+# which true stories are beating their own channels now? (about a minute, no key)
+python ytscout/outliers.py --channels 90 --out wins.json
+
 # is an idea in demand, crowded, winnable? one "slug|search words|must-have word" per line
-python ytscout/topics.py ideas.txt --out out.json
+python ytscout/topics.py ideas.txt --english --score --out out.json
+
+# does the script turn, hold together, keep its sources, sound human, and direct the voice?
+python studio/scriptcheck.py scripts/<slug>/script.md
 
 # niche and competitor data
 python ytscout/scout.py channel @SomeChannel --sample 60 --dates 12

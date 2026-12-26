@@ -27,7 +27,9 @@ no invented facts, no "you won't believe", nothing spoken without a source id.
 | `spoken-script` | ThomasPraun/spoken-script | Writing for the ear; `script_stats.py` |
 | `creating-story-foundations`, `revising-stories` | jackterror/writers-room-story-engine @ f146ab0 | Finding what is really wrong with a story, in the right order |
 | `humanizer` | blader/humanizer @ 772ddef | Taking the AI sound out of a script |
-| agent `prompt-director` | ours (`.claude/agents/`) | The production prompt, once per film |
+| `varnish-script` | ours | **The script room.** Topic, facts, plan, script, judge, in that order, one file handed to the next |
+| agents `topic-scout`, `story-researcher`, `story-architect`, `script-writer`, `script-judge` | ours (`.claude/agents/`) | The five specialists of the script room |
+| agent `prompt-director` | ours (`.claude/agents/`) | The production prompt, once per film, after the judge says SHIP |
 
 `hookscore.py` says of itself that it hardly separates a creator's hits from their misses. Use it to catch a bad hook, never to prove a good one.
 
@@ -44,7 +46,9 @@ Not copied: ToggleOps' `youtube-script-writer`. Its terms are "for this job only
 | Fonts Anton, Archivo Black (OFL) | 5.3.1 | npm, for thumbnails |
 | Voice, sound and thumbnails for any film | ours | `studio/scene3d/film/voice.py` (takes the script as its first argument), `synth.py`, `scripts/<slug>/film/score.py`, `thumbnails/th.html` with `shot.js` |
 | Library of Congress newspaper search | ours | `research/evening_star.py` |
-| Topic scoring | ours | `ytscout/topics.py` |
+| Topic scoring; films beating their own channel | ours | `ytscout/topics.py --score`; `ytscout/outliers.py` with `outlier-seeds.txt` |
+| Script checker | ours | `studio/scriptcheck.py` (format: `.claude/skills/varnish-script/format.md`) |
+| Directed voice: stress, pauses, tones | ours, needs `onnx` | `studio/scene3d/film/delivery.py`, used by `voice.py` |
 
 ## Connectors
 

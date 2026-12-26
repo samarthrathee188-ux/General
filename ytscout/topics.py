@@ -7,7 +7,7 @@ and the last month. It then looks up subscriber counts of the channels that did 
 Numbers are what the search page shows; a search is a sample, not a census.
 """
 from __future__ import annotations
-import argparse, json, re, statistics as st, subprocess, sys, time, urllib.parse, urllib.request
+import argparse, json, math, re, statistics as st, subprocess, sys, time, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 YEAR, MONTH = "CAMSBAgFEAE%3D", "CAMSBAgEEAE%3D"       # sorted by views; uploaded this year / this month; videos only
@@ -73,9 +73,22 @@ def summarise(all_, year, month, subs) -> dict:
                 month_over_50k=sum(r["views"] >= 5e4 for r in month), month_uploads=len(month))
 
 
+def measured(d: dict) -> tuple[float, dict]:
+    """Up to 70 points from what viewers did this year; the scout adds up to 30 by judgement. The same sums as
+    research/topic_score_tier1.py. It ranks ideas against each other; it is not a chance of success."""
+    c, L = (lambda x: max(0, min(1, x))), (lambda x: math.log10(max(x, 1)))
+    small = [r["views"] for r in d["year"] if r["views"] >= 1e5 and (r.get("subs") or 9e9) < 1e5]
+    parts = {"small channels /30": 15 * c(len(small) / 6) + (15 * c((L(st.median(small)) - 5) / 1.3) if small else 0),
+             "views /20": 10 * c(d["year_over_300k"] / 15) + 10 * c((L(d["year_best"]) - 5) / 2),
+             "alive /10": 10 * c(d["month_over_50k"] / 6), "ceiling /10": 10 * c(d["over_1m"] / 10)}
+    parts = {k: round(v, 1) for k, v in parts.items()}
+    return round(sum(parts.values()), 1), parts
+
+
 def main(argv=None):
     a = argparse.ArgumentParser(); a.add_argument("ideas"); a.add_argument("--out", default="topics.json"); a.add_argument("--jobs", type=int, default=6)
     a.add_argument("--english", action="store_true", help="count English titles only, a rough stand-in for Tier 1 viewers")
+    a.add_argument("--score", action="store_true", help="add the measured score, up to 70")
     a = a.parse_args(argv)
     ideas = [(l.strip().split("|") + [""])[:3] for l in open(a.ideas, encoding="utf8") if "|" in l and not l.startswith("#")]
     with ThreadPoolExecutor(a.jobs) as ex:
@@ -90,12 +103,21 @@ def main(argv=None):
     for s, q, _ in ideas:
         out[s] = dict(query=q, **summarise(got[s, "all"], got[s, "year"], got[s, "month"], subs), all=got[s, "all"][:8],
                       year=[dict(r, subs=subs.get(r["channel_id"])) for r in got[s, "year"][:12]], month=got[s, "month"][:6])
+    if a.score:
+        for r in out.values():
+            r["measured"], r["parts"] = measured(r)
     json.dump(out, open(a.out, "w", encoding="utf8"), indent=1)
     print(f"{'idea':12}{'>1M':>5}{'best':>8}{'median':>8} | {'year>300K':>9}{'best':>8} | {'small wins':>10}{'best':>8} | {'month>50K':>9}{'uploads':>8}")
     f = lambda x: f"{x/1e6:.1f}M" if x >= 1e6 else f"{x/1e3:.0f}K"
     for s, r in out.items():
         print(f"{s:12}{r['over_1m']:5}{f(r['best']):>8}{f(r['median']):>8} | {r['year_over_300k']:9}{f(r['year_best']):>8} | {r['small_wins']:10}{f(r['small_best']):>8} | {r['month_over_50k']:9}{r['month_uploads']:8}")
 
+    if a.score:
+        print("\nmeasured, of 70. Read the small-channel wins by hand before you trust it")
+        for k, r in sorted(out.items(), key=lambda x: -x[1]["measured"]):
+            print(f"{r['measured']:5.1f}  {k:14}", "  ".join(f"{n} {v}" for n, v in r["parts"].items()))
+            for w in [w for w in r["year"] if w["views"] >= 1e5 and (w.get("subs") or 9e9) < 1e5][:6]:
+                print(f"         {w['views']:>10,}  {w['subs']:>7,} subs  {w['title'][:70]}  [{w['channel'][:20]}]")
 
 if __name__ == "__main__":
     main()

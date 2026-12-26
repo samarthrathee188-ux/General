@@ -1,0 +1,26 @@
+# One YouTube search per line, grouped. The finder reads what won this month and this year for each. Plain words people type.
+# Add a line when a new kind of story shows up in the wins; remove one that brings back nothing for three runs.
+true story documentary
+survived true story
+the escape that shocked the world
+unsolved mystery documentary
+disaster documentary what went wrong
+lost expedition
+the heist documentary
+undercover agent true story
+they vanished without a trace
+deepest place on earth
+abandoned city documentary
+the spy who fooled
+prison escape true story
+stranded at sea
+nuclear accident story
+plane crash investigation story
+the man who tricked
+ancient mystery solved
+how one man stopped
+secret mission declassified
+trapped underground rescue
+the hunt for
+space mission gone wrong
+what really happened to

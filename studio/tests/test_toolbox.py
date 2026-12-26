@@ -7,7 +7,7 @@ SK = ROOT / ".claude" / "skills"
 
 
 def test_every_skill_is_loadable_and_licensed():
-    ours = {"varnish-film", "director"}
+    ours = {"varnish-film", "varnish-script", "director"}
     for d in (p for p in SK.iterdir() if p.is_dir()):
         head = (d / "SKILL.md").read_text(encoding="utf-8").split("---")[1]
         assert re.search(rf"^name:\s*{re.escape(d.name)}\s*$", head, re.M), d.name

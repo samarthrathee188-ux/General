@@ -1,6 +1,6 @@
 # Story notes: what the owner's reference videos teach
 
-Study notes only, taken 26 December 2026. **Nothing here has been turned into a skill yet; the owner decides what to do with it.** Written in our own words. Speech was transcribed by machine and pictures
+Study notes only, taken 26 December 2026. The script room (`/varnish-script`) uses them. Written in our own words. Speech was transcribed by machine and pictures
 were read from sample frames, so quotations are close, not perfect.
 
 ## Three short videos about storytelling (62 to 115 seconds, vertical)
@@ -27,7 +27,7 @@ were read from sample frames, so quotations are close, not perfect.
 
 ## Limits, checked or not
 
-- Video 3 shows a real-looking citation: Fiorillo, Tobler and Schultz, "Discrete coding of reward probability and uncertainty by dopamine neurons", *Science*, 21 March 2003. it is real,
+- Video 3 shows a real-looking citation: Fiorillo, Tobler and Schultz, "Discrete coding of reward probability and uncertainty by dopamine neurons", *Science*, 21 March 2003. It is real,
   but it recorded neurons in two monkeys waiting for a reward (see `docs/long-form-script-research.md`). It is not about people watching videos, so "scientifically impossible to skip" does not follow. Never repeat it in a film.
 - Video 2's proof (about 300 views to 34,451 after changing the first line) is one post from one account. It is an example, not evidence.
 - All three are adverts for something: a document, a skill, a posting plugin.

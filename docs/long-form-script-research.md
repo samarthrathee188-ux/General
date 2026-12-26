@@ -1,6 +1,6 @@
 # What keeps people watching a long film: the evidence so far
 
-Research notes, 26 December 2026. **This is step 1 of the script work and nothing has been built from it.** The owner wants to go step by step and decides what comes next.
+Research notes, 26 and 27 December 2026. **The script room is built on this:** `/varnish-script` and the agents in `.claude/agents/`.
 
 **How it was read.** Seven teaching videos in full transcript. Studies through search summaries and abstracts, not full papers, unless stated. YouTube's rules on its own help pages. Our own library of 36 hit films measured by script.
 **Strength:** A = an experiment, a meta-analysis or a very large sample. B = one smaller study, or our own measurement. C = what experienced people say.
@@ -47,6 +47,14 @@ So the turns must be planned and placed by a separate step *before* any line is 
 | Cause words (so, because, therefore...) | 7.9 | 11.8, higher than all 36 | 9.8, higher than 31 of 36 |
 
 **We explain and we list; the hits turn.** This is the clearest fault found in our writing. Limits: it counts words, not meaning, and the library holds only hits, so it cannot yet show that turning words separate hits from failures.
+
+**First check against a failure, 27 December.** fern's "Why German Cities Look Ugly" got about a quarter of fern's usual views. Its turning words (7.8) sit **inside** the range of fern's six hits (6.7 to 9.1), so
+**this count does not separate a hit from a miss.** It stays in the checker only as a floor, because ours fell below it. What did differ: "he" and "she" appear 0.6 times per 1,000 words, against 4.5 to 40.7 in the hits. The weak film follows nobody.
+One film is a hint, not a finding. More are listed in `research/script-study.txt`.
+
+**Titles, best fifth against worst fifth** of up to 200 recent long videos on each of six channels (225 titles a side, read 26 December 2026): someone doing something 11% against 3%; a fall, loss or disaster 22% against 9%;
+how-to and advice 1% against 10%. Numbers and question marks made no difference. Word matching only, and MagnatesMedia's early advice videos weigh on the last figure.
+
 Counting mood swings by machine was also tried. The answer changed with the setting, so no conclusion is drawn from it.
 
 ## What the teachers agree on (C)

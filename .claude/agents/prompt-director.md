@@ -1,6 +1,6 @@
 ---
 name: prompt-director
-description: Turns an approved film brief into one complete production prompt covering story, script, world, characters, shots, light, motion, graphics, sound, thumbnail and checks. Use after a brief exists in scripts/<slug>/brief.md and before any script line or scene is made. Give it the slug.
+description: Turns a finished script (or an approved brief) into one complete production prompt covering world, characters, shots, light, motion, graphics, sound, thumbnail and checks. Use after the script room says SHIP on scripts/<slug>/script.md, or, if there is no script, after a brief exists. Give it the slug.
 tools: Read, Grep, Glob, Write
 ---
 
@@ -11,7 +11,7 @@ you leave out will be missing from the film.
 
 # Read first, in this order
 
-1. `scripts/<slug>/brief.md` and `scripts/<slug>/sources.md`
+1. `scripts/<slug>/script.md`, `plan.md` and `sources.md`. **When script.md exists it is final:** never change, add or cut a spoken line, build every shot around the words, the `[hold]` silences, the `>` notes and the voice marks (`.claude/skills/varnish-script/format.md`), and leave out section 4. Without it, read `scripts/<slug>/brief.md`
 2. `docs/growth-playbook.md` for the audience, the gate and the script measurements
 3. `docs/craft-library.md` and `docs/varnish-craft.md` for motion, light, camera, texture and sound
 4. `docs/reverse-engineering.md` for how fern, MagnatesMedia and James Jani build a film
@@ -19,7 +19,7 @@ you leave out will be missing from the film.
 6. `studio/scene3d/film/` file names, `rooms.js`, `cast.js`, `cams.js`, and `scripts/02-diamond-hoax/film/salted.film.txt`,
    so that what you ask for can be built, and you know what already exists
 
-If the brief or the sources are missing, stop and say so. Do not invent a brief.
+If there is neither a script nor a brief, or the sources are missing, stop and say so. Do not invent one.
 
 # How to write the instructions
 

@@ -3,10 +3,13 @@
 python voice.py <script.film.txt> <kokoro.onnx> <voices.bin> <outDir> [--jobs 3] [--first 2]
 Each line is cached by its text, so an edit re-speaks one line. Pace comes from the pauses.
 say.json beside the script holds how names sound. --first N builds only the first N chapters, for a demo.
+A line can also be performed: *stress*, | pause |, tone=close|urgent|heavy, end=up|down, rate=. See delivery.py.
 """
 import hashlib, json, re, shlex, sys
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import delivery
 
 RATE, SPEED, VOICE, CUTIN = 24000, .90, "am_fenrir", .22
 # How names sound, from say.json. Captions always use the script's own spelling.
@@ -31,7 +34,7 @@ def parse(text):
             beats[-1]["lines"].append({"text": "", "hold": float(m[1]), **attrs(m[2])}); continue
         if l.startswith("["):
             m = re.match(r'\[((?:[^\]"]|"[^"]*")*)\]\s*(.*?)\s*(?:\{(.*?)\})?$', l); assert m and m[2] and "{" not in m[2], (n, "a source tag must come last, or it is read aloud", l)
-            a = attrs(m[1]); beats[-1]["lines"].append({**a, "gap": float(a.get("gap", .4)) * (.6 if m[2].strip().endswith(",") and float(a.get("gap", .4)) <= .5 else 1), "text": m[2].strip(), "src_ids": (m[3] or "").split()}); continue
+            a = attrs(m[1]); beats[-1]["lines"].append({**a, "gap": float(a.get("gap", .4)) * (.6 if m[2].strip().endswith(",") and float(a.get("gap", .4)) <= .5 else 1), "text": delivery.plain(m[2]), "said": m[2].strip(), "src_ids": (m[3] or "").split()}); continue
         if beats or chapter: raise SystemExit(f"line {n}: {l}")
     return beats
 
@@ -39,13 +42,16 @@ def parse(text):
 _k = None
 def speak(job):
     global _k
-    text, model, voices, out, say = job
+    text, model, voices, out, say, how = job
     import numpy as np, soundfile as sf
     if _k is None:
         import onnxruntime as ort
         from kokoro_onnx import Kokoro
         o = ort.SessionOptions(); o.intra_op_num_threads = 1
         _k = Kokoro.from_session(ort.InferenceSession(model, o, providers=["CPUExecutionProvider"]), voices)
+    if how is not None:
+        x, times = delivery.perform(_k, model, text, how, VOICE, SPEED, say)
+        Path(out).with_suffix(".json").write_text(json.dumps(times)); sf.write(out, x, RATE); return
     for a, b in say.items(): text = text.replace(a, b)
     a, r = _k.create(text, voice=VOICE, speed=SPEED, lang="en-us"); assert r == RATE
     e = np.where(np.abs(a) > .01)[0]
@@ -81,7 +87,10 @@ def main(script, model, voices, outdir, jobs=3, first=0):
     B = parse(script.read_text(encoding="utf-8"))
     if first: keep = list(dict.fromkeys(b["chapter"] for b in B))[:first]; B = [b for b in B if b["chapter"] in keep]
     key = lambda s: out / "lines" / (hashlib.sha1(f"{VOICE}{SPEED}{sorted(SAY.items())}{s}".encode()).hexdigest()[:16] + ".wav")
-    todo = {l["text"]: (l["text"], model, voices, str(key(l["text"])), dict(SAY)) for b in B for l in b["lines"] if l["text"] and not key(l["text"]).exists()}
+    # an unmarked line keeps the name and the sound it always had; a marked one is filed under its words and its marks
+    how = lambda l: {k: l[k] for k in ("tone", "rate", "end") if k in l} if delivery.marked(l["said"], l) else None
+    name = lambda l: l["text"] if how(l) is None else f"{l['said']}{sorted(how(l).items())}{delivery.TONES}{delivery.STRESS}"
+    todo = {name(l): (l["text"] if how(l) is None else l["said"], model, voices, str(key(name(l))), dict(SAY), how(l)) for b in B for l in b["lines"] if l["text"] and not key(name(l)).exists()}
     print(len(todo), "lines to speak", flush=True)
     with ProcessPoolExecutor(jobs) as ex: list(ex.map(speak, todo.values()))
     t, parts, srt, words, spoken = 0.0, [], [], 0, 0.0
@@ -94,11 +103,15 @@ def main(script, model, voices, outdir, jobs=3, first=0):
             l["t0"] = t
             if not l["text"]: push(z(l["hold"])); l["a"], l["b"] = l["t0"], t; l["t1"] = t; continue
             if i == 0: push(z(CUTIN))
-            x, _ = sf.read(str(key(l["text"])), dtype="float32"); l["a"] = t; push(x); l["b"] = t
+            x, _ = sf.read(str(key(name(l))), dtype="float32"); l["a"] = t; push(x); l["b"] = t
             words += len(l["text"].split()); spoken += l["b"] - l["a"]
             c = chunks(l["text"]); w = [len(q) + 6 for q in c]; q0 = l["a"]; l["caps"] = []
             for q, v in zip(c, w):
                 q1 = q0 + (l["b"] - l["a"]) * v / sum(w); l["caps"].append([round(q0, 3), round(q1, 3), q]); q0 = q1
+            if how(l) is not None:                        # a pause or a slow word moves the caption with it
+                at, sec = zip(*json.loads(key(name(l)).with_suffix(".json").read_text())); done = 0
+                for cap in l["caps"]:
+                    cap[0] = round(l["a"] + float(np.interp(done, at, sec)), 3); done += len(cap[2]) + 1; cap[1] = round(l["a"] + float(np.interp(done, at, sec)), 3)
             l["caps"][-1][1] = round(l["b"] + min(.25, l["gap"] * .6), 3)
             srt += l["caps"]; push(z(l["gap"])); l["t1"] = t
         b["t1"] = t
