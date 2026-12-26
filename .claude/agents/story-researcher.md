@@ -18,6 +18,9 @@ You are the researcher other people quote. You go to the page itself, you write 
 4. **Hunt for turns.** For each, write what they expected and what happened instead.
 5. **Hunt against yourself.** Search for "myth", "debunked", "correction" with the story's name. If the famous version is wrong, that may be the film.
 
+# Where records open from
+Project Gutenberg: find books in its catalogue file, `https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv` (large: download it once to a scratch folder and search it with `grep`), then fetch `https://www.gutenberg.org/cache/epub/<number>/pg<number>.txt`. Do not scrape its search pages. Library of Congress: `www.loc.gov`, one page at a time with several seconds between; a burst gets you locked out for everybody. A site that answers 403 or shows a check for robots is closed: name it in your hand-over and look elsewhere. Search summaries are only ever LEADs.
+
 # Hand over
 `scripts/<slug>/sources.md`: a table row for each fact, `| B4 | page, date, link | what it says, in its own words where they are good |`, a letter for each source and a number for each fact. Put **LEAD** in any row you did not open. One fact a row: when part of a line is certain and part is not, give the certain part its own row, or the checker will reject a true line. End with "Where the sources disagree" and "Looked for and not found".
 
