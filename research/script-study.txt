@@ -1,0 +1,36 @@
+# What `python studio/transcripts.py research` fetches. Two kinds of line:
+#   teach | <video id> | who and what      people who teach long-form writing, or show how they work
+#   weak  | <@channel> | how many          that channel's LEAST watched long videos, to compare with its hits in research/transcripts
+teach | 8Rf0xna31xg | Sanji Nai-Chien: How a Faceless Channel Made $39K (the owner's list)
+teach | So77eF3rCao | Jay Clouse and George Blackman: his exact system for great scripts with AI
+teach | tfEx8wvNxio | George Blackman: this kills viewer curiosity
+teach | 4_-emznzHSs | George Blackman: this makes your videos boring
+teach | R_yFud8E6Hs | George Blackman: boring, but it fixes 95% of scripts
+teach | KIBoP9PtTis | George Blackman: the script system nobody told you about
+teach | 0y-5hAdlRn8 | George Blackman: the easiest retention trick
+teach | utzbThzl-KM | Federico Bolanos: how I write viral YouTube documentaries
+teach | 2PaMZ6kTPWs | Federico Bolanos: how to write fern-style documentaries
+teach | 4hRpqKWfV9o | Federico Bolanos: YouTube storytelling, explained
+teach | zq4b96m1AvM | David Perell: Johnny Harris reveals how he writes
+teach | TlioXObelHU | fern: the truth about fern
+teach | uFk0mgljtns | Kurzgesagt: how to make a video in 1200 hours
+teach | fHsa9DqmId8 | Veritasium: my video went viral, here's why
+teach | vGUNqq3jVLg | Trey Parker and Matt Stone at NYU: but, therefore
+teach | 5pFI9UuC_fc | Ira Glass on storytelling, part 1
+teach | 0f6_pRAIJjI | Kallaway: a script so good viewers can't stop watching
+teach | 2byPP_9F0-Q | Kallaway: hooks impossible to skip
+teach | LkpPB39UhdQ | Creator Talk: 6 audience retention tactics
+teach | cX8c3R2LFd4 | Isaac: how I actually write viral scripts
+teach | PvWWKx1KeNE | DecodingYT: storytelling to make addictive videos
+teach | a9reuDw4cnU | StudioBinder: how to pace your film
+teach | 6nLRZ5codHU | Luc Forsyth: a documentary script in 3 steps
+teach | 0XAphmFdNWg | Skai Generated: an AI documentary channel, not slop
+teach | XUiPZK5hYc4 | Lumenstick Studio: why YouTube demonetized animation channels
+teach | GXoCYNOz4Oo | MONUMENTAL: demonetized for inauthentic content, then restored
+weak | @fern-tv | 4
+weak | @MagnatesMedia | 4
+weak | @Jamesjani | 4
+weak | @ColdFusion | 4
+weak | @LogicallyAnswered | 4
+weak | @HowMoneyWorks | 4
+weak | @TheInfographicsShow | 4

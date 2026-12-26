@@ -11,6 +11,11 @@ already fetched.
     python studio/transcripts.py channels --per 6         # more per channel
     python studio/transcripts.py one <video-url-or-id>
     python studio/transcripts.py report                   # what is on disk
+    python studio/transcripts.py research                 # the study list, packed into one file
+
+`research` reads research/script-study.txt and writes to research/private/,
+which git ignores: those are other people's full transcripts and this
+repository is public. Send the one packed file instead.
 
 Each file holds the video's id, title, channel, view count, duration, upload
 date, and the transcript as timed segments. That is enough to measure where a
@@ -23,6 +28,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "research" / "transcripts"
+STUDY = ROOT / "research" / "script-study.txt"
+PRIVATE = ROOT / "research" / "private"
+PACK = "varnish-study.txt"
+NEWEST_SKIPPED = 12     # a new upload has few views because it is new, not weak
 
 # The channels the films are measured against. Handles, not names, so the
 # lookup cannot drift onto a copycat channel with a similar title.
@@ -123,13 +132,14 @@ def _ytdlp(args: list[str], *, timeout=300, retries=RETRIES) -> subprocess.Compl
     return r
 
 
-def top_videos(handle: str, n: int) -> list[dict]:
-    """The channel's most-viewed videos, longest-form first.
+def top_videos(handle: str, n: int, *, weakest=False) -> list[dict]:
+    """The channel's most-viewed long videos, or its least-viewed.
 
     Asks for more than n because Shorts and live replays get filtered out.
+    The weakest are taken from further back, leaving out the newest uploads.
     """
     url = f"https://www.youtube.com/{handle}/videos"
-    r = _ytdlp(["--flat-playlist", "-J", "--playlist-end", str(max(n * 6, 40)),
+    r = _ytdlp(["--flat-playlist", "-J", "--playlist-end", str(160 if weakest else max(n * 6, 40)),
                 "--no-warnings", url], timeout=420)
     if r.returncode != 0:
         raise TranscriptError(f"{handle}: {r.stderr.strip().splitlines()[-1] if r.stderr.strip() else 'lookup failed'}")
@@ -138,20 +148,24 @@ def top_videos(handle: str, n: int) -> list[dict]:
     except json.JSONDecodeError:
         raise TranscriptError(f"{handle}: yt-dlp returned no usable JSON") from None
     rows = []
-    for e in data.get("entries") or []:
+    entries = data.get("entries") or []
+    for e in entries[NEWEST_SKIPPED:] if weakest else entries:
         dur = e.get("duration") or 0
         if dur < 300:          # under five minutes is a Short or a trailer
             continue
         rows.append({"id": e.get("id"), "title": e.get("title") or "",
                      "views": e.get("view_count") or 0, "seconds": dur})
-    rows.sort(key=lambda r: r["views"], reverse=True)
+    if weakest:            # no view count means unknown, not unwatched
+        rows = [r for r in rows if r["views"]]
+    rows.sort(key=lambda r: r["views"], reverse=not weakest)
     return rows[:n]
 
 
-def fetch(video_id: str, *, force=False) -> Path | None:
+def fetch(video_id: str, *, force=False, out_dir: Path | None = None) -> Path | None:
     """Write one transcript file. Returns the path, or None if it was there."""
-    OUT.mkdir(parents=True, exist_ok=True)
-    dest = OUT / f"{video_id}.json"
+    folder = out_dir or OUT
+    folder.mkdir(parents=True, exist_ok=True)
+    dest = folder / f"{video_id}.json"
     if dest.exists() and not force:
         return None
     with tempfile.TemporaryDirectory() as td:
@@ -235,6 +249,71 @@ def cmd_one(a) -> int:
     return 0
 
 
+def read_study(path: Path) -> tuple[list[tuple[str, str]], list[tuple[str, int]]]:
+    """The study list: (video id, label) to learn from, (handle, count) to compare."""
+    teach, weak = [], []
+    for no, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+        if not line.strip() or line.lstrip().startswith("#"):
+            continue
+        parts = [x.strip() for x in line.split("|", 2)]
+        if len(parts) == 3 and parts[0] == "teach" and re.fullmatch(r"[\w-]{11}", parts[1]):
+            teach.append((parts[1], parts[2]))
+        elif len(parts) == 3 and parts[0] == "weak" and parts[1].startswith("@") and parts[2].isdigit():
+            weak.append((parts[1], int(parts[2])))
+        else:
+            raise TranscriptError(f"{path.name} line {no} is not a teach or weak line: {line}")
+    return teach, weak
+
+
+def pack(folder: Path) -> tuple[Path, int, int]:
+    """Everything fetched for study, one video per line, in one file to send."""
+    lines, empty = [], 0
+    for kind in ("teach", "weak"):
+        for f in sorted((folder / kind).glob("*.json")):
+            d = json.loads(f.read_text(encoding="utf-8"))
+            empty += not d.get("has_captions")
+            lines.append(json.dumps({"kind": kind, **d}, ensure_ascii=False, separators=(",", ":")))
+    dest = folder / PACK
+    dest.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    return dest, len(lines), empty
+
+
+def cmd_research(a) -> int:
+    teach, weak = read_study(Path(a.list) if a.list else STUDY)
+    jobs = [("teach", v, label) for v, label in teach]
+    failed, wrote, streak = [], 0, 0
+    print(f"{len(teach)} videos to learn from, and the weakest of {len(weak)} channels. "
+          "Safe to stop and run again.\n", flush=True)
+    for handle, n in weak:
+        try:
+            found = top_videos(handle, n, weakest=True)
+            jobs += [("weak", v["id"], f"{handle}: {v['title']} ({v['views']:,} views)") for v in found]
+            if not found:
+                failed.append(f"{handle}: no long videos found")
+        except TranscriptError as e:
+            failed.append(str(e).splitlines()[0])
+    for i, (kind, vid, label) in enumerate(jobs, 1):
+        try:
+            p = fetch(vid, out_dir=PRIVATE / kind)
+        except TranscriptError as e:
+            print(f"  {i:>2}/{len(jobs)} FAILED  {label[:70]}\n           {str(e).splitlines()[0][:150]}", flush=True)
+            failed.append(label); streak += 1
+            if streak == 4:
+                print("\nFour failures in a row, so I stopped: YouTube is refusing, and more tries would make it worse.")
+                break
+            continue
+        streak = 0
+        print(f"  {i:>2}/{len(jobs)} {'have  ' if p is None else 'got   '}  {label[:70]}", flush=True)
+        if p is not None:
+            wrote += 1
+            time.sleep(a.pause)
+    PRIVATE.mkdir(parents=True, exist_ok=True)
+    dest, n, empty = pack(PRIVATE)
+    print(f"\n{wrote} new, {len(failed)} failed, {n} packed" + (f" ({empty} have no captions)" if empty else ""))
+    print(f"SEND THIS FILE: {dest}")
+    return 0 if n else 1
+
+
 def cmd_report(a) -> int:
     files = sorted(OUT.glob("*.json")) if OUT.is_dir() else []
     if not files:
@@ -278,6 +357,11 @@ def main(argv=None) -> int:
     o.add_argument("--cookies-from-browser", default=None, dest="cookies",
                    metavar="BROWSER")
     o.set_defaults(fn=cmd_one)
+    s = sub.add_parser("research", help="fetch the study list and pack it into one file to send")
+    s.add_argument("--list", default=None, help="another list; default research/script-study.txt")
+    s.add_argument("--pause", type=float, default=3.0)
+    s.add_argument("--cookies-from-browser", default=None, dest="cookies", metavar="BROWSER")
+    s.set_defaults(fn=cmd_research)
     r = sub.add_parser("report", help="what is on disk")
     r.set_defaults(fn=cmd_report)
     a = ap.parse_args(argv)

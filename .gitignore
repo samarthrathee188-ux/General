@@ -23,3 +23,6 @@ scripts/**/shots/**/*.log
 # 3D scene renders: rebuilt from studio/scene3d
 studio/scene3d/**/*.mp4
 studio/scene3d/**/*.wav
+
+# other people's full transcripts, kept off this public repository
+research/private/

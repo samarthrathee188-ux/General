@@ -263,3 +263,68 @@ def test_exhausted_retries_with_cookies_do_not_repeat_the_advice(monkeypatch):
     T.COOKIES_FROM = "firefox"
     r = T._ytdlp(["--version"], retries=1)
     assert r.returncode == 1          # returned, not raised
+
+
+# ---------------------------------------------------- the study list ---
+
+def _listing(monkeypatch, rows):
+    seen = []
+    def run(args, **kw):
+        seen.append(args)
+        return subprocess.CompletedProcess(args, 0, json.dumps({"entries": rows}), "")
+    monkeypatch.setattr(T, "_ytdlp", run)
+    return seen
+
+
+def test_the_weakest_leaves_out_new_uploads_shorts_and_unknown_counts(monkeypatch):
+    new = [{"id": f"new{i}", "duration": 900, "view_count": 1} for i in range(T.NEWEST_SKIPPED)]
+    old = [{"id": "hit", "duration": 900, "view_count": 9_000_000}, {"id": "short", "duration": 40, "view_count": 2},
+           {"id": "unknown", "duration": 900, "view_count": None}, {"id": "weak", "duration": 900, "view_count": 50_000}]
+    seen = _listing(monkeypatch, new + old)
+    assert [v["id"] for v in T.top_videos("@x", 2, weakest=True)] == ["weak", "hit"]
+    assert "160" in seen[0]
+    assert T.top_videos("@x", 1)[0]["id"] == "hit"          # the default is unchanged
+
+
+def test_the_shipped_study_list_reads_and_has_no_repeats():
+    teach, weak = T.read_study(T.STUDY)
+    ids = [v for v, _ in teach]
+    assert len(ids) == len(set(ids)) >= 20 and len(weak) >= 5
+
+
+def test_a_bad_study_line_is_named(tmp_path):
+    p = tmp_path / "list.txt"; p.write_text("teach | tooshort | x\n")
+    with pytest.raises(T.TranscriptError, match="line 1"):
+        T.read_study(p)
+
+
+def _study(monkeypatch, tmp_path, fetch):
+    lst = tmp_path / "list.txt"
+    lst.write_text("".join(f"teach | aaaaaaaaaa{i} | video {i}\n" for i in range(6)))
+    monkeypatch.setattr(T, "PRIVATE", tmp_path / "private"); monkeypatch.setattr(T, "fetch", fetch)
+    return T.main(["research", "--list", str(lst), "--pause", "0"])
+
+
+def test_research_packs_one_file_and_survives_a_failure(monkeypatch, tmp_path, capsys):
+    def fetch(v, *, out_dir, force=False):
+        if v.endswith("2"):
+            raise T.TranscriptError("private video")
+        out_dir.mkdir(parents=True, exist_ok=True); p = out_dir / f"{v}.json"
+        p.write_text(json.dumps({"id": v, "has_captions": True, "segments": []})); return p
+    assert _study(monkeypatch, tmp_path, fetch) == 0
+    rows = [json.loads(x) for x in (tmp_path / "private" / T.PACK).read_text().splitlines()]
+    assert len(rows) == 5 and all(r["kind"] == "teach" for r in rows)
+    assert "SEND THIS FILE" in capsys.readouterr().out
+
+
+def test_research_stops_when_youtube_refuses(monkeypatch, tmp_path):
+    calls = []
+    def fetch(v, **kw):
+        calls.append(v); raise T.TranscriptError("Sign in to confirm")
+    assert _study(monkeypatch, tmp_path, fetch) == 1
+    assert len(calls) == 4
+
+
+def test_study_files_never_reach_the_public_repository():
+    ignored = (T.ROOT / ".gitignore").read_text()
+    assert "research/private/" in ignored
