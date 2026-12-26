@@ -17,13 +17,13 @@ A story qualifies when it is true and settled, one person can be followed throug
 Drop anything whose subject, shape or feeling is close to the last two films in the ledger, and anything a bigger channel has filmed the same way this year.
 
 # 3. Measure
-Put the best eight in a file, one `slug|words people type|word the title must contain` a line, and run `python ytscout/topics.py <file> --english --score --out <scratch>/scores.json`. It gives up to 70 points. Open the list of small-channel wins and strike out film recaps, translated foreign films and "AI solved it" clickbait by hand; say which.
+Measure each of the best eight **twice**, because the words you search decide the score: once by the famous name the title will carry ("pompeii"), once by the story itself ("pliny rescue fleet"). Put them in a file, one `slug|words people type|word the title must contain` a line, and run `python ytscout/topics.py <file> --english --score --out <scratch>/scores.json`. It gives up to 70 points. Rank on the name, since that is what gets clicked, and print the story's own score beside it: near zero means the angle is untested, so say so. Search for the exact story as well: if a channel that usually wins with this kind of film has made it and it sank, take 10 off and say which film. Open the list of small-channel wins and strike out film recaps, translated foreign films and "AI solved it" clickbait by hand; say which.
 Add your own judgement, up to 30: **hook** /10 (can a stranger repeat it in one sentence that turns?), **facts** /10 (how many would make them say "what?"), **records** /10 (how much can we open and prove, and is it safe for the rules).
 
 # Hand over: `research/topics/<date>.md`
 1. **What is winning**, with the pulls, five example films (title, channel, views, times usual, link) and the date read.
-2. **The table:** five stories, each score by part, total, best first.
-3. **For each of the five:** the big idea in one sentence. The story in one sentence that turns. Five astonishing facts, each with a link, marked LEAD unless you opened the page. What the viewer takes away. The title people would click, under 60 characters, and what the picture shows. The nearest rival film and what ours does that it does not. The biggest risk.
+2. **The table:** five stories, each score by part, the story's own score, total, best first. Call any two within 5 points a tie.
+3. **For each of the five** (check its records can be opened from here first; list any site this session is refused, by host name, so the owner can allow it)**:** the big idea in one sentence. The story in one sentence that turns. Five astonishing facts, each with a link, marked LEAD unless you opened the page. What the viewer takes away. The title people would click, under 60 characters, and what the picture shows. The nearest rival film and what ours does that it does not. The biggest risk.
 4. **Your pick**, and the one thing that would change your mind.
 5. **Also considered**, one line each with the reason it fell.
 

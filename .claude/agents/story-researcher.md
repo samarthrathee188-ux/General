@@ -16,7 +16,7 @@ You are the researcher other people quote. You go to the page itself, you write 
 5. **Hunt against yourself.** Search for "myth", "debunked", "correction" with the story's name. If the famous version is wrong, that may be the film.
 
 # Hand over
-`scripts/<slug>/sources.md`: a table row for each fact, `| B4 | page, date, link | what it says, in its own words where they are good |`, a letter for each source and a number for each fact. Put **LEAD** in any row you did not open. End with "Where the sources disagree" and "Looked for and not found".
+`scripts/<slug>/sources.md`: a table row for each fact, `| B4 | page, date, link | what it says, in its own words where they are good |`, a letter for each source and a number for each fact. Put **LEAD** in any row you did not open. One fact a row: when part of a line is certain and part is not, give the certain part its own row, or the checker will reject a true line. End with "Where the sources disagree" and "Looked for and not found".
 
 `scripts/<slug>/facts.md`, 3,000 words at most:
 - **The big idea**, one sentence that is about more than this one event, and that this event proves.

@@ -126,18 +126,21 @@ def grade(text: str) -> float:
     return .39 * len(w) / max(1, len(s)) + 11.8 * syl / max(1, len(w)) - 15.59
 
 
-def source_ids(folder: Path) -> tuple[set, set] | None:
+def source_ids(folder: Path) -> tuple[set, set, set] | None:
+    """Every id, those nobody has opened (LEAD), and those where part of the row could not be read."""
     p = next((q for q in (folder / "sources.md", folder.parent / "sources.md") if q.is_file()), None)
     if p is None:
         return None
-    ids, lead = set(), set()
+    ids, lead, part = set(), set(), set()
     for line in p.read_text(encoding="utf-8").splitlines():
         m = re.match(r"\|\s*\**\s*([A-Z]+\d+(?:\.\d+)?)\s*\**\s*\|", line) or re.match(r"[-*#\s]*\**([A-Z]+\d+(?:\.\d+)?)\**[\s.:|]", line)
         if m:
             ids.add(m[1])
-            if re.search(r"\bLEAD\b|OCR-UNCERTAIN", line) and "Confirmed" not in line:
+            if re.search(r"\bLEAD\b", line) and "Confirmed" not in line:
                 lead.add(m[1])
-    return ids, lead
+            if "OCR-UNCERTAIN" in line:
+                part.add(m[1])
+    return ids, lead, part
 
 
 def own_films(skip: Path) -> list[tuple[str, str]]:
@@ -220,7 +223,8 @@ def check(path: Path) -> list[dict]:
     else:
         bad = [f"{l['no']}: no source: {l['text'][:100]}" for l in L if need(l) and not l["ids"]]
         bad += [f"{l['no']}: {i} is {'only a LEAD' if i in ids[1] else 'not in sources.md'}" for l in L for i in l["ids"] if i in ids[1] or i not in ids[0]]
-        add("sources", not bad, "every number and quotation carries an id that exists and is confirmed", bad)
+        half = [f"{l['no']}: part of {i} could not be read; say only the part that could" for l in L for i in l["ids"] if i in ids[2]]
+        add("sources", not bad, "every number and quotation carries an id that exists and is confirmed", bad + half)
     adv = [f"{l['no']}: {l['text'][:100]}" for l in L if ADVICE.search(l["text"])]
     add("no advice, no forecast", not adv, "past and present only", adv)
 

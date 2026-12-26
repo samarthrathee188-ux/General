@@ -41,6 +41,11 @@ def test_unsourced_numbers_quotes_and_leads_fail(tmp_path):
     assert run(tmp_path, GOOD)["sources"]["result"] == "ok"
 
 
+def test_a_half_read_row_is_pointed_at_but_does_not_fail(tmp_path):
+    r = run(tmp_path, GOOD, SRC.replace("| B1 | page | yes |", "| B1 | page | ninety-three tests on `OCR-UNCERTAIN` acres |"))["sources"]
+    assert r["result"] == "ok" and "could not be read" in r["lines"][0]
+
+
 def test_two_minutes_without_a_turn_fail(tmp_path):
     dull = "\n".join("He walks along the river and looks at the water for a while." for _ in range(40))
     r = run(tmp_path, GOOD + dull)

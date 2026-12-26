@@ -2,13 +2,16 @@
 
 Update this file whenever something important changes, and push. Newest state only; history is in git.
 
-**Updated:** 25 December 2026
+**Updated:** 27 December 2026
 
 **Now:** film two, `scripts/04-mariana-trench/`, **second cut, 12:06, finished, checked and sent to the owner on 25 December 2026** with everything the upload needs: phone copy, laptop parts, three thumbnails, captions,
 `film/UPLOAD.md`. The owner's four notes on the first cut (no still scenes, real texture, a believable handshake, a story that ties together, no "watch next") are answered; what and how is the last table
 in `docs/craft-library.md`. **Do not upload the first cut (11:48).** Next: the owner watches it and uploads it.
 
-**Also in progress (26 December 2026):** the owner is giving material, one step at a time, to be turned into helpers that run in order. Step 1 is storytelling and script writing. **No script and no helper is built yet, on purpose: the owner wants to go step by step.** Studied so far: `docs/long-form-script-research.md` (evidence, with strengths) and `docs/story-notes.md`. Waiting for the owner to run `python studio/transcripts.py research` on the laptop and send `research/private/varnish-study.txt`; then compare hits with weak films and update the research file.
+**The script room is built (27 December 2026).** Say `/varnish-script`, or "next script". Five agents in `.claude/agents/` run in order: `topic-scout`, `story-researcher`, `story-architect`, `script-writer`, `script-judge`; the rules of the relay are in
+`.claude/skills/varnish-script/SKILL.md`, the script format in `format.md` beside it. Then `prompt-director`, as before. `studio/scriptcheck.py` measures every script; `studio/scene3d/film/delivery.py` makes the narrator obey voice marks (stress, pauses, tones).
+**Film three is not chosen.** The scout's first real run is `research/topics/2026-12-26.md`; the owner picks. The next helper in the chain has not been named yet: the owner is going step by step.
+**Still wanted from the laptop:** the study run stopped after one video (`python studio/transcripts.py research`, run again until it says it is done). It improves the evidence and blocks nothing.
 
 **Film one, SALTED:** live since 24 December (`SCG-EwoxuCE`). The owner's early numbers show viewers leaving in the first minutes (the figures stay out of this public file).
 Too few views to prove anything, but its second minute stops the story to introduce two men nobody clicked for. **No film of ours does that again.**
