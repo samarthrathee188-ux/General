@@ -24,6 +24,7 @@ hook lands, how long a curiosity gap is held, and how fast the words go.
 from __future__ import annotations
 import argparse, json, random, re, subprocess, sys, tempfile, time
 from datetime import datetime
+from itertools import zip_longest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -59,6 +60,10 @@ class TranscriptError(Exception):
     """Something stopped a fetch that the caller should see, not swallow."""
 
 
+class RateLimited(TranscriptError):
+    """YouTube asked us to stop for a while. More tries now only make it longer."""
+
+
 def _ytdlp_cmd() -> list[str]:
     """How to invoke yt-dlp on this machine.
 
@@ -87,6 +92,13 @@ def _ytdlp_cmd() -> list[str]:
 _YTDLP: list[str] | None = None
 
 
+def _cookies_unreadable(r: subprocess.CompletedProcess) -> bool:
+    """The browser would not hand over its cookies. Chrome on Windows encrypts
+    them so that no other program can read them (yt-dlp issue 10927)."""
+    e = (r.stderr or "").lower()
+    return r.returncode != 0 and ("dpapi" in e or "cookies database" in e or "cookie database" in e)
+
+
 def _rate_limited(r: subprocess.CompletedProcess) -> bool:
     return "429" in (r.stderr or "") or "Too Many Requests" in (r.stderr or "")
 
@@ -98,28 +110,35 @@ def _ytdlp(args: list[str], *, timeout=300, retries=RETRIES) -> subprocess.Compl
     retrying turns a run that lost half its videos into one that takes longer
     and keeps them.
     """
+    global COOKIES_FROM
     cmd = _ytdlp_cmd()
     pace = ["--sleep-requests", "1.0", "--retry-sleep", "http:exp=2:120",
             "--extractor-retries", "3"]
-    if COOKIES_FROM:
-        pace += ["--cookies-from-browser", COOKIES_FROM]
     wait = BACKOFF
     for attempt in range(retries + 1):
         try:
-            r = subprocess.run([*cmd, *pace, *args], capture_output=True,
+            signed = ["--cookies-from-browser", COOKIES_FROM] if COOKIES_FROM else []
+            r = subprocess.run([*cmd, *pace, *signed, *args], capture_output=True,
                                text=True, timeout=timeout)
+            if signed and _cookies_unreadable(r):
+                print(f"    {COOKIES_FROM} will not share its cookies, so I am carrying on "
+                      "without them. That is fine.", flush=True)
+                COOKIES_FROM = None
+                r = subprocess.run([*cmd, *pace, *args], capture_output=True,
+                                   text=True, timeout=timeout)
         except subprocess.TimeoutExpired:
             raise TranscriptError(f"yt-dlp timed out after {timeout}s") from None
         if not _rate_limited(r):
             return r
         if attempt == retries:
             if not COOKIES_FROM:
-                raise TranscriptError(
+                raise RateLimited(
                     "YouTube is still rate limiting after "
                     f"{retries} waits. Signed-out requests from one address get "
-                    "limited for hours, and waiting longer will not clear it.\n"
-                    "    Pass your browser's YouTube cookies instead:\n"
-                    "        --cookies-from-browser chrome   (or firefox, edge, brave)\n"
+                    "limited for hours. Run the same command again later: it "
+                    "skips what it already has.\n"
+                    "    Or pass a browser's YouTube cookies:\n"
+                    "        --cookies-from-browser firefox   (Chrome on Windows does not share its own)\n"
                     "    That makes these ordinary signed-in requests. It uses your "
                     "own account, so only do it on your own machine, and know that "
                     "heavy automated use of any account can get that account limited.")
@@ -281,7 +300,7 @@ def pack(folder: Path) -> tuple[Path, int, int]:
 def cmd_research(a) -> int:
     teach, weak = read_study(Path(a.list) if a.list else STUDY)
     jobs = [("teach", v, label) for v, label in teach]
-    failed, wrote, streak = [], 0, 0
+    failed, wrote, streak, limited = [], 0, 0, False
     print(f"{len(teach)} videos to learn from, and the weakest of {len(weak)} channels. "
           "Safe to stop and run again.\n", flush=True)
     for handle, n in weak:
@@ -290,16 +309,23 @@ def cmd_research(a) -> int:
             jobs += [("weak", v["id"], f"{handle}: {v['title']} ({v['views']:,} views)") for v in found]
             if not found:
                 failed.append(f"{handle}: no long videos found")
+        except RateLimited:
+            limited = True; break
         except TranscriptError as e:
-            failed.append(str(e).splitlines()[0])
-    for i, (kind, vid, label) in enumerate(jobs, 1):
+            failed.append(str(e).splitlines()[0]); print(f"  ! {failed[-1][:150]}", flush=True)
+    # one of each in turn, so that a run cut short still brings back both kinds
+    kinds = [[j for j in jobs if j[0] == k] for k in ("weak", "teach")]
+    jobs = [j for pair in zip_longest(*kinds) for j in pair if j]
+    for i, (kind, vid, label) in enumerate([] if limited else jobs, 1):
         try:
             p = fetch(vid, out_dir=PRIVATE / kind)
+        except RateLimited:
+            limited = True; break
         except TranscriptError as e:
             print(f"  {i:>2}/{len(jobs)} FAILED  {label[:70]}\n           {str(e).splitlines()[0][:150]}", flush=True)
             failed.append(label); streak += 1
             if streak == 4:
-                print("\nFour failures in a row, so I stopped: YouTube is refusing, and more tries would make it worse.")
+                print("\nFour failures in a row, so I stopped. Send a picture of this window.")
                 break
             continue
         streak = 0
@@ -307,10 +333,13 @@ def cmd_research(a) -> int:
         if p is not None:
             wrote += 1
             time.sleep(a.pause)
+    if limited:
+        print("\nYouTube asked for a break. Nothing is lost: run the same command again in a few hours "
+              "and it carries on from here.")
     PRIVATE.mkdir(parents=True, exist_ok=True)
     dest, n, empty = pack(PRIVATE)
     print(f"\n{wrote} new, {len(failed)} failed, {n} packed" + (f" ({empty} have no captions)" if empty else ""))
-    print(f"SEND THIS FILE: {dest}")
+    print(f"SEND THIS FILE: {dest}" if n else "Nothing to send yet.")
     return 0 if n else 1
 
 

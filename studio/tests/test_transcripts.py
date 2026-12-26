@@ -328,3 +328,39 @@ def test_research_stops_when_youtube_refuses(monkeypatch, tmp_path):
 def test_study_files_never_reach_the_public_repository():
     ignored = (T.ROOT / ".gitignore").read_text()
     assert "research/private/" in ignored
+
+
+def test_a_browser_that_hides_its_cookies_does_not_stop_the_run(monkeypatch, capsys):
+    """Chrome on Windows, 26 December 2026: every video failed with a DPAPI error."""
+    seen = []
+    def run(cmd, **kw):
+        seen.append(list(cmd))
+        if "--cookies-from-browser" in cmd:
+            return subprocess.CompletedProcess(cmd, 1, "", "ERROR: Failed to decrypt with DPAPI. See ...")
+        return subprocess.CompletedProcess(cmd, 0, "ok", "")
+    T._YTDLP = ["yt-dlp"]
+    monkeypatch.setattr(subprocess, "run", run); monkeypatch.setattr(T, "COOKIES_FROM", "chrome")
+    assert T._ytdlp(["x"]).stdout == "ok"
+    assert T._ytdlp(["y"]).stdout == "ok"
+    assert len(seen) == 3 and T.COOKIES_FROM is None         # asked the browser once, not for every video
+    assert "carrying on" in capsys.readouterr().out
+
+
+def test_research_stops_at_once_when_asked_to_slow_down(monkeypatch, tmp_path, capsys):
+    calls = []
+    def fetch(v, *, out_dir, force=False):
+        calls.append(v)
+        if len(calls) == 3:
+            raise T.RateLimited("later")
+        out_dir.mkdir(parents=True, exist_ok=True); p = out_dir / f"{v}.json"
+        p.write_text(json.dumps({"id": v, "has_captions": True, "segments": []})); return p
+    assert _study(monkeypatch, tmp_path, fetch) == 0
+    out = capsys.readouterr().out
+    assert len(calls) == 3 and "run the same command again" in out and "2 packed" in out
+
+
+def test_nothing_fetched_never_says_send(monkeypatch, tmp_path, capsys):
+    def fetch(v, **kw):
+        raise T.TranscriptError("no")
+    assert _study(monkeypatch, tmp_path, fetch) == 1
+    assert "SEND THIS FILE" not in capsys.readouterr().out
