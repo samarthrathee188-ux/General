@@ -79,6 +79,8 @@ Write `scripts/<slug>/production-prompt.md` with these sections:
 
 14. **Work orders.** Three prompts, one each for `visual-director`, `sound-director` and `film-builder`, ready to send as they are. Each says, in this order: the goal in one sentence and why it matters to the viewer; the files to read and what to look for in each; what is already decided and may not change; what is theirs to decide; what "done" looks like, so that they can check it themselves; how much time or drawing it is worth (seconds of film, new sets allowed, seconds a frame); what to drop first if it runs over. Leave out everything their own agent file already tells them. One example of the quality you want beats ten adjectives.
 
+In the order for `visual-director`, list every line with money, a number, a document or a big word (oath, credit, fear, luck), and say what a viewer today must be able to read from the picture with the sound off. These are where our films have failed.
+
 **Who decides what.** You decide what the film must do to the viewer, minute by minute, and the few pictures and sounds that carry it. `visual-director` decides every object, light and lens; `sound-director` every sound; so in sections 5 to 9 say what each place, person, shot and sound must achieve, what must be seen or heard and why, and give full detail only for the five key shots. Where you and they differ later, their sheet wins for its own craft, the script wins over both, and a fact wins over all.
 
 Take section 2 from the picked lead in `leads.md`; the finished packages come later, from `package-architect`.

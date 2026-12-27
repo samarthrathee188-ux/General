@@ -98,7 +98,7 @@ def test_every_step_has_a_check_and_every_agent_reads_its_lessons():
     for step, (who, _, skills) in G.STEPS.items():
         assert callable(getattr(G, step))
         if skills and step != "viewers":                 # viewers must stay blind
-            assert f"lessons.py for {step}" in (G.ROOT / ".claude/agents" / f"{who}.md").read_text(encoding="utf-8"), who
+            assert f"lessons.py for {step}" in (G.ROOT / ".claude/agents" / f"{who.split(',')[0]}.md").read_text(encoding="utf-8"), who
 
 
 def test_a_verdict_on_the_film_counts_only_for_that_film(tmp_path):
@@ -149,14 +149,18 @@ def test_a_film_that_does_everything_walks_through_every_new_gate(tmp_path):
 
     n = len(G.C.parse((d / "script.md").read_text(encoding="utf-8"))["lines"])
     head = "| object | why | made of | used by | light on it | moves | words |\n|---|---|---|---|---|---|---|\n"
-    shot = (f"## Shot 1 | lines 1-{n} | 5 s | a street, night\nJob: we see the bag\nEye: the bag\nSize: close\nCamera: fov 28, 1.1 m high, pushes .4 m\nSound: rain\nLight: one lamp on the right\nAir: thin fog\nLens: focus on the hand\nStill: the wall\n\n" + head
+    shot = (f"## Shot 1 | lines 1-{n} | 5 s | a street, night\nSays: \"a bag of stones\"\nReads: a man lets a heavy bag drop on the ground\nHits: the bag bursts and everybody sees what was inside\nJob: we see the bag\nEye: the bag\nSize: close\nCamera: fov 28, 1.1 m high, pushes .4 m\nSound: rain\nLight: one lamp on the right\nAir: thin fog\nLens: focus on the hand\nStill: the wall\n\n" + head
             + "| bag | HERO | leather, roughness .7 | worn at the corners | lamp from the right | falls in .5 s | bump mapping |\n| lamp | light | iron, metalness 1 | rusted by rain | its own flame, inside | swings, 2 s | contact shadows |\n")
     (d / "design.md").write_text(mark + shot + "\n" + table("design", rules=("V1", "V3", "V8")), encoding="utf-8"); assert G.design(d) == []
 
     snd = mark + "## The arc\n## The returning sound\n" + sheet("Silences", ["when", "what"], 3, ["line {i}", "the rain stops"]) + sheet("Cues", ["when", "sound"], 12, ["line {i}", "a coin"]) + "## Left out\n" + table("sound")
     (d / "sound.md").write_text(snd, encoding="utf-8"); assert G.sound(d) == []
 
-    notes = mark + f"Film: {name}\n## Next command\nnone\n" + sheet("Shots", ["shot", "seen"], 1, ["{i}", "yes"]) + "## Measured\nOpen: 0\n" + table("build", rules=("B1", "B2", "B3"))
+    still = mark + sheet("Blind reading", ["picture", "I see"], 1, ["{i}", "a bag falls"]) + sheet("Opened", ["shot", "match"], 1, ["{i}", "yes"]) + "Misses: 0\nDull: 0\n" + table("stills", rules=("R1", "R2", "R4"))
+    (d / "stills.md").write_text(still, encoding="utf-8"); assert G.stills(d) == []
+    (d / "stills.md").write_text(still.replace("Misses: 0", "Misses: 1"), encoding="utf-8"); assert any("did not read as their words" in b for b in G.stills(d))
+
+    notes = mark + f"Film: {name}\n## Next command\nnone\n" + sheet("Shots", ["shot", "seen"], 1, ["{i}", "yes"]) + "## Measured\nJumps: 0\nOpen: 0\n" + table("build", rules=("B1", "B2", "B3"))
     (d / "build-notes.md").write_text(notes, encoding="utf-8"); assert G.build(d) == []
     (d / "build-notes.md").write_text(notes.replace("Open: 0", "Open: 2"), encoding="utf-8"); assert any("not right yet" in b for b in G.build(d))
 

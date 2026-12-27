@@ -20,7 +20,7 @@ no invented facts, no "you won't believe", nothing spoken without a source id.
 
 | Skill | From | Use it for |
 |---|---|---|
-| `varnish-film` | ours | **The whole loop,** sixteen steps from topic to what viewers taught us. Say "next film" |
+| `varnish-film` | ours | **The whole loop,** seventeen steps from topic to what viewers taught us. Say "next film" |
 | `director` | the owner | Directing a short film: movement, light, camera, sound |
 | `yt-script`, `yt-retention`, `yt-package` | Jakeschincariol/youtube-agent-skill @ a2feb21 | Scoring hooks (`hookscore.py`), reading a retention export (`retention.py`), checking a title with its thumbnail (`title.py`) |
 | `storytelling`, `viral-hooks` | artemnovitckii/content-skills @ 1c6e909 | "But" and "so" between beats; the four ways a hook fails |
@@ -59,7 +59,7 @@ Not copied: ToggleOps' `youtube-script-writer`. Its terms are "for this job only
 | ffmpeg | 6.1.1 here | Joins, masters |
 | Fonts Anton, Archivo Black (OFL) | 5.3.1 | npm, for thumbnails |
 | Voice, sound and thumbnails for any film | ours | `studio/scene3d/film/voice.py` (takes the script as its first argument), `synth.py`, `scripts/<slug>/film/score.py`, `thumbnails/th.html` with `shot.js` |
-| The gate; what our films taught us; a finished film measured | ours | `studio/storygate.py`; `studio/lessons.py` with `research/lessons.json`; `studio/filmcheck.py` |
+| The gate; what our films taught us; a finished film measured | ours | `studio/storygate.py`; `studio/lessons.py` with `research/lessons.json`; `studio/filmcheck.py`; `studio/silent.py`, the test with the sound off |
 | Library of Congress newspaper search | ours | `research/evening_star.py` |
 | Topic scoring; films beating their own channel | ours | `ytscout/topics.py --score`; `ytscout/outliers.py` with `outlier-seeds.txt` |
 | The words for pictures, and what our renderer does with each | ours | `studio/visual_words.json`, `python studio/shotcheck.py --words` |

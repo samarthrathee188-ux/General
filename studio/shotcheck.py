@@ -94,6 +94,38 @@ def check(text: str) -> list[str]:
     return bad
 
 
+MONEY = {"dollar": ("dollar", "$"), "pound": ("pound", "£"), "sixpence": ("sixpence", "sixpenc"), "shilling": ("shilling",), "penny": ("penny", "pence"), "pence": ("pence", "penny"),
+         "franc": ("franc",), "piastre": ("piastre",), "guinea": ("guinea",), "sovereign": ("sovereign",)}
+GESTURE = re.compile(r"^\W*(?:an? |the |his |her )?(?:\w+ )?(?:man|woman|hand|person|figure|face)s? (?:is |are )?(?:rais|nod|look|stand|sit|walk|point|turn|hold)\w*\b", re.I)
+plain = lambda t: re.sub(r"[^a-z0-9$£ ]+", " ", t.lower().replace("’", "'").replace("'", "")).split()
+
+
+def match(shots: list[dict], lines: list[str]) -> list[str]:
+    """Does each picture show what its words say to somebody watching today, and does it carry their weight? The owner's first priority (27 December 2026)."""
+    bad = []
+    for s in shots:
+        say = lambda m: bad.append(f"shot {s['n']}: {m}"); n = [int(v) for v in re.findall(r"\d+", s["lines"])]
+        text = " ".join(lines[n[0] - 1:n[-1]]) if n else ""; f = s["f"]; names = " ".join(o["object"] for o in s["objects"])
+        q = re.findall(r"[\"“]([^\"”]+)[\"”]", f.get("Says", ""))
+        if text and not q:
+            say('no \'Says: "..."\' line: the exact words this picture has to carry')
+        for w in q:
+            if " ".join(plain(w)) not in " ".join(plain(text)):
+                say(f'"{w}" is not in its lines')
+        for k, why in (("Reads", "what a stranger with the sound off would say it shows"), ("Hits", "what visibly changes for somebody, so that the words land")):
+            if len(f.get(k, "").split()) < 6:
+                say(f"no '{k}:' line, or too thin: {why}")
+        if GESTURE.search(f.get("Reads", "")) and len(f["Reads"].split()) < 14:
+            say(f"it reads as a gesture (\"{f['Reads'][:50]}\"): a gesture alone has no weight; show what it does or what it costs")
+        if f.get("Hits") and not any(w in f["Hits"].lower() for w in set(re.findall(r"[a-z]{3,}", names.lower())) - {"the", "his", "her", "and", "one", "two", "its", "old", "man", "with", "from"}):
+            say("'Hits:' names nothing in its own table: which object carries the weight?")
+        seen = (f.get("Reads", "") + " " + names).lower()
+        for word, ok in MONEY.items():
+            if re.search(rf"\b{word}s?\b", text, re.I) and not any(x in seen for x in ok):
+                say(f"the line says {word}s and nothing a viewer reads says so: show that money, or write the sum on screen (gold coins are not \"dollars\" to anybody watching)")
+    return bad
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("sheet", nargs="?"); ap.add_argument("--words", action="store_true"); a = ap.parse_args(argv)

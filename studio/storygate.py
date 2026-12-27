@@ -35,6 +35,7 @@ STEPS = {
     "prompt": ("prompt-director", "production-prompt.md", ["director"]),
     "design": ("visual-director", "design.md", ["object-reasoning", "blender-pbr-materials", "blender-lighting-lookdev", "animation-principles", "shot-composition"]),
     "sound": ("sound-director", "sound.md", ["film-sound", "director"]),
+    "stills": ("film-critic, once film-builder has drawn three stills of every shot", "stills.md", ["film-review"]),
     "build": ("film-builder", "build-notes.md", ["film-build", "animation-principles", "object-reasoning"]),
     "screening": ("film-critic", "screening.md", ["film-review"]),
     "package": ("package-architect", "package.md", ["yt-package", "thumbnail-design", "viral-hooks", "made-to-stick"]),
@@ -84,7 +85,7 @@ def receipts(text: str, step: str) -> list[str]:
     else:
         n = len(set(re.findall(r"\b[a-z]{1,2}\d+\b", names)))
         if n < RULES_NEEDED:
-            bad.append(f"only {n} rules shown at work; {RULES_NEEDED} are needed, one row each, by their short name: S3, B2, R4, P9, or V1 for section 1 of docs/visual-rulebook.md")
+            bad.append(f"only {n} rules shown at work; {RULES_NEEDED} are needed, one row each, by their short name: S3, B2, R4, P9, or V8 from docs/visual-rulebook.md")
     ours = {x["id"] for x in L.for_step(step)}; shown = {int(x) for x in re.findall(r"lesson\s*(\d+)", names)}
     if ours and not shown & ours:
         bad.append(f"no lesson from our own films used: python studio/lessons.py for {step}, then a row named 'lesson {min(ours)}'")
@@ -250,6 +251,7 @@ def design(d: Path) -> list[str]:
     for x in shots:
         n = [int(v) for v in re.findall(r"\d+", x["lines"])]
         seen |= set(range(n[0], n[-1] + 1)) if n else set()
+    bad += [f"word and picture: {b}" for b in V.match(shots, [l["text"] for l in C.parse((d / "script.md").read_text(encoding="utf-8"))["lines"]])]
     lost = [n for n in range(1, len(C.parse((d / "script.md").read_text(encoding="utf-8"))["lines"]) + 1) if n not in seen]
     if lost:
         bad.append(f"{len(lost)} spoken lines have no picture, from line {lost[0]} on (storygate <slug> --lines numbers them)")
@@ -264,6 +266,23 @@ def sound(d: Path) -> list[str]:
     return bad + receipts(t, "sound")
 
 
+def count(t: str, name: str) -> int | None:
+    m = re.search(rf"^\**{name}:?\**:?\s*(\d+)", t, re.M); return int(m[1]) if m else None
+
+
+def stills(d: Path) -> list[str]:
+    t = (d / "stills.md").read_text(encoding="utf-8"); bad = for_this_script(t, d); want = len(V.parse((d / "design.md").read_text(encoding="utf-8"))) if (d / "design.md").is_file() else 1
+    for h in ("Blind reading", "Opened"):
+        n = len(table_after(t, h))
+        if n < want:
+            bad.append(f"{n} rows under '## {h}'; the design has {want} shots")
+    for k, why in (("Misses", "pictures a stranger did not read as their words"), ("Dull", "pictures nobody would stop for, and not meant to be quiet")):
+        n = count(t, k)
+        if n != 0:
+            bad.append(f"{n} {k.lower()}: {why}. Redesign or redraw them before anything is rendered" if n else f"no line '{k}: 0'")
+    return bad + receipts(t, "stills")
+
+
 def film_name(t: str) -> str | None:
     m = re.search(r"^\**Film:?\**:?\s*`?([0-9a-f]{12})\b", t, re.M); return m and m[1]
 
@@ -276,6 +295,8 @@ def build(d: Path) -> list[str]:
     m = re.search(r"^\**Open:?\**:?\s*(\d+)", t, re.M)
     if not m or int(m[1]):
         bad.append(f"{m[1]} shots are not right yet" if m else "no line 'Open: 0'")
+    if count(t, "Jumps") != 0:
+        bad.append("no line 'Jumps: 0': every jump and pop-in the probe found is gone, or planned and explained")
     if not film_name(t):
         bad.append("no line 'Film: <name>' (python studio/filmcheck.py <phone copy> --name)")
     return bad + receipts(t, "build")

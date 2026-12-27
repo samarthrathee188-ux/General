@@ -29,25 +29,26 @@ python studio/lessons.py for <step>      what our own films taught that step
 | 9 | prompt | `prompt-director` | `production-prompt.md` | one vision, and a work order for each maker |
 | 10 | design | `visual-director` | `design.md` | every line has a picture that adds something |
 | 11 | sound | `sound-director` | `sound.md` | the silence before the turn |
-| 12 | build | `film-builder` | the film, `build-notes.md` | it exists |
-| 13 | screening | `film-critic` | `screening.md` | SHOW, or back to 10, 11 or 12 |
+| 12 | stills | `film-builder` draws three of every shot, a new `film-critic` reads them blind | `stills.md` | every picture says its word, with the sound off |
+| 13 | build | `film-builder` | the film, `build-notes.md` | no jump, no glitch, nothing half drawn |
+| 14 | screening | `film-critic` | `screening.md` | SHOW, or back to 10, 11 or 13 |
 | | **the owner watches it** | | | |
-| 14 | package | `package-architect` | `package.md`, three pictures | stopped within a second |
+| 15 | package | `package-architect` | `package.md`, three pictures | stopped within a second |
 | | **the owner picks one** | | | |
-| 15 | release | `package-architect` | `film/UPLOAD.md`, with the bet | |
+| 16 | release | `package-architect` | `film/UPLOAD.md`, with the bet | |
 | | **the owner uploads it** | | | |
-| 16 | after | `channel-analyst` | `after.md`, `research/lessons.json` | back to 1 |
+| 17 | after | `channel-analyst` | `after.md`, `research/lessons.json` | back to 1 |
 
 Steps 1 to 9 are run as `varnish-script` says: read it before step 1. What follows is for the rest.
 
 # How to run it
 1. Run the gate. Start at the first STOP. Say in one line where you are.
-2. Give each agent the slug and its work order, nothing else: no opinions, no praise, no hint of what you hope to hear. If its type is not offered, start a `general-purpose` agent with "Read `.claude/agents/<name>.md` and every skill named in its `skills:` line, then follow it exactly", and the slug.
+2. Give each agent the slug and its work order, nothing else: no opinions, no praise, no hint of what you hope to hear. **One exception:** whoever makes pictures (`visual-director`, `film-builder`, `package-architect` for the package) also gets the sentence "Make visuals look better." Without it the work stays simpler than it could be; the maker of the model measured it, at 15 to 40% more output. If its type is not offered, start a `general-purpose` agent with "Read `.claude/agents/<name>.md` and every skill named in its `skills:` line, then follow it exactly", and the slug.
 3. **The gate decides, not you and not the agent.** STOP lines go back to the same agent word for word. After three rounds at one step, stop and tell the owner what is stuck.
-4. **After every step: commit, push, `STATUS.md`.** A session can end at any moment. The files are the film; whoever comes next runs the gate and goes on.
+4. **After every step: commit, push, `STATUS.md`, and one short message to the owner:** what is finished, what comes next, whether they are needed. They follow on a phone and should never have to ask. A session can end at any moment. The files are the film; whoever comes next runs the gate and goes on.
 5. Do not stop between the owner's four decisions, except for money, a permission, or a fact the story stands on that fell.
-6. **10 and 11 in this order,** because sounds sit on pictures. Then `film-builder`, in pieces if the film is long: one chapter a run, always from `build-notes.md`.
-7. **The critic is always new.** Never the one who saw an earlier cut, never you: you know too much. Give it the path of the film and the slug. `FIX`: its rows go to the agent it names (`redraw` to 12, or 10 if the idea is the fault; `resound` to 11; `rewrite` to 5, then 6). Move the old `screening.md` to `round-1/`. After three rounds, show the owner the best cut and the open faults.
+6. **10 and 11 in this order,** because sounds sit on pictures. **12 is the owner's first priority** (27 December 2026): word, picture and voice match, and hit, the first time. Misses go to `visual-director` if the idea is wrong, to `film-builder` if the drawing is; then a *new* reader looks at the changed shots. No render before `Misses: 0` and `Dull: 0`. Then `film-builder`, in pieces if the film is long: one chapter a run, always from `build-notes.md`.
+7. **The critic is always new.** Never the one who saw an earlier cut, never you: you know too much. Give it the path of the film and the slug. `FIX`: its rows go to the agent it names (`redraw` to 13, or 10 if the idea is the fault; `resound` to 11; `rewrite` to 5, then 6). Move the old `screening.md` to `round-1/`. After three rounds, show the owner the best cut and the open faults.
 8. **Send the owner** the phone copy, the parts of the big file with the join command, captions, thumbnails and the upload sheet, together with the critic's open doubts. Never say it will go viral.
 9. **When the owner says it is live,** offer check-ins two days, one week and four weeks later, and set them only if they say yes. At each one start `channel-analyst`.
 

@@ -43,7 +43,7 @@ brand assets there still stand.
 
 **Order of work:** `/varnish-film` (or, on a laptop, `claude --agent showrunner`) runs the whole loop, agents in `.claude/agents/`:
 topic, owner's pick, facts, five leads, plan, script, fact-check, three blind viewers, judge, production prompt and work orders, picture design, sound,
-build, a cold screening, owner watches, title and thumbnail, upload sheet, owner uploads, then what viewers taught us. **`python studio/storygate.py <slug>` says what is done,
+a cold reading of the stills with the sound off, the build, a cold screening, owner watches, title and thumbnail, upload sheet, owner uploads, then what viewers taught us. **`python studio/storygate.py <slug>` says what is done,
 what is missing and who is next; a step it stops is not finished.** Every agent reads `python studio/lessons.py for <step>` first. **Whatever the owner praises, rejects or
 corrects is a lesson at once** (`lessons.py add --proof owner`). `research/story-ledger.json` lists every subject, shape and
 ending already used.
@@ -135,6 +135,8 @@ python studio/filmcheck.py film-phone.mp4 --timing timing.json --sheets out/    
 python studio/shotcheck.py scripts/<slug>/design.md     # --words prints the dictionary, studio/visual_words.json
 python studio/framecheck.py still.jpg                   # --pair a.jpg b.jpg: how much of the shot is alive?
 
+python studio/silent.py stills/ blind/                  # the test with the sound off: numbered pages for somebody who has read nothing
+
 # the title and thumbnail: the real shelf, who beat their own channel, can it be read, does it stand out?
 python studio/thumbcheck.py --fetch "search words" --out shelf/ && python studio/thumbcheck.py --outliers shelf/
 python studio/thumbcheck.py thumb.jpg --title "The title" --shelf shelf/       # --feed hides ours among rivals
@@ -220,6 +222,13 @@ in four parallel parts it takes two and a half minutes. `KOKORO_DIR=<voices fold
 - Channel name, handle, palette and logo are final.
 
 ## Working style
+
+**The owner follows on a phone.** Before you start, tell them in a sentence or two what you plan to do. While you work, give a short update whenever you start
+a major new part, change your plan, or launch something slow, and after every finished step: what is done, what comes next, whether they are needed. They
+should never have to type "status". Decide small things yourself (the owner gave that power on 27 December 2026); ask about money, publishing, deleting
+what they made, or a fact the story stands on that fell.
+
+**What they care about most in a film** (same day): animation without errors or glitches, where picture, word and voice match and hit, the first time.
 
 State what you measured, not what you assume. If a claim cannot be checked,
 say so. If something fails, show the error rather than working around it

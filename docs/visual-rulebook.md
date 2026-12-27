@@ -46,6 +46,9 @@ Each step only shows once the one before it is right. All four videos follow it 
 | V9 | **Leave out what the line does not need** | A for learning (same) | A lovely object with no word is a leak |
 | V10 | **Do not say it twice** | C | The picture adds what the words leave out: he says "he pays them", we see a hand that hesitates |
 | V11 | **The turn has its own picture** | C | On a `[turn]` something in the frame changes for good: the light, the size of the shot, who is in it |
+| V13 | **Show what the word means to somebody watching today,** not what may have been true then | The owner, 27 Dec 2026: he says "five hundred dollars" and we showed gold coins | Dollars look like dollars, or the sum stands on screen. If the old thing looks different, let a label, a price, or a second object say what it is. A picture that needs the design sheet to be understood is wrong |
+| V14 | **A big word needs a cost we can see.** Oath, secrecy, fear, credit, luck are not gestures | The owner, same day: the oath was "simply a man raising his hand in front of a light bulb" | Ask what the word does to somebody, and show that: what they lose if they break it, what they now have to hide, who is shut out, what they can never take back. If a stranger would only say "a man raises his hand", start again |
+| V15 | **Every shot must be able to answer: why would a thumb stop here?** | The owner's first priority: pictures that hit the first time | A change, a danger, a size, a secret or a face that decides. If it has none, join it to the next shot or cut it |
 | V12 | **Quiet voice, close picture; fast voice, more cuts** | C | Read the voice marks: `close` = near and still, `urgent` = cuts of 1.5 to 3 s, `heavy` = hold, `[hold]` = the picture tells it alone |
 
 ## 6. Motion, in numbers
@@ -66,7 +69,7 @@ Look for these in every still, worst first. The first four can be measured: `pyt
 2. **No range:** everything middling, no real dark, no real light.
 3. **No difference between places:** hero as bright as the wall behind.
 4. **Smooth as plastic:** one colour, one shine, no grain.
-5. Things that float: no dark line where they touch. 6. Light from nowhere. 7. Razor edges with no bevel. 8. Everything sharp from near to far. 9. Copies in a row, all the same. 10. People like dolls: no eyes, no weight, hands that hold nothing. 11. Only the camera moves.
+5. Things that float: no dark line where they touch. 6. Light from nowhere. 7. Razor edges with no bevel. 8. Everything sharp from near to far. 9. Copies in a row, all the same. 10. People like dolls, or two people with the same head and the same body: no eyes, no weight, hands that hold nothing. 11. Only the camera moves.
 12. Glow and particles with no reason to be there.
 
 **Measured on the owner's own videos (B):** in four out of four, from the toy version to the finished one, flat area fell (from .44-.74 of the frame to .11-.60), the range from dark to light grew, the difference between areas grew, and fine texture grew. `framecheck.py` uses

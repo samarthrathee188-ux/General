@@ -18,7 +18,7 @@ import argparse, datetime, json, re, sys
 from pathlib import Path
 
 FILE = Path(__file__).resolve().parent.parent / "research" / "lessons.json"
-STEPS = ["topic", "facts", "leads", "plan", "script", "factcheck", "viewers", "judge", "prompt", "design", "sound", "build", "screening", "package", "release", "after"]
+STEPS = ["topic", "facts", "leads", "plan", "script", "factcheck", "viewers", "judge", "prompt", "design", "sound", "stills", "build", "screening", "package", "release", "after"]
 PROOF = {"owner": "the owner said it", "measured": "we measured it", "viewers": "real viewers did it (100 or more)", "panel": "pretend viewers said it", "guess": "a guess worth testing"}
 MOST = 12                                             # more than this for one step and nobody reads them
 PRIVATE = re.compile(r"(?<!than )(?<!under )(?<!over )(?<!least )\b(?:\d[\d,.:]*\s*(?:%|per ?cent)?\s*(?:of (?:our|the|them) )?(?:views?|viewers?|people|subscribers?|watch (?:hours?|time)|hours? of watch|minutes? of watch|impressions?|clicks?|click-through|CTR|retention|of the film|on average|still watching)\b|(?:watched|stayed) (?:for )?\d)", re.I)

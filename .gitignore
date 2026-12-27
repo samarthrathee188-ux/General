@@ -26,3 +26,6 @@ studio/scene3d/**/*.wav
 
 # other people's full transcripts, kept off this public repository
 research/private/
+
+# stills of the film in work, drawn again from source
+scripts/**/stills/

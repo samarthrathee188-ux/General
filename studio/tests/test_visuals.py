@@ -56,3 +56,43 @@ def test_a_toy_frame_and_a_film_frame_are_told_apart():
     y, x = np.mgrid[0:360, 0:640]; base = .05 + .9 * np.exp(-((x - 260) ** 2 + (y - 170) ** 2) / 26000); film = np.clip(base[..., None] * [1, .8, .6] + r.normal(0, .03, (360, 640, 3)), 0, 1)
     assert set(F.faults(F.measure(toy))) >= {"flat", "range", "contrast", "texture"} and F.faults(F.measure(film)) == []
     assert F.alive(toy, toy) == 0 and F.alive(film, np.roll(film, 40, 1)) > .1
+
+
+LINES = ["In London, he gets to know two American sailors.", "He pays them five hundred dollars each, and makes them swear an oath of secrecy."]
+PAY = """## Shot 2 | line 2 | 2.4 s | London street, night
+Says: "five hundred dollars"
+Reads: {reads}
+Hits: {hits}
+| object | why | made of | used by | light on it | moves | words |
+|---|---|---|---|---|---|---|
+| {thing} | HERO | x | x | x | x | x |
+"""
+
+
+def shown(reads, hits, thing):
+    return " ".join(S.match(S.parse(PAY.format(reads=reads, hits=hits, thing=thing)), LINES))
+
+
+def test_the_owners_two_examples_never_pass_again():
+    coins = shown("two tall stacks of gold coins are put into two open hands", "the coins press the palms down with their weight", "gold coins")
+    assert "the line says dollars" in coins
+    assert "the line says dollars" not in shown("a man is paid a thick wad of dollar notes in secret, at night", "his fingers close over the banknotes and he looks behind him", "banknotes")
+    oath = shown("a man raises his hand in front of a lamp", "the hand covers the lamp and it gets dark", "hand and $500 lamp")
+    assert "a gesture alone has no weight" in oath
+
+
+def test_a_picture_must_carry_words_that_are_really_said():
+    assert "is not in its lines" in " ".join(S.match(S.parse(PAY.replace("five hundred dollars", "a thousand dollars").format(reads="a man is paid a thick wad of dollar notes", hits="his fingers close over the banknotes for good", thing="banknotes")), LINES))
+    assert "which object carries the weight" in shown("a man is paid a thick wad of dollar notes in secret", "everybody feels how serious and dark it is", "banknotes")
+
+
+def test_the_pages_for_the_silent_reader_hide_captions_and_order(tmp_path):
+    from PIL import Image
+    import json, silent
+    (tmp_path / "s").mkdir()
+    for n in range(1, 8):
+        for k in "abc":
+            im = Image.new("RGB", (320, 180), (n * 30, 0, 0)); im.paste((255, 255, 255), (0, 150, 320, 180)); im.save(tmp_path / "s" / f"shot-{n:02d}-{k}.jpg")
+    p = silent.pages(tmp_path / "s", tmp_path / "b", seed=3); key = json.loads((tmp_path / "b/key.json").read_text())
+    assert len(p) == 2 and sorted(key.values()) == list("1234567") and list(key.values()) != list("1234567")
+    im = Image.open(p[0]).convert("RGB"); assert max(im.getpixel((x, y))[1] for x in range(70, im.width, 9) for y in range(0, im.height, 3)) < 60      # no white caption survived
