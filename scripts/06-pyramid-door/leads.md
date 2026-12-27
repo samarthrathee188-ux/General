@@ -112,3 +112,5 @@ One pretend viewer, blind to the pick, saw the five titles with their pictures d
 - **Lead 4:** guessed at once ("they built the pyramid around it"). **Leads 2 and 5** left no question.
 
 **For the plan:** leads 1 and 3 open the same question, so the story can keep Lead 1's promise whichever title wins. **For the final package:** test wordings of Lead 1 that put the other person in the title and take the joke out, against Lead 3.
+
+**Settled after this sheet was written:** both weak facts are mended in `facts.md` and `sources.md`. The Arabic writing *names* a man who opened the pyramid; nobody says he wrote it, so **Lead 3 may not say "signed"**. The two writings are on different walls. How the Arabic went is not known and may not be hinted at.

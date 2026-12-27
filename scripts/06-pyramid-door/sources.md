@@ -74,8 +74,9 @@ G. Belzoni, *Narrative of the Operations and Recent Discoveries within the Pyram
 | N56 | lines 9017-9018 | The chamber: 46 feet 3 inches long, 16 feet 3 wide, 23 feet 6 high |
 | N57 | lines 9022-9023 | "The lid had been removed at the side, so that the sarcophagus was half open" |
 | N58 | line 9024 | No writing on it: "there is not one hieroglyphic on it" |
-| N59 | lines 9030-9032 | On the walls, "many scrawls executed with charcoal". "They rubbed off into dust at the slightest touch" |
-| N60 | lines 9032-9033, 9055-9066 | **Somebody had signed it.** Arabic writing on the west wall, in his translator's version: "The Master Mohammed Ahmed, lapicide, has opened them; and the Master Othman attended this (opening); and the King Alij Mohammed at first (from the beginning) to the closing up" (a lapicide is a stone-cutter) |
+| N59 | lines 9029-9032 | On the walls, "many scrawls executed with charcoal, but in unknown characters". **These, and not the Arabic of N60,** "rubbed off into dust at the slightest touch" |
+| N60 | lines 9032-9033, 9055-9066 | **Somebody had been there first.** A separate piece of writing, in Arabic, on the wall at the west end. In his translator's version: "The Master Mohammed Ahmed, lapicide, has opened them; and the Master Othman attended this (opening); and the King Alij Mohammed at first (from the beginning) to the closing up" (a lapicide is a stone-cutter). It names the stone-cutter; it does not say who wrote it. Belzoni does not say what it was written with |
+| N78 | lines 9040-9043 | Of the Arabic: its last letters "were so blotted on the wall, that they were scarcely visible" |
 | N61 | lines 9043-9050 | He did not trust his own pen. A Copt from Cairo copied it while he watched, and other scholars compared the copy with the wall |
 | N62 | lines 9078-9080 | Under one block he found something like the thick part of a hatchet, "so rusty, that it had lost its shape" |
 | N63 | lines 9120-9122 | **The bill:** it "did not amount in all to 150l." |
@@ -141,7 +142,7 @@ Lt-Col. Fitzclarence, *Journal of a Route across India, through Egypt, to Englan
 | F6 | p.451 | To go in "we took off every thing but our shirts, and the lower parts of our dress" |
 | F7 | p.451 | Belzoni, "proud of shewing us his discovery, went first as our guide" |
 | F8 | p.452 | Under the stone door "it was necessary to creep upon the belly". The candles went out. Belzoni told him from the other side that two pieces of granite were holding it up |
-| F9 | p.454, two scans | **The name on the wall.** "On the wall, immediately opposite where we entered, Belzoni has inscribed, in the Italian language, in large letters, which extend from one end to the other, his name and the date of his discovery" |
+| F9 | p.454, two scans | **The name on the wall. One witness, his words:** say "Fitzclarence wrote that", or leave the length out. No other source gives a size, and G3 does not bear out "from one end to the other". "On the wall, immediately opposite where we entered, Belzoni has inscribed, in the Italian language, in large letters, which extend from one end to the other, his name and the date of his discovery" |
 | F10 | p.455 | He had cut his name on the granite outside as well: "certainly no one has a better claim to be indulged in this innocent vanity" |
 | F11 | p.454 | Belzoni "found in it the bones of a human skeleton", probably "the bones of King Cephrenes", and gave him seven pieces for the British Museum |
 | F12 | pp.499-500 | **On the way home** the surgeon of the frigate Tagus "expressed his doubts as to their being human" |
@@ -223,7 +224,7 @@ Howard Vyse, *Operations carried on at the Pyramids of Gizeh in 1837*, London 18
 
 | Id | Page, date | What it says |
 |---|---|---|
-| V1 | vol. 2, p.297, note, two scans; printed 1840, from the work of 1837 | **What is left on the wall.** Of the Arabic: "This inscription is no longer visible, but the following remains in the chamber: 'Scoperta da G. Belzoni, 2 Mar., 1818.'" (discovered by G. Belzoni) |
+| V1 | vol. 2, p.297, note, two scans; printed 1840, from the work of 1837 | **What is left in the room.** Of the Arabic: "This inscription is no longer visible, but the following remains in the chamber: 'Scoperta da G. Belzoni, 2 Mar., 1818.'" (discovered by G. Belzoni) |
 | V2 | vol. 1, p.182, 7 March 1837 | The room was surveyed that day and the "Arabic inscription could not" be found in it (the print has a slip here: "could not to be discovered") |
 | V3 | vol. 2, pp.317-318 | A traveller of 1832, Mr St. John, had already found that it "was no longer legible" |
 | V4 | vol. 2, p.116 | Professor Lee of Cambridge, 1819, read the copy as "The master, Mohammed, son of Ahmed, the stone-cutter, first opened them", with an Othman and a king present |
@@ -287,7 +288,7 @@ W. M. Flinders Petrie, *The Pyramids and Temples of Gizeh*, London 1883. <https:
 |---|---|---|
 | G1 | *Dictionary of National Biography*, vol. 19, 1889, p.106. <https://archive.org/stream/dictionaryofnati0019lesl/dictionaryofnati0019lesl_djvu.txt> | Fitzclarence was a king's son: the eldest child of the Duke of Clarence, "afterwards William IV", and Mrs Jordan the actress |
 | G2 | Baedeker, *Egypt and the Sudan*, 1914, p.132. <https://archive.org/stream/egyptsdnhand00karl/egyptsdnhand00karl_djvu.txt> | "The merit of having opened this pyramid belongs to Belzoni" |
-| G3 | Wikimedia Commons, page of the photograph *05 khafre belzoni.jpg*, Jon Bodsworth, "Copyrighted free use". <https://commons.wikimedia.org/wiki/File:05_khafre_belzoni.jpg> | A photograph dated 4 April 2007 shows "Inscription of Belzoni inside the Pyramid of Khafre". We read the page; the picture itself would not load |
+| G3 | Wikimedia Commons, page of the photograph *05 khafre belzoni.jpg*, Jon Bodsworth, "Copyrighted free use". <https://commons.wikimedia.org/wiki/File:05_khafre_belzoni.jpg> | A photograph dated 4 April 2007 shows "Inscription of Belzoni inside the Pyramid of Khafre". **Looked at on 27 December 2026, 667 by 500 pixels.** One line of dark letters in a thin drawn frame, "Scoperta da G. Belzoni. 2. Mar. 1818.", under a sloping ceiling. To the right of the frame the wall goes on without a word. The picture bears out the words, the language and the single line. It has nothing in it to give a scale, and it does not show the whole wall. It cannot tell us whether the letters were gone over after 1818 |
 | G4 | *Literary Gazette*, 28 April 1821. <https://archive.org/stream/sim_literary-gazette_1820-04-28_223/sim_literary-gazette_1820-04-28_223_djvu.txt> | His London exhibition opened the next Tuesday, 1 May 1821: two rooms of an Egyptian tomb in plaster, lit by lamps, in Piccadilly |
 | G5 | Our sum, from N21 and T8 | Eighty men at sixpence are two pounds a day: what one writer says he earned in a week on the stage |
 | G6 | Our sum, from N21 and S2 | A thousand piastres at sixpence are twenty-five pounds a month |
@@ -317,18 +318,20 @@ W. M. Flinders Petrie, *The Pyramids and Temples of Gizeh*, London 1883. <https:
 7. **Had anyone written of an earlier opening?** Yes (F16). No (V5, C4).
 8. **Did Forbin claim it?** A newspaper said so (N72). His own book says the opposite (C1).
 9. **The lid.** Unbroken (Petrie, p.106); "broken" (Baedeker, p.133). Trust Petrie.
-10. **His height.** "above six feet six" (F1); six feet six and a half (T3); six feet seven (R3's page).
+10. **How long his name is.** "from one end to the other" of the wall (F9). In the photograph it is one framed line and the wall goes on past it (G3). Never say or draw it as filling the wall.
+11. **His height.** "above six feet six" (F1); six feet six and a half (T3); six feet seven (R3's page).
 
 ## Looked for and not found
 
 - **Any account by the workmen.** None. Argian is known only from Athanasi.
 - **Frediani's own account.** L1 says that one exists.
 - **What Belzoni wrote his name with.** No source says. Never say paint, soot or charcoal.
+- **How the Arabic writing went, and what it was written with.** Copied in 1818 (N61), not legible in 1832 (V3), not found in 1837 (V2). No source says why. Never say that it rubbed off, that visitors destroyed it, or that Belzoni had a hand in it.
 - **Where the bones are now.** Fitzclarence meant them for the British Museum. Not traced.
 - **An Egyptologist's explanation of the ox bones,** or a modern reading of the Arabic. Lehner's *The Complete Pyramids* is said to have both; not opened.
 - **Whether the *Courrier du Mont Mokatam* was a real newspaper** or a private sheet. Say "a news sheet".
 - **Page scans.** Archive.org serves them from hosts closed to us. V1, F9, A5, A6, A8 and P1 should be looked at on the page before the film quotes them on screen.
-- **Closed to this session:** `digi.ub.uni-heidelberg.de` (Vyse in scans), `www.britishmuseum.org`, `gallica.bnf.fr`, `books.google.com`, `www.treccani.it`, `madainproject.com`, `www.nilemagazine.com.au`, `giza.fas.harvard.edu`, `en.wikisource.org`. `babel.hathitrust.org` answered 403, twice. `www.loc.gov` did not answer. `upload.wikimedia.org` answered "too many requests", so no picture was seen.
+- **Closed to this session:** `digi.ub.uni-heidelberg.de` (Vyse in scans), `www.britishmuseum.org`, `gallica.bnf.fr`, `books.google.com`, `www.treccani.it`, `madainproject.com`, `www.nilemagazine.com.au`, `giza.fas.harvard.edu`, `en.wikisource.org`. `babel.hathitrust.org` answered 403, twice. `www.loc.gov` did not answer. `upload.wikimedia.org` answered "too many requests" at first; later it gave us G3.
 
 ## Pictures to ask for
 

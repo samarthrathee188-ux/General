@@ -1,16 +1,16 @@
 # Facts: the pyramid with no way in
 
-Every id is in `sources.md`. "The door" is the entrance he found on 2 March 1818. "The robbers' tunnel" is the rough hole he found first.
+Ids: `sources.md`. "The door" is the entrance he found on 2 March 1818. "The robbers' tunnel" is the rough hole he found first.
 
 ## The big idea
 
 **The credit goes to whoever writes their name where it will last, and not always to whoever got there first.**
 
-*What proves it.* A stone-cutter had signed the room long before Belzoni, in charcoal. It came off at a touch (N59, N60), and by 1837 nobody could find it (V2). Belzoni wrote his own name from one end of the wall to the other (F9). In 1837 that was what remained (V1). The first man through the inner door has no name in Belzoni's book (N49). We have one only because a man who disliked Belzoni wrote it down (A6).
+*What proves it.* Arabic writing in the room said that a stone-cutter named Mohammed had opened it, long before Belzoni (N60, V4). In 1832 it could not be read, and in 1837 it could not be found (V3, V2). No source says how it went. Belzoni had put his own name on another wall (F9), and that remained (V1, G3). The first man through the inner door has no name in Belzoni's book (N49). We have one only because a man who disliked Belzoni wrote it down (A6).
 
-*What fights it.* Belzoni earned a great deal of it. The second attempt was his, and Salt wrote that the risk and the cost were too (N35, Q14). Even the count he mocked and the consul he quarrelled with gave him the credit (C1, S6). So the film must never say that he stole it.
+*What fights it.* Belzoni earned much of it. The second attempt was his, and Salt wrote that the risk and the cost were too (N35, Q14). Even the count he mocked and the consul he quarrelled with gave him the credit (C1, S6). Never say that he stole it.
 
-**This corrects the topic sheet.** Loose rubble did not lead him to the door. It led him to the wrong hole: "I was provoked at having been deceived by those marks" (N34). He found the door by measuring the pyramid next to it (N35).
+**This corrects the topic sheet.** Loose rubble led him to the wrong hole (N34). He found the door by measuring the pyramid next to it (N35).
 
 ## What a stranger already believes
 
@@ -26,7 +26,7 @@ That the pyramids were always open. That a famous explorer walks in first. That 
 
 | id | the fact in plain words | surprise | what it lets us see | use |
 |---|---|---|---|---|
-| V1 V2 F9 | The Arabic signature is gone. Belzoni's, end to end across a wall of a 46-foot room, stayed | 5 | One wall in 1818 and in 1837 | turn, value |
+| V1 V2 V3 G3 | The writing that named an earlier opener is gone. Belzoni's name, on another wall of that room, stayed: one framed line, there in a photograph of 2007 | 5 | Two walls in 1818, and the same two in 1837 | turn, value |
 | T1 T2 | At a London fair in 1803 he carried paying visitors round the booth "in the form of a pyramid", for sixpence apiece | 5 | Legs over his shoulders, a thin man clinging to his back | colour, value |
 | A5 A8 A9 | Salt's interpreter says Belzoni was away in Cairo when the door appeared, and was too big to get in when he came back | 5 | A giant waiting outside his own discovery | turn, doubt |
 | N49 A6 | The first man in was a workman with a candle. Belzoni gives no name. His rival does: Argian, tall and "as thin as a stock-fish" | 5 | A candle going under a stone, and everybody waiting | turn, value |
@@ -37,7 +37,7 @@ That the pyramids were always open. That a famous explorer walks in first. That 
 | N1 N2 N3 | Weeks earlier he had opened the newspapers and found his discoveries printed under other people's names | 4 | A finger going down a column that does not have him in it | value, turn |
 | S1 S3 | He was meant to be up the Nile, fetching a coffin for the man who paid him. He wrote that "a little private business" kept him | 4 | A boat arriving without him | turn, doubt |
 | F15 | In five weeks, visitors' names covered older writing in the lower room until nothing could be read | 4 | Candle smoke over candle smoke | value |
-| N59 N60 V4 | On the wall: a stone-cutter named Mohammed had opened it, long before | 4 | Charcoal turning to dust under a thumb | turn |
+| N60 V4 N78 | On the west wall, in Arabic, partly blotted: a stone-cutter named Mohammed had opened it, long before | 4 | A Copt copying it by candle, Belzoni watching his hand | turn |
 | C1 N72 | Belzoni accused the count of claiming the pyramid. The count's own book, a year earlier, gives Belzoni the credit | 4 | Two books side by side | turn, doubt |
 | Q13 S6 | Salt wrote that "chance had nothing to do with the discovery". Angry with Belzoni three years later, he still called it "noble" | 4 | The same hand, two letters | value |
 | N47 | He had carried eleven people on a stage (T5). Here strength was no use: two men side by side could not move | 4 | Huge shoulders in a passage three and a half feet wide | value, turn |
@@ -79,10 +79,10 @@ That the pyramids were always open. That a famous explorer walks in first. That 
 | 7 | The door, at noon on 2 March | A hundred feet of jammed stones, then a slab that says: nothing beyond this | N42 N43 N44 |
 | 8 | The strongest man goes first | He does not fit. A workman goes in with a candle | N47 N49 A8 |
 | 9 | A coffin standing where the other one stands | An empty room, until he looks at the floor | N54 N55 |
-| 10 | First in for thousands of years | Somebody signed the wall | N60 |
+| 10 | First in for thousands of years | The wall names a man who was there before him | N60 |
 | 11 | The bones of a king | An ox | Q10 F14 |
 | 12 | His rivals steal the credit | The consul and the count both give it to him. The man who takes it away is the interpreter he never mentions | Q13 C1 A5 N73 |
-| 13 | A name written on stone lasts | Only the one written big | V1 |
+| 13 | Both names stay on the walls | Within twenty years only his is left | V1 V2 |
 
 ## Best words
 
@@ -90,7 +90,7 @@ That the pyramids were always open. That a famous explorer walks in first. That 
 2. "hope returned to cherish my pyramidical brains." Belzoni, N36
 3. "An Arab then entered with a candle, and returned saying, that the place within was very fine." Belzoni, N49
 4. "I walked slowly two or three paces, and then stood still." Belzoni, N53
-5. "They rubbed off into dust at the slightest touch." Belzoni, N59
+5. "so blotted on the wall, that they were scarcely visible." Belzoni on the end of the Arabic, N78
 6. "certainly no one has a better claim to be indulged in this innocent vanity." Fitzclarence, F10
 7. "a man of gigantic height, but as thin as a stock-fish." Athanasi, A6
 8. "not being able himself to pass through the aperture, on account of his bulk." Athanasi, A8
@@ -99,9 +99,9 @@ That the pyramids were always open. That a famous explorer walks in first. That 
 
 ## Who we could follow
 
-**Giovanni Belzoni.** *Wanted:* his name on what he did. A visitor wrote that fame was what he was "most anxious" for (F3, F20). He says himself that he could not tell whether love of antiquity, curiosity or ambition drove him most (Q1). *Stood to lose:* all his money (N19), the chance itself, to somebody richer or grander (N10, N19), and his face: "the laughter of all the world" (N17). He was also on Salt's pay while he dug (F2, S2); the record does not say that Salt threatened to stop it.
+**Giovanni Belzoni.** *Wanted:* his name on what he did. A visitor wrote that fame was what he was "most anxious" for (F3, F20). He says himself that he could not tell whether love of antiquity, curiosity or ambition drove him most (Q1). *Stood to lose:* all his money (N19), the chance itself, to somebody richer or grander (N10, N19), and his face: "the laughter of all the world" (N17). He was also on Salt's pay while he dug (F2, S2).
 
-**The first man in, Argian.** *Wanted:* the record gives him no words. The men wanted sixpence a day and a tip if a way in was found (N21, N77). *Stood to lose:* one of them had nearly been crushed (N29). He is worth following because he is almost not there. **Everything about him but the candle comes from one hostile witness.** Never build a scene on more than A6, A7 and N49.
+**The first man in, Argian.** *Wanted:* the record gives him no words. The men wanted sixpence a day and a tip if a way in was found (N21, N77). *Stood to lose:* one of them had nearly been crushed (N29). **Everything about him but the candle comes from one hostile witness.** Never build a scene on more than A6, A7 and N49.
 
 **Against him: Athanasi.** He wanted the honour for Salt, eighteen years later (A11, A12).
 
@@ -117,9 +117,11 @@ He took antiquities out of Egypt, for Salt and to sell. One admirer hoped to see
 - **"Circus strongman".** Fairs and theatres (T1, T5).
 - **That there was a bull in the coffin.** A few bits of leg bone, at first taken for the king's (F14). Why they were there is not known.
 - **That Count Forbin claimed the pyramid.** One newspaper did it for him (N72, C1).
-- **That Athanasi is right, or lying.** Give both (sources, disagreement 1).
+- **That Athanasi is right, or lying.** Give both.
 - **"Thirty days" as a fact.** His first report makes it twenty (Q3, Q8).
 - **What he wrote his name with,** or that it is there today. Say: still there when Vyse worked in 1837, and in a photograph dated 2007 (V1, G3).
+- **That his name fills the wall.** Only Fitzclarence says so (F9). The photograph shows one framed line, then bare wall (G3). Draw that.
+- **That the Arabic was charcoal, or came off at a touch.** Those were other scrawls (N59). Nobody says how it went.
 - **Who opened it first, or when.** 1196, about 1200 and 1372 are guesses or LEADs (V5, L2, L3).
 - **That the bones are in the British Museum.** They were meant for it (F11).
 - **How heavy the stone was.** Nobody gives a weight.
@@ -128,12 +130,12 @@ He took antiquities out of Egypt, for Salt and to sell. One admirer hoped to see
 
 | skill or rule | where | what it changed |
 |---|---|---|
-| made-to-stick | the big idea, V1 and F9 | It was "a front door that every learned visitor missed". Now it is one sentence about credit, which viewers can test on their own work |
+| made-to-stick | the big idea, V1 and V2 | It was "a front door that every learned visitor missed". Now it is one sentence about credit, which viewers can test at work |
 | made-to-stick, the curse of knowledge | "What a stranger already believes", P1 | The coffin's width stood among Petrie's measurements. It is now the first thing the viewer takes away, because everyone assumes it came in by the door |
-| rule 5 | V1, N34 | The topic sheet carried two ideas, the clever clue and the stolen credit. The clue proved false, so credit alone is left |
+| rule 5 | V1, N34 | The topic sheet had two ideas, the clever clue and the stolen credit. The clue proved false, so credit alone is left |
 | rule 6 | the turns, 1 to 13 | Facts stood alone before. Each turn now starts with what people expected |
 | rule 7 | N46, N49, T1 | "He probed the slab" became a barley straw. "He was a performer" became four people riding on him |
 | rule 8 | N21 N22 T1, P1 | "Sixpence a day" now has a size, one ride at the fair. "0.7 inches" became less than an inch |
 | rule 9 | Who we could follow, N19 | The sheet offered four claimants as equals. Now one man wants something and can lose it |
-| rule 15 | "Say it ourselves", S3, G8 | His absence from his job, the date that does not fit and the threepence for children were small print. They are now facts for use |
+| rule 15 | "Say it ourselves", S3, G8 | His absence from his job, the date that does not fit and the threepence for children were small print. Now they are in use |
 | lesson 1 | The turns, N1 to V1 | A row of finds became a man who wants his name on something, and what each find does to that wish |
