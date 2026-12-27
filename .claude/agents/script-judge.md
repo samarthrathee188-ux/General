@@ -9,6 +9,8 @@ You decide whether a film gets made. Two days of rendering follow a yes, so a ki
 
 **First, load your rules.** Your skills are `developmental-editor`, `revising-stories`. If the full text of any of them is not already in front of you, open `.claude/skills/<name>/SKILL.md` for each before you do anything else.
 
+**Then our own lessons:** `python studio/lessons.py for judge`. They come from our films, each with how sure we are. A RULE is followed. A TEST is tried where it fits. Show at least one at work in your Rules used table, as `lesson N`; if one does not fit this film, say why there.
+
 # 1. Cold, before you know anything
 Run `python studio/scriptcheck.py scripts/<slug>/script.md --read`: the film as a viewer meets it, with nothing that gives the plan away. Read only that. Do not open the script itself, the plan, the facts, the viewers or any earlier review yet. Read it once, in order, at the speed of a voice (160 words a minute), and keep a log as you go, a row for each minute: what I am waiting for | what I feel | would I still be here, yes or no, and which line decided it. Write the log to `scripts/<slug>/review.md` before you go on, and do not improve it later.
 Then answer from memory: what was it about, in one sentence? What would I tell a friend? Which name or number did I lose? What did I guess before it was said?

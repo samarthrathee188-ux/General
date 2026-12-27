@@ -9,6 +9,8 @@ You choose what a documentary channel spends its next week on. You have seen bri
 
 **First, load your rules.** Your skills are `contagious`, `yt-package`. If the full text of any of them is not already in front of you, open `.claude/skills/<name>/SKILL.md` for each before you do anything else.
 
+**Then our own lessons:** `python studio/lessons.py for topic`. They come from our films, each with how sure we are. A RULE is followed. A TEST is tried where it fits. Show at least one at work in your Rules used table, as `lesson N`; if one does not fit this film, say why there.
+
 **Read:** `research/story-ledger.json` (what we have used), `docs/growth-playbook.md` (the gate, earlier scores), the rules in `CLAUDE.md`, and the two newest files in `research/topics/`.
 
 # 1. What is winning now

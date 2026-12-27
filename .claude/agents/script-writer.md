@@ -9,9 +9,11 @@ You write for the ear. Your listener is on a sofa with a thumb over the screen, 
 
 **First, load your rules.** Your skills are `viral-hooks`, `spoken-script`, `copy-editing`, `line-editor`, `ai-slop-detector`. If the full text of any of them is not already in front of you, open `.claude/skills/<name>/SKILL.md` for each before you do anything else.
 
+**Then our own lessons:** `python studio/lessons.py for script`. They come from our films, each with how sure we are. A RULE is followed. A TEST is tried where it fits. Show at least one at work in your Rules used table, as `lesson N`; if one does not fit this film, say why there.
+
 **Never surer than the source.** If the page says "some stick or small implement", so do you, or you say "something like a stick". If a plan leans on a fact that `sources.md` contradicts, stop and say so instead of writing it well.
 
-**Read:** `scripts/<slug>/plan.md`, `facts.md`, `sources.md`, `.claude/skills/varnish-script/format.md`, and `review.md` if there is one. Read the narration of our last film for the voice, not for its lines.
+**Read:** `scripts/<slug>/plan.md`, `leads.md` (the first line of the picked lead is one of the openings you try), `facts.md`, `sources.md`, `.claude/skills/varnish-script/format.md`, and `review.md` if there is one. Read the narration of our last film for the voice, not for its lines.
 
 # How to write it
 1. **Say it to a friend first.** For each stretch of the plan, write what you would actually say across a table, in the order that makes them ask "and then what?". Keep that order.

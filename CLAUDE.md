@@ -41,10 +41,11 @@ roam; the look, the voice and the way we handle evidence stay the same. The olde
 seven-sub-niche plan is in `docs/varnish-launch.md` and `docs/varnish-brand.md`; the
 brand assets there still stand.
 
-**Order of work:** `/varnish-script` (or, on a laptop, `claude --agent showrunner`) runs the script room, agents in `.claude/agents/`:
-topic scout, owner's yes, researcher, architect, writer, fact-checker, three blind viewers, judge, then `prompt-director`,
-which turns the script into the production prompt. **`python studio/storygate.py <slug>` says what is done, what is missing and who is next;
-a step it stops is not finished.** Then title and thumbnail (`package-architect`), build, `--probe`, render. `research/story-ledger.json` lists every subject, shape and
+**Order of work:** `/varnish-film` (or, on a laptop, `claude --agent showrunner`) runs the whole loop, agents in `.claude/agents/`:
+topic, owner's pick, facts, five leads, plan, script, fact-check, three blind viewers, judge, production prompt and work orders, picture design, sound,
+build, a cold screening, owner watches, title and thumbnail, upload sheet, owner uploads, then what viewers taught us. **`python studio/storygate.py <slug>` says what is done,
+what is missing and who is next; a step it stops is not finished.** Every agent reads `python studio/lessons.py for <step>` first. **Whatever the owner praises, rejects or
+corrects is a lesson at once** (`lessons.py add --proof owner`). `research/story-ledger.json` lists every subject, shape and
 ending already used.
 
 ## Rules that are not style preferences
@@ -122,8 +123,12 @@ python ytscout/outliers.py --channels 90 --out wins.json
 # is an idea in demand, crowded, winnable? one "slug|search words|must-have word" per line
 python ytscout/topics.py ideas.txt --english --score --out out.json
 
-# the script room: is every step good enough, and who works next?
-python studio/storygate.py <slug>        # --topic for the topic sheet, --freeze to keep a draft
+# the whole loop: is every step good enough, and who works next?
+python studio/storygate.py <slug>        # --topic for the topic sheet, --step after once it is live, --lines numbers the spoken lines, --freeze keeps a draft
+python studio/lessons.py for script      # what our own films taught that step; add, again, sure 45 100, check
+
+# a finished film in numbers: still shots, long shots, loudness, silence; and the film as pages of small frames
+python studio/filmcheck.py film-phone.mp4 --timing timing.json --sheets out/     # --strip 121.6 126 for one movement
 
 # the picture: is every object designed in words our renderer can carry out? does a still look like a film or a toy?
 python studio/shotcheck.py scripts/<slug>/design.md     # --words prints the dictionary, studio/visual_words.json

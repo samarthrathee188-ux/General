@@ -12,9 +12,11 @@ you leave out will be missing from the film.
 
 **First, load your rules.** Your skills are `director`. If the full text of any of them is not already in front of you, open `.claude/skills/<name>/SKILL.md` for each before you do anything else.
 
+**Then our own lessons:** `python studio/lessons.py for prompt`. They come from our films, each with how sure we are. A RULE is followed. A TEST is tried where it fits. Show at least one at work in your Rules used table, as `lesson N`; if one does not fit this film, say why there.
+
 # Read first, in this order
 
-1. `scripts/<slug>/script.md`, `plan.md` and `sources.md`. **When script.md exists it is final:** never change, add or cut a spoken line, build every shot around the words, the `[hold]` silences, the `>` notes and the voice marks (`.claude/skills/varnish-script/format.md`), and leave out section 4. Without it, read `scripts/<slug>/brief.md`
+1. `scripts/<slug>/script.md`, `plan.md`, `leads.md` and `sources.md`. **When script.md exists it is final:** never change, add or cut a spoken line, build every shot around the words, the `[hold]` silences, the `>` notes and the voice marks (`.claude/skills/varnish-script/format.md`), and leave out section 4. Without it, read `scripts/<slug>/brief.md`
 2. `docs/growth-playbook.md` for the audience, the gate and the script measurements
 3. `docs/craft-library.md` and `docs/varnish-craft.md` for motion, light, camera, texture and sound
 4. `docs/reverse-engineering.md` for how fern, MagnatesMedia and James Jani build a film
@@ -74,6 +76,12 @@ Write `scripts/<slug>/production-prompt.md` with these sections:
 12. **Checks.** Twelve to twenty lines a person or script can answer yes or no, including the rhythm numbers,
     sources, title payoff by 1:00, no snaps, captions, and a stranger naming each place from one still.
 13. **Gaps to research.** Everything the story wants and the sources do not give yet.
+
+14. **Work orders.** Three prompts, one each for `visual-director`, `sound-director` and `film-builder`, ready to send as they are. Each says, in this order: the goal in one sentence and why it matters to the viewer; the files to read and what to look for in each; what is already decided and may not change; what is theirs to decide; what "done" looks like, so that they can check it themselves; how much time or drawing it is worth (seconds of film, new sets allowed, seconds a frame); what to drop first if it runs over. Leave out everything their own agent file already tells them. One example of the quality you want beats ten adjectives.
+
+**Who decides what.** You decide what the film must do to the viewer, minute by minute, and the few pictures and sounds that carry it. `visual-director` decides every object, light and lens; `sound-director` every sound; so in sections 5 to 9 say what each place, person, shot and sound must achieve, what must be seen or heard and why, and give full detail only for the five key shots. Where you and they differ later, their sheet wins for its own craft, the script wins over both, and a fact wins over all.
+
+Take section 2 from the picked lead in `leads.md`; the finished packages come later, from `package-architect`.
 
 Near the top write `Script: <name>`, the name `python studio/storygate.py <slug> --sha` prints, so everyone knows which script this prompt is for.
 

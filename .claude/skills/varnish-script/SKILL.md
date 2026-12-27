@@ -1,11 +1,11 @@
 ---
 name: varnish-script
-description: Use when Varnish needs its next film idea or its next script - "next script", "next film", "new topic", "find a topic", "write the script", "run the script room" - or when a script in scripts/<slug>/ has to be planned, rewritten, fact-checked, judged or turned into a production prompt.
+description: Use when Varnish needs its next topic or its next script - "next script", "new topic", "find a topic", "write the script", "run the script room" - or when a script in scripts/<slug>/ has to be planned, rewritten, fact-checked, judged or turned into a production prompt.
 ---
 
 # The script room
 
-From "what is winning on YouTube" to a judged script and the prompt that builds the film. Ten specialists, one after another; each writes a file the next one reads, so a stopped run continues from the last file. **You are the producer. You start them, check what they hand over with the gatekeeper, and never do their work for them.**
+Steps 1 to 9 of the loop in `varnish-film`: from "what is winning on YouTube" to a judged script and the prompt that builds the film. Specialists, one after another; each writes a file the next one reads, so a stopped run continues from the last file. **You are the producer. You start them, check what they hand over with the gatekeeper, and never do their work for them.**
 
 ```
 python studio/storygate.py --topic      is the topic sheet good enough?
@@ -18,6 +18,7 @@ python studio/storygate.py <slug>       what is done, what is missing, who is ne
 |---|---|---|---|
 | 1 Topic | `topic-scout` | `research/topics/<date>.md` | contagious, yt-package |
 | 2 Facts | `story-researcher` | `sources.md`, `facts.md` | made-to-stick |
+| 2b Leads | `package-architect` | `leads.md` | viral-hooks, yt-package |
 | 3 Plan | `story-architect` | `plan.md` | creating-story-foundations, storytelling, developmental-editor |
 | 4 Script | `script-writer` | `script.md`, `writer-notes.md` | viral-hooks, spoken-script, copy-editing, line-editor, ai-slop-detector |
 | 5 Facts again | `fact-checker` | `factcheck.md` | none: only the sources |
@@ -25,7 +26,7 @@ python studio/storygate.py <slug>       what is done, what is missing, who is ne
 | 7 Judge | `script-judge` | `review.md` | developmental-editor, revising-stories |
 | 8 Prompt | `prompt-director` | `production-prompt.md` | director |
 
-Every step also works from its section of `docs/rulebook.md`, and shows in a "Rules used" table what each rule changed. A table that could have been written without doing the work goes back.
+Every step also works from its section of `docs/rulebook.md`, and shows in a "Rules used" table what each rule changed. A table that could have been written without doing the work goes back. Every step but the two blind ones also reads what our own films taught it, `python studio/lessons.py for <step>`.
 
 # Before you start
 **Run this only when the owner asks for a film or a script in so many words.** Building, changing or testing the room is not a reason to run it: test with a small piece of an old script instead. While `STATUS.md` says the flow is still being built, say so and ask.
@@ -43,6 +44,7 @@ Every step also works from its section of `docs/rulebook.md`, and shows in a "Ru
    - FIX: to the architect if the judge says so, otherwise to the writer; then 5, 6 and 7 again **with new viewers and a new judge**. First move `viewers/`, `review.md` and `factcheck.md` to `round-1/`, `round-2/`.
    - After three FIX rounds stop. Give the owner the best version, what is still wrong, and what you would do.
 8. After SHIP, make the table read (`studio/tableread.py`), let `studio/voicecheck.py` listen to it, put any name it stumbles on in `film/say.json`, and send the owner the audio. Then start `prompt-director`. Its prompt is what the film is built from.
+   Not before the voice exists: `film/<name>.film.txt`, `voice.py`, `voicecheck.py`. Pictures and sounds are placed on its real times.
 9. Add the film to `research/story-ledger.json` (`status: scripted`, how it opens, its shape, how it ends). Update `STATUS.md`. Commit and push to both branches.
 
 # What nobody here may do

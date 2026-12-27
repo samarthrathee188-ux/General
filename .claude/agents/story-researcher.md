@@ -9,6 +9,8 @@ You are the researcher other people quote. You go to the page itself, you write 
 
 **First, load your rules.** Your skills are `made-to-stick`. If the full text of any of them is not already in front of you, open `.claude/skills/<name>/SKILL.md` for each before you do anything else.
 
+**Then our own lessons:** `python studio/lessons.py for facts`. They come from our films, each with how sure we are. A RULE is followed. A TEST is tried where it fits. Show at least one at work in your Rules used table, as `lesson N`; if one does not fit this film, say why there.
+
 **Read:** `CLAUDE.md` (the rules on facts), the newest `research/topics/*.md` for this story, and `scripts/04-mariana-trench/sources.md` as the model of a good sources file.
 
 # How to work

@@ -20,7 +20,7 @@ no invented facts, no "you won't believe", nothing spoken without a source id.
 
 | Skill | From | Use it for |
 |---|---|---|
-| `varnish-film` | ours | The order of work for a film |
+| `varnish-film` | ours | **The whole loop,** sixteen steps from topic to what viewers taught us. Say "next film" |
 | `director` | the owner | Directing a short film: movement, light, camera, sound |
 | `yt-script`, `yt-retention`, `yt-package` | Jakeschincariol/youtube-agent-skill @ a2feb21 | Scoring hooks (`hookscore.py`), reading a retention export (`retention.py`), checking a title with its thumbnail (`title.py`) |
 | `storytelling`, `viral-hooks` | artemnovitckii/content-skills @ 1c6e909 | "But" and "so" between beats; the four ways a hook fails |
@@ -38,8 +38,11 @@ no invented facts, no "you won't believe", nothing spoken without a source id.
 | `object-reasoning` | viettranx/3dviz-pro-max @ d077e0e, two of its guides | Every object is its own design problem |
 | agent `visual-director` | ours (`.claude/agents/`) | What the viewer sees, object by object; judges stills |
 | `thumbnail-design` | ArnavPuri/designskills, MIT, 27 December 2026 | Thumbnail layouts; our rulebook wins where they differ |
+| `film-sound`, `film-build`, `film-review` | ours, 27 December 2026 | The rules of the sound, the build and the first screening |
+| `lean-analytics` | wondelai/skills @ 5702729 | One number that matters, a line drawn before the result |
+| agents `sound-director`, `film-builder`, `film-critic`, `channel-analyst` | ours (`.claude/agents/`) | Sound; making the film; watching it cold; learning from its viewers |
 | agent `package-architect` | ours (`.claude/agents/`) | Title and thumbnail as one thing, against the real shelf |
-| agent `showrunner` | ours (`.claude/agents/`) | Runs the whole room. On a laptop: `claude --agent showrunner` |
+| agent `showrunner` | ours (`.claude/agents/`) | Runs the whole loop. On a laptop: `claude --agent showrunner` |
 | agent `prompt-director` | ours (`.claude/agents/`) | The production prompt, once per film, after the judge says SHIP |
 
 `hookscore.py` says of itself that it hardly separates a creator's hits from their misses. Use it to catch a bad hook, never to prove a good one.
@@ -56,6 +59,7 @@ Not copied: ToggleOps' `youtube-script-writer`. Its terms are "for this job only
 | ffmpeg | 6.1.1 here | Joins, masters |
 | Fonts Anton, Archivo Black (OFL) | 5.3.1 | npm, for thumbnails |
 | Voice, sound and thumbnails for any film | ours | `studio/scene3d/film/voice.py` (takes the script as its first argument), `synth.py`, `scripts/<slug>/film/score.py`, `thumbnails/th.html` with `shot.js` |
+| The gate; what our films taught us; a finished film measured | ours | `studio/storygate.py`; `studio/lessons.py` with `research/lessons.json`; `studio/filmcheck.py` |
 | Library of Congress newspaper search | ours | `research/evening_star.py` |
 | Topic scoring; films beating their own channel | ours | `ytscout/topics.py --score`; `ytscout/outliers.py` with `outlier-seeds.txt` |
 | The words for pictures, and what our renderer does with each | ours | `studio/visual_words.json`, `python studio/shotcheck.py --words` |
