@@ -1,12 +1,14 @@
 # Sources: the pyramid with no way in, Giza, 1818
 
-Status: **second pass**, 27 December 2026, after the first fact-check: five rows mended (N36, N73, Q4, V3, M5), eighteen added (N85 to N88, Q19, A15 to A17, S11 to S13, J1 to J4, D5, D6, M6). Every row without a mark was read that day in the full text of the book linked at the head of its section. "Line" is the line in that text file, so a checker can go straight to it.
+Status: **three passes**, 27 December 2026. **Second pass**, after the first fact-check: five rows mended (N36, N73, Q4, V3, M5), eighteen added (N85 to N88, Q19, A15 to A17, S11 to S13, J1 to J4, D5, D6, M6).
+
+**Third pass**, the same evening, for the temple of Abu Simbel, which `length.md` proposes: N89 to N103, all of E and K, A18 to A21, S14 to S16, Q20, M7, M8, G9 and L8. Every row without a mark was read that day in the full text of the book linked at the head of its section. "Line" is the line in that text file, so a checker can go straight to it.
 
 **How far it was checked.** Archive.org gave the machine-read text of scanned books but not the page pictures, so nothing here is eye-checked. "Two scans" means the same words stand in two separately scanned copies. In quotations I have mended obvious machine errors ("anda half" to "and a half") and nothing else.
 
 Rows marked **LEAD** come from search summaries or an encyclopaedia. **A LEAD may not be spoken.** "Our reading" and "our sum" say what we counted.
 
-**Who is who.** *Belzoni*, the digger. *Salt*, British consul, who paid him. *Athanasi* (or Yanni), Salt's Greek interpreter, who says he was there. *Frediani*, an Italian traveller, the witness Belzoni invited. *Forbin*, a French count who bought statues for the Louvre. *Fitzclarence*, a young British officer passing through with despatches, a colonel by the time he published. *Richardson*, a doctor travelling with Lord Belmore. The pyramid is Khafre's; the old books write Cephrenes or Chephren.
+**Who is who.** *Belzoni*, the digger. *Salt*, British consul, who paid him. *Athanasi* (or Yanni), Salt's Greek interpreter, who says he was there. *Frediani*, an Italian traveller, the witness Belzoni invited. *Forbin*, a French count who bought statues for the Louvre. *Fitzclarence*, a young British officer passing through with despatches, a colonel by the time he published. *Richardson*, a doctor travelling with Lord Belmore. **At the temple:** *Beechey*, Salt's secretary; *Irby* and *Mangles*, two captains of the Royal Navy; *Finati*, an Italian soldier living as a Muslim under the name Mahomet, Salt's janissary (armed guard). The pyramid is Khafre's; the old books write Cephrenes or Chephren.
 
 ---
 
@@ -104,6 +106,21 @@ G. Belzoni, *Narrative of the Operations and Recent Discoveries within the Pyram
 | N86 | lines 5254-5257 | They "arrived at Luxor the following noon. The whole of our journey occupied five days and a half, during which I slept eleven hours" |
 | N87 | line 6642 | On 3 May 1817 he complained to the Bey "that our interpreter had been beaten by the Fellahs of Carnak". Again no name. Salt's letter about it has one (S11) |
 | N88 | lines 8824-8827 | **He thought that Cairo did not know.** He writes of "Having spent so many days at the pyramids without being discovered by any of the people at Cairo", and did not expect to stay hidden "much longer". That is on his last day in the false tunnel, just before the pistol (N31). Only his belief: a Cairo sheet dated 18 February already had the news (C3) |
+| N89 | lines 6956-6966 | **Salt doubted the temple, and paid.** In May 1817 Salt wrote that "he thought we should find no entrance, but that it would turn out to be like some of the mausoleums round the pyramids". Belzoni gives him "much credit for risking the expense" |
+| N90 | lines 3306-3309 | What showed on his first visit, in 1816: the large temple "has one figure of an enormous size, with the head and shoulders only projecting out of the sand" |
+| N91 | lines 7080-7092 | **The hired men left.** For three hundred piastres the local men dug for three days, their number "increased to eighty by order of the Cacheff" (the local chief). Then, as Ramadan was about to begin, "they left us with our temple, the sand, and the treasure, and contented themselves with keeping the three hundred piastres" |
+| N92 | lines 7118-7121 | **The gentlemen did not dig alone.** "We were only six, including the interpreter and the Janizary, but the crew offered their services, and thus our party amounted to fourteen in all" |
+| N93 | lines 7210-7216 | **He says that they could have gone in the evening before.** On 31 July they saw "the upper part of the door" and "dug away enough sand to be able to enter that night, but supposing there might be some foul air in the cavity, we deferred this till the next morning". Mangles has the hole only "nearly" big enough (K5) |
+| N94 | lines 7219-7232 | **How he tells the entry, 1 August 1817.** The crew tried to stop them, threatened to leave, and "knelt on the ground, and threw sand over their faces". "But even all this would not do. We soon made the passage wider, and entered". He does not say that anyone was first, or that anyone was inside before the hole was widened |
+| N95 | lines 6990-6992, and a search of the volume | **He names the soldier once.** The party going up the river: "Captains Irby and Mangles, Mr. Beechey, and myself; two servants, and Mahomed, a soldier sent to us by Mr. Salt". The name is not used of him again |
+| N96 | lines 7119, 7394-7399 | After that he is "the Janizary" on the sand, and "our soldier" in a scuffle at another temple on the way home, when local men seized his gun |
+| N97 | lines 7302-7307, and our sum | **The list at the end has no soldier in it.** The diggers were "Mr. Beechey, Captains Irby and Mangles, myself, two servants, and the crew, eleven in all, and three boys". Four gentlemen, two servants and the five men of the crew (line 6993) make eleven. So he is either one of the "two servants" here, or left out. The page does not say which |
+| N98 | lines 7325-7327 | **Who is thanked.** "Great credit is due to Mr. Beechey, and the two Captains, for their laborious exertions in assisting me". Nobody else is |
+| N99 | lines 7315-7317 | "the only food we had for the last six days was dhourra, boiled in water without salt" (dhourra: millet, a grain) |
+| N100 | lines 7302-7303 | "It took twenty-two days to open it, beside six days last year" |
+| N101 | lines 7239-7244, 7252 | Inside, stone figures stand against square pillars: "The tops of their turbans reach the ceiling, which is about thirty feet high". He thought that it was over a hundred and thirty degrees in there |
+| N102 | lines 7831-7834 | **The king's tomb at Thebes, October 1817.** Here he says that he went in himself: "in an hour there was room enough for me to enter". Athanasi says that he and an Arab had been in first (A21) |
+| N103 | lines 7870-7872 | The next day, at a pit inside that tomb, "by means of a long beam we succeeded in sending a man up into the aperture", a hole two feet wide (line 7855). He does not say who |
 
 ## Q. Belzoni's first report, spring 1818, and Salt's letter with it
 
@@ -130,6 +147,7 @@ G. Belzoni, *Narrative of the Operations and Recent Discoveries within the Pyram
 | Q17 | p.204, lines 16946-16975 | On the page where the praise of Belzoni ends, the review of John Keats's *Endymion* begins, by a critic who says he could not get "beyond the first of the four books" |
 | Q18 | p.200, lines 16696-16697 | He found the stone door "supported by small stones within 8 inches of the floor". He does not say who had put them there. His later book gives the eight inches and leaves out the small stones (N45). Fitzclarence repeats them (p.452) |
 | Q19 | p.196, lines 16430-16434 | **Salt knew of the false tunnel.** "even after the discovery with great labour of the forced entrance, it required great perseverance in Belzoni, and confidence in his own views, to induce him to continue the operation". Salt's own interpreter leaves that tunnel out (A13) |
+| Q20 | pp.190-191, lines 16012-16066, our reading | **The temple was soon printed under his own name.** The same number says that Belzoni "opened the celebrated but hitherto undescribed temple at Ipsambul" (Abu Simbel) and speaks of his "great merit". It names nobody who was with him there. So this find, at least, did not stay under another man's name |
 
 ## R. The same magazine, later
 
@@ -197,6 +215,10 @@ Giovanni d'Athanasi, *A Brief Account of the Researches and Discoveries in Upper
 | A15 | p.9, lines 3627-3632 | **The same ride, from the other saddle.** "On arriving at Raramon, at the sugar manufactory, Mr. Belzoni and myself procured donkeys and set off for Thebes. At the end of five days' speedy journey" they were at Karnak. Belzoni: Raramoun, a sugar works, a Greek servant, five days and a half (N85, N86) |
 | A16 | pp.8-9, lines 3604-3611 | He says that Salt sent "Mr. Beechy, his secretary, and myself as interpreter" to help Belzoni. He puts the start in March 1817. Belzoni has 20 February (N85), Salt the end of February (Halls, vol. 2, p.9) |
 | A17 | p.151, lines 8139-8144, introduction to the sale catalogue at the back of his book | **He is Yanni, and a second page puts him at the pyramid.** "Giovanni D'Athanasi, commonly known by the name of 'Yanni,' who had been employed by Mr. Salt as interpreter to Mr. Beechey, at the opening of the Temple of Abousimbel, and subsequently during Belzoni's researches in the Pyramids". Not an outside witness: the same page thanks him for his help |
+| A18 | p.18, lines 3928-3933 | **His words to the deputy.** "I did tell the Bey that we were two servants of the Consul-General of Great Britain, who were come, by order of our master, to make a slight excavation round the pyramids". He does not say that Belzoni ever found out |
+| A19 | p.18, lines 3920-3923 | **What Belzoni had asked him to say:** "that he was one of Mr. Salt's most intimate friends" |
+| A20 | pp.11-12, lines 3696-3712, our reading | **He was at the temple too, and does not say who went in first.** "after much fatigue and much distress from hunger, we succeeded in opening this temple". He thanks the two captains, and does not mention the soldier or Belzoni's part |
+| A21 | p.13, lines 3745-3761 | **He says that he was first into the king's tomb as well.** The way in could be passed only by "a man of small size, entirely stripped". Beechey told him to undress; he went in with an Arab, and came back to Belzoni and Beechey, "who were impatiently awaiting me". It is nearly the story that he tells of the pyramid (A8, A9). Belzoni tells it otherwise (N102) |
 
 ## S. What Salt himself wrote
 
@@ -217,6 +239,9 @@ J. J. Halls, *The Life and Correspondence of Henry Salt*, vol. 2, London 1834, "
 | S11 | p.12, line 3402, Salt to Beechey, 12 May 1817, copied into the same paper | **Salt gives the name.** "The affair of Yanni (one of my servants who had been ill-treated by the Arabs)". Belzoni's book calls the beaten man "our interpreter" (N87) |
 | S12 | p.283, line 12815, the biographer, on Salt's last illness in 1827 | "The Greek servant Yanni and an Arab servant, who had been set to watch Mr. Salt, had both fallen asleep". The index has one Yanni but does not list this page. That he is Athanasi is our reading |
 | S13 | p.205, lines 10116-10118, Salt to William Hamilton, 11 September 1822 | **What became of the invited witness.** "Frediani, who was employed by the Pasha, went mad at Sennaar, and destroyed all his papers — no great loss to the world" |
+| S14 | p.13, lines 3412-3419, Salt to Beechey, 12 May 1817 | **Salt sends the soldier.** After Yanni's beating he writes: "I have therefore engaged the Albanian, who was with Mr. Bankes, in my service, and have sent him up to join you". No name. Finati passed for an Albanian (M7) and had travelled with Bankes |
+| S15 | p.19, lines 3633-3637 | **The wording.** "I also consented to let the agreement run in the form of 'under my auspices and at my expense,' instead of 'while in my employ,' which Mr. Belzoni seemed to think of infinite importance" |
+| S16 | pp.27-28, lines 3902-3908, 3934-3938, the agreement itself, 20 April 1818 | **The words are in it.** "collected under the auspices and at the expense of Henry Salt"; again, "under the auspices of Henry Salt, Esq. and at his expense". "Employ" is not in the part we read |
 
 ## C. What Count Forbin really published
 
@@ -318,6 +343,56 @@ W. M. Flinders Petrie, *The Pyramids and Temples of Gizeh*, London 1883. <https:
 | M4 | p.446-448, letter of January 1824 | Belzoni died of dysentery at Gato in Benin, West Africa, on 3 December 1823, on his way to Timbuktu |
 | M5 | p.448, lines 24713-24732 (letter of William Fell, 20 January 1824) | **The words over his grave.** "the following lines placed over his grave, under the shade of an arasma tree". They give his name and hope "that every European, visiting this spot, will cause the ground to be cleared and the fence around repaired, if necessary". This page does not say what they were written on. For a board, see M6 |
 | M6 | L. S. Wilson, *Fruits of Enterprize*, new edition, New York 1843, introduction, lines 181-196. <https://www.gutenberg.org/cache/epub/78838/pg78838.txt> | **A board.** It prints a notice, source not named: "He was buried at Gato the day after his decease, and a board, with the following inscription, was placed over his grave". The words are nearly those of M5, without the request to Europeans |
+| M7 | p.432, lines 23914-23921, her account | **The Belzonis' own book does name him again, in her part of it.** In 1818 Bankes's interpreter bought an Albanian dress for his master, "for as Mahomet passed for an Albanian, he could pass Mr. B. off as his countryman". "Mr. B." here is Bankes |
+| M8 | p.428, lines 23734-23736 | On the same man, met in Jerusalem: "the drogueman of Mr. Bankes" (interpreter) "had been some time in Nubia with Mr. Belzoni". She does not say that he had been first into the temple |
+
+## E. Finati, the soldier who says that he was first into the temple
+
+*Narrative of the Life and Adventures of Giovanni Finati, native of Ferrara; who, under the assumed name of Mahomet...*, "translated from the Italian, as dictated by himself, and edited by William John Bankes", London 1830, vol. 2. <https://archive.org/stream/narrativelifean01finagoog/narrativelifean01finagoog_djvu.txt>; lines are from this one. Second scan, the same words: <https://archive.org/stream/10466780bsb/10466780bsb_djvu.txt>. Volume 1, for E11 to E13: <https://archive.org/stream/narrativelifean00finagoog/narrativelifean00finagoog_djvu.txt>.
+
+| Id | Page, date | What it says |
+|---|---|---|
+| E1 | p.205, lines 8460-8467, two scans | **First in.** "while fresh clamours and new disputes were going on with our crew, and the attention of all distracted, I, being one of the slenderest of the party, without a word said, crept through into the interior, and was thus the first that entered it, perhaps, for a thousand years" |
+| E2 | pp.204-205, lines 8451-8461 | He puts it "at that very moment" when the corner of the door came to light. That is too soon: Mangles has the corner at sunset on 31 July and the entry before breakfast on 1 August (K4, K8). The date in his footnote is taken from Belzoni |
+| E3 | p.206, lines 8490-8492 | **How he came out.** "With this favourable intelligence I came out again, still creeping flat upon my face, and assisted the rest in extending the orifice" |
+| E4 | p.206, lines 8495-8499 | **He had no light.** His stay was very short, "both for the want of a light, and from the fear of fainting, or being stifled in that strange atmosphere" |
+| E5 | p.205, lines 8469-8476 | The air was "a hot and moist vapour, not unlike that of a Turkish bath". Paper taken inside was soon as wet "as if it had been dropped into the river" |
+| E6 | p.201, lines 8362-8371 | **Who dug.** "Mr. Belzoni, Mr. Beechey, Captains Irby and Mangles, Yanni, the Greek, an Arab cook belonging to them, and myself", "in the sand with our hands", "stripping to the skin for the exertion". Two pages earlier he says that the crew "sometimes sullenly aided us for pay" (p.199) |
+| E7 | pp.202-203, lines 8409-8413 | Above the sand stood the cornice and "the bust only of one out of four colossal figures" |
+| E8 | pp.199-200, lines 8318-8333 | **He blames his own side.** "I cannot help imputing also some little blame to the temper in which the work was conducted". Fussing over "little matters", with people whom "a very trifling present" might have satisfied, "led to almost all the difficulties". He says that he told them so at the time |
+| E9 | pp.193-194, lines 8157-8175 | Salt's consulate sent him up the Nile to Beechey, "to remain with him, and act as his Janissary". At Esne he fell in with "Yanni, his Greek servant and interpreter". Another witness that Belzoni's Greek servant is Yanni (N85, K2) |
+| E10 | pp.218-221, lines 8832-8898, and our reading | **He is not the man with the candle.** He left Cairo with Mrs Belzoni for Syria. The wind held them at Damietta "a whole month, and afterwards many days on board". They anchored at Jaffa on 9 March 1818. So on 2 and 3 March he was on the coast or on the ship |
+| E11 | vol. 1, preface, pp.xiii-xiv, lines 2999-3031 | **He did not write it. He spoke it.** Bankes says that Finati was "very slow with his pen" and advised him to "rather dictate". A man in London took it down in Italian, "in twelve little copy-books", and Bankes translated it |
+| E12 | vol. 1, dedication, lines 2816-2832 | It is dated November 1826, nine years after the temple, and signed as Bankes's "attached and faithful servant, Hadjee Mahomet" |
+| E13 | vol. 1, preface, pp.xv-xvi, lines 3049-3056; vol. 2, p.195, note, line 8212 | Bankes read chapters 3 to 6 back to him in English, and he corrected them. The temple is in chapter 4. The notes show that Bankes had both Belzoni's book and the captains' letters by him |
+| E14 | p.213, lines 8680-8689 | **No grudge.** He says that Belzoni "had certainly much acuteness as well as perseverance" |
+| E15 | p.213, lines 8686-8689 | Years later, in London, he saw the alabaster coffin again, the one that Salt had sent for: "which I have seen in Mr. Soane's collection" |
+| E16 | p.425, lines 14416-14425 | He came to England as a witness in a law case. In Liverpool he was asked to "a splendid ball", "where my rich Turkish dress seemed to attract general attention" |
+| E17 | our reading of E1, E9, N95, S14, K12, M7 and M8 | **That the soldier, the janissary and Finati are one man** is said by nobody in one sentence, but everything fits: Salt sent one armed man, who had been with Bankes and passed for an Albanian; Belzoni calls him Mahomed, Mrs Belzoni Mahomet; the captains know "Mahomet" as Bankes's janissary in 1818; and Finati signs himself Mahomet |
+
+## K. Captain Mangles, who was there and wrote it down eight weeks later
+
+C. L. Irby and J. Mangles, *Travels in Egypt and Nubia, Syria, and Asia Minor; during the years 1817 and 1818*, printed for private circulation, London 1823, letter 1. <https://archive.org/stream/bub_gb_wtoRjb0CKSsC/bub_gb_wtoRjb0CKSsC_djvu.txt>; lines are from this one. The later edition has the same passages: <https://archive.org/stream/travelsinegypta02manggoog/travelsinegypta02manggoog_djvu.txt>, pp. 22-24. Mangles wrote this letter ("Captain Irby and myself", p.71). **It is the oldest account of the opening and beats E where they differ.**
+
+| Id | Page, date | What it says |
+|---|---|---|
+| K1 | p.1, lines 4436-4442; date read from two scans | The letter is dated "Cairo, September 27, 1817". It was sent home, then tidied for the printer after 1820 (preface) |
+| K2 | pp.2-3, lines 4479-4482 | The party was "us four, together with Mr. Beechey's Greek servant, an Arab cook, and a janissary". None of the three has a name. So Belzoni's "two servants" are the Greek and the cook |
+| K3 | p.69, lines 6854-6863 | **The heat:** "the average of the thermometer being one hundred and twelve degrees Fahrenheit in the shade". They drank date spirit before dinner to find an appetite, and had doura (dhourra) for four more days. The page before also lists dried dates |
+| K4 | p.71, lines 6924-6926 | **31 July.** "towards sun-set we came to the corner of the door". The crew cried "backsheeish", a tip. The travellers said that they would pay "when we had entered the temple" (lines 6931-6933) |
+| K5 | p.71, lines 6937-6939 | "At dusk we had made an aperture nearly large enough for a man's body" |
+| K6 | p.73, lines 6974-6991 | **1 August.** They went up by moonlight, with lights, without the crew. The crew's complaint: they had worked hard and "only received two piastres per day, instead of four which they merited" |
+| K7 | p.74, lines 7024-7040 | **The crew came up armed,** in turbans and gowns, while the digging went on by candle-light. They had sticks, pikes, swords, daggers "and two old rusty pistols, which would be more likely to kill the person who fired, than him who was fired at" |
+| K8 | p.75, lines 7079-7084; two scans, and the contents list, line 3009 | **The second witness.** "the janissary meantime had squeezed himself through the hole, and entered the temple during the debate unknown to them, till one of the strangers having stolen behind to see what work we had done, found it out, and apprised the crew". The later edition misprints "hole" as "whole" |
+| K9 | pp.75-76, lines 7079-7110, our reading | **What it does not say.** "Unknown to them" is the crew, not the travellers. It does not say "first". But nobody is inside before him, and "We now entered the temple" comes after the crew had laid down their arms and dug again |
+| K10 | p.75, lines 7075-7076 | What the travellers told the crew: "as they had staid ninety-nine days, why not remain the hundredth?" |
+| K11 | p.76, lines 7114-7117 | **Somebody was in there already.** "A toad crept out of the temple while we were thus employed, and hid himself in the rubbish at the entrance" |
+| K12 | the whole of letter 1, and p.334, lines 16071-16073, our reading | **He does not name the soldier either.** At the temple it is always "the janissary" or "our janissary". Only in Jerusalem, in 1818, do the letters have "Mr. Bankes, and Mahomet his janissary", and they do not say that this was the man at the temple |
+| K13 | p.52, lines 6230-6236; the later edition, p.17, has "false tickets" | **Belzoni's name was money.** The day's workmen were given "slips of paper on which Mr. Belzoni wrote his name", and handed them in for their pay at night. On 19 July 1817 some tried to pass false ones |
+| K14 | p.44, lines 5945-5954 | The soldier had a silk waistcoat and pistols. The local chief asked for the waistcoat, and offered a slave for the pistols. He was refused |
+| K15 | p.75, lines 7051-7060 | The master of the boat, in "feigned paroxysms of anger", threw sand in his own face, "where the perspiration caused it to stick" |
+| K16 | p.78, lines 7188-7194 | **The crew got their tip.** On 3 August, when the statues were in the boat, "we gave them a present of forty piastres amongst them" |
+| K17 | p.79, lines 7213-7216 | Before the digging "one of the faces was alone partly visible, and part of the head-dress of the other remaining two". Afterwards two figures stood clear as far as the breast |
 
 ## G. Smaller checks
 
@@ -331,6 +406,7 @@ W. M. Flinders Petrie, *The Pyramids and Temples of Gizeh*, London 1883. <https:
 | G6 | Our sum, from N21 and S2 | A thousand piastres at sixpence are twenty-five pounds a month |
 | G7 | Our sum, from N41, Q3 and V2 | Digging to door: 20 days by the first report. Door to Vyse's search: 19 years and five days |
 | G8 | Our reading of N41, N43, Q8 and Q9 | **The date on the wall is the day of the door, not of the room.** By both his accounts he passed the inner stone door on 3 March at the earliest |
+| G9 | Wikipedia, "Abu Simbel", opened 27 December 2026. <https://en.wikipedia.org/wiki/Abu_Simbel> | **The story is not unknown.** The article quotes E1 in full. So never call it forgotten or undiscovered. It is not a second witness: it copies Finati |
 
 ## Leads, not to be spoken
 
@@ -343,6 +419,7 @@ W. M. Flinders Petrie, *The Pyramids and Temples of Gizeh*, London 1883. <https:
 | L5 | Wikipedia, "Giovanni Belzoni" | **LEAD** A medal was struck in his honour for the opening |
 | L6 | Beston, line 1378; Burton's own page not found | **LEAD** Richard Burton called Belzoni's copy of the Arabic mostly unintelligible |
 | L7 | Search summary of Madain Project | **LEAD** His name can still be seen on the wall today |
+| L8 | Search summary of a University of Leicester library blog (site not open to us) | **LEAD** On 1 August 1817 Belzoni was the first to set foot inside the Great Temple of Abu Simbel |
 
 ## Where the sources disagree
 
@@ -359,6 +436,10 @@ W. M. Flinders Petrie, *The Pyramids and Temples of Gizeh*, London 1883. <https:
 11. **His height.** "above six feet six" (F1); six feet six and a half (T3); six feet seven (R3's page).
 12. **What stood over his grave.** "lines", on nothing in particular (M5); "a board" (M6). The day he fell ill also differs: "20th" November in the machine text of M5, 26 November in M6. A board may be drawn if M6 is cited. Only M5 has the request to Europeans.
 13. **When St John went in.** Vyse gives 1832 for his first visit and no date for the second (V3). His own book gives March 1833 (J1). Trust his book.
+14. **Who went into the temple first, on 1 August 1817.** Finati: he did, alone (E1). Mangles, eight weeks after it: the janissary was in while the others argued, before "we" entered (K8, K9). Belzoni: "we", and no word of anyone going ahead (N94). Athanasi was there and does not say (A20). **No witness puts another man first.** A modern library page says that it was Belzoni (L8, a LEAD); we have found no witness for that.
+15. **Why nobody went in the night before.** Belzoni: the hole was big enough, and they feared foul air (N93). Mangles: it was "nearly" big enough (K5). Finati leaves the night out (E2).
+16. **How many hired men, and for what.** Eighty (N91); "fifty and upwards, and once or twice almost a hundred" (Finati, p.197); a hundred, then sixty, then fifty (Mangles, pp.40-43). Belzoni has them leave with all the three hundred piastres. After Ramadan began, other men still came by the day (K13).
+17. **Who was first into the king's tomb at Thebes, October 1817.** Belzoni says that he went in himself (N102). Athanasi says that he and an Arab did (A21). Nobody else tells it. It cuts both ways: either Belzoni does leave out the smaller man each time, or Athanasi tells one story twice.
 
 ## Looked for and not found
 
@@ -369,8 +450,12 @@ W. M. Flinders Petrie, *The Pyramids and Temples of Gizeh*, London 1883. <https:
 - **Where the bones are now.** Fitzclarence meant them for the British Museum. Not traced.
 - **An Egyptologist's explanation of the ox bones,** or a modern reading of the Arabic. Lehner's *The Complete Pyramids* is said to have both; not opened.
 - **Whether the *Courrier du Mont Mokatam* was a real newspaper** or a private sheet. Say "a news sheet".
+- **Anyone who says that Belzoni could not get through the hole at the temple,** or that he tried. Nobody does.
+- **Why Belzoni does not say that the soldier went in first.** Nobody asks him. We do not know that he noticed, that he forgot, or that he hid it.
+- **Whether the travellers saw the soldier go in.** Finati says that "the attention of all" was elsewhere (E1); Mangles says only that the crew did not know (K8).
+- **Beechey's or Irby's own account of the temple,** and what the modern lives of Belzoni and Bankes say about it. Not opened. Salt's papers in Halls and the two *Quarterly* articles do not say who was first.
 - **Page scans.** Archive.org serves them from hosts closed to us. V1, F9, A5, A6, A8 and P1 should be looked at on the page before the film quotes them on screen.
-- **Closed to this session:** `digi.ub.uni-heidelberg.de` (Vyse in scans), `www.britishmuseum.org`, `gallica.bnf.fr`, `books.google.com`, `www.treccani.it`, `madainproject.com`, `www.nilemagazine.com.au`, `giza.fas.harvard.edu`, `en.wikisource.org`. `babel.hathitrust.org` answered 403, twice. `www.loc.gov` did not answer. `upload.wikimedia.org` answered "too many requests" at first; later it gave us G3.
+- **Closed to this session:** `digi.ub.uni-heidelberg.de` (Vyse in scans), `www.britishmuseum.org`, `gallica.bnf.fr`, `books.google.com`, `www.treccani.it`, `madainproject.com`, `www.nilemagazine.com.au`, `giza.fas.harvard.edu`, `en.wikisource.org`; in the third pass `staffblogs.le.ac.uk`, `aucpress.com`, `www.lindahall.org`. `babel.hathitrust.org` answered 403, twice. `www.loc.gov` did not answer. `upload.wikimedia.org` answered "too many requests" at first; later it gave us G3.
 
 ## Pictures to ask for
 

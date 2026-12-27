@@ -30,9 +30,15 @@ That the pyramids were always open. That a famous explorer walks in first. That 
 | T1 T2 | At a London fair in 1803 he carried paying visitors round the booth "in the form of a pyramid", for sixpence apiece | 5 | Legs over his shoulders, a thin man clinging to his back | colour, value |
 | A5 A8 A9 | Salt's interpreter says Belzoni was away in Cairo when the door appeared, and was too big to get in when he came back | 5 | A giant waiting outside his own discovery | turn, doubt |
 | N49 A6 | The first man in was a workman with a candle. Belzoni gives no name. His rival does: Argian, tall and "as thin as a stock-fish" | 5 | A candle going under a stone, and everybody waiting | turn, value |
+| E1 K8 | Seven months before the pyramid, at the hole into a temple, his party and the boat's crew were arguing over pay. A thin soldier squeezed in. He says so himself, and a navy captain who was there wrote it down eight weeks later | 5 | Swords and candles, and a pair of heels going into the sand | turn, value |
 | P1 P2 | The coffin is 42 inches wide, the passage 41.3. It never came through the door | 5 | A lid and a doorway, less than an inch apart | value |
 | Q10 F11 F12 F14 G1 | He gave a duke's son "the bones of King Cephrenes". A ship's surgeon had doubts on the way home. In London they were part of an ox | 5 | Seven bits of bone in a gentleman's luggage | turn |
 | F13 | The London expert noted that all the bones "have a very pungent salt taste" | 5 | A learned man, and how could he know? | colour |
+| K13 | At that temple each digger got a slip with Belzoni's name on it, to hand in for his pay. Some tried to pass false ones | 4 | One name, on slip after slip | turn, value |
+| N94 N95 K12 | His book says "We soon made the passage wider, and entered". It names the soldier once, weeks earlier. The captain never names him there | 4 | One small word, "we" | value, doubt |
+| S15 A18 | He got "while in my employ" changed to "under my auspices". Two months before, his interpreter had introduced them both as Salt's "two servants" | 4 | Two men, a pen, three words | turn, value |
+| K11 | While they walled back the sand at the door, a toad crept out of the temple | 4 | A toad, hiding in the rubbish | colour |
+| N89 | Salt thought that temple had no way in, "like some of the mausoleums round the pyramids". He paid all the same | 3 | A hill of sand, one stone face | turn |
 | N34 N35 P7 | The loose rubble fooled him. The answer was next door, where the entrance is not in the middle either | 4 | A man pacing out one pyramid to open another | turn |
 | N1 N2 N3 | Weeks earlier he had opened the newspapers and found his discoveries printed under other people's names | 4 | A finger going down a column that does not have him in it | value, turn |
 | S1 S3 | He was meant to be up the Nile, fetching a coffin for the man who paid him. He wrote that "a little private business" kept him | 4 | A boat arriving without him | turn, doubt |
@@ -59,7 +65,7 @@ That the pyramids were always open. That a famous explorer walks in first. That 
 | H1 V7 | Herodotus had written that there were no chambers under it. A visitor of 1581 called it a solid mass | 3 | One sentence, read for two thousand years | value |
 | N11 | Learned men laughed at remarks from people without a classical education | 3 | A smile over a dinner table | value |
 | N70 S5 | Salt offered to pay the bill. He refused: Salt had "nothing to do with" it | 3 | A hand pushing money back | value |
-| M1 M2 | His wife was not there. She was on her way to Jerusalem, and landed a week after the door opened | 3 | A woman looking at a harbour | colour |
+| M1 M2 E10 | His wife was not there. She was on the coast, on her way to Jerusalem, with the soldier from the temple | 3 | A woman looking at a harbour | colour |
 | F8 | To go in you left most of your clothes outside and crawled on your belly under a propped stone, and your candle went out | 3 | Exactly that | colour |
 | F19 | The colonel's drawing of 1819 is titled "Re-opened by" Belzoni | 3 | Two extra letters | value |
 | R1 | That summer the newspapers reported him dead | 3 | His name in print at last, in the wrong column | colour |
@@ -70,6 +76,7 @@ That the pyramids were always open. That a famous explorer walks in first. That 
 
 | # | They expected | But instead | id |
 |---|---|---|---|
+| 0 | At the temple, the argument decides who goes in | The soldier is in there already | E1 K8 |
 | 1 | His name in the papers from Europe | Other people's | N1 |
 | 2 | Salt expects him back up the Nile | He tells Cairo he is off somewhere else and goes to the pyramid | S1 Q2 N18 |
 | 3 | A shout: the entrance | A robbers' tunnel that ends in fallen stone | Q4 Q6 N27 |
@@ -125,6 +132,11 @@ He took antiquities out of Egypt, for Salt and to sell. One admirer hoped to see
 - **Who opened it first, or when.** 1196, about 1200 and 1372 are guesses or LEADs (V5, L2, L3).
 - **That the bones are in the British Museum.** They were meant for it (F11).
 - **How heavy the stone was.** Nobody gives a weight.
+- **That the soldier wrote his book.** He dictated it, about nine years later (E11, E12).
+- **That Belzoni hid him, or could not fit through that hole.** No source says either.
+- **That nobody saw him go in.** The crew did not (K9).
+- **That the gentlemen dug alone.** The crew dug too, for pay (N92, K4).
+- **That the temple story is forgotten.** Wikipedia has it (G9).
 
 ## Rules used
 
@@ -133,9 +145,10 @@ He took antiquities out of Egypt, for Salt and to sell. One admirer hoped to see
 | made-to-stick | the big idea, V1 and V2 | It was "a front door that every learned visitor missed". Now it is one sentence about credit, which viewers can test at work |
 | made-to-stick, the curse of knowledge | "What a stranger already believes", P1 | The coffin's width stood among Petrie's measurements. It is now the first thing the viewer takes away, because everyone assumes it came in by the door |
 | rule 5 | V1, N34 | The topic sheet had two ideas, the clever clue and the stolen credit. The clue proved false, so credit alone is left |
-| rule 6 | the turns, 1 to 13 | Facts stood alone before. Each turn now starts with what people expected |
+| rule 6 | the turns, 0 to 13 | Facts stood alone before. Each turn now starts with what people expected |
 | rule 7 | N46, N49, T1 | "He probed the slab" became a barley straw. "He was a performer" became four people riding on him |
 | rule 8 | N21 N22 T1, P1 | "Sixpence a day" now has a size, one ride at the fair. "0.7 inches" became less than an inch |
 | rule 9 | Who we could follow, N19 | The sheet offered four claimants as equals. Now one man wants something and can lose it |
 | rule 15 | "Say it ourselves", S3, G8 | His absence from his job, the date that does not fit and the threepence for children were small print. Now they are in use |
+| lesson 30 | E1, K8, K9 | "Nobody is watching the hole" was one man's version. Read beside it, the captain's letter says only that the crew did not know |
 | lesson 1 | The turns, N1 to V1 | A row of finds became a man who wants his name on something, and what each find does to that wish |
