@@ -115,8 +115,8 @@ It's a rough hole, hacked through the stone, by somebody who was trying to get t
 [rate=1.08] In Cairo, there's a news sheet that says Belzoni's opened the pyramid. {C3}
 > the rough black hole
 He's opened a hole. {N27}
-> the page again, two words lit in the line above, "sans compagnons", and in our lettering, TO READ: "without companions". Then the hole by evening light, and all along the heap behind it, as far as the frame goes, men sitting down with their hatchets across their knees. Hold them a beat after the word, and do not let anybody count them
-[gap=.7] And he did it, the sheet says, "without *companions*." {C6 Q3 N20}
+> the page again, two words lit in the line above, "sans compagnons", and in our lettering, TO READ: "without powerful protection, without companions, without subscriptions", all three small and the two words in the middle lit. Then the hole by evening light, and all along the heap behind it, as far as the frame goes, men sitting down with their hatchets across their knees. Hold them a beat after the word, and do not let anybody count them
+[gap=.7] And he did it, the sheet says, with nobody powerful behind him, and "without *companions*." {C6 Q3 N20}
 
 == The hole
 > inside the break-in. The caption is back. One lamp. Blocks over their heads, held by a corner each
@@ -324,7 +324,7 @@ Belzoni hasn't waited for that. Back by the coffin, on another wall, there's alr
 > men with a measuring chain. The west wall, close, and bare. TO READ: 1837
 [tone=close] Four years after that, somebody surveys the room, and it isn't *there*. {V2}
 > the corner of the room again, his line on the left. On the right, nothing. Nobody is in the frame
-[tone=close gap=.8] Nobody says how it went. {V2 V3 J2}
+[tone=close gap=.8] Neither of them says how it went. {V2 V3 J2}
 > the one line in its thin frame, drawn. Then the real photograph, as it is. TO READ: PHOTOGRAPH, 2007
 [rate=1.08] Belzoni's is still there in a photograph from two thousand and seven. {V1 G3}
 [turn + | of the two names, his is the one that stayed]
@@ -340,12 +340,12 @@ Belzoni hasn't waited for that. Back by the coffin, on another wall, there's alr
 > the pages turn, slowly, the sound of the first minute. They stop at the slab
 [tone=close gap=.8] So you turn to the page about the slab, and the man who went in *ahead* of them both. {N49}
 > the one line, in our lettering. The words light up as they are said, and everything round them is dark. TO READ: An Arab then entered with a candle
-[tone=close gap=.4] "An Arab," | it says, | "then entered with a *candle*." {N49}
+[tone=close gap=.4] "An *Arab*," |.45| it says, | "then entered with a *candle*." {N49}
 [turn - | the man who was left out has left a man out]
 > the newspaper of the first minute, and the empty place at the end of the column, one second. Nobody speaks. Paper, settling
 [hold 1.2]
-> the news sheet from Cairo again, the same two words lit. TO READ: "without companions"
-[gap=.7] Belzoni never says why there's no name, and it might not mean anything. Even that news sheet in Cairo had him doing it "without companions." {N49 Q12 C6}
+> the line again. The light goes back to its first two words, and stays on them. Nothing else in the book lights up. TO READ: An Arab
+[gap=.7] Belzoni never says why there's no name, and it might not mean anything. {N49 Q12}
 [close why]
 
 == The hole in the sand
@@ -354,7 +354,7 @@ Belzoni hasn't waited for that. Back by the coffin, on another wall, there's alr
 [open before | has he done this before?]
 > hard cut to the open air, last light. A slope of pale sand against a cliff, and in it the top corner of a stone door. No giant heads: this is only a hole. TO READ: ABU SIMBEL, FAR UP THE NILE. SUMMER 1817
 [rate=1.06] The summer before the pyramid, far up the Nile, Belzoni's been digging for three weeks, to get into a temple under the sand. {N100 N89}
-> four men at the hole, and each is seen as he is named: Belzoni, a soldier with a turban, seen only from behind, and two men in shirtsleeves with naval caps. Then the hole, which gets dark as we look at it. It is as wide as a man's shoulders, or not quite
+> four men at the hole, and each is seen as he is named: Belzoni, a soldier with a turban, seen only from behind, and two men in shirtsleeves with naval caps. Then the hole, which gets dark as we look at it. It is as wide as a man's shoulders, or not quite. Behind the four, the crew of the boat and others are digging too, up to their elbows in the sand
 [rate=1.06] He's got a soldier with him, and two captains of the Navy. And one evening, there's a hole, nearly big enough for a man. {N92 K2 K5}
 > night, candles stuck in the sand round the hole. A line of men comes up the slope in turbans and gowns, and each weapon is seen on its own word. TO READ, on the last one: "two old rusty pistols"
 [tone=urgent] Before it's light, the crew of their boat come up the sand, with swords, and "two old rusty *pistols*." {K6 K7}
@@ -375,6 +375,8 @@ Belzoni hasn't waited for that. Back by the coffin, on another wall, there's alr
 [tone=close gap=.9] *We*. | Nobody goes first. {N94}
 [turn - | it is not one page, it is two]
 [close before]
+> an earlier page of the same book, one line lit, in our lettering. TO READ: Mahomed, a soldier sent to us by Mr. Salt. The voice never says that name
+[gap=.6] He names the soldier once, weeks earlier, by the name he used in Egypt. {N95 E17}
 > one of the two men with the naval caps, by a candle, writing. His words in our lettering. TO READ: "squeezed himself through the hole", and small under it: A NAVY CAPTAIN'S LETTER, 1817
 [rate=1.06] But one of those captains writes that the soldier had "squeezed himself through the hole." {K1 K8}
 > an older man, from behind, talking, with his hands. Another man, at a small table, writing as fast as he can. A pile of thin copy-books. TO READ: LONDON
@@ -393,7 +395,7 @@ There's a man who says that he was there, and we've left him out, *too*. {A4 A17
 > the deputy's room, exactly as before: one lamp, the deputy sitting, Belzoni standing, and a gap between them. TO READ, as before: PERMISSION TO DIG. The caption is AS BELZONI TELLS IT
 [rate=1.06] Go back to the day that Belzoni asked for permission. We gave you Belzoni and the deputy, because that's how Belzoni tells it. {N16 N73}
 > the caption changes: AS THE INTERPRETER TELLS IT. The frame gets a little wider, and there is a man standing in the gap. We see his face at once. TO READ, under him: THE CONSUL'S INTERPRETER
-But Salt's interpreter says that he was standing in *between*. {A1 A17}
+But Salt's interpreter says that it all went through *him*. {A1 A17}
 > Belzoni talks to the man in the middle. The man in the middle turns to the deputy
 [rate=1.06] Belzoni talks to him, and he talks to the deputy. {A1}
 > Belzoni, one hand on his heart. TO READ, by his mouth: "most intimate friends"
@@ -407,9 +409,9 @@ Tell him, says Belzoni, that I'm one of the consul's "most intimate *friends*." 
 > the slab, the levers, the same picture, and he turns round in it. TO READ: "on account of his bulk"
 [rate=1.08] You've heard from him already. He's the one who said "on account of his bulk." {A8}
 > a second book is put down beside Belzoni's. In our lettering, TO READ: GIOVANNI D'ATHANASI, LONDON, 1836
-[rate=1.05] You won't find his name in Belzoni's book, but he's got a book of his own. {N73 A17}
+[rate=1.05] You won't find his name in Belzoni's book, but he's got a book of his own. {N73 A17 A23}
 > for one second, a board under a tree, and dry grass blowing. TO READ: WEST AFRICA, 1823, and on the board, G. BELZONI. It is the only time that we see it
-[tone=close gap=.8] It comes out eighteen years after the door, and by then, Belzoni's long dead, of a sickness in West Africa, and he can't *answer*. {A11 M4 M6}
+[tone=close gap=.8] It comes out eighteen years after the door, and by then, Belzoni's long dead, of a sickness in West Africa, and he can't *answer*. {A11 A23 M4 M6}
 [open trust | is this man telling the truth?]
 > noon, 2 March, the same shot as before, the same sounds. The place where Belzoni stood is empty. TO READ, over the empty place: IN CAIRO
 [tone=urgent] At noon, on the day of the door, Athanasi says, Belzoni was in *Cairo*. He'd gone off for six days. {A5}

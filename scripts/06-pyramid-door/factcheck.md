@@ -1,93 +1,105 @@
-# Fact-check, fourth round: He Found the Pyramid's Door. He Couldn't Fit
+# Fact-check, fifth round: He Found the Pyramid's Door. He Couldn't Fit
 
-Script: cd7d60da6615
-Open: 0
+Script: 647402b4d983
+Open: 5
 
-Fourth check, 27 December 2026. **Nothing is wrong, over or thin.** It was made in two steps.
+Fifth check, 27 December 2026, of the fourth draft, 16:09. **No event is made up and every quotation is word for word. Five places go too far, and two of the five are only pictures.** Mending all five costs nine more words, less than three seconds: 16:12.
 
-1. **Version f102dc38d6be, the 18:52 draft: three lines open** (380, 418, and 422 with 425). I compared it with the last clean one (2045c96a5924) line by line: 28 spoken lines and 19 picture notes were new or changed. Each was read against its rows, and I opened the page itself for N1, N3, N71, N89, N92, N94 to N98, S5, S15 to S18, A4 to A12, K13, K27, E6, E18 and V11.
-2. **This version, cd7d60da6615: all three are mended.** Exactly six lines differ from the one before: 52, 380, 418, 425, 429 and 494. I read those six and the lines on either side of them, and nothing else.
-
-Lines that have not changed since 2045c96a5924 were not read again. Their rows stand in `round-1/factcheck.md`, under the line numbers of that draft.
+I compared the draft line by line with the last one that I signed (cd7d60da6615): 58 spoken lines and 60 picture notes are new or changed, and five blocks have moved (Salt's letter, the line on the wall, the two walls, his own page, the sand). Each was read against its rows, and I opened these pages again: N1 to N3, N6, N12 to N18, N28 to N33, N40 to N50, N60, N61, N65, N70, N71, N94, N95, C3, C6 to C9, Q4 to Q13, S3 to S5, F5, J2, J3, P1, P2, K4 to K9, E1 to E5, E10, E11, A1, A5 to A9, A12, A17 to A22. Lines that have not changed stand as signed in `round-2/factcheck.md` and `round-1/factcheck.md`, under the line numbers of those drafts. I read each of them once more where it has new neighbours.
 
 ## Lines
 
-The first six rows are the lines of the second step. The first three of them were open.
+The first five rows are open. All the others are ok.
 
 | Line | The words | Id | What the source says | Verdict | The smallest honest wording |
 |---|---|---|---|---|---|
-| 380 | "But he won't let Salt write down that his finds up the Nile were made "while in my *employ*."" | S15 S16 | Was **over**: "it was all found" had come to mean the pyramid. The agreement is about "the many valuable discoveries made by Sig. Belzoni in Upper Egypt" (Halls, p.28, lines 3934-3938). Now the line says that, and 386 can go on to the pyramid as another matter | ok | |
-| 418 | "The book names the soldier once, when they set off, by the name he used in Egypt." | N95 E17 | Was **wrong**: "in the book once". He is named once (line 6992), and mentioned again without the name (N92, N96). E18 does not name Egypt, but Belzoni knew him by that name there, and he still signed with it (E12) | ok | |
-| 422, 425 | "But his list of diggers has "two servants," and three boys, and no *soldier*." "On the sand, Belzoni and the captain only say "the janissary," which is a kind of guard." | N97 K8 K12 N92 | Was **over**: only the captain seemed to mention him on the sand. Belzoni: "We were only six, including the interpreter and the Janizary". The captain: "the janissary" or "our janissary", every time | ok | |
-| 52 | Picture: the purse on the newspaper, and no more about Salt's letter | N3 N89 | The two purses are no longer said to be one | ok | |
-| 429 | "His real name's *Finati*." | E18 E17 | "Giovanni Finati, native of Ferrara; who, under the assumed name of Mahomet". E18 is on the line now | ok | |
-| 494 | "And Athanasi tells nearly the same story about a king's tomb." | A21 N102 | It is his story, and the ear can no longer take it for Salt's | ok | |
-| 29 | "that same winter, it was the *giant's* name that got left out" | N1 | "mine was not even mentioned", read after 21 December 1817 | ok | |
-| 45 | Picture: the label in his own hand, with no question mark | N83 | "I had no other idea in my mind" | ok | |
-| 53 | "The people in the papers, Belzoni says, had only sent him the *money*." | N1 N3 | "ascribed to others, who had no more to do with them than the governor of Siberia, except as far as related to supplying me with money" | ok | |
-| 57 | "And before the pyramid, he'd taken on another place with no way *in*." | N89 N100 | Summer 1817, twenty-two days. "No way in" is how it looked, and the next lines ask at once if there is a door. The line does not say that this find was in the papers | ok | |
-| 75, 77, 86 | who dug: four gentlemen, two servants, a soldier, and the crew for pay | N92 E6 K2 K6 N97 | All there. That the gentlemen did not dig alone now comes at 86, still before the crew have a case | ok | |
-| 77 | a hundred and twelve; boiled grain | K3 N99 | The average, in the shade; the last six days | ok | |
-| 78, 80 | Picture: two small coins for a slip | K27 | Ten slips "would give him twenty piastres" | ok | |
-| 81 | "his name's as good as *money*" | K13 K27 | The slips were handed in for the pay | ok | |
-| 86 | the tip, when everybody's inside | K4 | "when we had entered the temple" | ok | |
-| 213, 217 | every European in Cairo; he's been wrong, and he knows it | N33 N34 | "all the Franks in Cairo knew what I was doing"; "I was provoked at having been deceived by those marks". The two follow well without the count | ok | |
-| 376 | "the consul, Henry Salt, who was never told" | S3 F8 F26 | Belzoni "did not explain", and Salt heard it "from other persons" | ok | |
-| 378 | "Belzoni agrees to five hundred pounds." | S8 S18 | "five hundred pounds, British money". It is the largest part and not all of it (S19 to S21), and the film does not say that it is all | ok | |
-| 382 | "He won't be anybody's hired *man*." | S17 S15 | "he had never been employed by me"; "he was an independent man". Only Salt tells it, and 384 says whose word it is | ok | |
-| 384 | "of infinite importance"; he gets his way | S15 S16 | Word for word. "employ" is nowhere in the agreement | ok | |
-| 387, 503 | Turn marks | Q13 S6 | Not spoken | ok | |
-| 392 | "he'd *complained* about Salt" | S5 N3 | "an unfounded jealousy of my assuming all the merit", with "very unpleasant altercations", is Salt's side. N3 is Belzoni's own, in print, and Salt is a man who had supplied him with money | ok | |
-| 393, 394 | the title page, 1820; the coffee and the bone have their names in his own book | N32 N65 | First published 1820. In his first report he finds the bone himself (Q10), so "in his own book" is needed, and it is there | ok | |
-| 420 | "had handed out his own name by the dozen, on slips of paper" | K13 K23 K27 | "slips of paper on which Mr. Belzoni wrote his name and issued them out to the workmen in the morning"; thirty in one go | ok | |
-| 432 | on his way to Palestine | E10 | On the coast or on the ship on 2 and 3 March; at Jaffa on the 9th. Nothing is lost with the wife | ok | |
-| 456 | "a man that Belzoni never *names*" | N73 N85 | He mentions him, and 458 says so: "the Greek servant" | ok | |
-| 485, 486 | "in *Cairo*, in the middle of the dig, a few days before the door" | N71 | "I met him at Cairo". He "had already discovered the false passage". The count was to leave "the next day", and the pyramid was opened "in a few days after his departure". "at Cairo" is in his print | ok | |
-| 488 | "eighteen years later, to win the credit back for Salt" | A11 A12 | His own words: "to reclaim for the name of the late Mr. Salt, all the honours" (p.24, lines 4134-4136) | ok | |
-| 489, 490 | Salt's dead by then; so is Belzoni | S12 M4 M6 | Salt died on 29 or 30 October 1827 (Halls, p.285, line 12886). Belzoni on 3 December 1823. The tree is in M5, the board in M6 | ok | |
-| 492 | "Athanasi never mentions the break-in, and even Salt does." | A13 Q19 | "the discovery with great labour of the forced entrance" | ok | |
-| 498 | "Salt himself is against him" | Q13 S6 | "chance had nothing to do with the discovery" | ok | |
-| 502 | "on who had the candle, Athanasi's our only witness" | A6 N49 V11 | Colonel Vyse prints the name in 1840, under the heading "SIGNORE ATHANASI" and after "He then says". So he only repeats him, and "our only witness" is exact. "Our" leaves room for the Italian | ok | |
-| 506 | "One man might have settled it." (not changed) | N40 N76 | "It" is now the noon and the candle. Frediani put off his journey, and then followed Belzoni under the slab | ok | |
+| **375, 379** | "why there's **no name** ... it isn't the only page **like that** ... *We*. Nobody goes first." | N94 N95 | The page is quoted right. But the film goes from a man with no name to "a page like that", so a fair viewer will believe that Belzoni's book has no name for the soldier. It has one, twelve pages earlier: "two servants, and Mahomed, a soldier sent to us by Mr. Salt" (p.316, 16 June 1817). Anybody with the free text can find it in a minute. Every draft since the second check has said it aloud | **over** | Before 379: "He names the soldier once, weeks earlier." Then, as it is: "But one of those captains writes ..." (seven words, two seconds; id N95) |
+| **357** | Picture: "**four men** at the hole", as it gets dark | K4 K5 N92 | That evening they dug "with the crew and two strangers", and the crew "began working hard to enlarge the entrance". Four men alone at the hole is what the page does not say. It would also leave the diggers out of a film about who gets left out, and 362 needs them: they want to be paid for work that nobody has seen | **over** | Picture only: "Behind them the crew of the boat and others are digging, up to their elbows in the sand." The four stay in front |
+| **118, 119, 347** | "And he did it, the sheet says, "without *companions*."" | C6 C7 | The words are there. But they are the middle one of three: "sans protection puissante, **sans compagnons**, sans souscriptions", without a powerful patron, without companions, without subscribers. That is about backers. The sheet does not say that there were no workmen, and further down under the same heading the statue is put down to "the great number of Arabs". Cut out, with sixty men behind it, it says more than the sheet did | **over** | The voice may stay. At 118 the whole line stands on the screen in our lettering, with the two words lit. TO READ: "without powerful protection, **without companions**, without subscriptions". The same at 347 |
+| **327** | "**Nobody** says how it went." | V2 V3 J2 | Two men say that it was gone, and neither says how (V3 is the one reporting the other). We have not opened Lehner or anything modern on the writing. The last draft had it exactly | **over** | "Neither of them says how it went." (two more words) |
+| **396** | "But Salt's interpreter says that he was **standing in *between***." | A1 A18 A19 | He says that he went with him and spoke for him: "the request which he bid me make of the Bey", "I did not choose to interpret faithfully all that he told me". Where he stood he does not say, and the film puts it in his mouth | **over** | "But Salt's interpreter says that it all went through *him*." (no more words) |
+| 35 | "As far as he can see, they don't mention him once." | N1 | "mine was not even mentioned" | ok | |
+| 40, 42 | "had no more to do with it than "the governor of Siberia." Except that they'd sent him the *money*." | N3 | Word for word; "except as far as related to supplying me with money" | ok | |
+| 54 | "one of the wonders of the world, he says" | N6 | "one of the greatest wonders in the world stood before us, without our knowing even whether it had any cavity" | ok | |
+| 70, 77, 79 | supposed to be somewhere else; "a little private business" | S1 S3 | Salt's words for a letter that nobody has, and 76 draws it so | ok | |
+| 86, 88 | permission; one worry | N16 | "on my request for permission ... had no other objection" | ok | |
+| 92 | sixty men, or eighty | Q3 N20 | Both, as printed | ok | |
+| 100 | the middle; looser; where he thinks the door is | N12 N13 | "not so compact as those on the sides" | ok | |
+| 114 to 117 | 18 February; "has opened the second pyramid"; a hole | C3 N27 | "ouvert la seconde pyramide". The picture follows the page as it was seen | ok | |
+| 147 | "Down they come, and after that, every European in Cairo knows" | N32 N33 | "They then descended"; "all the Franks in Cairo knew what I was doing" | ok | |
+| 182 | Picture: the plan of 1819, two dots and a small doorway | C11 | As the plate has it, without its figures | ok | |
+| 186, 197 | 100 FEET; 3 FEET | N42 N46 | 104 feet 5 inches; "upwards of three feet" | ok | |
+| 224 | a couple of hours, by one account | A10 | "at the end of a couple of hours" | ok | |
+| 241 | "somebody comes in here with a measuring rod", more than sixty years later | P1 | 1880 to 1882. "I always used the system of a pair of rods" (his chapter on tools, line 5737) | ok | |
+| 243, 245, 246 | too wide, by an inch, if that; "it can never have come in that way, he says, and to him, that only leaves one thing" | P1 P2 P10 | 42.0 against 41.3; "can never have been taken through the passages"; "Hence it must have been put into the chamber before the roofing was laid over it". It is now his conclusion, in his mouth, and 246 is plainly the "one thing" | ok | |
+| 281 | the stone-cutter goes into Belzoni's first report | Q11 | "opened by the Masters Mahomet El Aghar and Otman" | ok | |
+| 284 | "By now, other people have told Salt" | S3 | "it was from other persons that I was informed". Belzoni says the same: the consul had heard of it (line 9320) | ok | |
+| 286 | "chance had nothing to do with the discovery"; he gives it all to Belzoni | Q13 Q14 | Word for word, but for the printer's slip, which 285 keeps off the screen | ok | |
+| 290 | "Belzoni hasn't waited for that ... there's already a line of his own" | F5 F9 | **The order holds.** The line was there on 9 April. Salt reached Cairo only on the evening of the 7th (Fitzclarence, entry of 8 April), and his letter speaks of "examining" the door. So he wrote it, by our reading, when the line was up | ok | |
+| 291, 293 | the second of March; the day after, at the earliest | V1 G3 G8 | As signed | ok | |
+| 301, 303 | a clerk finds a bone; in the report he finds it himself | N65 Q10 | As signed. The clerk has his name at 339 | ok | |
+| 319, 325 | fifteen years later; four years after that | J1 V2 | March 1833, 7 March 1837 | ok | |
+| 321, 323 | "Only one's of any interest, he says"; the stone-cutter's, he can't read any more | J3 J2 V3 | "none possessing any interest, excepting that of Belzoni"; "being no longer legible" | ok | |
+| 329, 333 | still there in 2007; the copy that Belzoni had made | G3 N61 | As signed | ok | |
+| 337 to 341 | he can save a man's name; Pieri; "the Chevalier Frediani", *behind*; and a man *ahead* of them both | N61 N65 N76 N49 | "The Chevalier Frediani followed me" | ok | |
+| 343 | "An Arab ... then entered with a candle" | N49 | Word for word | ok | |
+| 348 | "it might not mean anything" | Q12 | His first report names nobody as going in. We do not judge it | ok | |
+| 356 | three weeks; the summer before; far up the Nile | N100 | "twenty-two days" | ok | |
+| 358 | "one evening, there's a hole, nearly big enough for a man" | K5 | "nearly large enough for a man's body", at dusk on 31 July. Belzoni has it big enough (N93); the diary is older | ok | |
+| 360, 362 | before it's light; swords; "two old rusty *pistols*"; half of what they've earned | K6 K7 | "by candle-light"; "two piastres per day, instead of four which they merited". Said as their claim | ok | |
+| 364, 366 | they shout; "one of the slenderest of the party", "without a word said" | K7 K8 E1 E3 | He goes in "during the debate": the right order. His own words for his body and his silence, in quotation marks | ok | |
+| 369, 370 | candle-light behind his feet; no light; a Turkish bath; "he thinks" | E1 E4 E5 | It is right that the daylight has gone from the picture | ok | |
+| 373 | "We soon made the passage wider ... and entered" | N94 | Word for word, and in the right place: the hole was widened after he had gone in (E3) | ok | |
+| 379 | a captain: "squeezed himself through the hole" | K1 K8 | Mangles, 27 September 1817. The film does not say that he says "first" | ok | |
+| 381, 383 | years later; out loud; his name on the front; "in there, he's *first*" | E11 E12 E18 E1 | November 1826, in London. "In there" makes it his own claim. That the soldier is Finati is our reading of six rows that all fit (E17) | ok | |
+| 386 | on his way to Palestine | E10 | As signed | ok | |
+| 392, 394 | a man who says that he was there; "because that's how Belzoni tells it" | A4 A5 N16 N73 | Belzoni has no interpreter there, in either of his accounts | ok | |
+| 398, 400, 402 | "most intimate *friends*"; "two *servants*" | A1 A18 A19 | Word for word, and all of it under his caption | ok | |
+| 404 | he doesn't say if Belzoni ever found out | A18 | Right | ok | |
+| 410 | not in Belzoni's book; a book of his own | N73 A23 | **A23 is new: his title page.** Put it on the line, in the place of A17 | ok | |
+| 412 | eighteen years after the door; long dead; a sickness; can't *answer* | A23 M4 | 1836; dysentery, 3 December 1823 | ok | |
+| 415, 417, 419 | noon, in *Cairo*, six days; second; the Arabic; *third* | A5 A8 A9 A14 | "Athanasi says" stands in 415 and in 417, and 419 is the sum of the two | ok | |
+| 422 | Belzoni's own book has him in *Cairo* | N71 | As signed | ok | |
+| 424 | "What Athanasi never forgave is the credit"; "the servant of Mr. Salt" | A22 A12 | "all the honours which for some time have been snatched from him, with equal immodesty and unkindness"; "Mr. Belzoni was but the servant of Mr. Salt". His mind, in his own words | ok | |
+| 426 | "But Salt himself had given it to *Belzoni*." | Q13 S4 S6 | In print in 1818, and again in 1821 | ok | |
+| 429, 431 | the king's tomb; one story told twice | A21 N102 | As signed. "Every time" now has the sand behind it as well, and that is fair | ok | |
+| 433, 435 | we can't settle; one man might have | A5 N41 N76 | As signed | ok | |
+| 437, 438 | "destroyed all his *papers*"; "No great loss to the world" | S13 | Word for word, and seen on the page. "Salt hears" is right | ok | |
+| 441 | our only *witness* | A6 V11 | As signed | ok | |
+
+## The two scenes
+
+**The sand (11:51 to 13:04). The order of events is right:** the hole at dusk, the crew before it is light, the pay, the shouting, the soldier in while they shout, the hole made wider, and only then "we". What is a claim is said as one: "they say" for the pay, "he thinks" for the thousand years, quotation marks for "slenderest" and "without a word said", "in there" for "first". The captain is a second witness for the going in, and the film claims no more for him. Two things are missing: the name that Belzoni does give him (375), and the people who were digging (357).
+
+**The third man (13:04 to 13:59). The order is right too,** and "that's how Belzoni tells it" is true of both his accounts. Everything in the room hangs on "Salt's interpreter says" and his caption. Only the place where he stands is ours (396).
 
 ## Against us
 
-**What went out took nothing with it that has to be said.** I went through the list in `plan.md`. The count, the false slips, the second wording, "noble discovery", the papers that called him dead, his wife and the grave are gone, and none of them was a fact against us that the film still needs. Belzoni's death, which was one, is said at 490. The new line 502 says the hardest one better than before.
+I went through the whole list in `plan.md`.
 
-**Open: none.** That Belzoni counts the janissary among the six who dug (N92) was open, and is in the voice now, at 425.
+**Open: one.** Belzoni does name the soldier (N95). The plan leaves it out because the film only says that nobody goes first. What the film says is true. What it lets a viewer believe is not. I asked for this sentence in the second check, and the reason has not changed: the chapter is about what a book leaves out. It is in the table at 375.
+
+**Still said, each of them:** he saved the stone-cutter's name (281, 337); he earned the credit (159, 286, 426); his silence may mean nothing (348); others left men out too (119, 348); only the soldier says that he was first (370, 383); the crew had a case (362); how the writing went is not known (327); other names were on the wall (319); one hostile book, late, when Belzoni was dead (412, 424, 441); nearly the same story about another tomb (429); it may not be a name (471); he got in later (224); he may have been away (415, 422); he was told about the Arabic first (417); the papers are only his word (33 to 40), and Salt's side (48); the date is a day early (293); two finders of one bone (303); Egypt's things, and children (46, 98).
+
+**The break-in that Athanasi leaves out (A13, Q19): the film can stay honest without it.** It was there to say how far to trust him. The film says that he wrote eighteen years later, that Belzoni was dead, that he wanted the credit for Salt, that Salt himself is against him, that he tells the same story twice, that we can't settle the noon, and that on the candle he is all we have. A fair viewer would not think differently of him for one point more. **One condition:** nothing may be added that makes his account sound complete.
 
 **Not said, and they do not count as open:**
+- **The captain gives the soldier no name either** (K12). The news sheet at 348 already says that Belzoni was not the only one.
+- **On its side the coffin might have gone in** (P10). It is our reading and no source deals with it, and the claim is now Petrie's, in his own mouth. If a source turns up, it has to be said.
+- **Belzoni would not be called an employee** (S17, S29). That went with the contract. Line 49 and "most intimate friends" keep his side.
+- **Athanasi was at the hole in the sand too, and does not say who went in first** (A20). If the artist wants a fifth man there, he is one.
+- **Salt was dead when Athanasi wrote** (S26, A22). "He wants it back for Salt" is true of a dead man.
+- **Whose money paid for the pyramid** (A11, N63, Q14). As before. Belzoni and Salt both say that it was Belzoni's.
+- **Q20, K24, N91:** nothing in the film leans on them any more.
 
-- **Belzoni thanks Salt for the money for the temple.** "I must give him much credit for risking the expense" (N89). Line 53 has him scorn people who only send money, a little before Salt sends some. Nothing said is false, since Salt was one of those who had supplied him, and the picture no longer makes it one purse.
-- **What the paper does say.** "Under the auspices of Henry Salt, Esq. and at his expense", in Belzoni's own copy too (S16, S23), and he agrees to fetch two more coffins for Salt (S22). The film no longer gives the wording that he accepted. It has already said that Belzoni digs for Salt and that Salt is the one who pays, so a fair viewer knows whose money it was up the Nile.
-- **The magazine printed the temple as Belzoni's** (Q20). Still true, still not said, and the new lines do not say that anybody took it from him.
-- **The travellers thought that the crew were acting** (K24). As before.
-- **That the hired men kept all the money** is Belzoni's word (N91, K20). As before.
-- **Whose money paid for the pyramid** (A11, N63, Q14). As before. The film no longer hints that the pyramid was part of the bargain with Salt.
-
-**Rows on their way, not open.** Three lines lean on words that I have read on the page and that had no row when I looked. Somebody else is adding them:
-- 380: "in Upper Egypt", from the agreement (Halls, p.28, lines 3934-3938). The line cites S15 alone, so give it the id of the row that gets these words.
-- 488: "to reclaim for the name of the late Mr. Salt, all the honours" (Athanasi, p.24, lines 4134-4136).
-- 490: Salt died on 29 or 30 October 1827 (Halls, p.285, line 12886).
+**For `sources.md`:** the heading of C6, "writes the workmen out", says more than its French. "Does not mention the workmen" would be exact.
 
 ## The ending
 
-**It holds.** Not a word of it has changed, and it stands better than it did, because 502 now says in so many words that one man is all we have for the name. The new row V11 does not weaken that: the second book with the name in it copies the first.
+**It holds.** Not a word of it has changed since the first signed draft. The hardest thing against it, that one man is all we have for the name, stands right before it (441).
 
-## The temple
+## Rows
 
-**It holds.** The book names him once, both men call him "the janissary" on the sand, and the film says both. The soldier's silence into the hole, the captain's letter and "Nobody goes first" are untouched.
+None is missing. **A23 is added:** the title page of Athanasi's book, from the machine text. The page has not been seen, and 409 rightly shows it in our own lettering.
 
-## Rows still missing
-
-None but the three above, which are being added.
-
-## What the researcher answered, second round (added by the producer, 27 December 2026)
-Where this differs from the table above, this wins.
-- **The crowd (K19 to K23):** about a hundred men over four days of the bargain (Belzoni himself says three days). Afterwards 30, 64, 40 and 20 men by the day; sixty on one day only. So "some days, as many as sixty" is a little over: "one day, sixty".
-- **The money (K20):** half the price was paid first, the rest refused at first. That they went home with all of it is Belzoni alone. "They keep the money" may stand.
-- **Line 70 (K25):** the older diary says "stripped to the waist". Say that.
-- **The sand (N104, N105, K26):** he does not report the sand running back; it is his reason for digging from the sides. His own best words are from 1816: digging straight in was "like making a hole in the water".
-- **Line 381 (S18, S24):** he agreed to the five hundred pounds in 1818 and was paid in 1819. "Agrees to", not "gets".
-- **The contract (S16, S23):** nothing is struck out in it. Each wrote out his copy by hand.
-- **The slips (K13, K27):** more than one man, more than one false slip.
+The researcher's answers of the second round are in `round-2/factcheck.md`.

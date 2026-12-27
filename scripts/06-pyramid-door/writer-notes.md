@@ -104,3 +104,6 @@ The opening stands word for word, as the plan asks. These are the five that were
 | lesson 36 | "But it isn't the only page like that" | The sand came with a heading and a hill before. Now that one sentence says why we go, and the scene starts in the next breath |
 | lesson 35 | "what that private business was" | The answer to the letter was going to be only in the picture. It is said aloud now, in the words the letter used |
 | lesson 5 | 15:14 to 15:19 | It is not touched. What leads up to it stops on the word "witness", and the first question of the film follows with nothing in between |
+
+## After the fourth fact-check (put in by the producer, 27 December 2026)
+The five open points of `factcheck.md` (119, 327, 357, 375 to 379, 396), A23 at 410 and 412. Two things go further than the checker asked: line 119 says the whole phrase aloud, because "without companions" is about backers and an ear cannot read the screen; and its second use at 348 is out, because there it stood as proof of something it does not prove. The soldier's one naming says "by the name he used in Egypt", so that the screen (Mahomed) and the front of his book (Finati) do not contradict each other. "An *Arab*," has a stress and a longer wait: without them the recogniser heard "an Arabic says".
