@@ -26,7 +26,7 @@ Inside, there's a slab of granite across the passage. They lever it up, until th
 > the light on the far side moves away. He stays where he is
 [tone=close gap=.9] The giant will write a book with all this in it, and that man won't get a *name*. {N49}
 [open who | who is holding that candle?]
-[gap=.7] Which is strange, because that same winter, it had happened to *him*. {N1}
+[gap=.7] Which is strange, because that same winter, it was the *giant's* name that got left out. {N1}
 [open why | he knew what it was like to be left out, so why won't he say who it was? unanswered]
 
 == Other people's names
@@ -42,16 +42,19 @@ Inside, there's a slab of granite across the passage. They lever it up, until th
 [gap=.7] If you've ever stood there while somebody else got thanked for your work, you'll know how *little*.
 > his face at last, over the top of the paper: we know his name now. TO READ: GIOVANNI BELZONI
 [rate=1.05] He's called Giovanni Belzoni, and he digs for the British consul, Henry Salt. {F2}
-> a great stone statue on ropes, going up a plank on to a boat. A label tied to it, in his own handwriting, TO READ: BRITISH MUSEUM? No gold
+> a great stone statue on ropes, going up a plank on to a boat. A label tied to it, in his own handwriting, TO READ: BRITISH MUSEUM. No question mark, because it is his hand and he had no doubt. No gold
 What he digs up belongs to Egypt, and he thinks that it's going to the British Museum. {N83}
 > one table, a plan of a house on it. On "gentleman", Salt, in a chair. On "architect", Belzoni, standing, with the pencil. TO READ: HENRY SALT, BRITISH CONSUL
 [rate=1.08] Salt says that it's like having a house built. He's only the gentleman who's paying. Belzoni's the architect, and the architect has always had the credit. {S4 S5}
 [gap=.7] Those two don't see it the same way.
 
 #T
+> the newspaper once more, the other people's names under his finger, too small to read. On "money", a plain purse, closed, is put down on top of them. The same purse comes back with Salt's letter. No coins, and nothing to read
+[rate=1.05] The people in the papers, Belzoni says, had only sent him the *money*. {N1 N3}
+
 == The temple in the sand
 > blinding daylight, a lot of sky. A slope of pale sand coming down a cliff to the Nile. Out of it, one stone head and shoulders, far bigger than the man who stands beside its ear. TO READ: ABU SIMBEL, EGYPT. THE SUMMER BEFORE
-[gap=.5] So look at what it takes to find something.
+[gap=.5] And before the pyramid, he'd taken on another place with no way *in*. {N89 N100}
 [rate=1.05] It's the summer before, far up the Nile, at Abu Simbel. There's a hill of sand, and a stone giant, buried in it up to his shoulders. {N90 E7}
 > his very big hand goes into the sand, where a door might be, and comes out with some, and the hole closes up. TO READ, as he says it: "like making a hole in the water"
 [rate=1.05] Belzoni thinks there's a temple under there, and that digging straight in is "like making a hole in the *water*." {N89 N105}
@@ -68,18 +71,19 @@ Salt writes to him that they won't find a way in. And he sends the *money*. {N89
 [turn - | the diggers go home with the money]
 > bare backs in a row, seen from the waist up, throwing sand behind them with both hands
 So they dig it out themselves, stripped to the waist, with their hands. {E6 K25}
-> each one is seen as he is named, from the side. The soldier is seen only from behind, thinner than the rest, and the picture gives him no more time than the others
-[rate=1.08] There's Belzoni, and the consul's secretary, and two captains of the Navy. There are two servants, and a soldier, and the crew of their boat, who want *paying* for it. {N92 N95 E6 K2}
-> a thermometer in a strip of shade. TO READ: 112 °F, and under it, 44 °C. Then a wooden bowl of grey boiled grain, and seven hands
-It's a hundred and twelve in the shade, and by the end, they're living on boiled grain. {K3 N99}
-> a long line of men in the early morning. A small slip of paper goes into each hand. TO READ, on every slip, in his handwriting: Belzoni. At night the slip goes back, and one small coin comes out
+> each one is seen as he is named, from the side, digging
+[rate=1.08] There's Belzoni, and the consul's secretary, and two captains of the Navy. {N92 E6 K2}
+> a thermometer in a strip of shade. TO READ: 112 °F, and under it, 44 °C. Then evening, and a wooden bowl of grey boiled grain on the sand, and seven hands going into it. Two of them are the servants'. The soldier is seen only from behind, thinner than the rest, and the picture gives him no more time than the others
+It's a hundred and twelve in the shade. Two servants dig with them, and a soldier, and by the end, they're living on boiled grain. {K3 N95 E6 K2 N99}
+> a long line of men in the early morning. A small slip of paper goes into each hand. TO READ, on every slip, in his handwriting: Belzoni. At night the slip goes back, and two small worn coins come out
 [rate=1.05] Some days, dozens of men still come. They each get a slip of paper with Belzoni's name on it, and at night, they swap it for their pay. {K13 K23}
-> two slips side by side in the big hand. On the second one the name is written by somebody else. TO READ: Belzoni, twice, in two hands. He looks from one to the other, and then up, at several men, who are each holding out another
-[gap=.7] Up here, his name's as good as money. And one night, some of the slips are *false*. {K13 K27}
+> one slip, large. TO READ: Belzoni. On "money", it goes into the big hand, and the two small coins are lying where it was: worn, with writing on them, and no head
+[gap=.7] Up here, his name's as good as *money*. {K13 K27}
 > sunset, red sand. A palm brushes, and there is an edge of cut stone, and then a corner. Every hand stops
 After three weeks, at sunset, they come to the corner of a *door*. {K4 N100}
 [turn + | there is a door where the consul said that there was none]
-[rate=1.05] The crew want their tip. They can have it, they're told, when everybody's *inside*. {K4}
+> the boat's crew, sand up to their elbows, all of them holding out a palm
+[rate=1.05] The crew of their boat dig for pay, and now they want a tip as well. They can have it, they're told, when everybody's *inside*. {N92 E6 K4}
 [open swords | will they get in, or get hurt?]
 [close sand]
 > dusk. A hole beside the corner, as wide as a man's shoulders, or not quite. Belzoni holds a candle to it, and the flame leans
@@ -206,18 +210,11 @@ They pull him out, with a bruise on his back. {N29}
 [turn - | he is caught, with nothing to show but a hole]
 > a churchman in black stoops at the hole, straightens up, and accepts a small cup. His face lights up for the cup. TO READ: THE ABBÉ DE FORBIN
 [rate=1.08] Down they come. One of them's the Abbé de Forbin, who gets less pleasure out of that hole than he does from a cup of *coffee*. {N32}
-[rate=1.08] After that, every European in Cairo knows what he's up to. {N33}
-> a good room, tall windows. A count in travelling clothes, his trunk by the door. Put CAIRO on the screen, small, and give it no weight
-[rate=1.05] At the Austrian consul's house, in Cairo, he runs into a French count, the Abbé's cousin, who's leaving the next day. {N71 N32 N72}
-> on "plan", the count draws a small pyramid in the air with one finger, and smiles. What he is asking for is a drawing on paper
-Do send me the plan, says the count, when you get *in*. {N71}
-[gap=.6] He isn't being kind. {N71}
-[tone=close gap=.9] Belzoni makes up his mind to *send* it. {N71}
-[open plan | will he ever get to send the count that plan?]
+[rate=1.08 gap=.7] After that, every European in Cairo knows what he's up to. {N33}
 
 == Next door
 > everything goes quiet but his footsteps. He stands with his back to his own heap of stones
-[tone=close] But Belzoni's been wrong, and he knows it. Those loose stones had only marked the break-in. {N34}
+[tone=close] And Belzoni's been wrong, and he knows it. Those loose stones had only marked the break-in. {N34}
 > he looks from his own pyramid to the other one. Then he is at the Great Pyramid, looking up at its entrance
 [tone=close gap=.8] The Great Pyramid's got a door, though. So he goes and looks at where it is. {N35 D4}
 > the camera backs away until we see it for ourselves: one line down from the point of the pyramid to the ground, and the entrance, well to one side of it. TO READ, on the line: THE MIDDLE
@@ -376,45 +373,25 @@ But he doesn't even trust his "own pen" with it. He brings a man out from Cairo 
 
 == Credit
 > the passage, daylight behind. A gentleman in shirtsleeves goes down on his stomach, and under the slab. TO READ: HENRY SALT. Small caption: AS SALT TELLS IT, from the next picture to the end of his letters
-[gap=.5] In April, here comes Salt, the man who was never told, crawling in under that slab on his belly, like everybody else. {S3 F5 F8 F26}
-> Salt's room. One table, one sheet of paper, one pen, two men standing. On the sheet, one line for each thing as it is said. TO READ: £500. Then a small drawing of one statue with a lion's head. Then a drawing of the long pale coffin from the Nile
-[rate=1.05] He and Belzoni make peace, on paper. Belzoni agrees to five hundred pounds, some antiquities, and a share in a coffin. {S8 S18 S19 S21}
+[gap=.5] In April, here comes the consul, Henry Salt, who was never told, crawling in under that slab on his belly, like everybody else. {S3 F5 F8 F26}
+> Salt's room. One table, one sheet of paper, one pen, two men standing. One line is written on the sheet, as it is said. TO READ: £500. The money is only ever that figure: no coins, no notes
+[rate=1.05] He and Belzoni make peace, on paper. Belzoni agrees to five hundred pounds. {S8 S18}
 > the contract stays on the table, too small to read, and nothing on it is crossed out. Beside it, Salt's own statement, written three years later. Four words in it light up. TO READ, large, and nothing else: "while in my employ"
-But what Belzoni minds about is the wording. Salt could put that he found it all "while in my *employ*." {S15}
-> the same page of Salt's statement. The four words go dark, and others light up. TO READ: "under my auspices and at my expense"
-He wants "under my auspices and at my expense." {S15}
-> two chairs. On "backer", Salt beside the other man, both standing. On "boss", Salt sitting, and Belzoni on his feet in front of the desk
-[gap=.7] The first one's a *boss*. The second one's only a backer. {S15 S17}
+But he won't let Salt write down that it was all found "while in my *employ*." {S15}
+> the four words go dark. Salt sitting at the desk, and Belzoni on his feet in front of it, like a man who has come for his wages. Then Salt gets up, and they stand side by side
+[gap=.7] He won't be anybody's hired *man*. {S15 S17}
 > TO READ: "of infinite importance"
-Salt says that he seemed to think it "of infinite importance." And he gets it. {S15 S16}
-[turn + | the wording matters more to him than the five hundred pounds, and he wins it]
+Salt says that he seemed to think it "of infinite importance." And he gets his way. {S15 S16}
 > the letter from the Nile again, "a little private business". Then the page of the London magazine. TO READ, as it is said: "chance had nothing to do with the discovery"
 [rate=1.05] Salt could easily have called the pyramid his own. But he tells London that "chance had nothing to do with the discovery." He gives it all to *Belzoni*. {Q13 S3}
-> another paper, darker ink, three years on. TO READ: "his noble discovery"
-[rate=1.05] Three years later, they've fallen out for good, and he still calls it "his noble discovery." {S6}
-[turn + | the boss he hid from gives him the credit, twice]
+[turn + | the boss he hid from gives him the credit]
 [close boss]
-> the newspaper of the first minute, the same two hands. The finger stops at once. TO READ, in our lettering: BELZONI. MENTIONED
-[rate=1.05] Back in that first summer, Belzoni's name does get into the papers. {R1}
-> the word beside it. TO READ: DEAD. Above the paper, his face, very much alive
-[gap=1.0] They say that he's *dead*. {R1}
-[turn - | in print at last, in the wrong column]
-> a press. His own book, new. TO READ, on its title page: G. BELZONI, and 1820
-[rate=1.08] He isn't. He writes a book, and he's been saving something up for that count. {N72}
-> his page, with a piece of a French newspaper printed on it. On "count", the man from the Austrian consul's house, in front of a pyramid that he is not inside
-[rate=1.08] There's a French newspaper in it, which says that the man who got into the pyramid was the *count*. {N72}
-> the count's own book. TO READ: 1819. A folded plan in it opens. The finger goes to the line of print about it, and stops
-[rate=1.05] But the count's own book is a year older, and there's a plan in it, and the name of the man who got in. {C1 N71}
-> TO READ, in that line of print: M. BELZONI
-[gap=.9] It's *Belzoni*. {C1}
-[turn + | the thief he printed had already given him the credit]
-[close plan]
 
 == The page about the slab
-> Salt's page and the count's book side by side, the same name lit on each. TO READ, twice: BELZONI
-[tone=close] The consul wrote his name down, and the count wrote his name down, and he'd complained about the pair of them. {Q13 C1 S5 N72}
-> his own book. Two names light up on the page, one after the other, and their owners' faces with them: the cup, the bone. TO READ: ABBÉ DE FORBIN. PIERI
-[gap=.6] And Belzoni can give a name when he wants to. The man who liked the coffee gets his in the book. So does the clerk who found the bone. {N32 N65}
+> Salt's page in the magazine, by itself on the table, one word lit. TO READ: BELZONI
+[tone=close] Salt wrote his name down, and he'd *complained* about Salt. {Q13 S5}
+> his own book is put down beside it, new. TO READ, on its title page: G. BELZONI, and 1820. It opens, and two names light up, one after the other, and their owners' faces with them: the cup, the bone. TO READ: ABBÉ DE FORBIN. PIERI
+[gap=.6] And Belzoni can give a name when he wants to. In his own book, the man who liked the coffee gets his. So does the clerk who found the bone. {N32 N65}
 > the pages turn, slowly, the sound of the first minute. They stop at the slab
 [tone=close gap=.8] So you turn to the page about the slab, and the man who went in ahead of him. {N49}
 > the line on the page, in his own type. The words light up as they are said, and the rest of the page is dark. TO READ: An Arab then entered with a candle
@@ -437,18 +414,22 @@ Salt says that he seemed to think it "of infinite importance." And he gets it. {
 [tone=close gap=.9] *We*. | Nobody goes first. {N94}
 > three men with their faces lit, from the night with the candles. TO READ, under them: MR BEECHEY. CAPTAIN IRBY. CAPTAIN MANGLES. "GREAT CREDIT"
 The secretary and the two captains are thanked, by name. {N98}
-> first, an earlier page, one line lit. TO READ: Mahomed, a soldier sent to us by Mr. Salt. We never say that name aloud. Then the list in the book, a finger going down it. One of the paper slips lies on the page, with Belzoni's name on it. TO READ, as the finger passes: two servants. three boys. The finger gets to the end, and there is nothing more
-Belzoni names the soldier once, when they set off. The list of diggers has "two servants" in it, and three boys, and no *soldier*. {N95 N97}
+> an earlier page of the book, one line lit. TO READ: Mahomed, a soldier sent to us by Mr. Salt. The voice never says that name
+The soldier's in the book once, when they set off, by the name he used in Egypt. {N95 E17}
+> one of the paper slips, lying on the page. TO READ: Belzoni. More of them come down round it, all the same
+[rate=1.05] At the temple, Belzoni had handed out his own name by the dozen, on slips of paper. {K13 K23}
+> the slips are brushed off the page, and the list is under them, a finger going down it. TO READ, as the finger passes: two servants. three boys. The finger gets to the end, and there is nothing more
+But his list of diggers has "two servants," and three boys, and no *soldier*. {N97}
 [turn - | it is not one page, it is two]
 > the captain's letter, the same neat hand. TO READ: the janissary
 [rate=1.05] The captain's letter only says "the janissary," which is a kind of guard. {K8 K12}
 > an older man, from behind, talking, with his hands. Another man, at a small table, writing as fast as he can. A pile of thin copy-books
 [rate=1.05] But nine years later, the soldier tells his whole life, out loud, and somebody else writes it *down*. {E11 E12}
 > he turns round. A lean brown face, with a turban, amused. It is the first time that we have seen it. TO READ: GIOVANNI FINATI
-[gap=.9] He's called *Finati*. {E1 E11}
+[gap=.9] His real name's *Finati*. {E1 E11 E17}
 [turn + | somebody who was left out gets written down after all]
-> a sailing ship off a flat coast, no wind in the sails. On deck, Finati, and an Englishwoman looking at the shore. TO READ: MARCH 1818
-[rate=1.05] And he isn't the man with the candle. When they lifted that slab, he was on his way to Palestine, with Belzoni's *wife*. {E10 M2}
+> a sailing ship off a flat coast, no wind in the sails. On deck, Finati, looking at the shore. TO READ: MARCH 1818
+[rate=1.05] And he isn't the man with the candle. When they lifted that slab, he was on his way to *Palestine*. {E10}
 [close why]
 #T
 
@@ -469,16 +450,10 @@ Belzoni names the soldier once, when they set off. The list of diggers has "two 
 [close names]
 > the copyist's sheet, on paper, by itself, the pen lying on it
 [tone=close gap=.6] If you want the stone-cutter's name now, you have to get it from the copy that Belzoni had made. {N61 V2 V4}
-[hold 1.5]
-> West Africa. Wind in dry grass. A board under a tree, a fence round it. TO READ: WEST AFRICA, 1823, and on the board, G. BELZONI
-[tone=close] He never knew that. He'd died years before, in West Africa. There was a board over his grave, with his name on it. {M4 M6}
-[tone=close gap=.9] Any European who came by was asked to clear the ground, and mend the fence. {M5}
-[hold 1]
 
 == The other book
 > a second book is put down on the table beside Belzoni's, hard. TO READ: LONDON, 1836
-[rate=1.05] So that's the pyramid, the way that Belzoni wrote it down. {N73}
-[rate=1.08] But in eighteen thirty-six, there's another book, by a man that he never *names*. {A9 N73}
+[rate=1.08] But there's another book, by a man that Belzoni never *names*. {A9 N73}
 > a night road by the Nile, two donkeys, going fast. One rider is enormous, and his feet nearly touch the ground. The other is seen from behind. TO READ, in Belzoni's type: the Greek servant
 [rate=1.08] The two of them once rode for five and a half days, and Belzoni slept eleven hours of it. In Belzoni's book, he's "the Greek servant." {N85 N86 A15}
 #T
@@ -507,21 +482,24 @@ Tell him, says Belzoni, that I'm one of the consul's "most intimate *friends*." 
 > three men go under the slab, one after another, seen from behind. The first is only two feet. The third is Belzoni, and he only just fits. TO READ, over them: 1, 2, 3
 [gap=1.0] Which makes Belzoni *third*. {A9 A10}
 [turn - | another book says that he was not there, and not second either]
-> the count, the Austrian consul's room: the same frame as before. This time the small caption CAIRO is what we look at, and it grows
-[tone=close gap=.6] You already know something that helps Athanasi. The count made that joke about the plan in *Cairo*. {N71}
-[tone=close] The count was leaving the next day, and by Belzoni's own book, the door was only a few days after that. {N71}
-> the two books, and a date over each. TO READ: 1818. 1836. Under the first, Belzoni's board in the grass
-[rate=1.05] But Athanasi's writing eighteen years later, to win back his dead master's honours, when Belzoni can't answer. {A11 A12 M4}
+> the empty place from noon again. A page of Belzoni's own book is laid beside it, two words lit. TO READ: at Cairo
+[tone=close gap=.6] And Belzoni's own book does have him in *Cairo*, in the middle of the dig, a few days before the door. {N71}
+> the two books, and a date over each. TO READ: 1818. 1836
+[rate=1.05] But Athanasi writes this eighteen years later, to win the credit back for Salt. {A11 A12}
+> Salt's chair, from the table with the house plan on it, and nobody in it. On "Belzoni", for one second, a board under a tree, and dry grass blowing. TO READ: WEST AFRICA, 1823, and on the board, G. BELZONI. It is the only time that we see it
+Salt's dead by then. So is Belzoni, and he can't *answer*. {S12 M4 M6}
 > the rough hole, in Belzoni's book, and in Salt's letter. In Athanasi's book, a blank page
-[rate=1.05] He never mentions the break-in, and even his own master does. {A13 Q19}
+[rate=1.05] Athanasi never mentions the break-in, and even Salt does. {A13 Q19}
 > a hole in the rock at Thebes. Athanasi, bare to the waist, and a workman go in together. We see the workman's back. Belzoni waits outside. It looks very like the slab
 [rate=1.05] And he tells nearly the same story about a king's tomb. The way in's too small, so he undresses, and goes in first, with a workman. Belzoni says that he went in there *himself*. {A21 N102}
 > the two books, open at the two stories, and the same small gap drawn on both
 [gap=.9] So either Belzoni leaves out the smaller man every time, | or Athanasi's got one story, and he tells it *twice*. {A21 N102}
 > Salt's page. TO READ: "chance had nothing to do with the discovery". It is laid on Athanasi's book, and covers it
-On who found the door, his own master's against him. {Q13 S6 D4}
+On who found the door, Salt himself is against him. {Q13 S6 D4}
 > noon again, and the empty place. We do not fill it
 [tone=close gap=.8] But where Belzoni was standing at noon, | *we* can't settle. {A5 N41}
+> Athanasi's book, shut, by itself on the table. The light of one candle on it, and the hand that holds the candle is outside the frame
+[gap=.7] And on who had the candle, Athanasi's our only witness. {A6 N49 N73}
 [turn + | the find was his, even by his enemy's own master]
 [close trust]
 > the Italian traveller, at noon, his bag at his feet, looking
