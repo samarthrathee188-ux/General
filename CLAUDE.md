@@ -20,7 +20,7 @@ This file is the handover. Read the linked docs before acting on anything here.
   Diamond Mine That Fooled Tiffany" (`SCG-EwoxuCE`). The De Beers film (`01`) was
   built and rejected by the owner.
 - **Film two: `scripts/04-mariana-trench/`**, the 1960 dive to the deepest place on
-  Earth. **Second cut, 12:06, finished on 25 December 2026** and with the owner to watch and upload; never upload the first cut (11:48). It beat Alcatraz 90 to 61 on an English-only test (`docs/growth-playbook.md`).
+  Earth. **Live** (`Pd-xqSzNDd8`, second cut, 12:06; confirmed 27 December 2026). It beat Alcatraz 90 to 61 on an English-only test (`docs/growth-playbook.md`).
   Lines marked LEAD in its `sources.md` must be confirmed before they are spoken.
   `scripts/03-mona-lisa/` is parked; its production prompt shows the agent's output.
 - Nothing is monetised yet. YPP needs 1,000 subscribers and 8,000 watch hours
@@ -215,6 +215,7 @@ in four parallel parts it takes two and a half minutes. `KOKORO_DIR=<voices fold
   OmniVoice weights are CC-BY-NC per its own README, and a monetised channel is
   commercial use. The AGPL code is not the constraint; the model weights are.
   Revisit only if the Model Manager offers a commercially-licensed voice.
+- **A film that is live is finished** (the owner, 27 Dec 2026). Its mistakes become lessons for the next one; it is not repaired or uploaded again.
 - Captions come from the script, never from transcribing our own narration.
 - Channel name, handle, palette and logo are final.
 
