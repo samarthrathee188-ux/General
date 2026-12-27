@@ -1,70 +1,111 @@
 # Writer's notes: the pyramid with no way in
 
-Never spoken. Script: 2,674 words. Our narrator speaks it in 14:53 (a table read of the whole script, 893 seconds, 27 December 2026). The big turn is at 61%. Times below are the checker's, and run within ten seconds of the voice.
+Never spoken. **Second draft,** 27 December 2026: 3,603 words. Our narrator speaks it in **19:52** (a table read of the whole script, 1,192.6 seconds). The big turn is at 11:40, which is 59%. All times below are the voice's own. The first draft is `drafts/30420991a764.md`.
+
+**To take the temple out:** the script has pairs of lines that say only `#T`, and lines that begin with `#W`. The command stands at the top of `script.md`. I ran it: the short film is about 16:40 on the checker's clock, its big turn is at 55%, its signs never run three the same way, and it passes every check. (Run from another folder, `scriptcheck` also says that it repeats an earlier film. That film is this one.)
 
 ## Openings
 
 | | The opening | Why it wins or loses |
 |---|---|---|
 | 1, a thing: a ride for sixpence. **Picked** | "Before he opened a pyramid, he used to be one. It's eighteen oh three, at a fair in London, and for sixpence, he'll carry you round the booth. There are two people on his shoulders, and one in his arms, and a tall skeleton of a man hanging on to his back. The showman calls it a pyramid." | The word from the title is in the first sentence, with a joke that needs an answer. It is daylight, a crowd and a body, which no pyramid film on the shelf has. It plants the sixpence and the thin man, and both come back in the last minute |
-| 2, the first line of Lead 1 | "They've got the stone up. The gap underneath is big enough for a man. It isn't big enough for the man who found the door. He's six foot six, he's been digging for three weeks, and one of his own workmen has just picked up the candle, got down on his stomach, and gone in ahead of him." | The strongest rival. It loses because films one and two both opened on a later moment and went back, and because it is a dark passage again. Its picture and its point are kept, at 0:20 to 0:44, where they arrive as a turn |
-| 3, a sentence somebody said | "\"An Arab then entered with a candle.\" That's seven words, and it's nearly all that Giovanni Belzoni has to say about the first man into his pyramid. He gives us the name of the man who came for coffee. He gives us the name of the clerk who found a bone. This man, he leaves out." | It spends the page that hurts at 11:55 before we like the man who wrote it. It also accuses him in the first ten seconds, and the film never does |
+| 2, the first line of Lead 1 | "They've got the stone up. The gap underneath is big enough for a man. It isn't big enough for the man who found the door. He's six foot six, he's been digging for three weeks, and one of his own workmen has just picked up the candle, got down on his stomach, and gone in ahead of him." | The strongest rival. It loses because films one and two both opened on a later moment and went back, and because it is a dark passage again. Its picture and its point are kept, at 0:21 to 0:44, where they arrive as a turn |
+| 3, a sentence somebody said | "\"An Arab then entered with a candle.\" That's seven words, and it's nearly all that Giovanni Belzoni has to say about the first man into his pyramid. He gives us the name of the man who came for coffee. He gives us the name of the clerk who found a bone. This man, he leaves out." | It spends the page that hurts at 14:56 before we like the man who wrote it. It also accuses him in the first ten seconds, and the film never does |
 | 4, a wrong belief | "You'd think that the first man into a pyramid would be the one whose name's on the wall. There's a name on the wall of this one, and a date, and it's there in a photograph. He wasn't the first man in. He wasn't even the first man in that week. He couldn't fit." | It argues before it shows, and it gives away the wall. The first line is about somebody in general, so there is nobody to follow |
 | 5, a choice | "The boat's ready, and the man he works for is waiting, up the Nile, for him and his tools. He can get on it. Or he can let it go without him, write a note about \"a little private business,\" and spend his last two hundred pounds looking for a door that nobody's ever seen." | A real choice with something to lose, but it takes three lines to say what the film is about, and nobody who clicked on a man too big for a door has met him yet |
 | 6, a place | "There's somebody on top of the Great Pyramid with a pistol. He fires it, and a long way down, by the pyramid next door, another little puff of smoke goes up. That's how Cairo finds out what Giovanni Belzoni's been doing, and all that he's got to show for it is a hole." | The funniest picture, in full sun. It makes you ask what he was up to, and not who got in before him, so it opens the wrong question |
 
+**The first line of the new chapter** was "So what does it take, to find a thing like that?", which asks and then answers itself, and then "So take the summer before", which leaves the newspapers behind. It is now "So look at what it takes to find something." It is the answer to "somebody else got thanked for your work".
+
 ## Passes
 
-"Before" is an earlier draft. "After" is the script as it stands.
+All from the second draft. "Before" is how the new line first stood. "After" is the script. The passes of the first draft are in git, `2797f5f`.
 
 | Pass | One line before | The same line after |
 |---|---|---|
-| (a) clear | "Belzoni's been on his pay all this time. He could easily have called it his own." A listener hears that Belzoni could have | "Salt's been paying Belzoni all this time. He could easily have called it his own." |
-| (b) so what | "The Greek writer Herodotus had measured it himself, and he said that there was nothing underneath it." Then the French, then the learned gentlemen who smile at a man with no Latin. Three lines of history in the second minute | Herodotus and the Latin are out. "The French brought a whole crowd of scholars to look for a way in, and never found one." |
-| (c) concrete | "So he goes and looks at the pyramid that's already got a door. And it isn't in the middle." The listener has to work out which pyramid, and what "it" is | "The Great Pyramid's got a door, though. So he goes and looks at where it is." Then nearly a second of nothing, then "It isn't in the middle." |
-| (d) feeling | "Which is strange, because that same winter, he'd found out exactly how that feels." It names a feeling | "Which is strange, because that same winter, it had happened to *him*." |
-| (e) ear | "They go down a shaft, on a rope. There are crystals all over the walls, and some of them hang like ropes, and some are like "the skin of a white lamb."" Two ropes in one breath. (N52 calls the crystals salt. The line does not, because the listener has a man called Salt) | "They go down a shaft on a rope. The walls are covered in crystals, and in some places, it's like "the skin of a white lamb."" |
-| (f) the page, once more | "They get it up off the floor." But he found it eight inches off the floor already (N45, Q18). And "he sits in the shade of the second pyramid", where N5 says the shade of a stone | "They lever it up, until there's room for a man to crawl under." And "in the shade of a stone, by the second pyramid" |
+| (a) clear | "Go back to last summer, and the hole in the sand." We are in a book of 1820 by then, and last summer is another summer | "Go back to the temple, and the hole in the sand." |
+| (b) so what | "In the other one, Athanasi wants his master's honours back. And he tells you who was third, and who was second, and who was first." The honours were said a minute earlier | "In the other one, Athanasi tells you who was third, and who was second, and who was first." |
+| (c) concrete | "But that isn't the part that he minds about. It's four words, about who he was when he found it all." | "But what Belzoni minds about is the wording. Salt could put that he found it all "while in my employ."" The listener hears the pen, and not a remark about identity |
+| (d) feeling | After the toad: "So there was a way in, and Belzoni was right about it, and Salt was wrong. And now it's winter, and he's back in Cairo." It explained the chapter while people were still laughing | "So Salt was wrong about that door. And now it's winter again, in Cairo." |
+| (e) ear | "So up here, his name's as good as money." "So everybody's shouting." "So in they go, all of them." Three of six lines in the chapter that began with "So" | "Up here, his name's as good as money." "Now everybody's shouting." "In they go, all of them." The two that join the chapter to its neighbours keep theirs |
+| (f) the page, once more | "The captain says so, too", straight after "the first one in there, he thinks". The captain never says first (K9) | "It's in the captain's letter, too. The man had "squeezed himself through the hole," while they were arguing." |
 
-**The minute where I would have left** was the second. The first draft took a minute and forty seconds from the newspaper to his idea, all of it background. It now takes a minute and eighteen, and Herodotus and the men who smile are gone.
-**The second** was the twelfth: Salt, the newspapers and the count. It ran for fifty-seven seconds, with a refused bill in it. It is forty-eight now, and each of the three does one thing.
+**The minute where I would have left** was the eighteenth, the case for and against Athanasi. The joke in the deputy's room now comes first, and is told as it happened, with both men talking. The king's tomb is one story with one man in it, and no longer "a small man" whom nobody could place.
 
-**What the table read found.** "Who's a count, and who's leaving" was heard as "whose account". The line now says "a French count, the Abbé's cousin, who's leaving the next day." For `say.json`, when the voice is made: Argian came out as "Arjun", Magnoon as "Magnum", piastre as "piester", and Pieri, Cephrenes and Forbin were near misses. Argian matters most: it is the word the film has been waiting for, at 14:33.
+## Corrections
+
+Every point of `factcheck.md`, by its line in the first draft. All 38 are made.
+
+| Line | What was done |
+|---|---|
+| 93 | The arm and the stick are both the workman's (Q4). Belzoni is only coming across the stones |
+| 319 | March 1833, and he "can't read" it. He is not said to have looked for it |
+| 320 | "In eighteen thirty-seven" |
+| 337 | "never *names*", and then "the Greek servant" |
+| 59 | The caption goes up at 5:00, with the tent, and comes down for everybody else. AS SALT TELLS IT stands over the letter from the Nile |
+| 216 | Red granite |
+| 222 | A pit in the rock, roof beams, and then the pyramid on top |
+| 261, 322 | His line on the left, the Arabic on the right, both times |
+| 4 | RECONSTRUCTION is the first rule at the top. The bare feet, the reed pen and the pacing are gone from the notes |
+| 43 | One great temple stone, on the east side |
+| 100 | The page of the count's book where the sheet is copied |
+| 298 | The finger goes to the line of print about the plan |
+| 23 | "a book with all this in it" |
+| 31 | "he says" |
+| 39 | "he thinks that it's going to the British Museum" (N83) |
+| 42 | "Those two don't see it the same way" |
+| 45 | "no European can tell him" |
+| 47 | They had scholars here, and they looked |
+| 86 | "A lot of the outside". The picture keeps its smooth cap |
+| 146 | "about thirty feet from the first place, there are the same marks". The researcher's wording, not the table's |
+| 155 | He has come out to see the pyramids |
+| 181 | One small gap, and one small hole in the picture |
+| 200 | "Belzoni's *book*" |
+| 241 | "His name was Mohammed" |
+| 243 | "it doesn't say" |
+| 249 | "really *was* here before him". It lands better than "first" did, because "first" is wanted at 19:17 |
+| 288 | "fallen out for good" |
+| 306 | "he'd complained about the pair of them" |
+| 307 | "can give a name when he wants to" |
+| 313 | "and not found his own name" |
+| 321 | "Neither of them" |
+| 330 | A board, by M6, as the plan has it. The request to Europeans stands in a sentence of its own, since only M5 has it |
+| 353 | "even his own master does" (Q19) |
+| 355 | "On who found the door, his own master's against him", and the north side at 17:39 |
+| 356 | "*we* can't settle" |
+| 368, 369 | No reason is given for writing the name down. He tells who was third, second and first |
+| against us, 1 | The rooms, at 19:33 (A7) |
+| against us, 2 | The scrawled names, at 15:59 (J3) |
 
 **Where I left the plan**
-- **"Robbers" is never said.** N27 has "a forced passage, executed by some powerful hand". No row says who they were or what they wanted, except to reach the middle. The ear gets "the break-in".
-- **The pins.** The plan says that they dropped into hot resin. P4 has the pins going in hot. The line says only that they "stuck there for good".
-- **He does not "tell nobody".** N15 says it of the day he looked at the stones, but the book goes on to say that he told one merchant (line 8656). So: "He tells Cairo that he's off to look at a mountain."
-- **Out, to keep the second minute and the last five short:** Herodotus (H1), the learned gentlemen (N11), "two feet out" (N39), the bill that Salt offered to pay (N70), the duke's son (G1), and Dr Richardson as a person. His evidence is still behind "nobody backs him" (D4).
-- **The big turn is at 61%, not 67%.** Everything before it is quicker than the plan asked for, by half a minute. The part after it is longer, by a little over a minute. About twenty seconds of that is the other book, which has to be fair to both men. The rest is spread over the pen, the page about the slab, and the two walls. If it has to be shorter, take out the newspapers that say he is dead (11:10 to 11:17) first, as the plan says.
-- **The big idea is never said as a sentence.** It is in three places where something proves it: the copy at 12:37, "you can't put a man third, unless you say who was first" at 14:27, and the last two words of the film.
+- **The magazine that prints the temple as Belzoni's (Q20) and "he bears no grudge" (E14) are out.** The plan names them as the first to go if 15:14 to 15:59 feels like a list. It did.
+- **"Salt's been paying Belzoni all this time"** (line 285) went, because the contract now says it better. Its second half joined the next line.
+- **The two servants are told in the present, as talk.** Only the words in quotation marks are on the page (A18, A19). The caption over them is AS ATHANASI TELLS IT.
+- **Finati and Athanasi have only their surnames in the voice.** Belzoni has his first name once, at 1:04. All three have theirs on the screen.
 
-**Facts I wanted and wrote around**
-- The men were given a day's rest, and he used it to go and look at the Great Pyramid. It is in the book (line 8848) and has no row.
-- Stones had been pulled out of the room itself "evidently by some one in search of treasure" (line 9009). No row. It is the only support I found for robbers, and it would let the film say more at 9:08.
-- What the workmen, or Argian himself, said about any of it. Nobody wrote it down, and the film says so.
+**If it has to be shorter:** the grave (16:38 to 16:52) is fourteen seconds, and the plan cuts it first. The pace is 949 letters a minute, and 950 is the most the checker lets through, so make room by cutting words and never by speaking faster.
 
-**For the fact-checker: four half sentences that stand in the lines a row cites, but not in the words of the row.** I read each one in the book's own text file.
-- N40: the first granite block was "inclining downward at the same angle as the passage into the first pyramid, and pointing towards the centre" (line 8918). Used at 5:47.
-- N54: he expected the coffin "in the same situation as that in the first pyramid" (line 9006). Used at 7:52.
-- N16: the deputy was told that there was "no cultivated land" there (line 8644). Used at 2:37.
-- N29: they "had some difficulty in getting him out" (line 8811). Used at 4:07.
+**For `say.json`, when the voice is made.** The recogniser took 205 of 233 lines word for word. **Finati** came out as "fine naughty" and **Argian** as "Arjun", and both are names that the film has been waiting for. Then Magnoon ("Magnum"), piastre ("piester"), Pieri, Cephrenes, Forbin.
+
+**Rows I would still like**
+- The sand running back. It is only in a picture note (1:46). Belzoni says it: "if the sand were taken from the centre, that from the sides would continually run" (about line 7067).
+- What anybody in 1818 understood by "under my auspices". "The first one's a boss. The second one's only a backer" is our gloss on S15.
 
 ## Rules used
 
 | skill or rule | where | what it changed |
 |---|---|---|
-| viral-hooks | 0:00 to 0:44, the first chapter | Its DELAY test cut the ride. "And off he goes, round the ring, with the lot of them on top of him, 'in the form of a pyramid'" became "The showman calls it a pyramid." The opening went from fifty seconds to forty-four, and the man who does not fit arrives four seconds sooner |
-| spoken-script | 8:13, "The coffin's too wide." | It read "It's too wide", straight after a sentence that ended on the passage, so the ear heard that the passage was too wide. It now names the thing again |
-| copy-editing | 0:44 to 2:02 | The so-what sweep asked what each line of the second minute was for. Herodotus and the men who smile only said "it was hard" twice more, so both went, and £20,000 now runs straight into "less than two hundred" |
-| line-editor | the whole film; "He's found the thing of his life" at 9:18 | Reading for habits, I found 25 lines out of 180 that opened with "So", and 27 with "and he" inside them. There are 10 and 15 now. "So he's found the thing of his life" is one that lost its first word |
-| ai-slop-detector | 14:02, "So nobody backs him about whose idea it was." | Pattern S-05: it was "So whose idea was it? Nobody backs Athanasi on that. And where was Belzoni standing at noon? Nobody can settle it." Two questions that answered themselves are now two plain sentences |
-| rule 10 | 3:50 to 4:06, the stone (N29) | In the book, and in our row, the fall and the rescue are one sentence. Here the stone comes down, we hear that a man was sitting under it, three seconds go by with no voice, and only then do we learn where it stopped |
-| rule 15 | 9:53, the date on the wall (G8) | It said that by his own account he did not get in "until the day after". The row says at the earliest, which is worse for him, so the line now says that as well |
-| rule 17 | 11:42, "And Belzoni's good about names himself." | It said "he", one line after the consul and the count. The name now stands there, and at 4:21, 5:01 and 9:13, where "he" could also have been somebody else |
-| rule 18 | 14:24, "to put Belzoni in his place" | It read "The other book was written to put Belzoni third", which used up the word one line too soon. Now "third" waits for the next line, the one that turns on it, and that line ends on "first" |
-| lesson 5 | 14:12, "But they agree about who was first." | It read "But they both know who was first." The ending has to stand on the one thing that nobody disputes, and what the two books do is agree, so that is now the word, right after the first question is asked again |
-| lesson 8 | 1:04 to 1:48 | The first draft brought five lots of people into the second minute. Herodotus and the learned gentlemen are out. Salt stays, because he comes in as the other side of a quarrel that is already going on |
-| lesson 24 | 4:46, "in Cairo" | The line began "And in Cairo, at the Austrian consul's house", which put the clue first in the sentence. It now sits in the middle, "At the Austrian consul's house, in Cairo", so nobody notices it until 13:35 |
-| lesson 26 | 1:32 to 1:51 | Belzoni's own word for the pyramid is "that enormous mass" (N5). The script leaves the adjective in his book and shows what others do about the thing: scholars go home, and some Europeans want £20,000 and explosions |
-| lesson 15 | 5:37, "Magnoon." and "It means madman." | This is where it does not quite fit: a whispered word needs to stand alone. The two are kept side by side, straight after a long line, so that the voice still speaks them as one passage. The recogniser listened to all 180 lines and took 162 word for word |
+| viral-hooks | 1:24, "So look at what it takes to find something." | Its CONFUSION test caught the jump: a viewer who came for a pyramid was handed another place and another year with no reason. The line now takes up the quarrel over credit, and the place and the year wait for the next one |
+| spoken-script | 13:49, "The first one's a boss. The second one's only a backer." | The plan gives two old phrases, one after the other, which the eye can compare and the ear cannot. A plain sentence now says what the difference is, while they are still in the ear |
+| copy-editing | 1:35 to 4:01 | The so-what sweep went through the temple four times, because the whole film first read at 20:16. "He's already given it six days, and he never got to a door" is "He's dug for six days already, and got nowhere", and most of the lines after it lost a clause in the same way |
+| line-editor | 2:28, 3:10 and 3:42 | Reading for habits, "So" had come back: 17 lines began with it, six of them in the temple. There are 14 now, and the ones that stay join two scenes |
+| ai-slop-detector | 3:57, after the toad | Pattern S-21, telling the listener how to take it: "Belzoni was right about it, and Salt was wrong" sat on top of the joke. Half of it is left |
+| rule 10 | 2:37 to 3:12 | In the plan's own beat the crew come up the slope for their pay, and the tip stands only in its table of turns. Here they are promised it "when everybody's inside" while the door is still shut, so when the swords come it can go either way |
+| rule 15 | 18:23 to 18:42, A21 and N102 | "Either Belzoni leaves out the smaller man every time, or Athanasi's got one story, and he tells it twice" is said fifty seconds before the ending that it could spoil. The first draft did not know the king's tomb |
+| rule 17 | 13:40 and 18:23 | "He minds about the wording" came after a sentence about Salt and Belzoni both, so it is Belzoni by name now. "A small man" at the king's tomb is "he", straight after Athanasi |
+| rule 18 | 3:55 and 17:32 | Each of the two best jokes keeps its word for the end: "It's a toad", and "two servants". On the page the second one runs on, "of the Consul-General of Great Britain", so the line turns it round |
+| lesson 5 | 19:02 to the end | The last minute collected the sixpence, the thin man and the candle. It now also lets the two books differ, with "all the rooms", before it joins them, so the one thing nobody disputes is only who was first |
+| lesson 22 | 6:14 to 6:57 | The caption AS BELZONI TELLS IT used to stand over the news sheet, as if he knew of it. It comes down there now, so the viewer sees that this is something he has not been told |
+| lesson 25 | 1:24 to 4:01 | The plan has six beats in one run of story. Each now closes on a line of its own before the next begins: the money, the treasure, a corner of a door, the pistols, a man going in, a toad |
+| lesson 26 | 3:42, "with their heads against the roof" | The plan and the page give the size of the great hall as thirty feet. The feet are on the screen, and the ear gets what the statues are doing with the roof |
+| lesson 15 | 8:15, "Magnoon" | It still does not quite fit: a whispered word has to stand alone. It is spoken in one breath with the line before it |
