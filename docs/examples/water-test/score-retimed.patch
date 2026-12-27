@@ -1,0 +1,16 @@
+--- a/scripts/04-mariana-trench/film/score.py
++++ b/scripts/04-mariana-trench/film/score.py
+@@ -173,8 +173,11 @@
+         groove(a, z, (62, 69, 74, 69, 60, 67, 72, 67, 58, 65, 70, 65, 57, 64, 69, 64), .27, g=.105, d=.6); pads(a, z, (46, 53, 62), .05, 900); bubbles(a, z, 40, .035); sk, dr = by("shot"), by("drop"); shot(sk["a"], sk["a"] + 2.0, .09); shot(dr["a"] + .3, dr["a"] + 1.7, .12); [add(mus, bell(n, 2.5), dr["a"] + .9 + k * .24, .05, .3) for k, n in enumerate((74, 78, 81, 86))]
+         [click(l_, .12, 1700) for l_ in (at(by("sink", 1), .13), at(by("sink", 1), .72))]
+     elif st == "deck" and not b.get("wet"):
+-        sea(a, z, .10); f, t, w = by("fuse"), by("throw"), by("wait"); groove(a, t["t0"] + 1.1, (38, None, 45, 50, 38, None, 44, 50), .28, g=.13); q = T_(t["t0"] + .9 - f["a"] - 1); add(fx, norm(filt(noise(len(q)), 2600, 9500)) * (.7 + .3 * np.sin(q * 40)) * fade(q, len(q) / SR, .1, .1), f["a"] + 1, .05)
+-        whoosh(t["t0"] + 1.25, .6, .16, 300, 2200); u = t["t0"] + 1.15 + 1.62; q = T_(.7); add(fx, norm(filt(noise(len(q)), 300, 4000)) * np.exp(-q * 9), u, .10, .3); u = t["t0"] + 1.15 + 2.65; bang(u, .55, 1); q = T_(2.6); add(fx, norm(filt(noise(len(q)), 150, 3800)) * np.exp(-q * 1.7) * np.minimum(q / .05, 1), u, .24, .3)
++        sea(a, z, .10); f, t, w = by("fuse"), by("throw"), by("wait"); c = t["caps"]; lit, rel = c[1][0] + .78, c[2][0] + .16; hit, boom = rel + 1.44, c[3][0] + .02
++        groove(a, boom - .55, (38, None, 45, 50, 38, None, 44, 50), .28, g=.12); q = T_(.45); add(fx, norm(filt(noise(len(q)), 1800, 9000)) * np.minimum(q / .02, 1) * np.exp(-q * 7), c[1][0] + .12, .10, .2)
++        q = T_(hit - lit); add(fx, norm(filt(noise(len(q)), 2600, 9500) * (1 + 1.6 * (rg.random(len(q)) < .0025))) * (.7 + .3 * np.sin(q * 43 + 3 * np.sin(q * 9))) * np.minimum(q / .04, 1) * (1 - .75 * np.clip((q - (rel - lit)) / 1.2, 0, 1)), lit, .085, .15)
++        whoosh(rel, .55, .17, 300, 2400); q = T_(.9); add(fx, norm(filt(noise(len(q)), 250, 4200)) * np.minimum(q / .008, 1) * np.exp(-q * 6), hit, .13, .1)
++        bang(boom, .85, 1); add(fx, low(29, 2.6, .8), boom, .9); q = T_(3.2); add(fx, norm(filt(noise(len(q)), 90, 1500)) * np.minimum(q / .06, 1) * np.exp(-q * 2.1), boom + .02, .42, -.1); add(fx, norm(filt(noise(len(q)), 900, 9000) * (.6 + .4 * np.sin(q * 31) * rg.random(len(q)))) * np.minimum(q / .5, 1) * np.exp(-np.maximum(0, q - 1.1) * 1.5), boom + .15, .26, .15)
+         [click(w["t0"] + .1 + k * .5, .13, 2100) for k in range(int((w["t1"] - w["t0"]) / .5))]; [click(by("wait", 1)["t0"] + .1 + k * .5, .08, 2100) for k in range(int((z - by("wait", 1)["t0"]) / .5))]; swell(t["t0"] + 4.2, z - t["t0"] - 4.0, 38, .09, 420)
+     elif st == "deck":                                         # out, wet, alive, and a long way from anybody
+         sea(a, z, .11); pads(a, z, (50, 57, 62, 66), .075, 1300); [add(fx, tock(2600, .03), by("teeth")["t0"] + .3 + k * .075, .035 * (k % 9 < 6), .2) for k in range(int((by("float")["t0"] - a) / .075) - 6)]; [add(mus, piano(n, 4.5), by("float")["t0"] + .3 + k * 1.05, .12, .2 * (-1) ** k) for k, n in enumerate((62, 66, 69, 64, 62, 57))]

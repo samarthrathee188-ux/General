@@ -84,6 +84,18 @@ The old beat was three men standing in a road for twelve seconds. The new one is
 **People had no material.** `cast.js` never said what skin and cloth were, so every figure was dressed as rough stone. Fixed for all later films. Use `felt` for hats and anything lit from behind, `wool` for cloth at arm's length: a deep weave sparkles there.
 **Night needs more light than you think.** The first build failed `framecheck.py` on every frame and looked muddy small. After brightening, only the money shot passes on every number; the walk-off misses by a little, the fog of the first shot and the covered lamp by more. The covered lamp is meant to be dark; the first shot could still be better.
 
-## 11. What nobody has proven
+## 11. What the water test taught us (TNT over the side, 27 December 2026)
+
+The old blast was 420 white balls that grew as they flew. Sheet, blind judge's notes, before and after: `docs/examples/water-test/`. Built in `water.js` and `blast.js`.
+**Find out what the real thing does, in order, before drawing it.** A blast at sea whitens, domes, breaks into jets, hangs, falls in ropes, and leaves mist. Each stage is a different kind of water with its own size, drag and life.
+**One material, many behaviours.** Rising water is threads, water hanging at the top is loose drops, falling water strings out again. When every piece had one look, it was feathers, then snow, then dust.
+**White things need a sunny side.** Work out how much lies between each piece and the sun. The shaded side of water is pale blue, never grey.
+**Light it from the side.** From behind, white water is a grey shape on a bright sky.
+**Give it a ruler.** Four men on a ship made the same blast twice as big.
+**Thin bright things go in front of the lens blur** (`front:`), or they turn into centipedes.
+**The blind judge found what the maker could not see:** powder where there should be water, no sunny side, wires tied to nothing. Always ask one before the final render.
+**`framecheck.py` passes the white balls too.** It finds flat, empty, toy-like frames. It cannot tell water from cotton wool. Never quote it as proof that something looks real.
+
+## 12. What nobody has proven
 
 That any of this raises watch time on YouTube. The eye-tracking work shows where people look, not whether they stay. The learning research is about lessons. Our own retention graph will decide, once a film has enough views to have one.

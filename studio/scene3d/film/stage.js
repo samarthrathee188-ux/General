@@ -3,6 +3,7 @@
 //   ao:.9            ambient occlusion: soft dark where things meet, in corners and folds. aoR is how far it reaches, in metres (.35)
 //   rays:{at:[x,y,z],k:.8}   light shafts from ONE bright thing inside the picture, cut by whatever stands before it. k .3 to 1; above 1.5 it washes dark coats out
 //   shutter:.5       motion blur. The shutter is open for this part of a frame; the shot is drawn 8 times (subs:n) and averaged
+//   front:scene      thin, very bright things (sparks, rain in a beam) drawn after the lens blur, which would smear them. Their materials need depthTest:false
 //   wet() in wet.js  a floor that reflects
 import {THREE,clamp} from "/kit.js";
 const Q=`varying vec2 v;void main(){v=uv;gl_Position=vec4(position.xy,0.,1.);}`;
@@ -42,6 +43,7 @@ export function stage(w,h){
  draw(scene,cam,o={}){r.setRenderTarget(A);r.clear();r.render(scene,cam);let src=o.acc?ACC.texture:A.texture;const ap=o.ap??0;
   if(o.ao>0){X??=H();XB??=H();G??=new THREE.WebGLRenderTarget(w,h,{type:THREE.HalfFloatType,depthBuffer:false});const u=aoM.uniforms;u.iP.value.copy(cam.projectionMatrixInverse);u.R.value=o.aoR??.35;u.pj.value=h/(2*Math.tan(cam.fov*Math.PI/360));pass(aoM,X);aoB.uniforms.t.value=X.texture;aoB.uniforms.n.value=cam.near;aoB.uniforms.f.value=cam.far;pass(aoB,XB);aoC.uniforms.t.value=src;aoC.uniforms.a.value=XB.texture;aoC.uniforms.k.value=o.ao;pass(aoC,G);src=G.texture;}
   if(ap>0){const u=dof.uniforms;u.n.value=cam.near;u.f.value=cam.far;u.fd.value=o.focus??3;u.ap.value=ap*w/1600;u.mx.value=(o.maxBlur??15)*w/1600;pass(dof,D);src=D.texture;}
+  if(o.front){r.setRenderTarget(ap>0?D:o.ao>0?G:o.acc?ACC:A);r.autoClear=false;r.render(o.front,cam);r.autoClear=true;}
   bright.uniforms.t.value=src;bright.uniforms.th.value=o.th??1.1;pass(bright,B);blur.uniforms.t.value=B.texture;blur.uniforms.d.value.set(4/w*1.5,0);pass(blur,C);blur.uniforms.t.value=C.texture;blur.uniforms.d.value.set(0,4/h*1.5);pass(blur,B);
   if(o.rays?.k>0){const p=o.rays.at;lv.set(p.x??p[0],p.y??p[1],p.z??p[2]).project(cam);if(lv.z<1&&Math.abs(lv.x)<1.6&&Math.abs(lv.y)<1.6){rayM.uniforms.t.value=src;rayM.uniforms.L.value.set(lv.x*.5+.5,lv.y*.5+.5);rayM.uniforms.th.value=o.rays.th??.9;rayM.uniforms.rr.value=o.rays.r??.3;R1??=small();R2??=small();pass(rayM,R1);blur.uniforms.t.value=R1.texture;blur.uniforms.d.value.set(4/w*.7,0);pass(blur,R2);blur.uniforms.t.value=R2.texture;blur.uniforms.d.value.set(0,4/h*.7);pass(blur,R1);r.autoClear=false;addM.uniforms.t.value=R1.texture;addM.uniforms.k.value=o.rays.k*3/Math.max(.2,o.bloom??.55);pass(addM,B);r.autoClear=true;}}
   const u=lab.uniforms;u.t.value=src;u.b.value=B.texture;u.ex.value=o.ex??1;u.bl.value=o.bloom??.55;u.vg.value=o.vig??.75;u.time.value=(o.t??0)%7;u.gr.value=o.grain??.045;u.sat.value=o.sat??1;u.fade.value=o.fade??1;pass(lab,null);}};}

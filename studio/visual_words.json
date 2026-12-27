@@ -698,5 +698,75 @@
 "also": [
 "path traced"
 ]
+},
+{
+"word": "ocean spectrum",
+"group": "water",
+"shows": "a sea with every size of wave in it, long swell to ripples, each at its own speed",
+"use": "any open water",
+"how": "openSea(D,{sun,U:wind in m/s,hs:height of the big waves in metres}) in water.js; sea.set(t,cam) every frame",
+"state": "ready",
+"also": [
+"wave spectrum",
+"choppy waves"
+]
+},
+{
+"word": "whitecaps",
+"group": "water",
+"shows": "foam where a crest folds over, lace that lasts a few seconds",
+"use": "wind above about 7 m/s, along a hull, round a splash",
+"how": "built into openSea: more with chop and U; hull:[z,height] adds the line along a ship",
+"state": "ready",
+"also": [
+"sea foam",
+"foam"
+]
+},
+{
+"word": "whitewater layers",
+"group": "water",
+"shows": "water torn apart: jets, clumps, single drops, mist, each falling its own way",
+"use": "splashes, breaking waves, blasts",
+"how": "burst(D,sea,{at,H:height in metres,wind}) in water.js, set(seconds since). H 1.5 is a stone, 11 is a charge",
+"state": "ready",
+"also": [
+"water burst",
+"splash",
+"spray"
+]
+},
+{
+"word": "self-shadowing",
+"group": "light",
+"shows": "the far side of a cloud of spray, smoke or dust is darker, so it has a shape",
+"use": "anything made of many small pieces",
+"how": "built into burst: how much water lies between each clump and the sun. White water never goes grey: shadow stays pale blue",
+"state": "ready",
+"also": [
+"volumetric self-shadowing"
+]
+},
+{
+"word": "forward scattering",
+"group": "light",
+"shows": "spray and mist light up at the edges when the sun is behind them",
+"use": "backlit water, dust, smoke",
+"how": "built into burst; put the sun beside or behind the water, not behind the camera",
+"state": "ready",
+"also": [
+"backlit spray"
+]
+},
+{
+"word": "spark streaks",
+"group": "reflection and air",
+"shows": "short bright lines, thrown out and gone in a fifth of a second",
+"use": "fuses, welding, flint, fire",
+"how": "thin instanced quads in a scene of their own, given to the renderer as front:, so the lens blur does not smear them",
+"state": "ready",
+"also": [
+"sparks"
+]
 }
 ]

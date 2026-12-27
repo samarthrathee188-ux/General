@@ -43,6 +43,13 @@ def test_the_renderer_has_the_switches_the_dictionary_promises():
     assert "o.ao>0" in st and "o.rays?.k>0" in st and "sub(scene,cam,k,first)" in st and '"shutter"' in fi and (ROOT / "studio/scene3d/film/wet.js").is_file()
 
 
+def test_the_water_the_dictionary_promises_exists():
+    w = (ROOT / "studio/scene3d/film/water.js").read_text(encoding="utf-8")
+    assert all(f"export function {f}(" in w for f in ("heaven", "openSea", "burst")) and "if(o.front)" in (ROOT / "studio/scene3d/film/stage.js").read_text(encoding="utf-8")
+    assert {"ocean spectrum", "whitewater layers", "spark streaks"} <= {x["word"] for x in S.WORDS}
+    assert S.check((ROOT / "docs/examples/water-test/design.md").read_text(encoding="utf-8")) == []
+
+
 def test_a_toy_frame_and_a_film_frame_are_told_apart():
     np = pytest.importorskip("numpy"); r = np.random.default_rng(1)
     toy = np.full((360, 640, 3), .5); toy[200:] = .6

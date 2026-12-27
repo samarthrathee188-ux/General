@@ -59,6 +59,7 @@ Not copied: ToggleOps' `youtube-script-writer`. Its terms are "for this job only
 | The words for pictures, and what our renderer does with each | ours | `studio/visual_words.json`, `python studio/shotcheck.py --words` |
 | Is every object designed? Does a still look like a film? | ours | `studio/shotcheck.py`; `studio/framecheck.py` |
 | Contact shadows, light shafts, motion blur, wet floors | ours | `ao`, `rays`, `shutter` in `studio/scene3d/film/stage.js`; `wet.js` |
+| Open sea, sky, splashes and blasts | ours, after Tessendorf's published method | `studio/scene3d/film/water.js`: `openSea`, `heaven`, `burst`; used in `blast.js` |
 | The gatekeeper | ours | `studio/storygate.py`: what is done, what is missing, who is next |
 | Script checker | ours | `studio/scriptcheck.py` (format: `.claude/skills/varnish-script/format.md`) |
 | Directed voice: stress, pauses, tones, whole passages | ours, needs `onnx` | `studio/scene3d/film/delivery.py`, used by `voice.py` |
