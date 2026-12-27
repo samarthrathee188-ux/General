@@ -265,7 +265,7 @@ There isn't a single sign on the coffin. There's rubbish in it, and he doesn't s
 [tone=heavy gap=.9] It says that this pyramid has already been *opened*. {N60 V4}
 [tone=heavy gap=1.0] A stone-cutter did it. | His name was Mohammed. {N60 V4}
 [turn -! | he is not first: a stone-cutter opened it long before him]
-> no date on the screen: there isn't one. On "Othman", his name comes up beside the wall, under MOHAMMED, STONE-CUTTER, in the same letters. TO READ: OTHMAN. Then one second of the rough hole, with its fall of stone
+> no date on the screen: there isn't one. On "Othman", his name comes up beside the wall, under MOHAMMED, STONE-CUTTER, in the same letters. TO READ: OTHMAN, and smaller, under it: AND A SULTAN. The voice does not speak of him. Then one second of the rough hole, with its fall of stone
 [rate=1.05] So somebody did get in, a long, long time ago, and the wall says that a man called Othman was there as well. Whether they'd cut that hole, it doesn't say. {N60 Q11 V4 V5 N80 N27}
 [close robbers]
 > the slab again, one second: the small stones under it
@@ -278,7 +278,7 @@ There isn't a single sign on the coffin. There's rubbish in it, and he doesn't s
 > a copyist sits at the wall with a pen and a candle. A very large man stands over him
 [rate=1.05] He could've kept quiet about it. He says that some people were sorry he'd ever found it. {N80}
 But he doesn't even trust his "own pen" with it. He brings a man out from Cairo to copy it down, and stands there, and *watches* him. {N61}
-> the English words beside the wall, MOHAMMED, STONE-CUTTER, and under them OTHMAN, move on to a written sheet, and are the last thing lit as it is folded. They are in our lettering: the report spells him in its own way, and we have not seen the page. Then the outside of the sheet. TO READ: FIRST REPORT TO LONDON, 1818
+> the English words beside the wall, MOHAMMED, STONE-CUTTER, and under them OTHMAN, AND A SULTAN, move on to a written sheet, and are the last thing lit as it is folded. They are in our lettering: the report spells him in its own way, and we have not seen the page. Then the outside of the sheet. TO READ: FIRST REPORT TO LONDON, 1818
 [rate=1.05] And the stone-cutter goes into Belzoni's very first report to London. {N61 Q11}
 [turn + | the man who wants to be first writes down who was]
 > Salt, at a table, the folded letter from the Nile in front of him, and somebody else at the door, telling him. Small caption: AS SALT TELLS IT. TO READ, small, over the letter: "a little private business"
@@ -293,7 +293,7 @@ Belzoni hasn't waited for that. Back by the coffin, on another wall, there's alr
 > the door at noon, one second, with the same date. Then this room again
 [rate=1.05 gap=.7] That's the day of the door. By his own account, he didn't get into this room until the day after, at the earliest. {G8}
 > the corner of the room, both walls in one frame: his line on the left, the Arabic on the right
-[tone=close gap=.7] That's two walls, and two men who found the way in. {N60 V1}
+[tone=close gap=.7] That's two walls, and each one names a man who opened this pyramid. {N60 V1 Q11}
 [tone=close gap=1.2] Only one of those names is going to *stay* there. {V1 V2}
 [open names | two names on two walls, and which one will still be there?]
 
@@ -351,7 +351,7 @@ Belzoni hasn't waited for that. Back by the coffin, on another wall, there's alr
 
 == The hole in the sand
 > the same book, and the pages go back, a good many of them. They stop at a page with sand between the leaves. Too blurred to read, for now
-[gap=.6] But it isn't the only page like that. So before we go and ask who he was, turn back a few. {N94}
+[gap=.6] But it isn't the only page like that. So before we go and ask who he was, turn back a good many. {N94}
 [open before | has he done this before?]
 > hard cut to the open air, last light. A slope of pale sand against a cliff, and in it the top corner of a stone door. No giant heads: this is only a hole. TO READ: ABU SIMBEL, FAR UP THE NILE. SUMMER 1817
 [rate=1.06] The summer before the pyramid, far up the Nile, Belzoni's been digging for three weeks, to get into a temple under the sand. {N100 N89}
