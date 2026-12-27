@@ -27,11 +27,14 @@ python studio/storygate.py <slug>       what is done, what is missing, who is ne
 
 Every step also works from its section of `docs/rulebook.md`, and shows in a "Rules used" table what each rule changed. A table that could have been written without doing the work goes back.
 
+# Before you start
+**Run this only when the owner asks for a film or a script in so many words.** Building, changing or testing the room is not a reason to run it: test with a small piece of an old script instead. While `STATUS.md` says the flow is still being built, say so and ask.
+
 # How to run it
 1. Run the gatekeeper and start at the first step that is not done. Say in one line where you are starting.
 2. Give each agent the slug and nothing else: no opinions, no summary, no hint of what you hope they find. Tell each viewer only its lens. If its type is not offered, start a `general-purpose` agent with "Read `.claude/agents/<name>.md` and every skill named in its `skills:` line, then follow it exactly", and the slug.
 3. **One at a time,** except the three viewers. Nobody reads `script.md` while somebody is changing it.
-4. **After 1, the owner chooses.** Show the five in a small table with the pick, and wait. If they are away or have said to go straight through, take the pick and say so.
+4. **After 1, the owner chooses.** Show the five in a small table with the pick, and wait for their answer, however long it takes. Go on without it only if the owner said, for this film, to go straight through.
 5. **After 4:** `--freeze` the draft. The fact-checker reads it, the writer changes those lines, the fact-checker looks again, until `Open: 0`. If a fact the story stands on falls, that goes to the architect.
 6. **Then `--freeze` again and start the three viewers together.** Then the judge.
 7. **The verdict.**
