@@ -248,19 +248,63 @@ August Mau, *Pompeii, Its Life and Art*, translated by F. W. Kelsey, 1899: <http
 | Q6 | Terence, *Phormio*, act I, scene 4, line 16191, <https://www.gutenberg.org/cache/epub/22188/pg22188.txt> | A slave in a play that the editor's note dates to 162 B.C. already says "fortune helps the brave". The admiral was quoting a proverb |
 | Q7 | Josephus, *Antiquities of the Jews*, book XX, chapter 7, line 47726, <https://www.gutenberg.org/cache/epub/2848/pg2848.txt> | Agrippa, son of Felix the governor of Judea and of Drusilla, "with his wife, perished at the conflagration of the mountain Vesuvius". They are the Felix and Drusilla who listen to Saint Paul in Acts 24:24 |
 
+## Y. The case that the rescue fleet never sailed
+
+Philippe Mudry (University of Lausanne), "Les vaisseaux fantômes. Réflexions sur la lettre vésuvienne de Pline 6, 16", *Classica Vox* 2, 2020, pages 27 to 37, in French. Read in full, 26 December 2026. <https://riviste.unime.it/index.php/ClassicaVox/article/view/4111/pdf>. **These rows are confirmed as what he argues, not as what happened.** Say "a scholar has argued". The translations are ours.
+
+| Id | Page | What it says |
+|---|---|---|
+| Y1 | p. 27 | **His claim:** "cette flotte n'a jamais quitté le port de Misène", the fleet never left port. The admiral went "avec une seule liburne", with one light, fast boat |
+| Y2 | p. 30 and 31 | **Clue one, the clock.** The cloud was seen at about one o'clock. A four-banked warship could carry up to three hundred rowers. Three of them would need more than a thousand men called, boarded and placed, so they could not have started before nightfall |
+| Y3 | p. 31 | To sail such ships by night was "impensable", unthinkable. Yet that same evening the admiral is already at his friend's house in Stabiae |
+| Y4 | p. 31 | **Clue two, the silence.** "Plus un mot au sujet de l'une et des autres": not one more word about Rectina or the warships. A lost fleet, he says, would have left some trace in the record |
+| Y5 | p. 32 and 33 | **Clue three, the quarrel with the pilot.** To turn back or go on is argued over for one boat only. Nothing is said of warships sent home |
+| Y6 | p. 32 | A light boat could make about ten kilometres an hour, so about forty kilometres before dark was possible, and it could land at Stabiae, which the heavy ships probably could not |
+| Y7 | p. 31 | What he thinks happened: the warships were put off until morning, and by then the sea and the earthquakes made it impossible. He calls it "l'hypothèse la plus plausible, nous semble-t-il", the most likely, as it seems to him |
+| Y8 | p. 32 | **What tells against him, in his own words:** the ash falls on "les navires", ships, in the plural. He answers that the nephew slipped, or that these were the boats of people fleeing |
+| Y9 | p. 32, note 14 | What he cannot prove: the figures for speed and depth of ancient ships are "des estimations, non des certitudes", estimates and not certainties |
+| Y10 | p. 35 | He does not call the nephew a liar. He thinks the gaps come from a choice to keep the light on the uncle, not from a wish to disguise what happened |
+| Y11 | p. 31, citing Cova 2004 | Others go further: some hold that the note and the warships were invented to drive the story |
+| Y12 | p. 31 | **The question nobody can answer.** Rectina wrote that she could only get out by sea. If her messenger came by sea, why was she not on his boat? "Le mystère reste entier" |
+| Y13 | p. 29 | The letter was written about thirty years after the death |
+| Y14 | p. 29 | The nephew insists that the sleep was real, "verissimo somno". Mudry thinks that rumours had been going round and that the nephew was answering them |
+| Y15 | p. 34 | Pomponianus did not need rescuing. His baggage was loaded. Now he had to find a guest a bath, a supper and a bed |
+
+## Z. The same scholar on the death
+
+Philippe Mudry, "Cendres et mystères. Encore sur la mort de Pline l'Ancien", *Classica Vox* 4, 2022, pages 87 to 96, in French. Read in full, 26 December 2026. <https://riviste.unime.it/index.php/ClassicaVox/article/view/4152/pdf>. **Again: confirmed as his argument.**
+
+| Id | Page | What it says |
+|---|---|---|
+| Z1 | p. 87 and 88 | He repeats the claim and says that he is fighting "l'opinion générale". Among modern writers he knows of only one other who doubts that more than one boat went (Guadagno, 1993-94, note 2) |
+| Z2 | p. 87 | A book of 2022 (Pedar Foss) puts the possible number of warships at twelve. That, he says, would mean more than two thousand rowers |
+| Z3 | p. 87, note 2 | **The Latin of the second old account has one light boat.** He quotes it from the Loeb edition: "(cum) ad explorandas propius causas liburnica pertendisset" |
+| Z4 | p. 88 | **A correction to his first article:** the same wind that held Pomponianus made it impossible to go back to Misenum. "Pline n'avait donc pas vraiment le choix": he had no real choice, and "Fortune favours the brave" is part of making him a hero |
+| Z5 | p. 89 | One family of manuscripts has "accederet", as **he** came nearer, where the printed text has "accederent", as **they** came nearer |
+| Z6 | p. 88, note 7 | **Neither man knew that it was a volcano** when the boy was invited: both took the strange cloud for something in the weather. This is his answer to a historian who found it beyond belief that a boy would choose "a Latin composition" |
+| Z7 | p. 92 | He doubts the beach. A man so ill could hardly have walked there through falling stones, and the houses found at Stabiae stand on the heights (p. 95) |
+| Z8 | p. 94 | If he had lain down in the open under the ash, it would have been very hard, if not impossible, to find his body again two days later |
+| Z9 | p. 94 | **His question:** "Et si Pline cette nuit-là n'avait en réalité jamais quitté la maison de Pomponianus et était mort dans son lit?" What if he never left the house, and died in his bed? |
+| Z10 | p. 94 | In the letter, by contrast, he gets to his feet to die: "Pline s'est levé pour mourir" |
+| Z11 | p. 94 and 95 | **He offers this as possible, not proved.** The letter's version cannot be ruled out, he says, but neither can other explanations, and it is "pas impossible" that the body was found in the house |
+| Z12 | p. 93 and 94 | On the cause: asthma, set off by the sulphur, probably with a heart attack. He says that he knows from his own illness what sulphur does to an asthmatic |
+| Z13 | p. 92 and 93 | Other doctors' guesses that he lists: fits of sleep, a heart attack that began at sea, an inflammation of the brain |
+| Z14 | p. 89 | For an autumn date: pomegranates, warm clothing on some of the dead, a coin of Titus of September 79 at the earliest, and a charcoal note dated 17 October, with no year. From these the archaeologist Massimo Osanna proposed 24 October (p. 90) |
+| Z15 | p. 90, note 15 | Against it, Foss, 2022, quoted in English: "neither has archeology yet produced secure evidence for an October or November eruption" |
+
 ---
 
 ## Leads to open and confirm. None of these may be spoken
 
 | Id | Lead | Where it should be confirmed |
 |---|---|---|
-| X1 | **LEAD. The one that could sink the story.** Philippe Mudry, "Les vaisseaux fantômes" (the phantom ships), *Classica Vox* 2, 2020, argues from the letter that the rescue fleet never left the harbour of Misenum, and that the admiral went in one light boat | `riviste.unime.it`, articles 4111 and 4152 |
+| X1 | **Confirmed** as an argument, see Y1 to Y15 and Z1 to Z5. Whether he is right is open, and he is in a minority (Z1) | Done |
 | X2 | **LEAD.** In the Latin of the Life (F1) he goes in one "liburnica", a light ship, and not with galleys as our translation says | A Latin edition of Suetonius; `classicsforall.org.uk`, Bellaria 40, prints it |
-| X3 | **LEAD.** Renata Copony is reported to conclude that the nephew invented the Rectina episode | An abstract at `camws.org`, 2015, number 291, reports it |
+| X3 | **LEAD.** Renata Copony is reported to conclude that the nephew invented the Rectina episode. That some scholars think so is confirmed in Y11; her own article is not | An abstract at `camws.org`, 2015, number 291, reports it |
 | X4 | **LEAD.** Modern Latin texts read "Rectinae Tasci", Rectina wife of Tascius. Nothing else is known of her | `www.yorku.ca`, `dcc.dickinson.edu` |
-| X5 | **LEAD.** A charcoal note found at Pompeii in 2018 carries a date that answers to 17 October. The park first proposed 24 October | `www.getty.edu`, `archaeology.org` |
+| X5 | **Confirmed**, see Z14: the charcoal note of 17 October, without a year, and the proposed 24 October | Done |
 | X6 | **LEAD.** In 2023 experts wrote their own charcoal note on the same wall. Ten months later it could still be read, so the old one may be from the year before. A conference in November 2025 did not settle the date | `www.nationalgeographic.com`, `www.history.com` |
-| X7 | **LEAD.** Pedar Foss, 2022, went through 79 early manuscripts of the letters and supports 24 August | `www.nationalgeographic.com` |
+| X7 | **LEAD.** Pedar Foss, 2022, went through 79 early manuscripts of the letters. That he defends 24 August is confirmed in Z15; the number of manuscripts is not | `www.nationalgeographic.com` |
 | X8 | **LEAD.** Renne and others, "Pliny the Younger advances geochronology", *Science Advances* 12, no. 39 (2026), use the date in the letter to correct the clock that dates rocks | `pmc.ncbi.nlm.nih.gov`, PMC13618772 |
 | X9 | **LEAD.** About 300 to 330 skeletons lay in the boat sheds and on the beach at Herculaneum. Some writers think they were waiting for boats | `pmc.ncbi.nlm.nih.gov`, `ercolano.cultura.gov.it`, `www.npr.org` |
 | X10 | **LEAD.** Steven Tuck traced survivors of Pompeii by their family names, mostly to nearby towns on the coast. A review says 173 named people | `bmcr.brynmawr.edu/2026/2026.12.34`, `www.livescience.com` |
