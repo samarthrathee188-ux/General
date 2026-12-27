@@ -110,3 +110,13 @@ Three of the old ones to keep an eye on: "he says" has gone from the noon line a
 | What the agreement gives him: one statue with a lion's head, the cover of a sarcophagus, half of the surplus above two thousand pounds, the money within a year | the same, pp. 28-29, p.l. 3939-3964 |
 | Salt's letter reached him at Philae | Belzoni, p.l. 6946-6966 (add to N89) |
 | The sand runs back: "that from the sides would continually run". The writer asked for it, and it is there | Belzoni, p.l. 7064-7067 |
+
+## What the researcher answered, second round (added by the producer, 27 December 2026)
+Where this differs from the table above, this wins.
+- **The crowd (K19 to K23):** about a hundred men over four days of the bargain (Belzoni himself says three days). Afterwards 30, 64, 40 and 20 men by the day; sixty on one day only. So "some days, as many as sixty" is a little over: "one day, sixty".
+- **The money (K20):** half the price was paid first, the rest refused at first. That they went home with all of it is Belzoni alone. "They keep the money" may stand.
+- **Line 70 (K25):** the older diary says "stripped to the waist". Say that.
+- **The sand (N104, N105, K26):** he does not report the sand running back; it is his reason for digging from the sides. His own best words are from 1816: digging straight in was "like making a hole in the water".
+- **Line 381 (S18, S24):** he agreed to the five hundred pounds in 1818 and was paid in 1819. "Agrees to", not "gets".
+- **The contract (S16, S23):** nothing is struck out in it. Each wrote out his copy by hand.
+- **The slips (K13, K27):** more than one man, more than one false slip.

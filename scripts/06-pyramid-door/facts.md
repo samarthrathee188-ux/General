@@ -76,7 +76,7 @@ That the pyramids were always open. That a famous explorer walks in first. That 
 
 | # | They expected | But instead | id |
 |---|---|---|---|
-| 0 | At the temple, the argument decides who goes in | The soldier is in there already | E1 K8 |
+| 0 | At the temple, nobody goes in until the crew's quarrel over pay is settled | The soldier is in there already | E1 K8 |
 | 1 | His name in the papers from Europe | Other people's | N1 |
 | 2 | Salt expects him back up the Nile | He tells Cairo he is off somewhere else and goes to the pyramid | S1 Q2 N18 |
 | 3 | A shout: the entrance | A robbers' tunnel that ends in fallen stone | Q4 Q6 N27 |
