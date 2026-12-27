@@ -32,7 +32,7 @@ Camera: fov 28, 1.1 m high; pushes .4 m over the shot and lands on "each"
 Sound: rain on stone all through; one coin on "each"; everything but the rain stops on "secrecy"
 Light: gas lamp, warm, 2 m up on the right (key); its bounce off wet stone; cold sky rim from behind left
 Air: coal fog, yellow near the lamp, blue-black away from it; fine rain, falling 6 m a second
-Lens: ap 14, focus on the hand; ao=.9 aoR=.12; rays from the lamp k .4
+Lens: ap 14, focus on the hand; ao=.9 aoR=.12; rays from the lamp k .8
 Still: the walls, because the hand must be the only quick thing
 
 | object | why | made of | used by | light on it | moves | words |

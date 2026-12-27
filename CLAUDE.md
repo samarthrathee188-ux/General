@@ -69,6 +69,7 @@ ending already used.
 docs/     growth-playbook.md    start here: what gets views now, the idea gate, the slate
           rulebook.md           22 rules from marketing and psychology, each with its evidence
           craft-library.md      motion, light, texture, faces, attention; feeds prompt-director
+          visual-rulebook.md    how to design every object on screen; the method of the visual-director agent
           varnish-launch.md     the first lane, title formula, first twelve videos
           varnish-brand.md      palette, asset specs, seven sub-niches
           varnish-checklist.md  the 84-step build checklist
@@ -123,6 +124,10 @@ python ytscout/topics.py ideas.txt --english --score --out out.json
 # the script room: is every step good enough, and who works next?
 python studio/storygate.py <slug>        # --topic for the topic sheet, --freeze to keep a draft
 
+# the picture: is every object designed in words our renderer can carry out? does a still look like a film or a toy?
+python studio/shotcheck.py scripts/<slug>/design.md     # --words prints the dictionary, studio/visual_words.json
+python studio/framecheck.py still.jpg                   # --pair a.jpg b.jpg: how much of the shot is alive?
+
 # does the script turn, hold together, keep its sources, sound human, and direct the voice?
 python studio/scriptcheck.py scripts/<slug>/script.md
 
@@ -130,7 +135,7 @@ python studio/scriptcheck.py scripts/<slug>/script.md
 python ytscout/scout.py channel @SomeChannel --sample 60 --dates 12
 ```
 
-Tests: `python -m pytest clipkit/tests studio/tests ytscout/tests -q` (475 tests;
+Tests: `python -m pytest clipkit/tests studio/tests ytscout/tests -q` (489 tests;
 in four parallel parts it takes two and a half minutes. `KOKORO_DIR=<voices folder>` adds the one that listens to the voice).
 
 ## Measured, not estimated

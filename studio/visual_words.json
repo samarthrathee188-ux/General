@@ -332,7 +332,7 @@
 "group": "reflection and air",
 "shows": "beams you can see in the air",
 "use": "fog, dust, smoke with one strong source",
-"how": "rays:{at,k:.3 to .8} when the light is in the picture; a soft cone mesh when it is not",
+"how": "rays:{at:[x,y,z],k} only when the light itself is inside the picture: k .3 to 1 (above 1.5 it washes dark clothes out); a soft cone mesh when it is outside",
 "state": "ready",
 "also": [
 "volumetric lighting",
