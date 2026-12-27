@@ -103,3 +103,12 @@ Smaller: Belzoni's search of the walls, in the first line of Lead 3, is at lines
 | lesson 19 | "Stay on our side of the slab" | Lead 3 opens on the film's biggest moment and lost for it. Lead 1 may show the light leave, never what it finds |
 | lesson 12 | the shelf, row 1 | Past Scope tells our story with "who was first?" and got its ordinary number, so that question is not our promise |
 | lesson 7 | Lead 1, "GIZA, 1818" | The words planned for the picture are the place and the year, with no teaser such as "too big" or "not first" |
+
+## What one stranger said (added by the producer, 27 December 2026)
+One pretend viewer, blind to the pick, saw the five titles with their pictures described in a sentence. One reader proves nothing; it finds faults.
+- **Order they would tap:** lead 3, 4, 1, 2, 5.
+- **Lead 1** left exactly the question we want: "Whose candle is that on the other side, and how did they get through?" But "the title reads like a fat joke, and I'd expect a funny story about a man getting stuck". The candle is what works, and it could be missed on a phone.
+- **Lead 3:** "Who got in before him?" The same question, without the joke. "'Signed the wall' is the good bit", though the candle in a tomb looks like many other videos.
+- **Lead 4:** guessed at once ("they built the pyramid around it"). **Leads 2 and 5** left no question.
+
+**For the plan:** leads 1 and 3 open the same question, so the story can keep Lead 1's promise whichever title wins. **For the final package:** test wordings of Lead 1 that put the other person in the title and take the joke out, against Lead 3.
