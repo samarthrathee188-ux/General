@@ -24,7 +24,7 @@ The renderer gained contact shadows, light shafts, motion blur and wet floors fo
 **Still wanted from the laptop:** the study run stopped after one video (`python studio/transcripts.py research`, run again until it says it is done). It improves the evidence and blocks nothing.
 
 **Film one, SALTED:** live since 24 December (`SCG-EwoxuCE`). The owner's early numbers show viewers leaving in the first minutes (the figures stay out of this public file).
-Too few views to prove anything, but its second minute stops the story to introduce two men nobody clicked for. **No film of ours does that again.**
+Too few views to prove anything, but its second minute stops the story to introduce two men nobody clicked for. So we do not do it again; it is lesson 8, still a guess until enough viewers show it.
 
 | Step | State |
 |---|---|

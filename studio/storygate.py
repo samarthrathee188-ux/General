@@ -321,7 +321,7 @@ def after(d: Path) -> list[str]:
     t = (d / "after.md").read_text(encoding="utf-8"); bad = missing(t, ["What we bet", "What happened", "How sure", "Other reasons", "What we change", "Lessons written"])
     if L.PRIVATE.search(t):
         bad.append(f"a private figure in a public file: '{L.PRIVATE.search(t)[0]}'")
-    told = {int(x) for x in re.findall(r"lesson\s*(\d+)", t, re.I)}; ours = {r["id"] for r in L.load() if any(s["film"] == d.name for s in r["seen"])}
+    told = {int(x) for x in re.findall(r"lesson\s*(\d+)", t, re.I)}; ours = {r["id"] for r in L.load() if d.name == r["from"] or any(s["film"] == d.name for s in r["seen"])}
     if not told & ours and not re.search(r"too early", t, re.I):
         bad.append("no lesson in research/lessons.json carries this film's name, and it does not say that it is too early")
     return bad + receipts(t, "after")

@@ -5,9 +5,8 @@
     python studio/filmcheck.py film.mp4 --strip 121.6 126 --sheets out/         # one movement, twelve frames, to judge how it moves
     python studio/filmcheck.py film.mp4 --name                                  # the short name of this exact file, for screening.md
 
-About half a minute for a film of 12 minutes; use the phone copy. The limits are ours. The one for stillness comes from the owner:
-in the first cut of the Mariana film, which was sent back for still scenes, the stillest shots measured .28 to .37; in the second,
-which was accepted, nothing is under .78. They say where to look. They do not say that a film is good.
+About half a minute for a film of 12 minutes; use the phone copy. The limits are ours. They say where to look.
+They do not say that a film is good.
 """
 from __future__ import annotations
 import argparse, hashlib, json, re, subprocess, sys
@@ -16,6 +15,7 @@ from pathlib import Path
 import numpy as np
 
 FPS, W, H = 4, 96, 44                 # the picture without its lowest fifth, where the captions change
+# Where .60 comes from is in docs/examples/loop-test/README.md, not here: the critic reads this file and must stay blind.
 STILL, STILL_S = .60, 2.5             # a shot whose typical quarter second changes less than this (out of 255), for at least so long
 HOLD_S = 14.0                         # one shot longer than this deserves a look
 QUIET = -45.0                         # dBFS: nothing to hear

@@ -16,11 +16,11 @@ Then without looking back: tell the story in three sentences; name the three pic
 | | Look for | How |
 |---|---|---|
 | R1 | **Stillness.** Is anything alive in every shot? Does something *new* happen in any shot over eight seconds? | `filmcheck.py`, then your eyes |
-| R2 | **Movement.** Every gesture, touch, throw, splash, fall and swim | `--strip` from just before to just after, twelve frames. Do weight, order and contact look like a body, or like parts? |
+| R2 | **Movement.** Every gesture, touch, throw, splash, fall and swim | `--strip` from just before to just after, twelve frames. Do weight, order and contact look like a body, or like parts? **Hands first:** open every touch, grip and handshake at full size, before, during and after. Whose arm is each hand on? Do the fingers close round the thing? |
 | R3 | **Surfaces.** Skin, cloth, water, metal, ground: does each look like itself, at full size? | Pull single full-size frames |
-| R4 | **Picture against word.** Is the thing named on screen when it is said? Does the picture add something, or only repeat? | The caption and the frame together |
+| R4 | **Picture against word.** Is the thing named on screen when it is said? Does the picture add something, or only repeat? | The caption and the frame together. **Every number on screen against the number being said:** counters, dates, dials, labels |
 | R5 | **The same again.** Which set, angle or idea comes back without a change? | The pages side by side |
-| R6 | **Belief.** Would somebody who knows ships, horses, money or 1870 laugh? | Say what they would say |
+| R6 | **Belief.** Would somebody who knows ships, horses, money or 1870 laugh? Is a thing shown in a place where it cannot be? | Say what they would say |
 | R7 | **The promise.** Does the first half minute deliver what title and thumbnail promised? Is every planted question answered? Does the end tie together what was planted? | Your own notes from the first watching |
 | R8 | **The last ten seconds.** A picture worth keeping, or an empty frame waiting for a video | The last page |
 | R9 | **Sound.** Range, loudest moment, real pauses | `filmcheck.py`. You cannot hear: say so |
