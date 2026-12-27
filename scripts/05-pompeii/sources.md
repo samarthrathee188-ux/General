@@ -272,6 +272,8 @@ Philippe Mudry (University of Lausanne), "Les vaisseaux fantômes. Réflexions s
 | Y13 | p. 29 | The letter was written about thirty years after the death |
 | Y14 | p. 29 | The nephew insists that the sleep was real, "verissimo somno". Mudry thinks that rumours had been going round and that the nephew was answering them |
 | Y15 | p. 34 | Pomponianus did not need rescuing. His baggage was loaded. Now he had to find a guest a bath, a supper and a bed |
+| Y16 | p. 30 | Four-banked ships held up to three hundred rowers "sans compter l'équipage ordinaire", not counting the ordinary crew |
+| Y17 | p. 31 | The one light boat was the one the admiral had ordered before the note came: "la liburne qu'il avait demandé de préparer avant qu'arrive le billet de Rectina" |
 
 ## Z. The same scholar on the death
 
