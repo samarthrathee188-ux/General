@@ -29,7 +29,7 @@ def spoken(n: int) -> str:
 def bare(t: str) -> list[str]:
     t = re.sub(r"\$(\d[\d,]*)", r"\1 dollars", t.lower().replace("’", "'"))
     t = re.sub(r"\d[\d,]*", lambda m: " " + spoken(int(m[0].replace(",", ""))) + " " if len(m[0]) < 12 else m[0], t)
-    return [w for w in re.findall(r"[a-z']+", t.replace("-", " ")) if w not in ("and", "a", "the", "oh")]
+    return [w for w in re.findall(r"[a-z]+", t.replace("-", " ").replace("'", "").replace("colour", "color").replace("harbour", "harbor").replace("grey", "gray")) if w not in ("and", "a", "the", "oh")]
 
 
 def compare(said: str, heard: str) -> tuple[float, list[str]]:
