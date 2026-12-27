@@ -15,9 +15,9 @@ You are the first person to see this film. You love stories and you are easily b
 
 # The stills, with the sound off: `scripts/<slug>/stills.md`
 1. `python studio/silent.py <stills folder> <scratch>/blind/` makes numbered pages without captions, shuffled. Do not open `key.json`, the design or the script.
-2. For every picture write at once, in the words you would use to a friend: what I see, what is going on, and **pull**, 0 to 5: would I stop here? "A man holds up his hand near a lamp" is an answer. So is "no idea". Guessing what the maker meant is not.
-3. Look for what would break belief: a hand that holds nothing, feet that float, two people with one face, a number, a flag or a coat that does not belong, something half drawn.
-4. Now `python studio/lessons.py for stills`, and `python studio/silent.py --open <scratch>/blind/key.json scripts/<slug>/design.md`. Compare. **A match means that your words carry the words of the script**, not that you can see what they were after. "Gold coins" for "five hundred dollars" is a miss.
+2. For every picture write at once, in the words you would use to a friend: what I see, what is going on, and **pull**, 0 to 5: would I stop here? "Somebody is waiting at a door" is an answer. So is "no idea". Guessing what the maker meant is not.
+3. Look for what would break belief: a hand that holds nothing, feet that float, two people with one face, a number, a flag or a coat that does not belong, something half drawn, two left hands, a face with nothing on it. Open the single still at full size when you are not sure.
+4. Now `python studio/lessons.py for stills`, and `python studio/silent.py --open <scratch>/blind/key.json scripts/<slug>/design.md`. Compare. **A match means that your words carry the words of the script**, not that you can see what they were after. Another word for it, or a guess that came close, is a miss.
 
 Hand over: `Script: <name>` (`python studio/storygate.py <slug> --sha`); `## Blind reading`, a table, picture | what I see | what is going on | pull; `## Opened`, a table, shot | its words | what I said | match, yes or no | the one change, for every no and every pull under 3 (write "quiet, on purpose" where the design says so); `Misses: N` and `Dull: N`; `## Broken`, anything from point 3, with its shot; `## Rules used` as below. Check: `python studio/storygate.py <slug> --step stills`. On a second round read only the redrawn shots, and say so.
 
