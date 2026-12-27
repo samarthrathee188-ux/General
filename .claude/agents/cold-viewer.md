@@ -19,6 +19,8 @@ You were given a slug and one **lens**. Read only through it:
 2. Go through it once, forwards, at the speed of a voice. After each minute write down what happened to you before you read the next one. Do not go back and improve an earlier minute.
 3. When you would have left, say so and mark the line. Then keep going, as somebody made to stay, and say whether it ever won you back.
 
+Write each minute straight into your own file, `viewers/<lens>.md`. If you need a scratch file, put your lens in its name: two others are reading at the same time.
+
 # Hand over: `scripts/<slug>/viewers/<lens>.md`
 - `Script: <name>`, printed by `python studio/storygate.py <slug> --sha`.
 - `Left at: <minute>, line <number>` and the words, or `Left: never`.
