@@ -45,7 +45,7 @@ Two men are called Pliny. Here the uncle is **the admiral** and the boy is **the
 | D13 A32 | He had written about air that kills, near his own base. The nephew guessed that bad air killed him | 4 | A bright flame going low | value |
 | E1 E2 D19 | Two writers had said that Vesuvius once burned. One is on the admiral's own list of sources. Whether he read that page is not known | 4 | A book on the shelf, closed | turn |
 | P3 | People from the city went to the harbour with their jewellery. Many skeletons were found there | 4 | Gold in a hand, no ship | value |
-| A8 W1 Y12 | A woman named Rectina wrote that the sea was her only way out. Then how did her note get out, and why was she not in the same boat? Nobody knows | 4 | A tablet handed over, an empty seat | doubt |
+| A8 W1 Y12 Z16 Z17 | A woman named Rectina wrote that only the sea was left to her. Then how did her note get out? Perhaps on horseback, or in a boat too small for her household | 3 | A tablet handed over, an empty seat | doubt |
 | A14 | The sea pulled back and rocks from the mountain blocked the shore. They could not land | 3 | Wet stones where there should be water | turn |
 | A2 Q3 | His sister saw the cloud first | 3 | A woman pointing | turn |
 | B1 | The ground had trembled for days, and it did not alarm them much | 3 | Water moving in a cup, ignored | turn |
@@ -107,7 +107,7 @@ Two men are called Pliny. Here the uncle is **the admiral** and the boy is **the
 ## Do not say
 
 - That he sailed to Pompeii, or died there. He died at Stabiae, across the bay (A16).
-- That he saved anybody, or how many ships and men he had. Nothing found (A38). "Twelve ships" is a modern guess (Z2).
+- That he saved anybody, or how many ships and men he had. Nothing found (A38).
 - That Rectina was saved, drowned, or loved by him. Nothing is known (A38).
 - That the fleet stayed in port, or that he died in bed, as findings. One scholar argues it, and says that he cannot prove it (Y9, Z11).
 - That the nephew made it all up (Y10).
@@ -120,7 +120,7 @@ Two men are called Pliny. Here the uncle is **the admiral** and the boy is **the
 - That the skeletons on the beach at Herculaneum were waiting for his ships (X9, LEAD).
 - That a skull in Rome is his (X11, LEAD).
 - A total number of dead. The figures disagree (K5, P2).
-- That the letter saved or calmed Naples in 1631 (J8), or that nobody saw it coming: most of those near the mountain had left (J6).
+- That the letter saved or calmed Naples in 1631 (J8), or how many were warned: two books disagree (J6, J10).
 
 ## Rules used
 

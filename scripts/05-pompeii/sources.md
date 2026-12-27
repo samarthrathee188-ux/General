@@ -54,6 +54,7 @@ Rows marked **LEAD** come from search summaries of pages this session could not 
 | A38 | whole letter, our reading | It names nobody who was taken on board, and never says what became of Rectina |
 | A39 | whole letter, our reading | It never says what became of the notes he dictated on the way in (A12) |
 | A40 | both letters, our reading, by a search of the whole file | In this translation neither letter contains the name Pompeii, or the name Herculaneum |
+| A41 | line 4017 | **Torches.** On the last walk the dark "was in some degree alleviated by torches and other lights of various kinds". In Latin "faces multae variaque lumina", many torches and other lights (link in section W) |
 
 ## B. The nephew's second letter: the night at home
 
@@ -80,6 +81,9 @@ Same book, Letter LXVI, to Cornelius Tacitus (book VI, letter 20). <https://www.
 | B17 | line 4144 | They would not leave "till we could receive some news of my uncle" |
 | B18 | line 4148 | **He tells Tacitus that this letter is not worth using:** he will read it "without any view of inserting it in your history, of which it is not in the least worthy" |
 | B19 | line 4063 | His age: "I was at that time but eighteen years of age". See the last section: another translation makes him seventeen |
+| B20 | line 4073 | They left the town at last: "we therefore resolved to quit the town". "A panic-stricken crowd followed us" |
+| B21 | line 4077 | Outside they stopped: "Being at a convenient distance from the houses, we stood still" |
+| B22 | B8, B20 and B21 in the letter's order, our reading | **The friend begs them to run (line 4086) after they have left the town, not in the house.** He had scolded them in the courtyard before that (line 4067) |
 
 ## C. The nephew's letter about his uncle's habits, and the editor's note on the nephew
 
@@ -98,6 +102,9 @@ Same book, Letter XXVII, to Baebius Macer, and the introduction. <https://www.gu
 | C9 | line 2193 | He could have sold those notes in Spain for "four hundred thousand sesterces", when there were fewer of them |
 | C10 | line 2154 | Before daybreak he waited on the emperor Vespasian |
 | C11 | Introduction, line 50 | The nephew "was only eight years old when his father Caecilius died, and he was adopted by his uncle" |
+| C12 | *The Letters of the Younger Pliny*, translated by John B. Firth, introduction, line 98, <https://www.gutenberg.org/cache/epub/3234/pg3234.txt> | The boy's first name: "Publius Caecilius Secundus--as he was originally called" |
+| C13 | Same, line 97 | **He got the name Pliny through his uncle's will.** "The elder Pliny in his will adopted the younger of the two boys", who "took thenceforth the name of Caius Plinius". So on the day of the eruption he did not have it yet. Two older editors date the adoption earlier (C11, C14) |
+| C14 | Bostock and Riley, vol. 1 of the *Natural History*, line 198 (link in section D) | The uncle, back in Rome in the year 70, took the boy in, "receiving him and his widowed mother under his roof". This editor says that he adopted him then |
 
 ## D. The admiral's own book
 
@@ -198,6 +205,9 @@ Arthur H. Norway, *Naples, Past and Present*, 1901, chapter IX, retelling the Ab
 | J7 | Norway, same chapter, lines 5525 to 5537 (link above) | **Against our ending: the reading did not calm Naples.** The same day, "Towards noon thick darkness stole down upon the city, as it had upon Misenum sixteen hundred years before" |
 | J8 | lines 5534 to 5537 | "Naples went wild with terror. The Viceroy sent drummers round the city appealing to the people to live cleanly in that which appeared to be the supreme moment of the created world." So, hours after the letter was read, the city took it for the end of the world, as the crowd in B12 had |
 | J9 | lines 5536 to 5539 | "Men and women utterly unknown to each other ran up and embraced, seeking comfort, and crying, "Gesu, misericordia !"" |
+| J10 | Norway, same chapter, lines 5446 to 5448 | **Norway says that the warnings were ignored:** "those who dwelt about the mountain paid little heed to the indications of an approaching break in its long rest" |
+| J11 | Norway, lines 5460 to 5463 | On the evening before, 15 December 1631, "Dusk fell upon that day, and still there was no alarm" |
+| J12 | Norway, lines 5587 to 5590 | On the dead he gives no number: "a vast number of persons perished". It was due "probably in some measure to the fact that they did not know their danger and took no proper measures to avoid it" |
 
 ## K. The United States Geological Survey
 
@@ -268,12 +278,13 @@ Philippe Mudry (University of Lausanne), "Les vaisseaux fantômes. Réflexions s
 | Y9 | p. 32, note 14 | What he cannot prove: the figures for speed and depth of ancient ships are "des estimations, non des certitudes", estimates and not certainties |
 | Y10 | p. 35 | He does not call the nephew a liar. He thinks the gaps come from a choice to keep the light on the uncle, not from a wish to disguise what happened |
 | Y11 | p. 31, citing Cova 2004 | Others go further: some hold that the note and the warships were invented to drive the story |
-| Y12 | p. 31 | **The question nobody can answer.** Rectina wrote that she could only get out by sea. If her messenger came by sea, why was she not on his boat? "Le mystère reste entier" |
+| Y12 | p. 31 | **The riddle of the note.** Rectina wrote that she could only get out by sea. If her messenger came by sea, why was she not on his boat? "Le mystère reste entier", he wrote in 2020. In 2022 he gives two possible answers: Z16 and Z17 |
 | Y13 | p. 29 | The letter was written about thirty years after the death |
 | Y14 | p. 29 | The nephew insists that the sleep was real, "verissimo somno". Mudry thinks that rumours had been going round and that the nephew was answering them |
 | Y15 | p. 34 | Pomponianus did not need rescuing. His baggage was loaded. Now he had to find a guest a bath, a supper and a bed |
 | Y16 | p. 30 | Four-banked ships held up to three hundred rowers "sans compter l'équipage ordinaire", not counting the ordinary crew |
 | Y17 | p. 31 | The one light boat was the one the admiral had ordered before the note came: "la liburne qu'il avait demandé de préparer avant qu'arrive le billet de Rectina" |
+| Y18 | p. 34, note 20 | Another scholar, P. M. Martin, 1982, holds that at that moment "les quadrirèmes ont fait demi-tour", the warships turned round and went back to port |
 
 ## Z. The same scholar on the death
 
@@ -296,6 +307,10 @@ Philippe Mudry, "Cendres et mystères. Encore sur la mort de Pline l'Ancien", *C
 | Z13 | p. 92 and 93 | Other doctors' guesses that he lists: fits of sleep, a heart attack that began at sea, an inflammation of the brain |
 | Z14 | p. 89 | For an autumn date: pomegranates, warm clothing on some of the dead, a coin of Titus of September 79 at the earliest, and a charcoal note dated 17 October, with no year. From these the archaeologist Massimo Osanna proposed 24 October (p. 90) |
 | Z15 | p. 90, note 15 | Against it, Foss, 2022, quoted in English: "neither has archeology yet produced secure evidence for an October or November eruption" |
+| Z16 | p. 90 and 91 | **An answer to the riddle of the note (Y12),** which he takes from Martin, 1982, and calls plausible: Rectina wanted to get her family and baggage out, and for that she needed bigger boats than the light one that her messenger probably came in |
+| Z17 | p. 91 | **A second answer:** the messenger may have come on horseback, by roads that no longer let carts through. From her villa that could have taken a little over three hours |
+| Z18 | p. 88 | **The usual explanation for the ships that vanish:** the admiral ordered them back to base. He thinks that this was "fort risquée sinon quasiment impossible", very risky if not almost impossible, against a violent headwind and by night |
+| Z19 | p. 94 | Stabiae lay under far less ash and pumice than Pompeii, "probablement moins d'un mètre", probably less than a metre. He still thinks that a body in the open would have been very hard to find (Z8) |
 
 ## W. The letter in Latin
 
@@ -312,6 +327,11 @@ Letter 6.16, *The Latin Library*: <https://www.thelatinlibrary.com/pliny.ep6.htm
 | W7 | Dickinson, note on section 19, from Sherwin-White | **Another answer:** "There was nothing mysterious about the cause of death". He was perhaps asthmatic and died the more quickly for it |
 | W8 | Dickinson, note on section 22, from Sherwin-White | Who told the nephew: the news came "from Pomponianus and the slaves". This is the commentator's view. The letter names nobody (A35) |
 | W9 | Both, section 12 | "aut hilaris aut (quod aeque magnum) similis hilari": cheerful, or like a cheerful man. Dickinson: "pretending to be cheerful" |
+| W10 | *The Latin Library*, letter 6.20, section 5 (same page as 6.16) | **The boy was seventeen.** "agebam enim duodevicensimum annum": he was in his eighteenth year. Melmoth's "eighteen years of age" (B19) is loose |
+| W11 | Dickinson, note on 6.20, section 5, from Sherwin-White, <https://dcc.dickinson.edu/pliny-letters/6-20> | The same from a commentator: "He is past his 17th birthday at this moment in 79" |
+| W12 | *The Latin Library*, letter 5.8, section 5, <https://www.thelatinlibrary.com/pliny.ep5.html> | The nephew's own words: "Avunculus meus idemque per adoptionem pater", my uncle, and by adoption also my father. He does not say when |
+| W13 | Dickinson, note on 6.16, section 4, from Sherwin-White | **The hour:** counted from sunrise, it "would be between 2 and 3 p.m." Melmoth has "about one in the afternoon" (A1) |
+| W14 | Dickinson, introduction to 6.16, from Sherwin-White | He dates the letter to late 106 or early 107, "some 27 years after the events described" |
 
 ---
 
@@ -339,7 +359,7 @@ Letter 6.16, *The Latin Library*: <https://www.thelatinlibrary.com/pliny.ep6.htm
 | What | One side | Other side | What to say |
 |---|---|---|---|
 | **The date** | 24 August (A1, K1, Mau) | "the end of autumn" (H1). In 1872 Curti printed 1 November in the letter itself and called the August reading an error, partly because of Dio (section G link, note 93, line 9383). Chestnuts and grapes were in the shops (P6) | "By the letter, the 24th of August. Not everybody believes the date." Never build a turn on it. L1 and L2 fall with it |
-| **Did the warships sail?** | He launches them, and ash falls on ships (A10, A13, W3, W4). The usual view (W5, W6) | They never left port; he went in one light boat (Y1 to Y7, Z1 to Z5). The Life has one light boat (Z3) | "The letter says he launched warships. Then they vanish from it. One scholar argues that they never left." Show no warship at the shore |
+| **Did the warships sail?** | He launches them, and ash falls on ships (A10, A13, W3, W4). The usual view (W5, W6): they sailed and were sent back (Y18, Z18) | They never left port; he went in one light boat (Y1 to Y7, Z1 to Z5). The Life has one light boat (Z3) | "The letter says he launched warships. Then they vanish from it. One scholar argues that they never left." Show no warship at the shore |
 | **Where did he die?** | On the shore, getting to his feet (A30, A31) | Perhaps in bed, in his friend's house (Z7 to Z11) | The shore "by his nephew's letter". The bed as one scholar's question, never as a finding |
 | **Did he choose to go on?** | "Fortune favours the brave" (A15) | The wind left him no choice (Z4) | Tell the line, then the wind |
 | **Why he sailed** | First to look, then to rescue (A6, A9, A10) | Only to look (F1) | Give both, and say that the first comes from his nephew |
@@ -347,10 +367,13 @@ Letter 6.16, *The Latin Library*: <https://www.thelatinlibrary.com/pliny.ep6.htm
 | **How he died** | Suffocated, the nephew guesses (A32); a commentator sees nothing strange in it (W7) | His slave, "some" think (F3). A collapse of nature (Q2). Asthma, sulphur and probably the heart (Z12) | Give A32 as a guess and F3 as a rumour in an old book of doubtful authorship |
 | **Was he calm?** | He slept (A23) | "or at least with every appearance of it" (A20) | This is the question the film can keep open |
 | **His age** | "fifty-sixth year" (Bostock, vol. 1, line 383) | "sixty-sixth year" (Letter XXVII, line 2143) | Born in 23 (Q5), so "in his fifties". The sixty-six is a slip in one translation |
-| **The nephew's age** | eighteen (B19) | "in my eighteenth year", so seventeen (Church and Brodribb, quoted by Vaughan, line 2041) | "seventeen" fits a birth in the year 62 (introduction, line 50). Or "still a teenager" |
+| **The nephew's age** | eighteen (B19) | "in my eighteenth year", so seventeen (Church and Brodribb, quoted by Vaughan, line 2041) | **Seventeen.** The Latin settles it (W10, W11) |
 | **The dead** | 3,360 in all (K5) | About 2,000 in Pompeii alone (P2) | Give no total |
 | **When the nephew wrote** | "some eleven years after" (Vaughan, line 2004) | About thirty years after (Y13), which fits books published "between 106 and 109" (I3) | "about thirty years later" |
-| **Naples in 1631** | "none understood" (J4) | Most had already moved out of the way (J6) | J4 is about people in the city watching the cloud. Say "in Naples", and give it as Braccini's own story. Never say that the letter saved or calmed anybody (J7, J8) |
+| **Were people near the mountain warned in 1631?** | **Norway, 1901:** they "paid little heed", and on the eve "still there was no alarm" (J10, J11) | **Vaughan, 1907:** most had left with their property, though many stayed and died (J6) | **Not settled. Neither gives a source for this point,** though both know Braccini's book. Say neither as fact. What both say: a very great number died (J6, J12) |
+| **When was the boy adopted?** | In his uncle's will, so after the eruption (C13, Firth) | When his father died (C11), or in the year 70 (C14) | He himself says only "by adoption" (W12). Say "in his will, by one editor's account", or leave the date out |
+| **The hour** | "about one in the afternoon" (A1) | "between 2 and 3 p.m." (W13) | "Early in the afternoon" is safe with both |
+| **Naples in 1631** | "none understood" (J4) | The signs had been noticed (J6) | J4 is about people in the city watching the cloud. Say "in Naples", and give it as Braccini's own story. Never say that the letter saved or calmed anybody (J7, J8) |
 | **Was Stabiae a town?** | A friend's house with a bath and attendants (A16, A19) | "a single farmhouse" (D17) | Mau says that country seats and farms had grown up there after Sulla (chapter III, line 2036). Do not call it a town |
 | **The theatre** | Dio seats the whole city in it (H7) | Mau has most people fleeing (P2) | Leave the theatre out |
 
