@@ -107,3 +107,6 @@ The opening stands word for word, as the plan asks. These are the five that were
 
 ## After the fourth fact-check (put in by the producer, 27 December 2026)
 The five open points of `factcheck.md` (119, 327, 357, 375 to 379, 396), A23 at 410 and 412. Two things go further than the checker asked: line 119 says the whole phrase aloud, because "without companions" is about backers and an ear cannot read the screen; and its second use at 348 is out, because there it stood as proof of something it does not prove. The soldier's one naming says "by the name he used in Egypt", so that the screen (Mahomed) and the front of his book (Finati) do not contradict each other. "An *Arab*," has a stress and a longer wait: without them the recogniser heard "an Arabic says".
+
+## The judge's touch-up (put in by the producer from `review.md`, 27 December 2026)
+All seven points of "Must fix", word for word, with the pictures over 48, 258 and 268 changed to match. Two of "Better if": whose two hundred pounds they were ("of his own"), a full stop before his death, and the Italian who "was ready to go", as the ear heard it the first time. Not done: the measuring rod's announcement and the gap at 209, because the slab stands word for word.

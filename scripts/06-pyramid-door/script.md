@@ -44,8 +44,8 @@ Except that they'd sent him the *money*. {N3}
 [rate=1.05] He's called Giovanni Belzoni, and he digs for the British consul, Henry Salt. {F2}
 > a great stone statue on ropes, going up a plank on to a boat. A label tied to it, in his own handwriting, TO READ: BRITISH MUSEUM. No question mark, because it is his hand and he had no doubt. No gold
 What he digs up belongs to Egypt, and he thinks that it's going to the British Museum. {N83}
-> one table, a plan of a house on it. On "gentleman", Salt, in a chair. On "architect", Belzoni, standing, with the pencil. TO READ: HENRY SALT, BRITISH CONSUL
-[rate=1.08] Salt says that it's like having a house built. He's only the gentleman who's paying. Belzoni's the architect, and the architect has always had the credit. {S4 S5}
+> one table. On "paying", Salt, in a chair, puts the plain purse down on it. On "credit", he holds out his open hand towards Belzoni, who stands on the other side, arms folded, and does not look at it. TO READ: HENRY SALT, BRITISH CONSUL
+[rate=1.08] Salt says that he's only the one who's paying, and that Belzoni's always had the credit. {S4 S5}
 [gap=.7] Those two don't see it the same way.
 
 == The shade of a stone
@@ -60,7 +60,7 @@ It's one of the wonders of the world, he says, and no European can tell him if i
 > five men, five fingers, all on the same chair at the head of the table
 [rate=1.05] They've got as far as quarrelling over who'd be in charge. {N9}
 > his own purse, flat, in his own big hand. The two sums, one above the other, the second very short. TO READ: £20,000. LESS THAN £200
-[gap=.6] Belzoni's got less than two *hundred*, and that's everything. {N19}
+[gap=.6] Belzoni's got less than two *hundred* of his own, and that's everything. {N19 Q14}
 > back in daylight. He gets up off the stone and walks round to the north side. A great heap of fallen stone
 But he's been looking at the stones that have come down off that pyramid, and he thinks there's a *door* behind them. {N12 N13}
 [turn + | the biggest prize in Egypt is still shut, and he has an idea]
@@ -212,8 +212,8 @@ In the end, there's room for a man. {N48}
 > a hand takes the candle. Then only the soles of two feet, going under the slab
 [gap=.5] So one of the workmen takes a candle, and goes *under*. {N49}
 [turn - | somebody else is going in first]
-> eight seconds, and the quietest place in the film, but never dead: a viewer must not think that it has frozen. The men at the levers do not move. Cloth on stone, going away. The light under the slab gets smaller, and it is still moving when the silence ends. One man at the levers, breathing, right to the last second
-[hold 8]
+> five seconds, and the quietest place in the film, but never dead: a viewer must not think that it has frozen. The men at the levers do not move. Cloth on stone, going away. The light under the slab gets smaller, and it is still moving when the silence ends. One man at the levers, breathing, right to the last second
+[hold 5]
 > the light comes back, low, from the far side
 [tone=close] He comes back, and he says that it's "very *fine*." {N49}
 > Belzoni's book, open. One sentence is lit, and the pages on both sides of it are dark
@@ -254,8 +254,9 @@ It was here first. They put the coffin down, and built the pyramid on top of it.
 
 == The wall
 > a hand along a pale stone wall. Charcoal marks, and they fall as dust where the fingers touch
-[gap=.5] Now he goes along the walls, because he wants some writing, anything that'll explain this place. {N79}
-There isn't a single sign on the coffin. {N58}
+[gap=.5] Now Belzoni goes along the walls, because he wants some writing, anything that'll explain this place. {N79}
+> from above, into the coffin: earth and broken stone, and his big hand on the edge. The hand goes away, and the light goes with it, on along the wall
+There isn't a single sign on the coffin. There's rubbish in it, and he doesn't stop to go through that. {N58 N65 N79}
 [tone=close] There are marks on the wall, in charcoal, but when he touches them, they turn to dust. {N59}
 > the west end. He lifts the candles. A piece of writing, right to left. Do not translate it yet
 [tone=close gap=.6] Then, at the west end, there's something in *Arabic*. {N60}
@@ -264,8 +265,8 @@ There isn't a single sign on the coffin. {N58}
 [tone=heavy gap=.9] It says that this pyramid has already been *opened*. {N60 V4}
 [tone=heavy gap=1.0] A stone-cutter did it. | His name was Mohammed. {N60 V4}
 [turn -! | he is not first: a stone-cutter opened it long before him]
-> no date on the screen: there isn't one. One second of the rough hole, with its fall of stone
-[rate=1.05] So somebody did get in, a long, long time ago. Whether they'd cut that hole, it doesn't say. {V5 N80 N27}
+> no date on the screen: there isn't one. On "Othman", his name comes up beside the wall, under MOHAMMED, STONE-CUTTER, in the same letters. TO READ: OTHMAN. Then one second of the rough hole, with its fall of stone
+[rate=1.05] So somebody did get in, a long, long time ago, and the wall says that a man called Othman was there as well. Whether they'd cut that hole, it doesn't say. {N60 Q11 V4 V5 N80 N27}
 [close robbers]
 > the slab again, one second: the small stones under it
 [tone=close gap=.8] Belzoni never does say who'd put those small stones under the slab. {Q18 N45}
@@ -277,7 +278,7 @@ There isn't a single sign on the coffin. {N58}
 > a copyist sits at the wall with a pen and a candle. A very large man stands over him
 [rate=1.05] He could've kept quiet about it. He says that some people were sorry he'd ever found it. {N80}
 But he doesn't even trust his "own pen" with it. He brings a man out from Cairo to copy it down, and stands there, and *watches* him. {N61}
-> the English words beside the wall, MOHAMMED, STONE-CUTTER, move on to a written sheet, and are the last thing lit as it is folded. They are in our lettering: the report spells him in its own way, and we have not seen the page. Then the outside of the sheet. TO READ: FIRST REPORT TO LONDON, 1818
+> the English words beside the wall, MOHAMMED, STONE-CUTTER, and under them OTHMAN, move on to a written sheet, and are the last thing lit as it is folded. They are in our lettering: the report spells him in its own way, and we have not seen the page. Then the outside of the sheet. TO READ: FIRST REPORT TO LONDON, 1818
 [rate=1.05] And the stone-cutter goes into Belzoni's very first report to London. {N61 Q11}
 [turn + | the man who wants to be first writes down who was]
 > Salt, at a table, the folded letter from the Nile in front of him, and somebody else at the door, telling him. Small caption: AS SALT TELLS IT. TO READ, small, over the letter: "a little private business"
@@ -350,7 +351,7 @@ Belzoni hasn't waited for that. Back by the coffin, on another wall, there's alr
 
 == The hole in the sand
 > the same book, and the pages go back, a good many of them. They stop at a page with sand between the leaves. Too blurred to read, for now
-[gap=.6] But it isn't the only page like that. {N94}
+[gap=.6] But it isn't the only page like that. So before we go and ask who he was, turn back a few. {N94}
 [open before | has he done this before?]
 > hard cut to the open air, last light. A slope of pale sand against a cliff, and in it the top corner of a stone door. No giant heads: this is only a hole. TO READ: ABU SIMBEL, FAR UP THE NILE. SUMMER 1817
 [rate=1.06] The summer before the pyramid, far up the Nile, Belzoni's been digging for three weeks, to get into a temple under the sand. {N100 N89}
@@ -382,7 +383,7 @@ Belzoni hasn't waited for that. Back by the coffin, on another wall, there's alr
 > an older man, from behind, talking, with his hands. Another man, at a small table, writing as fast as he can. A pile of thin copy-books. TO READ: LONDON
 [rate=1.06] And years later, the soldier tells his whole life, out loud, and somebody else writes it down. {E11 E12}
 > he turns round. A lean brown face, with a turban, amused. It is the first time that we have seen it. Then the front of his printed book, which we have seen and may draw, everything on it blurred but one line. TO READ: GIOVANNI FINATI. On "first", his page 205, blurred but for one lonely capital letter between two commas. TO READ: I
-It's the soldier's name on the front of that book, and in there, he's *first*. {E18 E1}
+It says Giovanni *Finati* on the front of that book, and in there, he's *first*. {E18 E1}
 [turn + | somebody who was left out gets written down after all]
 > a sailing ship off a flat coast, no wind in the sails. On deck, the soldier, looking at the shore. TO READ: MARCH 1818
 [rate=1.05] But he isn't the man with the candle. When they lifted that slab, he was on his way to *Palestine*. {E10}
@@ -411,7 +412,7 @@ Tell him, says Belzoni, that I'm one of the consul's "most intimate *friends*." 
 > a second book is put down beside Belzoni's. In our lettering, TO READ: GIOVANNI D'ATHANASI, LONDON, 1836
 [rate=1.05] You won't find his name in Belzoni's book, but he's got a book of his own. {N73 A17 A23}
 > for one second, a board under a tree, and dry grass blowing. TO READ: WEST AFRICA, 1823, and on the board, G. BELZONI. It is the only time that we see it
-[tone=close gap=.8] It comes out eighteen years after the door, and by then, Belzoni's long dead, of a sickness in West Africa, and he can't *answer*. {A11 A23 M4 M6}
+[tone=close gap=.8] It comes out eighteen years after the door. By then, Belzoni's long dead, of a sickness in West Africa, and he can't *answer*. {A11 A23 M4 M6}
 [open trust | is this man telling the truth?]
 > noon, 2 March, the same shot as before, the same sounds. The place where Belzoni stood is empty. TO READ, over the empty place: IN CAIRO
 [tone=urgent] At noon, on the day of the door, Athanasi says, Belzoni was in *Cairo*. He'd gone off for six days. {A5}
@@ -428,13 +429,13 @@ Tell him, says Belzoni, that I'm one of the consul's "most intimate *friends*." 
 [gap=.6] But Salt himself had given it to *Belzoni*. {Q13 S6}
 [turn + | the man he wants it back for had given it away himself]
 > a hole in the rock at Thebes. Athanasi, bare to the waist, and a workman go in together. We see the workman's back. Belzoni waits outside. It looks very like the slab. TO READ: A KING'S TOMB, 1817
-[rate=1.06] And then there are the clothes. Athanasi tells nearly the same story about a king's tomb. The way in's too small, so he undresses, and goes in first, with a workman. Belzoni says that he went in there *himself*. {A21 N102}
+[rate=1.06] And then there are the clothes. Athanasi tells nearly the same story about another place, a king's tomb, the autumn before. The way in's too small, so he undresses, and goes in first, with a workman. Belzoni says that he went in there *himself*. {A21 N102}
 > the two books, open at the two stories, and the same small gap drawn on both
 [gap=.9] So either Belzoni leaves out the smaller man every time, | or Athanasi's got one story, and he tells it *twice*. {A21 N102}
 > noon again, and the empty place. We do not fill it
 [tone=close gap=.8] Where Belzoni was standing at noon, | *we* can't settle. {A5 N41}
 > the Italian traveller, at noon, his bag at his feet, looking
-One man might have settled it. That Italian put his bag down, and *stayed*. {N40 N76}
+One man might have settled it. That Italian was ready to go, and then he *stayed*. {N40 N76}
 > Salt's printed letter: we have seen this page, and it may be drawn, a right-hand page, the words near the top. TO READ: "destroyed all his papers", and in our lettering, 1822. Loose papers, going away in the wind
 [rate=1.05] Four years later, Salt hears that he's gone mad, and "destroyed all his *papers*." {S13}
 [tone=close gap=1.0] "No great loss to the world," says Salt. {S13}
