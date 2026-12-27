@@ -14,7 +14,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import delivery
 
 RATE, SPEED, VOICE, CUTIN = 24000, .90, "am_fenrir", .22
-TOGETHER = 1.08                 # lines said in one breath come out slower; this brings back the pace he has at .90 alone
+TOGETHER = 1.0                  # in one breath. Gives about 17.6 letters a second, the pace of SALTED (17.3), which the owner approved; 1.08 gave 19.1
 # How names sound, from say.json: another spelling, or the exact sounds between slashes ("Pliny": "/plˈɪni/"). Captions always use the script's own spelling.
 SAY = {}
 

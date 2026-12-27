@@ -31,6 +31,6 @@ Marks for turns and questions stand on their own line, just after the words that
 | `end=down` | the last word closes | a door shutting |
 | `rate=.95` | a pace of its own | long lists of facts: 1.05. A hard idea: .92 |
 
-The whole film runs at 150 to 178 words a minute, pauses included. The owner found slower narration dull, so a slow line is paid for by quicker ones.
+The whole film runs at 800 to 950 letters a minute, pauses included, which is about 170 words of ordinary length. `scriptcheck.py` counts it. The owner found slower narration dull, so a slow line is paid for by quicker ones.
 
 A question left open is allowed at the end if its line says `unanswered`: `[open eyes | what did he see? unanswered]`.

@@ -20,8 +20,8 @@ sys.path.insert(0, str(ROOT / "studio" / "scene3d" / "film"))
 import scriptstats as S  # noqa: E402
 import delivery as V  # noqa: E402
 
-SPEAK = 196                     # Fenrir while speaking, words a minute, measured on SALTED; 160 with his pauses
-PACE = (150, 178)               # the whole film, silences left out; the owner found slower dull
+SPEAK = 17.6                    # Fenrir while speaking, letters a second (spaces counted): short words go by faster, so words a minute misleads
+PACE = (800, 950)               # letters a minute over the whole film, silences left out: 150 to 178 words of ordinary length. The owner found slower dull
 TURN = re.compile(r"\b(but|however|yet|except|instead|until|although|though|only then|suddenly|turns? out|unfortunately)\b", re.I)
 LIST = re.compile(r"\b(and then|also|next(?! (?:morning|day|night|week|month|year|to)\b)|another|in addition|then)\b", re.I)
 SHORT, LONG = (.10, .30), (.20, .50)     # share of sentences of 6 words or fewer, of 15 or more; fern's six films, widened a little
@@ -54,7 +54,7 @@ class CheckError(Exception):
 def line_seconds(said: str, how: dict) -> float:
     """What the line costs on the clock, with its tone, its own rate, the waits inside it and the gap after it."""
     pace = V.TONES[how.get("tone", "plain")][0] * float(how.get("rate", 1)); gap = float(how.get("gap", .4))
-    return len(V.plain(said).split()) / SPEAK * 60 / pace + sum(p for *_, p in V.segments(said)) + gap * (.6 if said.endswith(",") and gap <= .5 else 1)
+    return len(V.plain(said)) / SPEAK / pace + sum(p for *_, p in V.segments(said)) + gap * (.6 if said.endswith(",") and gap <= .5 else 1)
 
 
 def parse(raw: str) -> dict:
@@ -194,8 +194,8 @@ def check(path: Path) -> list[dict]:
     add("turning words", tw >= b["turning"]["low"], f"{tw:.1f} per 1,000; hits {b['turning']['low']} to {b['turning']['high']}, median {b['turning']['median']}. If low, the STORY does not turn: change what happens next, do not sprinkle 'but'")
     add("listing words", lw <= b["listing"]["high"], f"{lw:.1f} per 1,000; hits at most {b['listing']['high']}, median {b['listing']['median']}", [f"{l['no']}: {l['text']}" for l in L if LIST.search(l["text"])] if lw > b["listing"]["high"] else [])
 
-    pace = W / (f["talk"] / 60)
-    add("pace", PACE[0] <= pace <= PACE[1], f"{pace:.0f} words a minute with its pauses, [hold]s left out ({PACE[0]} to {PACE[1]}). Pay for a slow line with quicker ones around it")
+    pace = sum(len(l["text"]) for l in L) / (f["talk"] / 60)
+    add("pace", PACE[0] <= pace <= PACE[1], f"{pace:.0f} letters a minute with its pauses, [hold]s left out ({PACE[0]} to {PACE[1]}; our first two films run at about 900). Pay for a slow line with quicker ones around it")
     if not film:
         T = f["turns"]; marks = [0.0] + [x["t"] for x in T] + [f["seconds"]]
         gaps = [(a, c) for a, c in zip(marks, marks[1:]) if c - a > MAX_GAP]
