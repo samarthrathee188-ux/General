@@ -89,6 +89,21 @@ VOWEL = set("aeiouyæɑɒɔəɚɛɜɝɪʊʌɐᵻɨʉAIOWYQ")
 BUNDLE = (110, 330)                  # sounds in one breath of the model: Kokoro's makers say 100 to 200 is best, short lines worst
 
 
+def phonemes(kokoro, text: str, say: dict) -> str:
+    """The text as sounds. say.json gives a name another spelling ("Pee-car") or its exact sounds ("/plˈɪni/")."""
+    vocab = kokoro.tokenizer.vocab; ph = lambda t: " ".join("".join(c for c in kokoro.tokenizer.phonemize(t, "en-us") if c in vocab).split())
+    exact = {x: y[1:-1] for x, y in say.items() if y[:1] == "/" and y[-1:] == "/" and x in text}
+    for x, y in say.items():
+        if x not in exact and y[:1] != "/":
+            text = text.replace(x, y)
+    out = ph(text)
+    for x, y in exact.items():
+        if ph(x) not in out:
+            raise DeliveryError(f"cannot find {x} in the sounds of: {text[:70]}")
+        out = out.replace(ph(x), y)
+    return out
+
+
 def sounds(kokoro, text: str, say: dict) -> tuple[list[str], list[bool], dict]:
     """The sounds of one line, which of them are stressed, and the waits: {position: seconds}.
 
@@ -97,9 +112,7 @@ def sounds(kokoro, text: str, say: dict) -> tuple[list[str], list[bool], dict]:
     from difflib import SequenceMatcher
     vocab = kokoro.tokenizer.vocab
     def ph(t):
-        for x, y in say.items():
-            t = t.replace(x, y)
-        return " ".join("".join(c for c in kokoro.tokenizer.phonemize(t, "en-us") if c in vocab).split())
+        return phonemes(kokoro, t, say)
     whole = ph(plain(text)); segs = segments(text); hard = [False] * len(whole); waits = {}
     if len(segs) > 1 or segs[0][1]:
         cut, ends = "", []

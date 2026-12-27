@@ -83,3 +83,8 @@ def test_the_listener_knows_numbers_and_finds_lost_words():
     sys.path.insert(0, str(Path(__file__).resolve().parents[1])); import voicecheck as W
     assert W.compare("In eighteen seventy-two, he had ten thousand dollars.", "In 1872 he had $10,000.")[1] == []
     assert W.compare("He never got there.", "He got there.")[1] == ["never (not heard)"]
+
+
+def test_a_name_can_be_given_its_exact_sounds():
+    assert D.phonemes(K, "the ship of pliny.", {"pliny": "/plinny/"}) == "the ship of plinny."
+    assert D.phonemes(K, "the ship of piccard.", {"piccard": "peecar", "pliny": "/x/"}) == "the ship of peecar."

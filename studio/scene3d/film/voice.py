@@ -15,7 +15,7 @@ import delivery
 
 RATE, SPEED, VOICE, CUTIN = 24000, .90, "am_fenrir", .22
 TOGETHER = 1.08                 # lines said in one breath come out slower; this brings back the pace he has at .90 alone
-# How names sound, from say.json. Captions always use the script's own spelling.
+# How names sound, from say.json: another spelling, or the exact sounds between slashes ("Pliny": "/plˈɪni/"). Captions always use the script's own spelling.
 SAY = {}
 
 
@@ -56,8 +56,12 @@ def speak(job):
         for (x, times), o in zip(delivery.perform_lines(_k, model, list(zip(text, how)), VOICE, TOGETHER, say), out):
             Path(o).with_suffix(".json").write_text(json.dumps(times)); sf.write(o, x, RATE)
         return
-    for a, b in say.items(): text = text.replace(a, b)
-    a, r = _k.create(text, voice=VOICE, speed=SPEED, lang="en-us"); assert r == RATE
+    if any(b[:1] == "/" and a in text for a, b in say.items()):
+        a, r = _k.create(delivery.phonemes(_k, text, say), voice=VOICE, speed=SPEED, is_phonemes=True)
+    else:
+        for a, b in say.items(): text = text.replace(a, b)
+        a, r = _k.create(text, voice=VOICE, speed=SPEED, lang="en-us")
+    assert r == RATE
     e = np.where(np.abs(a) > .01)[0]
     sf.write(out, a[max(0, e[0] - 480): e[-1] + 1440].astype("float32"), RATE)
 
