@@ -1,6 +1,6 @@
 # Sources: the pyramid with no way in, Giza, 1818
 
-Status: **first pass**, 27 December 2026. Every row without a mark was read that day in the full text of the book linked at the head of its section. "Line" is the line in that text file, so a checker can go straight to it.
+Status: **second pass**, 27 December 2026, after the first fact-check: five rows mended (N36, N73, Q4, V3, M5), eighteen added (N85 to N88, Q19, A15 to A17, S11 to S13, J1 to J4, D5, D6, M6). Every row without a mark was read that day in the full text of the book linked at the head of its section. "Line" is the line in that text file, so a checker can go straight to it.
 
 **How far it was checked.** Archive.org gave the machine-read text of scanned books but not the page pictures, so nothing here is eye-checked. "Two scans" means the same words stand in two separately scanned copies. In quotations I have mended obvious machine errors ("anda half" to "and a half") and nothing else.
 
@@ -51,7 +51,7 @@ G. Belzoni, *Narrative of the Operations and Recent Discoveries within the Pyram
 | N33 | lines 8843-8844 | After that "all the Franks in Cairo knew what I was doing" |
 | N34 | lines 8855-8858 | **The clue had fooled him.** "I was provoked at having been deceived by those marks, which led me to the forced passage" |
 | N35 | lines 8858-8870 | **The answer was next door.** The Great Pyramid's entrance is not in the middle: its passage runs to the east side of the king's chamber. By the same rule this door should be about thirty feet east of where he had dug |
-| N36 | lines 8871-8876 | He walked thirty feet and saw the same signs again. "hope returned to cherish my pyramidical brains" |
+| N36 | lines 8871-8875 | **The same signs again.** He went to the second pyramid and "perceived the same marks, which I had seen on the other spot in the centre, about thirty feet distant from where I stood". Then "hope returned to cherish my pyramidical brains". He does not say that he walked the thirty feet, or paced or measured them. The sentence can also mean that the old spot was thirty feet from where he now stood. Safe: about thirty feet from the first place, the same marks |
 | N37 | lines 8877-8890 | One more sign: the face of the pyramid itself was hollowed deeper toward that spot |
 | N38 | lines 8892-8898 | **The madman.** His men were pleased to start again, for the pay, and had no hope of a door. "I often heard them utter, in a low voice, the word 'magnoon,' in plain English, madman" |
 | N39 | lines 8898-8900 | "I was right within two feet" |
@@ -89,7 +89,7 @@ G. Belzoni, *Narrative of the Operations and Recent Discoveries within the Pyram
 | N70 | lines 9340-9343 | Salt offered to pay the costs. "this I positively refused, as I thought it would not be fair and right that he should pay for what he had nothing to do with" |
 | N71 | lines 8499-8507 | **The count's joke.** "at Cairo, in the house of the Austrian consul", when Belzoni "had already discovered the false passage", Forbin asked "in a kind of sarcastic manner" to be sent the plan when he got in. Forbin was to leave "the next day". "I thought the best retaliation I could make was to send him the desired plan, and I did so, as soon as I opened the pyramid, which was in a few days after his departure" |
 | N72 | lines 8506-8524 | He prints a French newspaper that said of Forbin: "some days before his departure from Cairo, he succeeded in penetrating into the second pyramid". Forbin himself says otherwise, see C1 |
-| N73 | pyramid pages, lines 8495-8530 and 8531-9130, our reading | He never mentions Salt's interpreter as present, and never mentions that he wrote his own name on the wall |
+| N73 | pyramid pages, lines 8495-8530 and 8531-9130, and a search of the whole volume, our reading | On the pyramid pages he never mentions Salt's interpreter as present, and never mentions that he wrote his own name on the wall. **Elsewhere in the volume he does mention the man, without a name** (N85, N87). A search for Yanni and Athanasi finds nothing, here or in the 1835 edition. So: "never names him", not "never mentions him" |
 | N74 | preface, our reading, and a search of the volume | He says that he "contrived to live on" his own industry. The stage is not mentioned |
 | N75 | lines 9310-9318 | He then began on the third pyramid, reached the granite casing at its foot, and stopped: it "required more money and time than I could spare" |
 | N76 | line 8975 | "The Chevalier Frediani followed me" |
@@ -100,6 +100,10 @@ G. Belzoni, *Narrative of the Operations and Recent Discoveries within the Pyram
 | N82 | lines 9009-9011 | In the room "many of the stones had been removed from their places, evidently by some one in search of treasure". He does not say which stones. His first report (Q, p.201) and Fitzclarence (p.454) say that it was the floor |
 | N83 | lines 1613-1615 | **Where he thought his finds were going.** On his first two journeys "I had no other idea in my mind, but that I was making researches for antiquities, which were to be placed in the British Museum" |
 | N84 | lines 8423-8432 | Not all of it. Some statues were his own by agreement with Salt; he "intended to send them to my native town". Forbin, Director of the French Museum, talked him into selling them instead |
+| N85 | lines 5130-5136, 5217, 5241-5243 | **The man without a name.** On the boat that left on 20 February 1817 there was "a Greek servant, a Janizary from the Bashaw, and a cook". At Raramoun he left Beechey to follow by boat and rode ahead to Luxor, "taking with me the Greek servant". He does not name him. Athanasi tells the same ride as his own (A15). That they are one man is our reading, and a strong one |
+| N86 | lines 5254-5257 | They "arrived at Luxor the following noon. The whole of our journey occupied five days and a half, during which I slept eleven hours" |
+| N87 | line 6642 | On 3 May 1817 he complained to the Bey "that our interpreter had been beaten by the Fellahs of Carnak". Again no name. Salt's letter about it has one (S11) |
+| N88 | lines 8824-8827 | **He thought that Cairo did not know.** He writes of "Having spent so many days at the pyramids without being discovered by any of the people at Cairo", and did not expect to stay hidden "much longer". That is on his last day in the false tunnel, just before the pistol (N31). Only his belief: a Cairo sheet dated 18 February already had the news (C3) |
 
 ## Q. Belzoni's first report, spring 1818, and Salt's letter with it
 
@@ -110,7 +114,7 @@ G. Belzoni, *Narrative of the Operations and Recent Discoveries within the Pyram
 | Q1 | p.198, line 16565 | "I am not certain whether love for antiquity, an ardent curiosity, or ambition, spurred me on most" |
 | Q2 | p.198, line 16571 | He left Cairo on 6 February 1818 "under pretence of going in quest of some antiquities at a village not far off" |
 | Q3 | p.198, lines 16584-16588 | **He began on 10 February**, with "sixty labouring men" |
-| Q4 | p.199, lines 16618-16626 | **On 17 February**, a week later, a workman "called out, making a great noise, and saying that he had found the entrance". The hole took his arm and a stick six feet long |
+| Q4 | p.199, lines 16618-16622 | **On 17 February**, a week later, "an Arab workman called out, making a great noise, and saying that he had found the entrance. He had discovered a hole in the pyramid into which he could just thrust his arm and a djerid of six feet long". The arm and the stick are both the **workman's**. Only the later book has Belzoni push in a palm stick, and it mentions no arm (N25) |
 | Q5 | p.199, line 16626 | Toward evening they found a hole about three feet square, closed with one cut stone |
 | Q6 | p.199, line 16628 | Belzoni knew at once that it "was not the real but a forced passage" |
 | Q7 | p.199, line 16648 | One stone fell "and had nearly killed one of the men" |
@@ -125,6 +129,7 @@ G. Belzoni, *Narrative of the Operations and Recent Discoveries within the Pyram
 | Q16 | p.202, line 16832 | The reviewer thought the bones settled it: that pyramids were tombs was now "completely set at rest" |
 | Q17 | p.204, lines 16946-16975 | On the page where the praise of Belzoni ends, the review of John Keats's *Endymion* begins, by a critic who says he could not get "beyond the first of the four books" |
 | Q18 | p.200, lines 16696-16697 | He found the stone door "supported by small stones within 8 inches of the floor". He does not say who had put them there. His later book gives the eight inches and leaves out the small stones (N45). Fitzclarence repeats them (p.452) |
+| Q19 | p.196, lines 16430-16434 | **Salt knew of the false tunnel.** "even after the discovery with great labour of the forced entrance, it required great perseverance in Belzoni, and confidence in his own views, to induce him to continue the operation". Salt's own interpreter leaves that tunnel out (A13) |
 
 ## R. The same magazine, later
 
@@ -187,8 +192,11 @@ Giovanni d'Athanasi, *A Brief Account of the Researches and Discoveries in Upper
 | A10 | p.22, lines 4064-4070 | Belzoni got in "at the end of a couple of hours", after levers had raised the block |
 | A11 | p.23, lines 4093-4100 | Without Salt's name and money, he says, Belzoni "would never have been able to have struck a single axe into the ground about the pyramids" |
 | A12 | p.24, lines 4119-4124 | He calls it "the blackest ingratitude" |
-| A13 | pp.19-23, our reading | He says nothing of the false tunnel, which every other account has |
+| A13 | pp.19-23, our reading | He says nothing of the false tunnel, which every other account has. His master had put it in print in 1818 (Q19) |
 | A14 | p.22, lines 4060-4070 | **Told before he saw it.** Athanasi says that he came back and told Belzoni "that in the chamber of the sarcophagus, there were several letters in the Arabic language". The levers were ordered after that, and Belzoni got in "at the end of a couple of hours". He does not say what the letters said |
+| A15 | p.9, lines 3627-3632 | **The same ride, from the other saddle.** "On arriving at Raramon, at the sugar manufactory, Mr. Belzoni and myself procured donkeys and set off for Thebes. At the end of five days' speedy journey" they were at Karnak. Belzoni: Raramoun, a sugar works, a Greek servant, five days and a half (N85, N86) |
+| A16 | pp.8-9, lines 3604-3611 | He says that Salt sent "Mr. Beechy, his secretary, and myself as interpreter" to help Belzoni. He puts the start in March 1817. Belzoni has 20 February (N85), Salt the end of February (Halls, vol. 2, p.9) |
+| A17 | p.151, lines 8139-8144, introduction to the sale catalogue at the back of his book | **He is Yanni, and a second page puts him at the pyramid.** "Giovanni D'Athanasi, commonly known by the name of 'Yanni,' who had been employed by Mr. Salt as interpreter to Mr. Beechey, at the opening of the Temple of Abousimbel, and subsequently during Belzoni's researches in the Pyramids". Not an outside witness: the same page thanks him for his help |
 
 ## S. What Salt himself wrote
 
@@ -206,6 +214,9 @@ J. J. Halls, *The Life and Correspondence of Henry Salt*, vol. 2, London 1834, "
 | S8 | p.16-19 | They made peace in Cairo in April 1818: five hundred pounds, some antiquities and a share in the alabaster coffin |
 | S9 | p.27, lines 3903-3912 | **Salt says no.** Their agreement of 20 April 1818 calls it a mistake to think that the things collected at Salt's expense were "intended for the British Museum". Salt held that they were his, because he had paid (p.19) |
 | S10 | pp.28-29, lines 3955-3970 | The same paper has Salt promise to offer the great alabaster coffin to the British Museum, "at a fair valuation", within three years. So: for sale, and London first |
+| S11 | p.12, line 3402, Salt to Beechey, 12 May 1817, copied into the same paper | **Salt gives the name.** "The affair of Yanni (one of my servants who had been ill-treated by the Arabs)". Belzoni's book calls the beaten man "our interpreter" (N87) |
+| S12 | p.283, line 12815, the biographer, on Salt's last illness in 1827 | "The Greek servant Yanni and an Arab servant, who had been set to watch Mr. Salt, had both fallen asleep". The index has one Yanni but does not list this page. That he is Athanasi is our reading |
+| S13 | p.205, lines 10116-10118, Salt to William Hamilton, 11 September 1822 | **What became of the invited witness.** "Frediani, who was employed by the Pasha, went mad at Sennaar, and destroyed all his papers — no great loss to the world" |
 
 ## C. What Count Forbin really published
 
@@ -229,6 +240,8 @@ R. Richardson, *Travels along the Mediterranean*, vol. 2, London 1822, pp. 154-1
 | D2 | p.156, line 8884 | "with the aid of sixty Arabs, each working for the hire of sixpence a-day" he did "in ten days' time" what others had put at £20,000 |
 | D3 | p.157, line 8921 | On the coffin: "It is a mighty odd configuration, if made to contain the embalmed carcase of a bull" |
 | D4 | p.155, line 8850 | He too says that the first digging failed, and that Belzoni then measured the first pyramid again and moved a few yards east |
+| D5 | p.157, lines 8917-8918 | **The coffin is red.** "In the middle of the floor, stands a sarcophagus of large-grained red granite". He was in the room that spring. The only page we have that gives a colour: Belzoni says "the finest granite" (line 9023) |
+| D6 | p.157, line 8923 | "The lid is quite entire, and the whole beautifully polished" |
 
 ## V. Colonel Howard Vyse, who dug there in 1837
 
@@ -238,7 +251,7 @@ Howard Vyse, *Operations carried on at the Pyramids of Gizeh in 1837*, London 18
 |---|---|---|
 | V1 | vol. 2, p.297, note, two scans; printed 1840, from the work of 1837 | **What is left in the room.** Of the Arabic: "This inscription is no longer visible, but the following remains in the chamber: 'Scoperta da G. Belzoni, 2 Mar., 1818.'" (discovered by G. Belzoni) |
 | V2 | vol. 1, p.182, 7 March 1837 | The room was surveyed that day and the "Arabic inscription could not" be found in it (the print has a slip here: "could not to be discovered") |
-| V3 | vol. 2, pp.317-318 | A traveller of 1832, Mr St. John, had already found that it "was no longer legible" |
+| V3 | vol. 2, pp.310-312, second scan, lines 25491-25573. The first scan lacks p.312, and the machine text of the second misprints it as 318 | Mr St. John "Visited Gizeh in the year 1832, in his way to Upper Egypt", and did not go into this pyramid then. On his return he went in, and "found that the Arabic inscription, mentioned by Belzoni, was no longer legible". Vyse puts no date on the return. St John's own book makes it March 1833 (J1) |
 | V4 | vol. 2, p.116 | Professor Lee of Cambridge, 1819, read the copy as "The master, Mohammed, son of Ahmed, the stone-cutter, first opened them", with an Othman and a king present |
 | V5 | vol. 2, pp.116-117 | Lee thought of the years 1196-97, when a ruler named Othman tried to pull down the third pyramid. He says no account of this opening exists |
 | V6 | vol. 2, pp.327, 331 | An old Arab legend, from a writer named Masoudi: the spirit of the western pyramid was "a naked woman, with large teeth, who seduced people into her power, and then made them insane", seen "at mid-day and at sunset". A note on p.331 takes the western one to be the second |
@@ -246,6 +259,17 @@ Howard Vyse, *Operations carried on at the Pyramids of Gizeh in 1837*, London 18
 | V8 | vol. 1, p.169 | He tried the old tunnel himself; his men "hesitated to proceed", and he gave it up. "Signor Belzoni's statement was not exaggerated" |
 | V9 | vol. 2, p.204 | From a distance the second pyramid looks taller than the Great one, because it stands on higher ground. Vyse reports this from a French visitor, Villamont |
 | V10 | vol. 2, p.33, note | Belzoni had also guessed right about the third pyramid's entrance |
+
+## J. J. A. St. John, who went in in March 1833
+
+James Augustus St. John, *Egypt, and Mohammed Ali; or, Travels in the Valley of the Nile*, vol. 2, London 1834, pp. 296-297, two scans: <https://archive.org/stream/egyptandmohamme01johngoog/egyptandmohamme01johngoog_djvu.txt> (lines below) and <https://archive.org/stream/egyptandmohamme01algoog/egyptandmohamme01algoog_djvu.txt> (lines 18408-18428). Vol. 1: <https://archive.org/stream/egyptandmohamme00johngoog/egyptandmohamme00johngoog_djvu.txt>
+
+| Id | Page, date | What it says |
+|---|---|---|
+| J1 | vol. 1, line 5260; vol. 2, headings at lines 12960, 16742, 18904 | **The year is 1833.** The journey starts "Thursday, Nov. 8. 1832". The visit stands under "Monday, March 12. Cairo", after "Friday, March 1" and before "Sunday, March 31st". Those three weekdays are right for 1832 and 1833, but 12 March 1833 was a Tuesday. So give the month and never the day |
+| J2 | vol. 2, p.297, lines 17123-17126 | "those old Mohammedan signatures, visible on the first opening of the pyramid, being no longer legible". He does not say that he looked for them, or how they went |
+| J3 | vol. 2, p.297, lines 17121-17123 | **The one name worth a word.** "Numerous names are scrawled upon the walls, but none possessing any interest, excepting that of Belzoni" |
+| J4 | vol. 2, p.296, lines 17106-17109 | "Having omitted, during our first visit to enter the pyramid of Cephrenes, opened by Belzoni", he went in now "accompanied by several Bedouins, who had joined us from the neighbouring villages" |
 
 ## P. The coffin and the door, measured between 1880 and 1882
 
@@ -292,7 +316,8 @@ W. M. Flinders Petrie, *The Pyramids and Temples of Gizeh*, London 1883. <https:
 | M2 | p.423 | She waited two months at the coast for a ship, reached Jaffa on 9 March and Jerusalem on 12 March. So she was not there when the pyramid opened |
 | M3 | pp.232-233 | James, the Irish lad who had served them, went with her |
 | M4 | p.446-448, letter of January 1824 | Belzoni died of dysentery at Gato in Benin, West Africa, on 3 December 1823, on his way to Timbuktu |
-| M5 | p.448 | **The board on his grave** gave his name and asked "that every European, visiting this spot, will cause the ground to be cleared and the fence around repaired, if necessary" |
+| M5 | p.448, lines 24713-24732 (letter of William Fell, 20 January 1824) | **The words over his grave.** "the following lines placed over his grave, under the shade of an arasma tree". They give his name and hope "that every European, visiting this spot, will cause the ground to be cleared and the fence around repaired, if necessary". This page does not say what they were written on. For a board, see M6 |
+| M6 | L. S. Wilson, *Fruits of Enterprize*, new edition, New York 1843, introduction, lines 181-196. <https://www.gutenberg.org/cache/epub/78838/pg78838.txt> | **A board.** It prints a notice, source not named: "He was buried at Gato the day after his decease, and a board, with the following inscription, was placed over his grave". The words are nearly those of M5, without the request to Europeans |
 
 ## G. Smaller checks
 
@@ -321,7 +346,7 @@ W. M. Flinders Petrie, *The Pyramids and Temples of Gizeh*, London 1883. <https:
 
 ## Where the sources disagree
 
-1. **Who found the door, and who was there.** Belzoni writes as if he stood over it (N41). Athanasi says that he himself was in charge and Belzoni was in Cairo (A5). Nobody else settles it. Against Athanasi: he wrote 18 years later, for his master's sake, and leaves out the false tunnel (A13); and that same master wrote in 1818 that it was no chance (Q13) and in 1821, angry, still called it "his noble discovery" (S6). For him: Belzoni never says that Salt's interpreter was there (N73), and his first report leaves out who went in first (Q12).
+1. **Who found the door, and who was there.** Belzoni writes as if he stood over it (N41). Athanasi says that he himself was in charge and Belzoni was in Cairo (A5). Nobody else settles it. Against Athanasi: he wrote 18 years later, for his master's sake, and leaves out the false tunnel (A13), which his master had put in print (Q19); and that same master wrote in 1818 that it was no chance (Q13) and in 1821, angry, still called it "his noble discovery" (S6). For him: Belzoni never says that Salt's interpreter was there, and elsewhere mentions him without a name (N73, N85); his first report leaves out who went in first (Q12); and the back of Athanasi's own book has him at the pyramids (A17).
 2. **Who went in second.** Frediani followed Belzoni (N76). Athanasi says he was in before both (A9). They agree that the first was one of the workmen.
 3. **How long it took.** His first report: 10 February to 2 March, twenty days (Q3, Q8). Book: "sixteen days" before the first hole and "thirty days exertion" (N25, N50). First hole: the 17th (Q4) or the 18th (N25). Men: sixty (Q3, D2) or eighty (N20). Say "about three weeks", or give both.
 4. **Whose money.** Belzoni and Salt: Belzoni's own (N63, Q14). Athanasi: Salt's (A11). He was on Salt's pay at the time (F2, S2).
@@ -329,16 +354,18 @@ W. M. Flinders Petrie, *The Pyramids and Temples of Gizeh*, London 1883. <https:
 6. **What the Arabic said.** Three readings (Q11, N60, V4). All agree on a master named Mohammed and an Othman. The date is open.
 7. **Had anyone written of an earlier opening?** Yes (F16). No (V5, C4).
 8. **Did Forbin claim it?** A newspaper said so (N72). His own book says the opposite (C1).
-9. **The lid.** Unbroken (Petrie, p.106); "broken" (Baedeker, p.133). Trust Petrie.
+9. **The lid.** Unbroken (Petrie, p.106; "quite entire" in 1818, D6); "broken" (Baedeker, p.133). Trust Petrie.
 10. **How long his name is.** "from one end to the other" of the wall (F9). In the photograph it is one framed line and the wall goes on past it (G3). Never say or draw it as filling the wall.
 11. **His height.** "above six feet six" (F1); six feet six and a half (T3); six feet seven (R3's page).
+12. **What stood over his grave.** "lines", on nothing in particular (M5); "a board" (M6). The day he fell ill also differs: "20th" November in the machine text of M5, 26 November in M6. A board may be drawn if M6 is cited. Only M5 has the request to Europeans.
+13. **When St John went in.** Vyse gives 1832 for his first visit and no date for the second (V3). His own book gives March 1833 (J1). Trust his book.
 
 ## Looked for and not found
 
 - **Any account by the workmen.** None. Argian is known only from Athanasi.
-- **Frediani's own account.** L1 says that one exists.
+- **Frediani's own account.** L1 says that one exists. Salt wrote in 1822 that he had destroyed all his papers (S13). So say that we have not found it, not that nothing survives.
 - **What Belzoni wrote his name with.** No source says. Never say paint, soot or charcoal.
-- **How the Arabic writing went, and what it was written with.** Copied in 1818 (N61), not legible in 1832 (V3), not found in 1837 (V2). No source says why. Never say that it rubbed off, that visitors destroyed it, or that Belzoni had a hand in it.
+- **How the Arabic writing went, and what it was written with.** Copied in 1818 (N61), not legible in March 1833 (J2, V3), not found in 1837 (V2). No source says why. Never say that it rubbed off, that visitors destroyed it, or that Belzoni had a hand in it.
 - **Where the bones are now.** Fitzclarence meant them for the British Museum. Not traced.
 - **An Egyptologist's explanation of the ox bones,** or a modern reading of the Arabic. Lehner's *The Complete Pyramids* is said to have both; not opened.
 - **Whether the *Courrier du Mont Mokatam* was a real newspaper** or a private sheet. Say "a news sheet".

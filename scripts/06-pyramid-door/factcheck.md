@@ -153,3 +153,14 @@ I read the pages as well as the rows. Belzoni, Athanasi, the *Quarterly* of 1818
 | **Mend V3:** March 1833, not 1832 | as above |
 | **Mend M5:** "lines placed over his grave", not a board | p.l. 24713-24732 |
 | **Mend N73:** he is mentioned, without a name | as above |
+
+## What the researcher answered (added by the producer, 27 December 2026)
+All seven pages have rows, five rows are mended. Where this differs from the table above, this wins.
+- **N36:** "about thirty feet from the first place, the same marks". Not that he looked, or walked, thirty feet to the east.
+- **Q4, N25:** the first report gives the workman both the arm and the stick. Belzoni pushing in a stick comes from his later book.
+- **V3, J1, J2:** St John's visit was in March 1833. The Arabic was "no longer legible". He does not say that he looked for it. Say the month, never the day.
+- **M5, M6:** a board over the grave is on record, but only through M6. The request to passing Europeans is in M5.
+- **N85, S11, A17, S12:** "the Greek servant" is Athanasi by our own reading, well supported by S11 and A17. S12 is ten years later and weaker than it looks.
+- **N88:** he believed that nobody in Cairo had found him out yet. The news sheet dated 18 February (C3) already had it.
+- **D5, D6:** red granite; the lid is whole.
+- **J3:** of all the names scrawled there by 1833, none had any interest "excepting that of Belzoni".

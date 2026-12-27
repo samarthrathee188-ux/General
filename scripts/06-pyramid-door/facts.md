@@ -6,7 +6,7 @@ Ids: `sources.md`. "The door" is the entrance he found on 2 March 1818. "The rob
 
 **The credit goes to whoever writes their name where it will last, and not always to whoever got there first.**
 
-*What proves it.* Arabic writing in the room said that a stone-cutter named Mohammed had opened it, long before Belzoni (N60, V4). In 1832 it could not be read, and in 1837 it could not be found (V3, V2). No source says how it went. Belzoni had put his own name on another wall (F9), and that remained (V1, G3). The first man through the inner door has no name in Belzoni's book (N49). We have one only because a man who disliked Belzoni wrote it down (A6).
+*What proves it.* Arabic writing in the room said that a stone-cutter named Mohammed had opened it, long before Belzoni (N60, V4). In March 1833 it could not be read, and in 1837 it could not be found (J2, V2). No source says how it went. Belzoni had put his own name on another wall (F9), and that remained (V1, G3). The first man through the inner door has no name in Belzoni's book (N49). We have one only because a man who disliked Belzoni wrote it down (A6).
 
 *What fights it.* Belzoni earned much of it. The second attempt was his, and Salt wrote that the risk and the cost were too (N35, Q14). Even the count he mocked and the consul he quarrelled with gave him the credit (C1, S6). Never say that he stole it.
 
@@ -26,7 +26,7 @@ That the pyramids were always open. That a famous explorer walks in first. That 
 
 | id | the fact in plain words | surprise | what it lets us see | use |
 |---|---|---|---|---|
-| V1 V2 V3 G3 | The writing that named an earlier opener is gone. Belzoni's name, on another wall of that room, stayed: one framed line, there in a photograph of 2007 | 5 | Two walls in 1818, and the same two in 1837 | turn, value |
+| V1 V2 J2 G3 | The writing that named an earlier opener is gone. Belzoni's name, on another wall of that room, stayed: one framed line, there in a photograph of 2007 | 5 | Two walls in 1818, and the same two in 1837 | turn, value |
 | T1 T2 | At a London fair in 1803 he carried paying visitors round the booth "in the form of a pyramid", for sixpence apiece | 5 | Legs over his shoulders, a thin man clinging to his back | colour, value |
 | A5 A8 A9 | Salt's interpreter says Belzoni was away in Cairo when the door appeared, and was too big to get in when he came back | 5 | A giant waiting outside his own discovery | turn, doubt |
 | N49 A6 | The first man in was a workman with a candle. Belzoni gives no name. His rival does: Argian, tall and "as thin as a stock-fish" | 5 | A candle going under a stone, and everybody waiting | turn, value |
@@ -47,11 +47,11 @@ That the pyramids were always open. That a famous explorer walks in first. That 
 | N38 | His workmen called him "magnoon", madman, under their breath | 4 | Heads down, one word going along the line | value |
 | V6 | In an old Arab legend the ghost of the western pyramid, taken to be this one, was a naked woman who made men mad | 4 | Noon heat over the stones | colour |
 | N54 N55 | He looked for the coffin and saw an empty room. It was sunk in the floor | 4 | A candle held up, then down | turn |
-| P3 P4 P5 | The coffin had a lock. Pins dropped into hot resin as the lid slid shut. Somebody had wrenched it loose anyway | 4 | Two pins falling | value |
+| P3 P4 P5 | The coffin had a lock. Pins dropped into hot resin as the lid slid shut. Somebody had wrenched it loose | 4 | Two pins falling | value |
 | G8 | The date on the wall is the day of the door. By his own accounts he reached the room a day later at the earliest | 4 | A date being written that is not today's | doubt |
 | N73 F9 | His book never mentions that he wrote his name on the wall | 4 | A page with something missing | doubt |
 | C3 Q4 | A Cairo news sheet dated 18 February said he had opened the pyramid. He had found the robbers' tunnel the day before | 4 | News running ahead of the digging | turn |
-| M5 | He died in West Africa in 1823. The board on his grave asked passing Europeans to clear the ground and mend the fence | 4 | A name on wood, under a tree | value |
+| M5 M6 | He died in West Africa in 1823. Words over his grave asked passing Europeans to clear the ground and mend the fence | 4 | A name on a board, under a tree | value |
 | N21 N22 T1 | He paid a digger sixpence for a day. That was one ticket to ride on him at the fair. Children got threepence | 4 | One small coin, twice | value, doubt |
 | N19 N63 | He had less than £200 in the world. Opening the pyramid cost under £150 | 3 | A purse getting flat | value |
 | N31 N32 N33 | He was found out by people on top of the Great Pyramid, who fired a pistol. He fired back, then served coffee | 3 | Two small puffs of smoke, very far apart | turn, colour |
@@ -81,7 +81,7 @@ That the pyramids were always open. That a famous explorer walks in first. That 
 | 9 | A coffin standing where the other one stands | An empty room, until he looks at the floor | N54 N55 |
 | 10 | First in for thousands of years | The wall names a man who was there before him | N60 |
 | 11 | The bones of a king | An ox | Q10 F14 |
-| 12 | His rivals steal the credit | The consul and the count both give it to him. The man who takes it away is the interpreter he never mentions | Q13 C1 A5 N73 |
+| 12 | His rivals steal the credit | The consul and the count both give it to him. The man who takes it away is the interpreter he never names | Q13 C1 A5 N73 |
 | 13 | Both names stay on the walls | Within twenty years only his is left | V1 V2 |
 
 ## Best words
