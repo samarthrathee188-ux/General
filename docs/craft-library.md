@@ -98,6 +98,8 @@ These are standing rules now. Check every film against them **before** the full 
 
 ## The owner's notes on thumbnails (25 December 2026)
 
+**The method since 27 December 2026 is `docs/packaging-rulebook.md`.** The owner's guide of that day asks for three words at most and never the title again, so the place's name moved from the picture into the title. The rest below stands.
+
 > "It should be enough that the title is not even needed to make someone click." And then: "Please move on from single liners like they weren't alone and what did he see."
 
 - **Show the place, name the place, name the event.** The subject's name is the largest thing on the picture; under it, what happened ("The first dive", a year, a number). No teasing sentences.

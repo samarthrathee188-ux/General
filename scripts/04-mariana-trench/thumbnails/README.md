@@ -1,5 +1,15 @@
 # Thumbnails, Mariana Trench
 
+**Newest: the `pack-*` set, 27 December 2026.** What each is betting on, its title and what strangers said: `../package.md`. Licences: `LICENCES.md`. To make them again, from this folder:
+
+```bash
+cd real && python sea.py crack ../pack/crack.png --w 1600 --spp 44 --ev 0.6 && python sea.py ball ../pack/ring.png --w 1600 --spp 40 --ev 0.55 --empty   # about 2 minutes each
+cd ../pack && python photo.py <Bathyscaphe_Trieste_Piccard-Walsh.jpg, 1110x1801, from Commons> real.png && python inball.py <the same photo> ring.png ball.png
+for k in crack real ball; do node ../../../../studio/packaging/lay.js $k.json; done
+```
+
+Everything below is the older `dive-*` set, kept as a record.
+
 **Fourth set, 25 December 2026.** The owner rejected two kinds of words: ones that mean nothing before the film is watched ("It looked back", "It cracked"), and teasing one-liners
 ("They weren't alone", "What did he see?"). The rule now: **show the place, name the place, name the event.** The hook is the event itself, and the picture does the rest.
 

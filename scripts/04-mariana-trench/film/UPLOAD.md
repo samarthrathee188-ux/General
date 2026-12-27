@@ -2,6 +2,8 @@
 
 The film, the captions and this sheet end in `v2`; the thumbnails are `first.jpg`, `hero.jpg` and `floor.jpg`. The film to upload is `mariana-v2.mp4`. **Do not upload the first cut** (`mariana.mp4`, 11:48).
 
+**27 December 2026: three newer titles and thumbnails are in `../package.md`, best first. If one of them is used, take its title and picture together, and add this line to the description: "Photograph of Don Walsh and Jacques Piccard: NOAA Ship Collection, public domain." (numbers 2 and 3).**
+
 ## Title
 **A (publish with this):** Mariana Trench: What the First Two Men Saw at the Bottom
 

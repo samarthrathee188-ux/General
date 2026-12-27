@@ -44,7 +44,7 @@ brand assets there still stand.
 **Order of work:** `/varnish-script` (or, on a laptop, `claude --agent showrunner`) runs the script room, agents in `.claude/agents/`:
 topic scout, owner's yes, researcher, architect, writer, fact-checker, three blind viewers, judge, then `prompt-director`,
 which turns the script into the production prompt. **`python studio/storygate.py <slug>` says what is done, what is missing and who is next;
-a step it stops is not finished.** Then title and thumbnail, build, `--probe`, render. `research/story-ledger.json` lists every subject, shape and
+a step it stops is not finished.** Then title and thumbnail (`package-architect`), build, `--probe`, render. `research/story-ledger.json` lists every subject, shape and
 ending already used.
 
 ## Rules that are not style preferences
@@ -70,6 +70,7 @@ docs/     growth-playbook.md    start here: what gets views now, the idea gate, 
           rulebook.md           22 rules from marketing and psychology, each with its evidence
           craft-library.md      motion, light, texture, faces, attention; feeds prompt-director
           visual-rulebook.md    how to design every object on screen; the method of the visual-director agent
+          packaging-rulebook.md title and thumbnail as one thing, each rule with its evidence; the method of package-architect
           varnish-launch.md     the first lane, title formula, first twelve videos
           varnish-brand.md      palette, asset specs, seven sub-niches
           varnish-checklist.md  the 84-step build checklist
@@ -128,6 +129,10 @@ python studio/storygate.py <slug>        # --topic for the topic sheet, --freeze
 python studio/shotcheck.py scripts/<slug>/design.md     # --words prints the dictionary, studio/visual_words.json
 python studio/framecheck.py still.jpg                   # --pair a.jpg b.jpg: how much of the shot is alive?
 
+# the title and thumbnail: the real shelf, who beat their own channel, can it be read, does it stand out?
+python studio/thumbcheck.py --fetch "search words" --out shelf/ && python studio/thumbcheck.py --outliers shelf/
+python studio/thumbcheck.py thumb.jpg --title "The title" --shelf shelf/       # --feed hides ours among rivals
+
 # does the script turn, hold together, keep its sources, sound human, and direct the voice?
 python studio/scriptcheck.py scripts/<slug>/script.md
 
@@ -135,7 +140,7 @@ python studio/scriptcheck.py scripts/<slug>/script.md
 python ytscout/scout.py channel @SomeChannel --sample 60 --dates 12
 ```
 
-Tests: `python -m pytest clipkit/tests studio/tests ytscout/tests -q` (491 tests;
+Tests: `python -m pytest clipkit/tests studio/tests ytscout/tests -q` (502 tests;
 in four parallel parts it takes two and a half minutes. `KOKORO_DIR=<voices folder>` adds the one that listens to the voice).
 
 ## Measured, not estimated
