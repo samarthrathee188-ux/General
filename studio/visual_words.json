@@ -1,0 +1,702 @@
+[
+{
+"word": "PBR materials",
+"group": "surface",
+"shows": "each thing answers light like the stuff it is made of",
+"use": "everything solid",
+"how": "MeshStandardMaterial or MeshPhysicalMaterial with measured colour, roughness and metalness (blender-pbr-materials/references/pbr-values.md)",
+"state": "ready",
+"also": [
+"physically based materials"
+]
+},
+{
+"word": "roughness variation",
+"group": "surface",
+"shows": "a surface that is shinier where hands and weather have been",
+"use": "any hero object",
+"how": "surface.js dresses it: userData:{kind:'metal|wood|cloth|skin|sand|hull|rough|fish|paper'}; never one number",
+"state": "ready",
+"also": [
+"roughness map",
+"micro-surface detail"
+]
+},
+{
+"word": "bump mapping",
+"group": "surface",
+"shows": "grain, pores, scratches and weave that catch a low light",
+"use": "everything the camera comes within three metres of",
+"how": "surface.js kinds carry it; or bumpMap from a canvas",
+"state": "ready",
+"also": [
+"normal mapping",
+"high-frequency detail",
+"tactile fabric weave",
+"procedural noise"
+]
+},
+{
+"word": "displacement",
+"group": "surface",
+"shows": "a silhouette that is really rough",
+"use": "ground, rock, bark, waves",
+"how": "move the vertices in the set (see field.js, sea.js ocean())",
+"state": "build",
+"also": [
+"displacement mapping",
+"tessellation"
+]
+},
+{
+"word": "parallax occlusion",
+"group": "surface",
+"shows": "cobbles and bricks with real depth at a low angle",
+"use": "ground and walls seen from close and low",
+"how": "real instanced stones cost less than the shader here: InstancedMesh with small turns and heights",
+"state": "build",
+"also": [
+"parallax occlusion mapping"
+]
+},
+{
+"word": "clearcoat",
+"group": "surface",
+"shows": "a clear wet or varnished skin over a duller colour",
+"use": "varnished wood, lacquer, wet leather, eyes, car paint",
+"how": "MeshPhysicalMaterial clearcoat .3 to 1, clearcoatRoughness .03 to .15",
+"state": "ready",
+"also": []
+},
+{
+"word": "wet surface sheen",
+"group": "surface",
+"shows": "darker colour and sharp highlights: it has rained",
+"use": "ground, coats, stone",
+"how": "multiply colour by .5 to .7, roughness down to .15 to .3, clearcoat .6, and wet() on the floor",
+"state": "ready",
+"also": [
+"wet sheen"
+]
+},
+{
+"word": "subsurface scattering",
+"group": "surface",
+"shows": "light glowing through an ear, a hand, a candle, a leaf",
+"use": "skin, wax, leaves, thin cloth with a light behind",
+"how": "SubsurfaceScatteringShader in three.js examples needs a thickness map; for us a warm emissive at grazing angles, or a warm rim light on skin, does most of it",
+"state": "build",
+"also": [
+"translucency",
+"leaf translucency"
+]
+},
+{
+"word": "sheen",
+"group": "surface",
+"shows": "soft light at the edges of cloth",
+"use": "wool, velvet, felt",
+"how": "MeshPhysicalMaterial sheen .3 to .8, sheenRoughness .5",
+"state": "ready",
+"also": [
+"fabric sheen"
+]
+},
+{
+"word": "anisotropic reflections",
+"group": "surface",
+"shows": "highlights stretched along a brush mark",
+"use": "brushed metal, hair, vinyl",
+"how": "MeshPhysicalMaterial anisotropy .4 to .9",
+"state": "ready",
+"also": []
+},
+{
+"word": "iridescence",
+"group": "surface",
+"shows": "colour that shifts as you move",
+"use": "oil on water, shells, soap",
+"how": "MeshPhysicalMaterial iridescence .3 to 1",
+"state": "ready",
+"also": []
+},
+{
+"word": "metalness",
+"group": "surface",
+"shows": "coloured reflections and no colour of its own",
+"use": "bare metal only",
+"how": "metalness 1 for bare metal, 0 for everything else, never between except in rust",
+"state": "ready",
+"also": [
+"metallic sheen"
+]
+},
+{
+"word": "Fresnel",
+"group": "surface",
+"shows": "reflections grow at a flat angle",
+"use": "water, glass, wet stone, polished tables",
+"how": "built into the materials; wet() does it for floors",
+"state": "ready",
+"also": [
+"fresnel effect"
+]
+},
+{
+"word": "refraction",
+"group": "surface",
+"shows": "the world bent through glass or water",
+"use": "lenses, bottles, windows, portholes",
+"how": "MeshPhysicalMaterial transmission 1, ior 1.33 water, 1.5 glass, thickness in metres. Dear to draw: one object a shot",
+"state": "ready",
+"also": [
+"transmission"
+]
+},
+{
+"word": "caustics",
+"group": "surface",
+"shows": "bright webs of light under water",
+"use": "sea floor, a glass on a table",
+"how": "project a moving canvas texture from a SpotLight (light.map)",
+"state": "build",
+"also": []
+},
+{
+"word": "patina",
+"group": "surface",
+"shows": "age: green on copper, black in the corners of brass",
+"use": "old metal",
+"how": "mix two colours by a noise mask in a canvas map; rough 1 where it is green",
+"state": "build",
+"also": [
+"weathering",
+"weathering and erosion",
+"rust",
+"tarnish"
+]
+},
+{
+"word": "surface imperfections",
+"group": "surface",
+"shows": "somebody has used this: fingerprints, chips, dust on top",
+"use": "hero props",
+"how": "dust as a lighter colour on faces that point up; chips on edges; one story mark an object",
+"state": "build",
+"also": [
+"edge wear",
+"scratches",
+"smudges"
+]
+},
+{
+"word": "bevelled edges",
+"group": "surface",
+"shows": "a thin bright line where two faces meet",
+"use": "every hard edge near the camera",
+"how": "RoundedBoxGeometry or a loft; never a bare BoxGeometry close up",
+"state": "build",
+"also": [
+"bevel"
+]
+},
+{
+"word": "key light",
+"group": "light",
+"shows": "one light that decides everything",
+"use": "every shot",
+"how": "one SpotLight or DirectionalLight with castShadow, warm or cool, from 30 to 60 degrees to one side",
+"state": "ready",
+"also": [
+"motivated light",
+"hard directional sunlight"
+]
+},
+{
+"word": "practical light",
+"group": "light",
+"shows": "the lamp, fire or window you can see",
+"use": "interiors, night",
+"how": "a MeshBasicMaterial brighter than 1 (colour x 2 to 4) and a PointLight at the same place",
+"state": "ready",
+"also": [
+"practical lighting",
+"emissive materials",
+"emissive"
+]
+},
+{
+"word": "rim light",
+"group": "light",
+"shows": "a thin bright edge that cuts a figure out of the dark",
+"use": "every person in a dark scene",
+"how": "SpotLight behind and above, 2 to 4 times the fill, cool against a warm key",
+"state": "ready",
+"also": [
+"rim lighting",
+"back light"
+]
+},
+{
+"word": "bounce light",
+"group": "light",
+"shows": "shadow that has the colour of the floor",
+"use": "interiors, sunlit streets",
+"how": "HemisphereLight with the ground colour, or a weak PointLight near the lit floor; never raise a grey ambient",
+"state": "ready",
+"also": [
+"global illumination"
+]
+},
+{
+"word": "image-based lighting",
+"group": "light",
+"shows": "the whole sky or room lights the scene",
+"use": "everything; it gives metal something to reflect",
+"how": "scene.environment, environmentIntensity .1 at night to .5 by day",
+"state": "ready",
+"also": [
+"HDRI lighting",
+"hdri"
+]
+},
+{
+"word": "soft shadows",
+"group": "light",
+"shows": "edges that blur as they leave the object",
+"use": "sun and windows",
+"how": "PCF soft shadows are on; light.shadow.radius 3 to 8, map 2048 and a camera box that fits the shot",
+"state": "ready",
+"also": [
+"penumbra shadows",
+"softbox diffused light",
+"cascaded shadow maps"
+]
+},
+{
+"word": "contact shadows",
+"group": "light",
+"shows": "things sit on the ground and not above it",
+"use": "every object that touches another",
+"how": "ao=.9 on the shot, aoR = a third of the object's size in metres",
+"state": "ready",
+"also": [
+"ambient occlusion"
+]
+},
+{
+"word": "chiaroscuro",
+"group": "light",
+"shows": "most of the frame dark, one thing lit",
+"use": "secrets, threat, night",
+"how": "one key, no fill, rim on the figure; 50 to 75 percent of the frame under .12 brightness",
+"state": "ready",
+"also": []
+},
+{
+"word": "gobo",
+"group": "light",
+"shows": "the shadow of a window or leaves on a wall",
+"use": "empty walls and floors",
+"how": "put real bars or branches between light and wall",
+"state": "build",
+"also": [
+"window light",
+"cookie"
+]
+},
+{
+"word": "light change",
+"group": "light",
+"shows": "the light itself moves or dies with the story",
+"use": "turns",
+"how": "animate intensity or colour over .3 to 1.5 s on the word",
+"state": "ready",
+"also": []
+},
+{
+"word": "planar reflections",
+"group": "reflection and air",
+"shows": "the world upside down in the ground",
+"use": "wet streets, decks, polished floors, still water",
+"how": "wet() in wet.js: rough .2 mirror to .6 dull, puddles 0 to 1",
+"state": "ready",
+"also": [
+"wet reflections",
+"screen-space reflections",
+"real-time reflections"
+]
+},
+{
+"word": "volumetric light",
+"group": "reflection and air",
+"shows": "beams you can see in the air",
+"use": "fog, dust, smoke with one strong source",
+"how": "rays:{at,k:.3 to .8} when the light is in the picture; a soft cone mesh when it is not",
+"state": "ready",
+"also": [
+"volumetric lighting",
+"god rays",
+"light shafts"
+]
+},
+{
+"word": "volumetric fog",
+"group": "reflection and air",
+"shows": "depth: far things pale and take the colour of the air",
+"use": "every wide shot",
+"how": "FogExp2 .02 to .08 in the colour of the sky low down, plus drifting puffs (smoke())",
+"state": "ready",
+"also": [
+"atmospheric perspective",
+"haze",
+"mist"
+]
+},
+{
+"word": "particles",
+"group": "reflection and air",
+"shows": "rain, snow, sparks, silt, dust in a beam",
+"use": "whatever is really in that air",
+"how": "InstancedMesh or Points, each with its own speed; streaks for rain",
+"state": "ready",
+"also": [
+"GPU particles",
+"dust motes",
+"rain"
+]
+},
+{
+"word": "volumetric smoke",
+"group": "reflection and air",
+"shows": "smoke that catches the light and turns",
+"use": "chimneys, guns, engines, fire",
+"how": "puffTex sprites, 12 to 30, growing, slowing, lit by a colour",
+"state": "ready",
+"also": [
+"smoke"
+]
+},
+{
+"word": "heat haze",
+"group": "reflection and air",
+"shows": "air that wobbles",
+"use": "fire, engines, desert ground",
+"how": "no pass for it yet; needs a screen distortion",
+"state": "build",
+"also": [
+"heat haze distortion"
+]
+},
+{
+"word": "emissive bloom",
+"group": "reflection and air",
+"shows": "real sources spill light",
+"use": "lamps, fire, sun, windows",
+"how": "bloom .3 to .8, th 1.1 so only things brighter than white glow",
+"state": "ready",
+"also": [
+"HDR bloom",
+"bloom"
+]
+},
+{
+"word": "depth of field",
+"group": "lens",
+"shows": "one thing sharp, the rest soft",
+"use": "close and medium shots",
+"how": "ap 4 to 18, focus = metres to the subject. Wides stay sharp: ap 0 to 3",
+"state": "ready",
+"also": [
+"shallow focus",
+"rack focus"
+]
+},
+{
+"word": "motion blur",
+"group": "lens",
+"shows": "fast things smear, the way a real camera sees them",
+"use": "anything that crosses a third of the frame in under half a second",
+"how": "shutter=.5 on the shot (8 drawings a frame, so 7 times dearer: short shots only)",
+"state": "ready",
+"also": [
+"per-object motion blur"
+]
+},
+{
+"word": "film grain",
+"group": "lens",
+"shows": "a living texture over flat areas",
+"use": "always, little",
+"how": "grain .03 to .06",
+"state": "ready",
+"also": []
+},
+{
+"word": "colour grading",
+"group": "lens",
+"shows": "one palette: cool shadows, warm lights",
+"use": "every shot, one grade a chapter",
+"how": "sat .8 to 1.1, ex, and the lift and tint in stage.js",
+"state": "ready",
+"also": [
+"color grading",
+"split tone",
+"filmic tone mapping"
+]
+},
+{
+"word": "vignette",
+"group": "lens",
+"shows": "corners fall away",
+"use": "close shots",
+"how": "vig .4 to .9",
+"state": "ready",
+"also": []
+},
+{
+"word": "long lens",
+"group": "lens",
+"shows": "faces and distance pressed together",
+"use": "people, watching from far away",
+"how": "camera fov 18 to 28",
+"state": "ready",
+"also": [
+"telephoto"
+]
+},
+{
+"word": "wide lens",
+"group": "lens",
+"shows": "near things huge, places large",
+"use": "places, scale",
+"how": "fov 45 to 60, camera low and close to something",
+"state": "ready",
+"also": []
+},
+{
+"word": "anamorphic lens flare",
+"group": "lens",
+"shows": "a sideways streak from a bright lamp",
+"use": "rarely; it says 'camera' more than 'world'",
+"how": "not in the renderer",
+"state": "build",
+"also": [
+"lens flare"
+]
+},
+{
+"word": "chromatic aberration",
+"group": "lens",
+"shows": "coloured fringes",
+"use": "memory, damage, a cheap camera; not by default",
+"how": "not in the renderer",
+"state": "build",
+"also": []
+},
+{
+"word": "anticipation",
+"group": "motion",
+"shows": "a small move the other way before the big one",
+"use": "every action by a body or a heavy thing",
+"how": ".1 to .4 s before; a held breath before a decision can be 1.5 s",
+"state": "ready",
+"also": [
+"wind-up",
+"power-up"
+]
+},
+{
+"word": "ease out",
+"group": "motion",
+"shows": "arrives and settles",
+"use": "things that land, open, are put down",
+"how": "1-(1-u)^3 over .4 to .9 s; never linear",
+"state": "ready",
+"also": [
+"ease",
+"easing"
+]
+},
+{
+"word": "follow-through",
+"group": "motion",
+"shows": "loose parts arrive late",
+"use": "coats, chains, hair, water, ropes",
+"how": "the same move, .08 to .2 s later, with a damped swing",
+"state": "ready",
+"also": [
+"overlapping action",
+"secondary motion"
+]
+},
+{
+"word": "hit stop",
+"group": "motion",
+"shows": "the world holds at the moment it lands",
+"use": "one blow or one word a film",
+"how": ".2 to .45 s with only dust or light still moving, sound cut",
+"state": "ready",
+"also": [
+"freeze"
+]
+},
+{
+"word": "weight",
+"group": "motion",
+"shows": "big things start slowly and stop slowly",
+"use": "ships, doors, machines",
+"how": "longer times, no overshoot; small things are quick and overshoot once",
+"state": "ready",
+"also": []
+},
+{
+"word": "ambient motion",
+"group": "motion",
+"shows": "the world lives without the hero",
+"use": "every shot",
+"how": "two or three slow things, each at its own speed: flame, cloth, haze, water, a passer-by",
+"state": "ready",
+"also": [
+"secondary life"
+]
+},
+{
+"word": "camera push",
+"group": "motion",
+"shows": "we lean in",
+"use": "a thought, a face, a growing threat",
+"how": "5 to 15 percent closer over the whole shot, landing on the word",
+"state": "ready",
+"also": [
+"dolly in",
+"push in"
+]
+},
+{
+"word": "reveal",
+"group": "motion",
+"shows": "something was there all the time",
+"use": "turns",
+"how": "move the camera or a foreground object off it; .6 to 1.5 s, on the word",
+"state": "ready",
+"also": [
+"wipe",
+"crane reveal"
+]
+},
+{
+"word": "parallax",
+"group": "motion",
+"shows": "near things slide past far ones",
+"use": "establishing shots",
+"how": "a near object, a middle, a far one, and a sideways camera",
+"state": "ready",
+"also": []
+},
+{
+"word": "physics",
+"group": "motion",
+"shows": "falls, breaks, spills as it should",
+"use": "stones, glass, water",
+"how": "y = v t - 4.9 t^2, a bounce that keeps 30 percent, spin that slows; stagger every piece",
+"state": "build",
+"also": [
+"rigid body"
+]
+},
+{
+"word": "procedural instancing",
+"group": "form",
+"shows": "hundreds of things, no two the same",
+"use": "stones, windows, crowds, rivets",
+"how": "InstancedMesh with 5 to 15 percent change in size, turn and colour",
+"state": "ready",
+"also": [
+"instancing"
+]
+},
+{
+"word": "silhouette",
+"group": "form",
+"shows": "you know it from its outline in black",
+"use": "every hero object and person",
+"how": "shape first: draw it flat black at 190 pixels and name it",
+"state": "ready",
+"also": []
+},
+{
+"word": "interior mapping",
+"group": "form",
+"shows": "a room behind every window",
+"use": "streets at night",
+"how": "a small box with a lit back wall behind the glass, or two painted layers that slide",
+"state": "build",
+"also": []
+},
+{
+"word": "Unreal Engine 5",
+"group": "only for AI picture and video generators",
+"shows": "asks a generator for a certain look",
+"use": "a prompt for Higgsfield, Muse, Veo or Kling",
+"how": "does nothing in our code",
+"state": "prompt",
+"also": []
+},
+{
+"word": "Octane Render",
+"group": "only for AI picture and video generators",
+"shows": "asks a generator for a certain look",
+"use": "a prompt for Higgsfield, Muse, Veo or Kling",
+"how": "does nothing in our code",
+"state": "prompt",
+"also": []
+},
+{
+"word": "8k micro-textures",
+"group": "only for AI picture and video generators",
+"shows": "asks a generator for sharpness",
+"use": "a prompt for Higgsfield, Muse, Veo or Kling",
+"how": "does nothing in our code",
+"state": "prompt",
+"also": []
+},
+{
+"word": "photoscanned assets",
+"group": "only for AI picture and video generators",
+"shows": "needs somebody's scan and its licence",
+"use": "a prompt for Higgsfield, Muse, Veo or Kling",
+"how": "does nothing in our code",
+"state": "prompt",
+"also": []
+},
+{
+"word": "ray tracing",
+"group": "only for AI picture and video generators",
+"shows": "our renderer does not trace rays; say which reflection or shadow you want",
+"use": "a prompt for Higgsfield, Muse, Veo or Kling",
+"how": "does nothing in our code",
+"state": "prompt",
+"also": []
+},
+{
+"word": "ACEScg",
+"group": "only for AI picture and video generators",
+"shows": "a film colour space; the look comes from colour grading",
+"use": "a prompt for Higgsfield, Muse, Veo or Kling",
+"how": "does nothing in our code",
+"state": "prompt",
+"also": []
+},
+{
+"word": "path tracing",
+"group": "only for AI picture and video generators",
+"shows": "the real behaviour of light, soft everywhere",
+"use": "thumbnails and one hero still",
+"how": "Blender Cycles through bpy, about 16 to 64 samples and a denoiser; minutes a still, too slow for film",
+"state": "blender",
+"also": [
+"path traced"
+]
+}
+]

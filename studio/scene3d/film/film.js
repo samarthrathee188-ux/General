@@ -13,8 +13,11 @@ const dispose=o=>o.scene.traverse(m=>{m.geometry?.dispose();for(const k of[].con
 async function get(b){if(live.has(b.i))return live.get(b.i);const m=await import(`/film/${MOD[b.set]}.js`);const o=await m.make(env,b,J);if(q.get("plain")!=="1")dress(o.scene);live.set(b.i,o);while(live.size>3){const[k,v]=live.entries().next().value;if(k===b.i)break;dispose(v);live.delete(k);}return o;}
 window.DUR=J.dur;window.BEATS=J.beats.map(b=>[b.t0,b.t1,b.set,b.chapter]);
 const frame=async(t,only)=>{let b=J.beats.find(b=>t>=b.t0&&t<b.t1)||J.beats.at(-1),l=b.lines.find(l=>t<l.t1)||b.lines.at(-1),o=await get(b);
- const r=l.run,s={t,bt:t-b.t0,beat:b,line:l,k:l.k,cam:l.cam||l.cut||"x",run:r,n:r.n,rep:r.rep,u:clamp((t-r.t0)/(r.t1-r.t0)),rt:t-r.t0,rd:r.t1-r.t0,lt:t-l.a,lu:clamp((t-l.a)/Math.max(.1,l.b-l.a)),J};
- cam.near=.05;cam.far=900;const g=o.draw(s)||{};if(only)return{o,s,g};
+ const r=l.run,at=t=>({t,bt:t-b.t0,beat:b,line:l,k:l.k,cam:l.cam||l.cut||"x",run:r,n:r.n,rep:r.rep,u:clamp((t-r.t0)/(r.t1-r.t0)),rt:t-r.t0,rd:r.t1-r.t0,lt:t-l.a,lu:clamp((t-l.a)/Math.max(.1,l.b-l.a)),J}),s=at(t);
+ // the look words of a beat or a line, "@ street ao=.8 shutter=.5", win over what the set asks for
+ const look={};for(const k of["ao","aoR","shutter","subs","bloom","ap","ex","sat","vig","grain"]){const v=l[k]??b[k]??q.get(k);if(v!=null&&v!=="")look[k]=+v;}
+ cam.near=.05;cam.far=900;let g=o.draw(s)||{};if(only)return{o,s,g};
+ const sh=look.shutter??g.shutter??0;if(sh>0){const n=look.subs??g.subs??8;for(let i=0;i<n;i++){o.draw(at(Math.min(r.t1-1e-4,Math.max(r.t0,t+((i+.5)/n-.5)*sh/24))));S.sub(o.scene,o.cam||cam,1/n,i===0);}g={...o.draw(s),acc:true};}g={...g,...look};
  const PU={chain:.08,settle:.09,map:.05}[b.set];if(PU&&g.focus){const d=g.focus*PU*(t-b.t0)/(b.t1-b.t0);cam.translateZ(-d);cam.updateMatrixWorld(true);g.focus-=d;}  // nothing in this film stands still
  const nb=J.beats[b.i+1],first=b.i===0||J.beats[b.i-1].chapter!==b.chapter,last=!nb||nb.chapter!==b.chapter;let f=1;if(first&&b.in!=="0")f=ease(b.t0-.02,b.t0+(b.i?.45:.9),t);if(last&&nb?.in!=="0")f*=1-ease(b.t1-.32,b.t1-.02,t);
  if(g.black)x.fillStyle="#000",x.fillRect(0,0,W,HH);else{S.draw(o.scene,o.cam||cam,{...g,t,fade:f*(g.fade??1)});x.imageSmoothingQuality="high";x.drawImage(S.canvas,0,0,W,HH);}

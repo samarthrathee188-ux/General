@@ -33,6 +33,10 @@ no invented facts, no "you won't believe", nothing spoken without a source id.
 | `copy-editing` | coreyhaines31/marketingskills @ 52e78c7 | One editing pass, one job |
 | `ai-slop-detector` | FeedHive/ai-slop-detector @ 95d5507 | 120 patterns that read as machine-made. The spoken ones are also in `studio/scriptcheck.py` |
 | agents `topic-scout`, `story-researcher`, `story-architect`, `script-writer`, `fact-checker`, `cold-viewer`, `script-judge` | ours (`.claude/agents/`) | The script room. Each one's `skills:` line loads its skills in full when it starts |
+| `blender-pbr-materials`, `blender-lighting-lookdev` | EL4CTEO/blender-skills @ d26a132, without its scripts | Measured values for real materials; how to light and judge them |
+| `animation-principles`, `shot-composition` | iart-ai/motion-design-skills @ 1af5229 | Timing, easing, weight; framing and depth |
+| `object-reasoning` | viettranx/3dviz-pro-max @ d077e0e, two of its guides | Every object is its own design problem |
+| agent `visual-director` | ours (`.claude/agents/`) | What the viewer sees, object by object; judges stills |
 | agent `showrunner` | ours (`.claude/agents/`) | Runs the whole room. On a laptop: `claude --agent showrunner` |
 | agent `prompt-director` | ours (`.claude/agents/`) | The production prompt, once per film, after the judge says SHIP |
 
@@ -52,6 +56,9 @@ Not copied: ToggleOps' `youtube-script-writer`. Its terms are "for this job only
 | Voice, sound and thumbnails for any film | ours | `studio/scene3d/film/voice.py` (takes the script as its first argument), `synth.py`, `scripts/<slug>/film/score.py`, `thumbnails/th.html` with `shot.js` |
 | Library of Congress newspaper search | ours | `research/evening_star.py` |
 | Topic scoring; films beating their own channel | ours | `ytscout/topics.py --score`; `ytscout/outliers.py` with `outlier-seeds.txt` |
+| The words for pictures, and what our renderer does with each | ours | `studio/visual_words.json`, `python studio/shotcheck.py --words` |
+| Is every object designed? Does a still look like a film? | ours | `studio/shotcheck.py`; `studio/framecheck.py` |
+| Contact shadows, light shafts, motion blur, wet floors | ours | `ao`, `rays`, `shutter` in `studio/scene3d/film/stage.js`; `wet.js` |
 | The gatekeeper | ours | `studio/storygate.py`: what is done, what is missing, who is next |
 | Script checker | ours | `studio/scriptcheck.py` (format: `.claude/skills/varnish-script/format.md`) |
 | Directed voice: stress, pauses, tones, whole passages | ours, needs `onnx` | `studio/scene3d/film/delivery.py`, used by `voice.py` |
