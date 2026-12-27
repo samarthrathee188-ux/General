@@ -14,11 +14,11 @@ Ids: `sources.md`. "The door" is the entrance he found on 2 March 1818. "The rob
 
 ## What a stranger already believes
 
-That the pyramids were always open. That a famous explorer walks in first. That a coffin goes in through the door. That a pyramid's door is in the middle. That a strongman gets past a stone by being strong. **All five are wrong here** (N6, N49, P1, P6, N47).
+That the pyramids were always open. That a famous explorer walks in first. That a coffin goes in through the door. That a pyramid's door is in the middle. That a strongman gets past a stone by being strong. **All five fail here** (N6, N49, P1, P6, N47), the coffin on Petrie's word (P10).
 
 ## What the viewer takes away
 
-1. **To know:** the coffin is wider than the passage. They built the pyramid around it (P1, P2).
+1. **To know:** the coffin is wider than the passage. The man who measured both says it was put in before the roof, and the pyramid built over it (P1, P2).
 2. **To feel:** doing the work, then reading somebody else's name on it (N1).
 3. **To repeat:** "He used to be a pyramid himself. At London fairs he charged sixpence to carry people round in one. Then he opened a real one, and the first man in was one of his workmen."
 
@@ -31,7 +31,7 @@ That the pyramids were always open. That a famous explorer walks in first. That 
 | A5 A8 A9 | Salt's interpreter says Belzoni was away in Cairo when the door appeared, and was too big to get in when he came back | 5 | A giant waiting outside his own discovery | turn, doubt |
 | N49 A6 | The first man in was a workman with a candle. Belzoni gives no name. His rival does: Argian, tall and "as thin as a stock-fish" | 5 | A candle going under a stone, and everybody waiting | turn, value |
 | E1 K8 | Seven months before the pyramid, at the hole into a temple, his party and the boat's crew were arguing over pay. A thin soldier squeezed in. He says so himself, and a navy captain who was there wrote it down eight weeks later | 5 | Swords and candles, and a pair of heels going into the sand | turn, value |
-| P1 P2 | The coffin is 42 inches wide, the passage 41.3. It never came through the door | 5 | A lid and a doorway, less than an inch apart | value |
+| P1 P2 P10 | The coffin is 42 inches wide, the passage 41.3. Petrie says it can never have come through the passages. Say "he says": he gives the width only | 5 | A lid and a doorway, less than an inch apart | value, doubt |
 | Q10 F11 F12 F14 G1 | He gave a duke's son "the bones of King Cephrenes". A ship's surgeon had doubts on the way home. In London they were part of an ox | 5 | Seven bits of bone in a gentleman's luggage | turn |
 | F13 | The London expert noted that all the bones "have a very pungent salt taste" | 5 | A learned man, and how could he know? | colour |
 | K13 | At that temple each digger got a slip with Belzoni's name on it, to hand in for his pay. Some tried to pass false ones | 4 | One name, on slip after slip | turn, value |

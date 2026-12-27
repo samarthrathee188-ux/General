@@ -338,6 +338,7 @@ W. M. Flinders Petrie, *The Pyramids and Temples of Gizeh*, London 1883. <https:
 | P7 | table before chapter 8, line 17003 | The Great Pyramid's entrance is about 287 inches east of its middle. Our sum: nearly 24 feet |
 | P8 | p.97 | Each side was 706 feet long when new (8,474.9 inches, our sum) |
 | P9 | p.105 | The stone door "resisted all his efforts" when an engineer later tried to break it, and was still propped up "high enough to crawl under it" |
+| P10 | p.104 and pp.107-108, two scans | **Its height, and the passage's.** The entrance passage "was measured thus, in height and breadth": "Means . . Height 47.29±.03 Width 41.29". Of the coffin: "On the outside bottom the height is constant all over the dressed part, being 38.12"; the table makes it 103.68 long. Petrie gives the width as his only reason that it "can never have been taken through the passages" (P1, P2) and does not mention tipping it. **Our reading, not his:** on its side it would go through a straight stretch of that passage, with about 3 inches to spare across and 5 above, but by our sum so long a box could not turn the corner where the 26-degree slope (N42) meets the level, if floor and roof there were as he measured the passage |
 
 ## H. The man everyone had believed
 
