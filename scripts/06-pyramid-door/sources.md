@@ -296,6 +296,7 @@ Howard Vyse, *Operations carried on at the Pyramids of Gizeh in 1837*, London 18
 | V8 | vol. 1, p.169 | He tried the old tunnel himself; his men "hesitated to proceed", and he gave it up. "Signor Belzoni's statement was not exaggerated" |
 | V9 | vol. 2, p.204 | From a distance the second pyramid looks taller than the Great one, because it stands on higher ground. Vyse reports this from a French visitor, Villamont |
 | V10 | vol. 2, p.33, note | Belzoni had also guessed right about the third pyramid's entrance |
+| V11 | vol. 2, p.299, two scans: first, lines 20061-20062; second, lines 24948-24949 | **The first man's name is in print here too, in 1840.** The space under the stone "was too small to admit M. Belzoni", and "an Arab (named Argian) first entered". It is no second witness: the passage is headed "SIGNORE ATHANASI (1817)", runs on "he says" and "He then says", and only sums up Athanasi's own account (A6). Vyse leaves out what the name means, the height and the stock-fish |
 
 ## J. J. A. St. John, who went in in March 1833
 
@@ -381,6 +382,7 @@ W. M. Flinders Petrie, *The Pyramids and Temples of Gizeh*, London 1883. <https:
 | E15 | p.213, lines 8686-8689 | Years later, in London, he saw the alabaster coffin again, the one that Salt had sent for: "which I have seen in Mr. Soane's collection" |
 | E16 | p.425, lines 14416-14425 | He came to England as a witness in a law case. In Liverpool he was asked to "a splendid ball", "where my rich Turkish dress seemed to attract general attention" |
 | E17 | our reading of E1, E9, N95, S14, K12, M7 and M8 | **That the soldier, the janissary and Finati are one man** is said by nobody in one sentence, but everything fits: Salt sent one armed man, who had been with Bankes and passed for an Albanian; Belzoni calls him Mahomed, Mrs Belzoni Mahomet; the captains know "Mahomet" as Bankes's janissary in 1818; and Finati signs himself Mahomet |
+| E18 | title page of both volumes, printed 1830: vol. 2, lines 2756-2768, and its second scan, line 2705; vol. 1, line 2771 | **He went by an assumed name.** "Giovanni Finati, native of Ferrara; who, under the assumed name of Mahomet, made the campaigns against the Wahabees for the recovery of Mecca and Medina; and since acted as interpreter to European travellers in some of the parts least visited of Asia and Africa" (in capitals in the print). The page does not name Egypt, and does not say when or why he took the name |
 
 ## K. Captain Mangles, who was there and wrote it down eight weeks later
 
@@ -466,7 +468,7 @@ C. L. Irby and J. Mangles, *Travels in Egypt and Nubia, Syria, and Asia Minor; d
 
 ## Looked for and not found
 
-- **Any account by the workmen.** None. Argian is known only from Athanasi.
+- **Any account by the workmen.** None. For Argian, Athanasi is the only witness (A6, A7). His is not the only book with the name: Vyse prints it in 1840, but only repeats him (V11).
 - **Frediani's own account.** L1 says that one exists. Salt wrote in 1822 that he had destroyed all his papers (S13). So say that we have not found it, not that nothing survives.
 - **What Belzoni wrote his name with.** No source says. Never say paint, soot or charcoal.
 - **How the Arabic writing went, and what it was written with.** Copied in 1818 (N61), not legible in March 1833 (J2, V3), not found in 1837 (V2). No source says why. Never say that it rubbed off, that visitors destroyed it, or that Belzoni had a hand in it.
