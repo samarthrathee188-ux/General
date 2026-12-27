@@ -1,29 +1,67 @@
 # Story plan: the pyramid with no way in
 
-Length **about 18:45** (it was 19:56). Measured: 18:46 on the checker's clock, 3,420 words, with throwaway wording of mine in the new lines, and 21 seconds with no voice. **Never over 18:55, and nothing goes in to fill the gap.** Every id is a row in `sources.md`. The substance of each beat is given, never the wording. The words are the writer's job. **[T] means "temple":** whatever carries it goes if the temple goes (section 10). In sections 1 to 10 a "line" is a line of the first draft (`drafts/30420991a764.md`). In the list below it is a line of `script.md` as the judge read it (2045c96a5924). The corrections of both fact-checks stand.
+Length **about 15:45** (it was 18:54). Measured: 15:47 on the checker's clock, 2,819 words, with throwaway wording of mine in the new lines; 19 seconds of it have no voice. **Never over 16:15, and nothing goes in to fill a gap.** Every id is a row in `sources.md`. The substance of each beat is given, never the wording. The words are the writer's job.
 
-> **What changed for the writer, after the first judge** (`round-1/review.md`). These are his points 1 to 3 and his first two "Better if". Points 4 to 7 are yours, and three of them fall in the same lines: 54, 441 and 514. Whatever is not named here stays word for word, his Keep list above all.
+**"Line" is always a line of `script.md` as the three new viewers read it (cd7d60da6615, also kept in `drafts/`).** The lifted version has other numbers, so look for the words.
 
-| | Lines | Goes | Stays | What the new line has to do | ids |
+## What changed after the second round, in six decisions
+
+| | Decision | What the viewers wrote | What it costs |
+|---|---|---|---|
+| 1 | **The temple leaves minute 2, and the thin soldier comes back once, at 11:45,** after "An Arab", when the question is already whether Belzoni has done this before. 72 seconds, at night, and paid on the spot with "We. Nobody goes first" | Six of six: the best minute so far. "We" won one of them back who had left. But all three new ones took him for the man with the candle until minute 10 or 16. He comes after the candle now, so there is nothing left to mistake him for | One place more to draw (a slope of sand at night, no stone heads). The toad, the pay slips and the diggers who go home are gone, and everybody liked the toad. We leave Giza for 72 seconds, but only once the pyramid is open |
+| 2 | **After the ox, nothing from Salt at all.** His letter goes before the ox (9:28). The contract is out | One viewer left at "while in my employ" in both rounds. Another: "somebody else's work contract". The third never learned what the £500 was for | "Two servants" loses its preparation. The two who were still there laughed at the scene itself, at "most intimate friends" and at the giant nodding along. Salt no longer crawls under the slab |
+| 3 | **The two walls move up to 10:44, straight after the ox.** Then his own book, page after page, without a stop to the end. **The interpreter enters by the scene in the deputy's room,** as the man who might know who had the candle. His name comes after the laugh | The bare wall felt like the end to all three, because everything was closed by then. In minute 14 the one who left was waiting for "the name on the wall, a little", and another wrote "The film owes me both" names. Now the first debt is paid at once, and the second carries on | `names` is open for only 72 seconds |
+| 4 | **The case has three exhibits and one "we can't settle".** It had six and two | "On this point, on that point. My head was going"; "'He' and 'him' are three different people" | That Athanasi leaves out the break-in, and that he claims to have chosen the north side: both are out, and the first is a point against our only witness (section 6) |
+| 5 | **The small things,** in the list below: two names fewer for the ear, one heap, no copy of the copy, no five hundred pounds. **The coffin on its side: no source says why not,** so the claim is now Petrie's and no longer ours | Pieri and Petrie, Finati and Athanasi were one man each to the listener | The Abbé and his coffee. Petrie's name in the voice |
+| 6 | **From the pages checked by eye: "without companions" (C6) goes in, twice,** at 3:36 and at 11:38. The contract stays out for one more reason: the pyramid is not in it (S25) | Nobody has read it yet. The news sheet itself went past two of three in both rounds, because it said nothing about anybody | The secret that he thinks he still has (N88), and his days at the fair (N74). In both places one thing goes for one that comes |
+
+**The four ways to use the soldier, weighed**
+
+| | For | Against |
+|---|---|---|
+| Out altogether (14:46) | The film never leaves Giza. Nothing extra to draw | "An Arab" is one line in one book, and the film has to add that "it might not mean anything". The scene that all six named is gone, and so is the line that brought one back |
+| **After "An Arab" (15:47). Picked** | It answers that doubt with a second page and a second witness. He is a soldier, in another year, in another place, and the candle is already in a workman's hand | 72 seconds in the sand, three minutes before the end |
+| Inside the case, as proof that Belzoni does leave the smaller man out | It would put an event where all three sagged | Two thin men who go in first, one minute apart, and five of six have already taken them for one. A captain and a crew more, in the minute that has too many people |
+| Two sentences on another man, "we succeeded in sending a man up" (N103) | Eight seconds | Nobody sees anything. It stays ready as the way out (section 10) |
+
+## The list for the writer
+
+Start from the lifted version (the command in line 4). What is not named here stays word for word, the judge's Keep list above all.
+
+| | Lines | Goes | Stays word for word | What the new line has to do | ids |
 |---|---|---|---|---|---|
-| 1 | 54 [T] | "So look at what it takes to find something" | 49, and 55 to 59 as they are | Give **his** reason, in about six seconds. First his complaint: the people in those papers, he says, did nothing for it but send him money. Then: before the pyramid, there was another place with no way in. So the viewer knows that the pyramid is coming, and 59 pays the word with "And he sends the *money*". **Do not say "door":** 57 to 60 still have to ask if there is one. Leave out "the governor of Siberia", a third far-off place in ninety seconds. Never say that the temple was in those papers. Pictures: the first half over the newspaper, with a closed purse on it, and 53 only at the second half | N1, N3, N89 |
-| 2 | 75 to 78 [T] | The false slips: the second half of 78, and picture 77 | 76, and "Up here, his name's as good as money" | Nothing new. On "money", a slip goes into the big hand and the pay comes out. **Two small coins, not one:** a slip was worth two piastres | K13, K23, K27 |
-| 3 | 210 to 216 | **The count,** with `[open plan]` | 202 to 209: the pistol, the Abbé alone with his coffee, "every European in Cairo knows" | No new line. 220 now comes straight after 209, so read its "But" again by ear | N31, N32, N33, N34 |
-| 4 | 379 to 390 | The second wording (384, 385), boss and backer (386, 387), the statue and the coffin in voice and picture, the turn mark at 390 | Under the slab on his belly. Peace, on paper. Five hundred pounds. "While in my employ", with picture 382. "Of infinite importance." He gets it | About 23 seconds in all. Belzoni agrees to the money, and there is one thing that he will not have in writing: that he found it all "while in my employ". Say once, in a plain word, what he won't be called, so that "two servants" at 498 can answer it. At 379 say the consul, or Henry Salt: "here comes Salt" is seventeen seconds after a salt taste | S3, F5, F8, F26, S15, S16, S18 |
-| 5 | 391 to 411 | 393 and 394, "his noble discovery". 397 to 401, the papers that say he is dead. 402 to 411, his French newspaper, the count's book and `[close plan]` | 392 word for word, **one** turn mark after it (he gives the credit once now, not twice), then `[close boss]` | Nothing new | Q13, S3 |
-| 6 | 413 to 417 | The count's half of 415, and his book in picture 414 | "The page about the slab", from 417 on | 415 becomes one short sentence: the consul had written his name down, and he had complained about the consul. It is all that is left of "he was wrong about who was robbing him". 417 has to say *his own* book, because 403 no longer brings it in. The title page of picture 402 moves to 416 | Q13, S5, N32, N65 |
-| 7 | 440, 441 [T] | Nothing | The slip lying on the page | **Pay the slips aloud.** Up here he had handed out his own name by the dozen, on slips. In his own list of who dug there are "two servants", and three boys, and no soldier. "By the dozen", never "to every man who dug" | K13, K23, N97 (N95 for your point 4) |
-| 8 | 472 to 480 | The silence, **the grave,** the request, the second silence, "So that's the pyramid, the way that Belzoni wrote it down" | 471 word for word. 478, and picture 479: the book put down, hard | 481 comes in the breath after 471, and still begins with "But". Leave 1836 to the screen: the voice has just said two thousand and seven, and 514 says "eighteen years later" | N61, V2, V4, N73, A9 |
-| 9 | 510 to 512 | The count's joke, and his leaving | "Third", straight before it | **One sentence, with nobody else in it:** by Belzoni's own book, he was in Cairo in the middle of the dig, a few days before the door. Picture: the empty place of 503 again, and his own page laid beside it. TO READ: at Cairo | N71 |
-| 10 | 513, 514 | "His dead master" | Eighteen years later, to win back Salt's honours | **Both deaths, once, by name:** Salt is dead, and Belzoni is dead and can't answer. Pictures: Salt's chair from 47, with nobody in it. Then the board in the grass, for a second, the only time that we see it | A11, A12, S12, M4, M6 |
-| 11 | after 524, before the turn mark and `[close trust]` | Nothing | 518 to 521, and 524 | **He is our only witness,** once, in about four seconds: for the man with the candle, he is all we have. Say "we", because the Italian may have left a page that we have not found. It may give away that there is a name, and it may not say the name. "One man might have settled it" follows, and now it means both noon and the candle | A6, N49, N73 |
+| 1 | 3, 4, 51-117, 403-405, 407-434, 459-462 | The temple, the marks, and the three `#W` lines: row 20 does their work | What row 20 takes back | - | - |
+| 2 | 42, and 38 | "If you've ever stood there..." | 34 to 41, 43 to 49 | **He** shows how little "a little" is. The people in those papers had no more to do with it, he says, than "the governor of Siberia", except that they had sent money. The money must be in it: it is in his sentence, and it leads to Salt, who is "paying". In 38, give "They don't mention him once" back to him with a "he says" | N3, N1 |
+| 3 | 122 | The wonder as our own claim | "no European can tell him if it's even hollow" | He is the one who calls it a wonder of the world. 121 follows 49 directly | N6 |
+| 4 | 138 | "There's only one problem" | "He's supposed to be somewhere else" | Begin with "But" | S1 |
+| 5 | 154 | - | The deputy, his one worry, the ploughed land, and 156 | Say the word **permission**. At 13:05 the film goes back to this room, and the listener had not kept it | N16 |
+| 6 | 167-169 | The second heap: "A lot of the outside of the pyramid has come down..." (133 has said it) | 170 to 172 | One sentence, six seconds: in the **middle** of the north side the fallen stones are **looser**, and that is where he thinks the door is. 217 needs "loose" and 221 needs "middle". Never "all his men": half of them dug on the east side (N20) | N12, N13 |
+| 7 | 183, 184 | "And he thinks it's still a secret" | That a news sheet in Cairo says that he has opened the pyramid, and that he has opened a hole | The sheet says that he did it **"without companions"**, and there are sixty men out there. In quotation marks, and no comment. Screen: first the date as it is printed, *18 Février 1818*, then the line. This page has been seen and may be drawn (`pages.md`, 3). No newspaper with a name on it, and no count | C3, C6, Q3, N20 |
+| 8 | 204, 211-213 | The Abbé, his coffee, the chapter's name | 205 to 210 | One line: down they come, and after that every European in Cairo knows | N32, N33 |
+| 9 | 281, a picture note | "and then not even that" | **All the words of the slab, and the eight seconds** | One small living sound to the end of the silence: a man at the levers, breathing. The light moves away under the stone. Two of three thought the film had frozen | N49 |
+| 10 | 305-308 | "Flinders Petrie" in the voice (he stays on the screen). "It never came in by the door" as our own fact | "The coffin's too *wide*. It's only by an inch, if that." All of 310 | Somebody comes with a measuring rod, more than sixty years later. **He** says that it can never have come in that way, and the "he says" has to cover 310 too. See "Facts against us" | P1, P2 |
+| 11 | 336, a picture note | The newspaper of the first minute | **337 and 338,** and the whole of "The wall" | Only his face. The voice says it, and the picture no longer says it as well. One viewer felt told; for another, 337 is the line of the minute, so it stays | N60 |
+| 12 | 344, 345 | "He has the copy checked", and the heads bending over it. "APRIL" on the magazine: one viewer wondered at the fast post | 342, 343. "The stone-cutter goes into his very first report to London" | - | N61, Q11 |
+| 13 | 385-388, moved up to stand after 346 | "Salt's page" as a separate exhibit | 386, 387 and `[close boss]`. "Tells London" needs a "too" | A lead-in of four seconds: the consul knows by now, and he heard it from other people. It is the answer to 147 | S3, Q13 |
+| 14 | 348 | "On another wall, he puts up a line of his own" | The rest of 348, and 349 to 354 | He has not waited for that: there is **already** a line of his own on another wall. It was there by 9 April, so the film may not sound as if London came first | F5, F9, V1, G3 |
+| 15 | 357, 358 | "called Pieri", and his name on the screen | 360 to 372 | The clerk is a clerk. He gets his name at 11:17, when it counts | N65 |
+| 16 | 374-384, 390-392 | **The contract, the £500, "employ", Salt under the slab, "he'd complained about Salt"** | - | Nothing. "The Two walls" (436) follows 372 directly | - |
+| 17 | 436-448, moved up to stand after 372 | "Eighteen thirty-three" and "eighteen thirty-seven" in the voice. "Another digger". "Neither of them blames Belzoni" | "That leaves the two walls." 440. **449, 450 and 452** | Fifteen years later a traveller; four years after that the room is surveyed. The years are on the screen. Say "the stone-cutter's", never "the Arabic", so that the ear knows which wall. "Nobody says how it went", and not a word about blame. 448 in half the time | J1, J2, J3, V1, V2, V3, G3 |
+| 18 | 390, 393-396, 400, 401 | The coffee. "That's from a man who'd once been through the papers..." | 397, 398, 399 | **It comes in the same breath after 452.** No book is put down hard: the copy lies on the table, and his own book is opened beside it. So Belzoni can save a man's name. The clerk who found the bone is called Pieri. The Italian who came in **behind** him is "the Chevalier Frediani". And the man who went in **ahead** of him: "An Arab". Then the newspaper with the empty place, one second, and nobody speaks | N61, N65, N76, N49 |
+| 19 | 402 | "He leaves out his own days at the fair, as well" | "He never says why there's no name, and it might not mean anything" | One short sentence in his favour, which pays 184: that news sheet in Cairo had him doing it "without companions". He is not the only one who left them out. `[close why]` moves here | N49, Q12, C6 |
+| 20 | **New scene after 402,** from 96-105 and 411-414, 426-432 | Every other name, with the chapter's own. The door in the sand, the list of diggers, the thanks, the slips, "the janissary" | "But it isn't the only page like that." 97. In 99, the two quotations and "goes *in*". 101. **103.** 412. **414.** 432, with "But" | `[open before]`. The summer before, far up the Nile, Belzoni has been digging for three weeks, to get to a temple under the sand. By dark there is a hole, nearly big enough for a man. Before it is light the crew of their boat come up with swords and "two old rusty *pistols*", and **they say that they have had half of what they earned.** Say that there is a soldier with them before he moves. After the silence: a captain of the Navy who was there has it in a letter. Then Belzoni's page, then "We", `[close before]`. Then up again: years later the soldier **tells** his life, somebody writes it down, his name is on the front, and in there he is first. **The voice does not say the name; the screen does, with his face:** his title page, with only GIOVANNI FINATI sharp, and on "first" his page 205, where a capital **I** stands alone between two commas. Belzoni's page says "We". Both pages of his have been seen and may be drawn. Not over 75 seconds | N94, N100, K5, K6, K7, E1, E4, E5, K1, K8, E11, E12, E18, E10 |
+| 21 | 454-475 | "But there's another book, by a man that Belzoni never *names*." The ride by night. The chapter's name | 471. 473, with "the interpreter" for "Athanasi" and "the deputy" for "him". 475. 466 | **In this order.** (a) So who would know who it was? One man says that he was there, and we have already been in a room with him. (b) The day that Belzoni asked for permission: somebody stood between him and the deputy. (c) He is Salt's interpreter: Belzoni tells him, and he tells the deputy. (d) The joke, 471 to 475. (e) Now his name, Athanasi. It is not in Belzoni's book; it is on the front of his own. (f) That comes out eighteen years later, and Belzoni has long been dead, of a sickness in West Africa, and cannot answer. The board from picture 489 comes here, without Salt's chair. (g) 466. `[open trust]` | A4, A6, A17, N16, A1, A18, A19, N73, A11, M4, A8 |
+| 22 | 476-502 | The north side (477). Salt's death. The break-in (492). "On who found the door" (498) | 479, but begin with the noon. **483, 486, 496** | Two claims: Belzoni was in Cairo at noon; Athanasi undressed, went in, and told him of the writing. So Belzoni is third. Three exhibits: 486. Then what he never forgave, which two viewers asked for: that Belzoni took the credit. He was "but the servant of Mr. Salt", Athanasi writes, and he wants it back for his master. **But** Salt himself had given it to Belzoni. Then the king's tomb and 496. **In every sentence say who it is;** in 481 it must be plain whose clothes. One verdict: where Belzoni stood at noon, *we* can't settle | A5, A8, A9, A14, A10, N71, A22, A12, Q13, S6, A21, N102 |
+| 23 | 504-510, then 502 | - | 506, 508, 509 | 502 comes **after** the papers: so on who had the candle, Athanasi is our only witness. Then `[close trust]` | N40, N76, S13, A6, N49 |
+| 24 | 512-539 | - | **All of it** | "So who's holding that candle?" follows 502 directly | - |
+| 25 | Picture notes 144, 224, 249, 385, 393, 507 | Belzoni's handwriting for "a little private business" at 144: they are Salt's words for a letter that nobody has. The page of the magazine at 385: we have not seen it, and it may have a slip in it | - | 144: a folded letter, nothing readable, the four words in our lettering over it. 385: Salt's words in our lettering. 393: the title page of 1820 has not been seen, so the name and the year are ours too. 507: this page has been seen (`pages.md`, 2). **A gift for 249:** after the door is found, and not before, one second of the plan printed in 1819, with the first holes, given up, in the middle and the door beside them. No figures from it: its key says 40 to 50 French feet from the middle. At 220 to 224 it would give the door away | S3, Q13, S13, C11 |
 
-**379 to 415 took 77 seconds. In my stand-in it takes 36.** Taken out: one turn that was said four times (26, 28 and 29 are gone, and the other numbers stand), one question (`plan`), two silences. **My stand-in ran at 951 letters a minute, and the checker stops at 950:** use shorter words, and do not speak faster. The signs still never run three the same way, with the temple or without it.
+If it runs over 16:15 when read: first the scholars (124), then the photograph (448). Nothing before the wall may grow by more than five seconds in all.
 
 ## 1. Promise
 
-- **Picked: Lead 1.** *He Found the Pyramid's Door. He Couldn't Fit.* The film says it by 0:29, keeps it from 9:16 to 10:03 (the slab beats him at 51%), and answers its hidden question, *so who did?*, at 18:19.
-- **If Lead 3 wins the title test,** nothing has to move. It asks the same question, and the wall is read at 11:35.
+- **Picked: Lead 1.** *He Found the Pyramid's Door. He Couldn't Fit.* The film says it by 0:29 and keeps it from 5:56 to 7:14: the slab beats him at 6:42, 42% of the way. Its hidden question, *so who did?*, is answered at 15:19.
+- **If Lead 3 wins the title test,** nothing has to move. It asks the same question, and the wall is read at 8:42.
 - **What they believe when they click:** a big explorer gets stuck in a pyramid. It may be funny.
 - **What they believe at the end:** the man at the front of a famous discovery is only the one who was written down. They know who was really in front of him, and that we nearly did not.
 - **The big idea: You are only first if somebody writes you down.** Three men prove it, and in no case can anybody say that the man himself held the pen. The stone-cutter's name survives because Belzoni had it copied (N61, V4). The soldier's survives because his old master advised him to say it aloud, and somebody else took it down (E11). The workman's survives in a book written for another man's quarrel (A6, A12).
@@ -33,55 +71,81 @@ Length **about 18:45** (it was 19:56). Measured: 18:46 on the checker's clock, 3
 
 | | |
 |---|---|
-| Wants | His name on what he has done (N1, F3, F20). Even the wording on a contract (S15) |
+| Wants | His name on what he has done (N1, F3, F20) |
 | Could lose | All the money he has, under £200 (N19). His face: "the laughter of all the world" (N17). His place with the consul, who expects him up the Nile (S1, S3) |
-| Is wrong about | Who is leaving names out. He complains of the consul, and it is the consul who gives him the pyramid, in print (N3, S5, Q13, S6) |
-| Is right about | Doors, twice (N89, N93; N35, N39). And he does the decent thing with the stone-cutter (turn 24) |
+| Is wrong about | Who is leaving names out. He complains of the people with the money, and it is the consul who gives him the pyramid, in print (N3, S5, Q13, S6) |
+| Is right about | The door (N35, N39). And he does the decent thing with the stone-cutter (turn 19) |
 
 He is neither the thief nor the victim. The film never says that he stole or hid anything, and never laughs at his size. People paid to see it once. Now it keeps him out.
 
 ## 2. Shape
 
 1. **The dig, day by day.** Forward, ending in the room. *Better at:* suspense, and one clear goal.
-   *Fails because* it is film two with sand for water, and it has nothing to say about names.
+   *Fails because* it is film two with stones for water, and it has nothing to say about names.
 2. **Who was first? Four men, one wall.** Open in 1837 on the one name left, then hear four claims. *Better at:* doubt, and a detective's pleasure.
    *Fails because* it is film one's opening, it follows four people equally, and it is the promise of the rival film on the shelf.
-3. **Somebody is already inside.** One man goes from 1803 through one shut thing after another, and each time there is a sign of somebody ahead of him: other names in his newspaper, a pair of heels in the sand, robbers in his tunnel, a candle beyond his slab, writing on his wall. After the wall the question turns round, from *who got here before him?* to *who gets written down?* *Better at:* it keeps the contest of 1 and the doubt of 2, and it asks the title's question again at every door.
-   *Its risk* is a list, so nobody counts the doors aloud, and each is opened by what happened at the last.
+3. **Somebody is already inside.** One man, one pyramid, one shut thing after another, and each time a sign of somebody ahead of him: other names in his newspaper, robbers in his tunnel, a candle beyond his slab, writing on his wall. Then the question turns round, from *who got here before him?* to *who gets written down?*, and **the last third opens his own book instead of his pyramid:** a page with a man in it and no name, a page with nobody going first, a room with a man too many. *Better at:* it keeps the contest of 1 and the doubt of 2, and asks the title's question again at every door.
+   *Its risk* is a list, so nobody counts the doors or the men aloud.
 
 **Pick: 3.** Only this story has a man who keeps arriving second, and then does to others what was done to him.
 
 | | Diamond hoax film | Mariana film | This plan |
 |---|---|---|---|
 | Opens | an investigator alone at the scene, with the proof | the strangest moment, seen from inside it | a crowd, a joke and a price, fifteen years before the story. Nine seconds at 0:20 show the title's picture, and what comes of it is kept |
-| Order | the end first, then back and forward; warnings counted | one journey in real order, with a gauge | forward from 1803 to 1837, with one step back of a few months at 1:24. Nothing counted, no gauge. The hundred feet of passage may not become one |
+| Order | the end first, then back and forward; warnings counted | one journey in real order, with a gauge | forward from 1803 until the pyramid is open and its walls are bare. Then the same events again, in two books. One night of the summer before, at 11:48. Nothing counted, no gauge |
 | The second witness | none | contradicts the first, and that is the ending | contradicts the first and gets a verdict. The ending is something else: a third man's name |
 | Ends | one warning nobody repeated | a question the record cannot settle | an answer. The question of 0:34 is asked again and gets a name |
 
 **The closest we come to film two is the last minute.** It ended on "one moment that both of them tell, and they tell it the same way". Our two books agree on one thing as well. Do not use that sentence or anything like it. Here the two books are **different halves of one man**.
 
+**The running order**
+
+| New | Was | Chapter | Seconds |
+|---|---|---|---|
+| 0:00 | 0:00 | The giant | 46 |
+| 0:46 | 0:46 | Other people's names | 40 |
+| **1:26** | 4:09 | The shade of a stone | 40 |
+| 2:06 | 4:48 | A little private business | 40 |
+| 2:46 | 5:29 | Sixpence | 58 |
+| 3:44 | 6:31 | The hole | 36 |
+| 4:20 | 7:08 | Hello (it was Coffee) | 20 |
+| 4:40 | 7:33 | Next door | 66 |
+| 5:46 | 8:39 | Nothing beyond this | 88 |
+| 7:14 | 10:07 | Two or three paces | 67 |
+| 8:21 | 11:12 | **The wall** | 50 |
+| 9:11 | 12:03 | His own pen, **with Salt's letter** | 54 |
+| 10:05 | 12:42 | The king | 39 |
+| **10:44** | 15:21 | **Two walls** | 33 |
+| **11:17** | 13:55 | **The page about the slab** | 28 |
+| **11:45** | in 1:31 and 14:32 | **The hole in the sand** | 72 |
+| **12:57** | 15:59 | **The third man in the room,** and the case | 121 |
+| 14:58 | 18:03 | The candle | 49 |
+| 15:47 | 18:53 | end | |
+
 **Laws for the picture**
-- **Nobody has a face until somebody has written him down.** The robbers are chisel marks. The man with the candle is a hand, a candle and two feet. The stone-cutter is letters. The interpreter is not in the picture until 16:16. **[T]** The soldier is seen from behind at 3:17 and gets his face at 15:05.
+- **Nobody has a face until somebody has written him down.** The robbers are chisel marks. The man with the candle is a hand, a candle and two feet. The stone-cutter is letters. The soldier is seen from behind at 12:09 and gets his face at 12:44, when his book is opened. The interpreter is not in the deputy's room at 2:37, and is in it at 13:05.
 - **Every scene with people in it says RECONSTRUCTION,** on the screen, where it can be read.
-- **AS BELZONI TELLS IT** goes up at 5:07, when he rolls up the tent, and comes off whenever somebody else is the source: the news sheet (6:22), Petrie (10:37), the officer and the bones (12:51), Salt (13:18 on). Lines 62 to 67 carry AS SALT TELLS IT. At 16:16 it becomes AS ATHANASI TELLS IT. It must look like good manners until then. **[T]** The temple has three witnesses and carries no such caption.
+- **AS BELZONI TELLS IT** goes up at 2:25, when he rolls up the tent, and comes off whenever somebody else is the source: the news sheet (3:36), Petrie (7:48), the officer and the bones (10:17). At 2:06 to 2:25 it is AS SALT TELLS IT. **In the deputy's room at 13:05 it says AS THE INTERPRETER TELLS IT,** and after 13:29, when the voice has said his name, AS ATHANASI TELLS IT. The eye may not have the name before the ear. The hole in the sand has three witnesses and carries no such caption.
 - **What the pages fix:** the coffin is red granite (D5). The room is a pit in the rock, and the pyramid goes up on top of its roof, not from its floor (N56, P2). In one frame his line is on the left and the Arabic on the right. The gap under the slab is never more than knee high.
+- **No page is drawn that we have not seen** (`pages.md`). Seen, and may be drawn: Finati's title page and p.205, Salt's pages in Halls, the news sheet as it was reprinted. Everything else, Belzoni's own book above all, is our lettering on a plain ground, or blurred print with only the quoted words sharp. No running heads, page numbers or type of our own.
 
 ## 2b. Planted and paid
 
 | The small true thing | Planted, and what it seems to be | Comes back, and what it does there | id |
 |---|---|---|---|
-| Sixpence | 0:06, the price of a ride. 5:33, a digger's wage for a day | 18:05: it is all we know of the first man's place in the world. At the fair, sixpence put you on the giant's shoulders. Here it sends you in ahead of him | T1, N21 |
-| A tall, thin man on the giant's back | 0:08, the funniest bit of the fair | 18:30, one and a half seconds without a word: a thin man goes where the giant cannot | T2, A6 |
-| "Two servants" | **[T]** 2:16, two words in a list of who dug | 14:43, the same words in Belzoni's book. 16:03: one of them has written a book of his own. 16:30: he once called Belzoni a servant too. In the way back, only 16:30 is left, and it works alone | N95, K2, A18 |
-| **[T]** Slips of paper with Belzoni's name on them | 2:28, a joke: up here, his name is as good as money | 14:43, aloud, and one lies on the page. He had handed out his own name by the dozen, and one digger's name is missing from his list | K13, K23, N97 |
-| He writes down the man who came for coffee, and the clerk who found a bone | 7:21 and 12:38, good manners | 13:55: so he can give a name when he wants to | N32, N65, N49 |
-| Small stones under the slab | 8:58, a bit of luck | 11:45: somebody had been this way, and nobody ever says who put them there | Q18, N45 |
+| Sixpence | 0:06, the price of a ride. 2:51, a digger's wage for a day | 15:04: it is all we know of the first man's place in the world. At the fair, sixpence put you on the giant's shoulders. Here it sends you in ahead of him | T1, N21 |
+| A tall, thin man on the giant's back | 0:08, the funniest bit of the fair | 15:30, one and a half seconds without a word: a thin man goes where the giant cannot | T2, A6 |
+| The deputy who has one worry | 2:37, a small joke, two men in a room | 13:05: there were three, and the third one did the talking | N16, A1, A18 |
+| The Italian who put his bag down | 5:20, the last man to believe in it | 11:21: he came in behind Belzoni, and he has a name in the book. 14:40: he was the one outside witness, and he tore it up | N40, N76, S13 |
+| "Without companions", in a news sheet in Cairo | 3:36, a dry joke with sixty men in the picture | 11:38: he was not the only one who left them out. It is said for him, not against him | C6, C3, Q3 |
+| "On account of his bulk", from a man who never forgave him | 6:45, a second opinion | 13:41: we know who it was. 14:08: and what he did not forgive | A8, A12, A22 |
+| Small stones under the slab | 6:08, a bit of luck | 8:56: somebody had been this way, and nobody ever says who put them there | Q18, N45 |
 
-None of them is pointed at. No "remember this".
+None of them is pointed at. No "remember this". **The Italian comes three times,** and lesson 34 warns of that. He is alone each time, in one line, with the same bag, and nobody lost him in either round.
 
 ## 3. The first 40 seconds
 
-The draft's opening stands, with its corrections.
+The opening stands, word for word.
 
 | Time | Seen | Said, in substance |
 |---|---|---|
@@ -89,320 +153,286 @@ The draft's opening stands, with its corrections.
 | 0:16 | The heap of men becomes, in the same place on the screen, a pyramid in hard daylight | Fifteen years later he finds the way into a real one (N41) |
 | 0:20 | The title's picture, from behind: his shoulders fill a stone passage. A slab hangs just off the floor | They lever it up until there is room for a man. There is no room for him (N48, N50, A8) |
 | 0:31 | Under the slab, on the far side, a candle that is not his. It moves away. He stays | Somebody else goes in first. The giant will write a book with all this in it, and that man will not get a name (N49) |
-| 0:40 | A page turns, into daylight | Which is strange, because that same winter it had happened to him (N1) |
+| 0:40 | A page turns, into daylight | Which is strange, because that same winter his own name was left out (N1) |
 
 **Open at 0:40:** `who` (who is holding that candle?) and `why` (why won't he say?).
-**At stake:** his name. At 0:44 we see him look down a newspaper and not find it.
-**The opening does not say** what the man reported, gives no hint of writing on a wall, and does not mention a temple.
+**At stake:** his name. At 0:46 we see him look down a newspaper and not find it.
+**The opening does not say** what the man reported, and gives no hint of writing on a wall.
 
 ## 4. Turns
 
-+ is good and - is bad for Belzoni and for the thing he wants, his name on what he did. Turns 31 and 37 belong to men who were left out.
++ is good and - is bad for Belzoni and for the thing he wants, his name on what he did. Turns 24, 26 and 31 belong to men who were left out.
 
 | | Time | What they expected | But instead | | Caused by | ids |
 |---|---|---|---|---|---|---|
-| 1 | 0:29 | The strongest man in the place walks in | The gap is too small for him, and somebody else goes | - | his size, which was his living at 0:00 | T1, N48, N49, N50 |
-| 2 | 0:55 | His own name in the papers from Europe | Other people's, he says, on the things he found | - | he digs on other men's money, and by his account they are the ones who got printed | N1, N2, N3 |
-| 3 **[T]** | 1:46 | Salt thinks that there is no way into that temple, so he will not waste money on it | He pays | + | 2: the people in the papers, he says, only sent the money. Belzoni wants another way in, and Salt sends the money | N3, N89, N90, N100 |
-| 4 **[T]** | 2:11 | Eighty men will soon have it clear | The sand runs back. After three days they go home and keep the money | - | 3: there was money to pay them with | N91 |
-| 5 **[T]** | 2:46 | Nobody can shift that hill without them | Fourteen people do, by hand. At sunset, the corner of a door | + | 4: so they strip and dig for themselves | N92, E6, K3, K4, N100 |
-| 6 **[T]** | 3:00 | In the morning they walk in | In the dark, the boat's crew come up the slope with swords. They want their pay | - | 5: they have been promised a tip once everybody is in, and they want their wages first | K4, K6, K7 |
-| 7 **[T]** | 3:28 | The argument decides who goes in | The thin soldier is in there already | + | 6: while they shout, he goes | E1, K8 |
-| 8 | 4:47 | The biggest prize in Egypt goes to whoever can raise £20,000 and gunpowder | They are stuck on who is to be in charge. It is still shut, and he has an idea and under £200 | + | **[T]** 7: there was a door where Salt said that there was none. Without the temple: 2 | N8, N9, N10, N12, N13, N19 |
-| 9 | 4:59 | His boss waits up the Nile for him | The boat comes back without him. He has told nobody, so if he fails there is nobody to blame | - | 8: if he asks, somebody grander will get it | S1, S3, N15, N17, N18 |
-| 10 | 6:09 | One more broken hatchet | A shout: the entrance | + | 9: he had to choose a spot by himself, and he believed the rubble | N12, N13, N24, Q4 |
-| 11 | 6:17 | The king's own door | A hole hacked by somebody breaking in | - | 10 | Q6, N26, N27 |
-| 12 | 6:54 | The stone that comes down has killed a man | It stops on two others, one on each side of him. He has a bruise | + | 11: they went in after whoever it was | N27, N28, N29 |
-| 13 | 7:21 | He gives it up quietly, and nobody ever knows | A pistol goes off on top of the pyramid next door. After that all Cairo knows | - | 11: he stayed too long in the wrong hole | N31, N32, N33, N88 |
-| 14 | 7:56 | The rubble marked the door, so there is no door | The rubble marked the break-in. Next door, the entrance is not in the middle. About thirty feet from his first place he finds the same marks | + | 12 and 13: he will not risk the men in there again, and he cannot go home now | N34, N35, N36 |
-| 15 | 8:11 | Now they will believe him | They call him a madman under their breath, and the Italian who came to see the pyramids is packing | - | 14: to them it is the same digging, thirty feet along | N38, N40 |
-| 16 | 8:32 | The Italian was right | Granite. Then, at noon on 2 March, the door | + | 14 | N39, N41 |
-| 17 | 8:58 | He has the door, so he is in | A long passage jammed with stones, and at the end a slab | - | 16 | N42, N43, N44 |
-| 18 | 9:16 | The slab is the end | It stands on small stones, and a barley straw goes in above it for three feet: it can rise | + | 17: he looks at it closely because there is nothing else left | N45, N46, Q18 |
-| 19 | 9:48 | The strong man lifts it and goes first | In there strength is no use. They win an inch at a time, and the gap fits a man and not him. A workman takes the candle | - | 18 | N47, N48, N49, T5, A8 |
-| 20 | 10:09 | He will have to take another man's word for it | More lifting, and he squeezes through | + | 19: "very fine" is not enough for him | N50, A10, N53 |
-| 21 | 10:31 | A coffin standing where the one next door stands | An empty room | - | 20 | N53, N54 |
-| 22 | 10:55 | He has opened a pyramid with nothing in it | It is sunk in the floor. It is too wide ever to have come in by the door, and its lid was fixed for good | + | 21: he walks to the far end all the same | N55, P1, P2, P4 |
-| 23 | 11:39 **BIG** (62%) | He is the first man in since they shut the king up in here | The lid has been forced. And the writing on the wall says that a stone-cutter had opened the place, long before him | - | 22: if the lid was never to open and it is open, somebody was here. So he goes along the walls | N57, N59, N60, N79, P5, V4 |
-| 24 | 12:17 | A man who wants to be first keeps quiet about that | He will not trust his own pen. He has it copied while he watches, has the copy checked, and puts it in his first report | + | 23 | N61, N80, Q11 |
-| 25 | 13:12 | At least he has the king. He puts a king's name to a few bones | They are an ox's | - | 23: no king on the wall, so the bones have to be him | Q10, N65, F11, F12, F14 |
-| 27 | 13:50 | The boss who was kept in the dark will take the credit, on paper and in print | Belzoni gets his wording, and nobody may write that he found it "while in my employ". Then Salt tells London that chance had nothing to do with it | + | 9: Salt has come down the river to see what he was up to | S3, F26, S15, S16, Q13 |
-| 30 | 14:09 | The man who was left out leaves nobody out | "An Arab then entered with a candle." No name | - | 2 and 19 | N49, N32, N65, N74 |
-| 31 **[T]** | 15:05 | The thin soldier goes the same way: not in the list, and not in the captain's letter by any name | He said it aloud, years later, to a man who wrote it down. He is Giovanni Finati | + | 7 and 30: one page makes you look for the other | N94, N97, K12, E1, E11 |
-| 32 | 15:45 | Two names on two walls of one room | By 1837 there is only his | + | 24: the end of the other was hard to read when he had it copied | N78, J2, J3, V1, V2, G3 |
-| 33 | 16:30 | The man who would not be called an employee is his own master | Before the digging began, his interpreter had told the deputy that they were "two servants" | - | 27, and 30: the servant without a name has a book as well | A18, A19, N85, A17 |
-| 34 | 16:55 | Well, he found the door | He was in Cairo when it appeared, says the servant, and third into the room | - | 33 | A4, A5, A8, A9, A14 |
-| 35 | 17:34 | Then it is taken from him for good | The servant forgets the break-in, and his own master gave the find to Belzoni, in print | + | 27 | A13, Q13, Q19, S6, D4 |
-| 36 | 17:55 | There was a witness who could settle the rest | He went mad, and destroyed all his papers | - | 15: he unpacked and stayed | S13, N40, N76 |
-| 37 | 18:21 | The first man in stays "an Arab" | In the servant's book he has a name: Argian | + | 34: to tell who was third, he tells who was first | A6, A9, N49 |
+| 1 | 0:27 | The strongest man in the place walks in | The gap is too small for him, and somebody else goes | - | his size, which was his living at 0:00 | T1, N48, N49, N50 |
+| 2 | 0:54 | His own name in the papers from Europe | Other people's, he says, on the things he found | - | he digs on other men's money, and by his account they are the ones who got printed | N1, N2, N3 |
+| 3 | 1:59 | The biggest prize in Egypt goes to whoever can raise £20,000 and gunpowder | They are stuck on who is to be in charge. It is still shut, and he has an idea and under £200 | + | 2: this would be a find that nobody could take from him, and he has hardly any money left. He does not say so, and the film may not | N4, N8, N9, N10, N12, N13, N19 |
+| 4 | 2:14 | His boss waits up the Nile for him | The boat comes back without him. He has told nobody, so if he fails there is nobody to blame | - | 3: if he asks, somebody grander will get it | S1, S3, N15, N17, N18 |
+| 5 | 3:13 | One more broken hatchet | A shout: the entrance | + | 4: he had to choose a spot by himself, and he believed the loose stones | N12, N13, N24, Q4 |
+| 6 | 3:26 | The king's own door | A hole hacked by somebody breaking in | - | 5 | Q6, N26, N27 |
+| 7 | 4:00 | The stone that comes down has killed a man | It stops on two others, one on each side of him. He has a bruise | + | 6: they went in after whoever it was | N27, N28, N29 |
+| 8 | 4:20 | He gives it up quietly, and nobody ever knows | A pistol goes off on top of the pyramid next door. After that all Cairo knows | - | 6: he stayed too long in the wrong hole | N31, N32, N33 |
+| 9 | 4:52 | The loose stones marked the door, so there is no door | They marked the break-in. Next door, the entrance is not in the middle. About thirty feet from his first place he finds the same marks | + | 7 and 8: he will not risk the men in there again, and he cannot go home now | N34, N35, N36 |
+| 10 | 5:17 | Now they will believe him | They call him a madman under their breath, and the Italian who came to see the pyramids is packing | - | 9: to them it is the same digging, thirty feet along | N38, N40 |
+| 11 | 5:37 | The Italian was right | Granite. Then, at noon on 2 March, the door | + | 9 | N39, N41 |
+| 12 | 5:56 | He has the door, so he is in | A long passage jammed with stones, and at the end a slab | - | 11 | N42, N43, N44 |
+| 13 | 6:14 | The slab is the end | It stands on small stones, and a barley straw goes in above it for three feet: it can rise | + | 12: he looks at it closely because there is nothing else left | N45, N46, Q18 |
+| 14 | 6:42 | The strong man lifts it and goes first | In there strength is no use. They win an inch at a time, and the gap fits a man and not him. A workman takes the candle | - | 13 | N47, N48, N49, T5, A8 |
+| 15 | 7:14 | He will have to take another man's word for it | More lifting, and he squeezes through | + | 14: "very fine" is not enough for him | N50, A10, N53 |
+| 16 | 7:39 | A coffin standing where the one next door stands | An empty room | - | 15 | N53, N54 |
+| 17 | 7:41 | He has opened a pyramid with nothing in it | It is sunk in the floor. It is too wide, says the man who measures it, ever to have come in by the door, and its lid was fixed for good | + | 16: he walks to the far end all the same | N55, P1, P2, P4 |
+| 18 | 8:42 **BIG** (55%) | He is the first man in since they shut the king up in here | The lid has been forced. And the writing on the wall says that a stone-cutter had opened the place, long before him | - | 17: if the lid was never to open and it is open, somebody was here. So he goes along the walls | N57, N59, N60, N79, P5, V4 |
+| 19 | 9:17 | A man who wants to be first keeps quiet about that | He will not trust his own pen. He has it copied while he watches, and puts it in his first report | + | 18 | N61, N80, Q11 |
+| 20 | 9:32 | The boss who was kept in the dark will take it for himself | He tells London that chance had nothing to do with it, and gives it all to Belzoni | + | 4: he heard it from other people, and he could have been angry | S3, Q13 |
+| 21 | 10:34 | At least he has the king. He puts a king's name to a few bones | They are an ox's | - | 18: no king on the wall, so the bones have to be him | Q10, N65, F11, F12, F14 |
+| 22 | 10:51 | Two names on two walls of one room | Nineteen years later there is only his | + | 19 and 13: he put up a line of his own. Nobody says how the other one went | J2, J3, V1, V2, G3 |
+| 23 | 11:32 | The man who saved a stone-cutter's name, and who was left out himself, leaves nobody out | "An Arab then entered with a candle." No name | - | 2, 14 and 19 | N49, N61, N65, N76 |
+| 24 | 12:09 | Nobody goes in until the crew have been paid | While they shout, a soldier lies down and goes in | + | 23: the page about the slab makes you look for another like it | E1, K5, K6, K7, K8 |
+| 25 | 12:35 | Belzoni's book tells who that was | "We soon made the passage wider, and entered." We | - | 24 | N94 |
+| 26 | 12:44 | So he goes the way of the man with the candle | He said it aloud, years later, to a man who wrote it down. In his own book he is first | + | 25 | E1, E11, E12, E18 |
+| 27 | 13:20 | The interpreter says what he is told to say: a most intimate friend of the consul's | "Two servants" | - | 4: he had to ask somebody for permission, through somebody | A1, A18, A19 |
+| 28 | 13:46 | Well, he found the door | He was in Cairo when it appeared, says the interpreter, and third into the room | - | 27: he had been standing there all the time | A5, A8, A9, A10, A14 |
+| 29 | 14:17 | Then it is taken from him for good | The man whose credit the interpreter wants to win back had given it to Belzoni himself, in print | + | 20 | A22, A12, Q13, S6 |
+| 30 | 14:46 | There was a witness who could settle the rest | He went mad, and destroyed all his papers | - | 10: he unpacked and stayed | S13, N40, N76 |
+| 31 | 15:19 | The first man in stays "an Arab" | In the interpreter's book he has a name: Argian | + | 28: to tell who was third, he tells who was first | A6, A9, N49 |
 
-Longest stretch without a turn: 79 seconds (3:28 to 4:47). In it they go in, a toad comes out, and we come back to the pyramid. Never three running the same way, with the temple or without it.
+Longest stretch without a turn: 70 seconds (0:57 to 2:06, by the marks). Never three running the same way.
 
-**Joins the writer may not harden.** At 8, Belzoni never says that the newspapers, or the temple, sent him to the pyramid. They come first, and the viewer can join them. He did not know himself which of three things drove him most (Q1). At 32, nobody says why the writing went. At 37, Athanasi gives no reason for writing the name down. He says that he wants to win back his dead master's honours (A11, A12).
-
-**If it runs over 18:55 when read, cut in this order:** the scholars at 4:22; then the five hundred pounds at 13:26, but never "employ". The king's tomb at 17:15 stays: it is the fact that hurts our only witness. Never cut a plant without its payment. Nothing before 11:35 may grow by more than 5 seconds in all.
+**Joins the writer may not harden.** At 3, Belzoni never says that the newspapers sent him to the pyramid. They come first, and the viewer can join them. He did not know himself which of three things drove him most (Q1). At 20, nobody says whether Salt wrote before or after they made peace. At 22, nobody says why the writing went. At 31, Athanasi gives no reason for writing the name down. He says that he wants to win back his dead master's honours (A22).
 
 ## 5. Questions
 
 | Name | In the viewer's words | Opened | Closed | Still open when it closes |
 |---|---|---|---|---|
-| `who` | Who is holding that candle? | 0:34 | 18:19 | nothing. It is the last |
-| `why` | He knew what it was like to be left out. Why won't he say who it was? | 0:40 | 15:00, `unanswered`: he gives no reason, and the captain did the same. In the way back it closes at the end of "The page about the slab" | who, names |
-| `sand` **[T]** | Is there really a door under all that? | 1:38 | 2:46 | who, why, swords |
-| `swords` **[T]** | Will they get in, or get hurt? | 2:58 | 3:38 | who, why |
-| `blast` | Will somebody get there first with gunpowder? | 4:33 | 8:32 | who, boss |
-| `boss` | What happens when Salt finds out? | 5:07 | 13:50 | who, why, names |
-| `door` | If there is a door, where is it? | 5:54 | 8:32 | who, boss, robbers |
-| `alive` | Is he under that stone? | 6:43 | 6:54 | door, blast |
-| `robbers` | Did whoever cut this hole ever get in? | 7:06 | 11:45: somebody did. Whether they cut that hole, it does not say | who, boss |
-| `slab` | Will it move, and who can get under it? | 9:04 | 10:09 | who, robbers, boss |
-| `king` | Where is the king? | 10:31 | 13:18, `unanswered`: nobody in this story can say where he went, or how an ox got in | who, boss, names |
-| `coffin` | How did they get it in here? | 10:37 | 10:55 | king, robbers |
-| `names` | Two names, two walls. Which one will still be there? | 12:38 | 15:45 | who |
-| `trust` | Is this man telling the truth? | 16:16 | 17:44: on who found the door, his own master is against him. On where Belzoni stood at noon, we cannot settle it. On who had the candle, there is only him | who |
+| `who` | Who is holding that candle? | 0:34 | 15:19 | nothing. It is the last |
+| `why` | He knew what it was like to be left out. Why won't he say who it was? | 0:40 | 11:45, `unanswered`: he never says why | who, before |
+| `blast` | Will somebody get there first with gunpowder? | 1:52 | 5:42 | who, boss |
+| `boss` | What happens when Salt finds out? | 2:23 | 9:41 | who, why |
+| `door` | If there is a door, where is it? | 3:08 | 5:42 | who, boss, robbers |
+| `alive` | Is he under that stone? | 3:57 | 4:09 | door, blast |
+| `robbers` | Did whoever cut this hole ever get in? | 4:20 | 8:56: somebody did. Whether they cut that hole, it does not say | who, boss |
+| `slab` | Will it move, and who can get under it? | 6:14 | 7:19 | who, robbers, boss |
+| `king` | Where is the king? | 7:41 | 10:44, `unanswered`: nobody in this story can say where he went, or how an ox got in | who, why, names |
+| `coffin` | How did they get it in here? | 7:48 | 8:07 | king, robbers |
+| `names` | Two names, two walls. Which one will still be there? | 10:05 | 11:17 | who, why |
+| `before` | Has he done this before? | 11:45 | 12:44 | who |
+| `trust` | Is this man telling the truth? | 13:46 | 14:58: Salt is against him on the find. Where Belzoni stood at noon, we cannot settle. For the candle, there is only him | who |
 
-`swords` opens before `sand` closes, or there is no reason to stay past the door. In the draft, `trust` opens at line 340: move it with the new text.
+**From 10:44 on every scene is about a name that is missing** (lesson 18): a name gone from a wall, a man with a candle and no name, a "we", a man who was in the room, and then the name. Whatever did not fit that went on the cut list, the contract first.
 
-**`names` carries the film after the big turn.** Lesson 18: once a danger is over, ask what is still open and let in nothing else. From 12:38 to 15:45 every scene is a name being put on something or left off it: a king's name on ox bones, one word on a contract, a letter to London, "An Arab", a list of diggers, the wall.
+**The bridge at 11:10 to 11:27 is the join that matters most.** All three viewers took the bare wall for the end. So there is no silence after 452, no new object and no new subject: he saved this man's name, he can do it when he wants to, here are two more. And then the page.
 
 ## 6. Facts spent
 
-**Five** marks the strongest. Lines in *italics* are the draft's own and stay as corrected.
+**Five** marks the strongest. In the last third two pairs stand next to each other, and each pair is a pair of opposites: the ox and the bare wall, a man in the dark and a joke in a lamplit room.
 
 | Time | id | What happens, in substance | Why there |
 |---|---|---|---|
-| 0:00 | T1, T2, T3, N41, N48, N49, N50 | *The giant.* Section 3 | **Five.** It makes his size a trade before it makes it a trap |
-| 0:44 | N1, N2, F2, N83, N84, S4, S5 | *Other people's names.* The papers, "a little vexed". What he digs up belongs to Egypt, and he thinks that it is going to the British Museum. Salt: the gentleman and the architect. They do not see it the same way | Being left out, seen before it is said. The first doubt about our man within 90 seconds |
-| **1:24 [T]** | N3, N89, N90, N100, E7 | **The temple in the sand.** **We go there for his own reason:** the people in the papers, he says, only sent the money, and before the pyramid there was another place with no way in. The summer before, far up the Nile, at Abu Simbel. A hill of sand, and out of it one enormous stone head and shoulders. Belzoni thinks that there is a temple under there. He has already given it six days. Salt writes that he thinks they will find no way in, and he pays for it all the same | His complaint is about who does the work and who sends the money, and here comes a letter with money in it. `sand` opens |
-| 1:49 [T] | N91 | The men of the place take a price for the whole job. Up to eighty of them dig for three days, and the sand runs back. The fast is about to begin. They go, and they keep the money. He is left, he says, "with our temple, the sand, and the treasure" | His own joke, in his own words |
-| 2:14 [T] | N92, E6, K2, K3, N99, K13, K4 | So they dig it themselves, in the sand with their hands, stripped to the skin: Belzoni, the consul's secretary, two captains of the Navy, "two servants", a soldier whom the consul has sent up, and the crew of their boat, for pay. 112 degrees in the shade. Boiled grain. A few men still come by the day, and get a slip with Belzoni's name on it, to hand in at night. **Up here his name is money.** After three weeks, at sunset, the corner of a door | Three plants in half a minute. A minute ago his name was missing from a newspaper |
-| 2:49 [T] | N93, K5, K6, K7, K15, E8 | The hole is nearly big enough that same evening. But the air inside may be bad, so they leave it. Before dawn they are digging by candle, and the crew come up the slope: sticks, swords, daggers, and "two old rusty pistols", more dangerous, the captain thinks, to whoever fires them. They say that they have had half of what they earned. The soldier thought afterwards that his own side had been mean about small things | Two outcomes. And it is not a story of good men and savages: the soldier says so himself |
-| 3:17 [T] | E1, E4, E5, K8 | Everybody is shouting. The soldier, "one of the slenderest of the party, without a word said", crawls in. No light. Air like a Turkish bath. He is the first in there, he thinks, "perhaps, for a thousand years". **The captain has it too:** he had "squeezed himself through the hole" while they argued. When the crew find out, there is nothing left to argue about, and they dig | **Five.** The title's situation as a comedy, seven months early. It passes as a joke. **Do not say here that Belzoni's book leaves it out** |
-| 3:44 [T] | N101, K11 | They all go in, and the stone kings go up to the roof, thirty feet. And while they are walling back the sand at the door, somebody else comes out. It is a toad | The first in a thousand years, after the toad. **It is the whole film in four seconds,** and we never say so |
-| 4:02 | N89, N4, N5 | [T] Salt had said that there was no door, and there was. *Belzoni is nearly out of money. He sits in the shade of a great temple stone, by the second pyramid, and looks up* | "So": he has been right about a door once |
-| 4:17 | N6, N7, N8, N9, N19, N12, N13 | *Hollow or not, no European can tell him. The scholars. £20,000 and explosions. Less than two hundred. He thinks there is a door* | The size of the thing, told as comedy |
-| 4:47 | S1, S3, N18, N10, N17, N16 | *A little private business.* The deputy with one worry | A secret, shared. He is alone with the deputy in this picture. He will not be at 16:16 |
-| 5:27 | Q3, N20, N21, N22, T1, N12, N13, N23, N24, Q4, N25, Q5, Q6, N26, N27, C3, N88 | *Sixpence.* The coin comes back and stops being funny. The loose stones. The shout: the workman's arm goes in. By evening he knows. A sheet of news in Cairo already says that he is in | The viewer must believe the loose stones, or 7:44 is worth nothing. At 6:22 we know something that he does not |
-| 6:29 | N27, N28, N29, N30 | *The hole.* The stone, three seconds, the bruise | The only danger to life at the pyramid |
-| 7:06 | N31, N32, N33 | *Coffee.* The pistol, the Abbé and his coffee, and then all Cairo knows | Relief, one plant, and nobody new but the Abbé |
-| 7:32 | N34, N35, P7, N36, N38, N40, N41 | *Next door.* It is not in the middle. The same marks, about thirty feet from the first place. "Magnoon." Granite. Noon | He stops believing the ground and starts thinking. Then the last daylight for more than three minutes |
-| 8:36 | N42, F1, T3, N43, N44, N45, Q18, N46, T5, N47, N48, A8, A12, N49 | *Nothing beyond this.* The slab, the straw, "On account of his bulk". **Eight seconds in which nobody speaks.** "Very fine." That is all that Belzoni's book says about him | **Five.** The viewer has laughed once at a thin man getting in first. This time it is dark, and nobody laughs |
-| 10:03 | N50, A10, N51 to N55, P1 to P5, N57 | *Two or three paces.* The white passage, the empty room, the red coffin in the floor, an inch too wide, the lid forced | **Five** at 10:44. One beautiful thing, then a puzzle opened and solved, then somebody has been here |
-| 11:09 | N58, N59, N79, N60, V4 | *The wall.* He wants some writing that will explain the place. Dust. Then Arabic: this has been opened. A stone-cutter. His name was Mohammed | **The big turn** |
-| 11:59 | N80, N61, Q11, F9, V1, G8 | *His own pen.* Some people were sorry that he had found it. He has it copied and sends it. On another wall he puts up his own | The best of him, straight after the worst news. `names` opens |
-| 12:38 | N65, Q10, F11, F12, F13, F14, N66 | *The king.* | **Five.** Forty seconds of daylight and comedy after the dark |
-| 13:18 | S3, F5, F8, F26, S2 | *Credit.* Salt goes in on his belly, like everybody else | Nothing that he said or did about the name on the wall is recorded. He may be in the room. He may not be given a look |
-| **13:26** | S8, S18, S15, S16 | **One word on a contract.** They make peace, on paper. Belzoni agrees to five hundred pounds, and that is not what he minds about. He won't have it said that he found it all "while in my employ". Salt says that he seemed to think it "of infinite importance". He gets it | Two men, one pen, one word. He, of all people, knows what a word on paper does. It makes 14:09 and 16:30 hurt |
-| 13:42 | Q13, S3 | *Salt's letter.* He could have called it his own, and he gives it all to Belzoni | The question of 5:07 gets its answer, and it is not the one we feared. One paper, and no second one |
-| 13:50 | Q13, S5, N32, N65, N49, N1, Q12, N74 | *The page about the slab.* The consul wrote his name down, and he had complained about the consul. "An Arab." It might not mean anything | The newspaper of 0:44 again, with him as the printer. No verdict is spoken |
-| **14:27 [T]** | N94, N98, N97, K13, K23, Q20 | **Last summer's page.** But it is not the only page like that. Turn back to the temple. "We soon made the passage wider, and entered." We. He thanks the secretary and the two captains by name. He lists the people who dug, eleven and three boys, and there is no soldier in the list. **The slips are paid here, aloud:** he had handed out his own name by the dozen. In London a magazine prints that Belzoni opened that temple, and names nobody who was with him | "It might not mean anything" was one line. Now it is two. The last detail is fair to the papers: this find was printed under his own name |
-| 14:54 [T] | K12, E11, E12, E14, E1, E10 | He is not the only one: the captain saw it, and in his letter it is only "the janissary". We know who it was because, nine years later, his old master advised him to say it aloud, and somebody else wrote it down. **He is Giovanni Finati, and now he has a face.** He bears no grudge. And he is not the man with the candle: that week he was on the coast, on his way to Palestine with Belzoni's wife | Says the unkind thing and the fair thing in one breath. Closes `why`, and shuts a false trail |
-| 15:14 | J1, J2, J3, V2 | **Two walls.** March 1833. By now there are names scrawled all over that room, and a traveller finds only one of them worth a word: Belzoni's. The Arabic he cannot read any more. In 1837 another digger has the room surveyed, and it is not there. Neither of them says how it went, and neither blames Belzoni | **Five.** Loss, and it stays lost. The scrawled names have to be said, and nothing may be hung on them |
-| 15:39 | V1, G3, N61, V4 | *The one line that is left, and a photograph of 2007. The stone-cutter's name is only in the copy* | `names` closes |
-| 15:52 | N73, N85, N86, A15, K2, A17, S11, A8, A1 | **The other book.** It cuts off the last line about the wall. London, 1836 (on the screen), by a man he never *names*. The two of them once rode for five days and a half, on eleven hours of sleep, and Belzoni's book calls him "the Greek servant". [T: He is one of the two servants at the temple as well.] He is Giovanni d'Athanasi, Salt's interpreter, and he says that he was there the whole time. You have heard from him: "On account of his bulk" | He arrives as somebody we have already met without knowing it. That he is that servant is our reading, and a strong one |
-| 16:16 | N16, A18, A19 | The deputy's room of 5:19, with one man more. Belzoni says that he is one of the consul's most intimate friends. The interpreter does not translate that. He says: "two servants of the Consul-General" | **Five.** The best joke of the last act, and the theme inside it. He does not say that Belzoni ever found out |
-| 16:36 | A4, A5, A8, A9, A14, A10 | He put all the men on the north side, he says. At noon on the day of the door Belzoni was in Cairo, and had been away for six days. When Belzoni did not fit, he undressed and scraped through, came back, and told him about Arabic letters. So Belzoni was third | The same pictures again, and Belzoni's place in them is empty |
-| 16:55 | N71 | For him, in one sentence: by Belzoni's own book, he was in Cairo in the middle of the dig, a few days before the door | It is not proof, and it is the best evidence for the man who says that Belzoni missed it. Nobody else may stand in it |
-| 17:04 | A11, A12, S12, M4, M6, A13, Q19 | Against him: he tells it eighteen years later, to win back Salt's honours. Salt is dead. Belzoni has been dead for years, and cannot answer. He never mentions the break-in, and even his own master does | Two lines, no more. The one place where either death is said |
-| 17:15 | A21, N102 | And he tells nearly the same story about a king's tomb: a small man, undressed, in first with an Arab. Belzoni says that he went in there himself. **It cuts both ways.** Either Belzoni leaves out the smaller man every time, or Athanasi has one story and tells it twice | The fact that hurts our ending most, said before the ending |
-| 17:32 | Q13, S6, D4, A6, N49, N73 | So on who found the door, his own master is against him. Where Belzoni stood at noon, *we* cannot settle. **And for who had the candle, he is the only witness we have** | A verdict in three parts, and the third one points at the last minute |
-| 17:44 | N40, N76, S13 | One man might have. The Italian who unpacked his bag was there. Four years later, Salt hears that he went mad and "destroyed all his papers". "No great loss to the world", says Salt | The answer was written down, and it is gone. Do not say that nothing of his survives (L1): say what Salt heard |
-| 17:57 | N49, N21, A6, A7, T2 | **The candle.** Section 8 | **Five,** kept for last |
+| 0:00 | T1, T2, T3, N41, N48, N49, N50 | The giant. Section 3 | **Five.** It makes his size a trade before it makes it a trap |
+| 0:46 | N1, N2, N3, F2, N83, N84, S4, S5 | Other people's names. The papers. "A little vexed". They had no more to do with it, he says, than "the governor of Siberia", except for the money. What he digs up belongs to Egypt, and he thinks that it is going to the British Museum. Salt: the gentleman and the architect. They do not see it the same way | Being left out, seen before it is said, and he is funny about it. The first doubt about our man within 90 seconds |
+| **1:26** | N4, N5, N6, N7, N8, N9, N19, N12, N13 | Nearly out of money, in the shade of a stone, he looks up. He calls it a wonder of the world, and no European can tell him if it is even hollow. The scholars. £20,000 and explosions. Less than two hundred. He thinks there is a door | **The pyramid, 2 minutes 43 seconds earlier than before.** The size of the thing, told as comedy |
+| 2:06 | S1, S3, N18, N10, N17, N16 | A little private business. The deputy with one worry gives his permission | A secret, shared. Belzoni is alone with the deputy in this picture. He will not be at 13:05 |
+| 2:46 | Q3, N20, N21, N22, T1, N12, N13, N23, N24, Q4, Q5, Q6, N26, N27, C3, C6 | The coin comes back and stops being funny. The looser stones, in the middle. The shout. By evening he knows. A news sheet in Cairo already says that he is in, **"without companions"** | The viewer must believe the loose stones, or 4:52 is worth nothing. The joke about the news sheet has a man under it seventeen seconds later |
+| 3:44 | N27, N28, N29, N30 | The stone, three seconds, the bruise | The only danger to life at the pyramid, and it falls on one of the companions |
+| 4:20 | N31, N32, N33 | The pistol, and all Cairo knows | Relief, 20 seconds, and nobody new |
+| 4:40 | N34, N35, P7, N36, N38, N40, N41 | It is not in the middle. The same marks, about thirty feet from the first place. "Magnoon." Granite. Noon | He stops believing the ground and starts thinking. Then the last daylight for four and a half minutes |
+| 5:46 | N42, F1, T3, N43, N44, N45, Q18, N46, T5, N47, N48, A8, A12, N49 | The slab, the straw, "On account of his bulk". **Eight seconds in which nobody speaks.** "Very fine." That is all that Belzoni's book says about him | **Five.** The title, kept |
+| 7:14 | N50, A10, N51 to N55, P1 to P5, N57 | The white passage, the empty room, the red coffin in the floor. More than sixty years later somebody measures it: an inch too wide, so it can never have come in that way, he says. The lid forced | **Five** at 7:55. One beautiful thing, then a puzzle opened and solved, then somebody has been here |
+| 8:21 | N58, N59, N79, N60, V4 | He wants some writing that will explain the place. Dust. Then Arabic: this has been opened. A stone-cutter. His name was Mohammed | **The big turn** |
+| 9:11 | N80, N61, Q11 | Some people were sorry that he had found it. He has it copied while he watches, and it goes into his first report to London | The best of him, straight after the worst news |
+| **9:28** | S3, Q13 | **Salt's letter.** The consul knows by now, from other people. He could have called it his own, and he gives it all to Belzoni | The question of 2:23 gets its answer, and it is not the one we feared. It sits beside the report it was printed with, and it is over before the ox |
+| 9:41 | F5, F9, V1, G3, G8 | He has not waited for that. On another wall there is already a line of his own, dated the day of the door. Two walls, two names | A laugh at his expense, and `names` opens |
+| 10:05 | N65, Q10, F11, F12, F13, F14, N66 | The king. A clerk finds a bone. Seven pieces for the British Museum. The salt taste. An ox | **Five.** Daylight and comedy after the dark |
+| **10:44** | J1, J2, J3, V1, V2, V3, G3, N61, V4 | **Two walls.** Fifteen years later there are names scrawled all over them, and a traveller finds only one worth a word: Belzoni's. The stone-cutter's he can't read any more. Four years after that it is not there. Nobody says how it went. Belzoni's line is there in a photograph of 2007. The stone-cutter's name is only in the copy that Belzoni had made | **Five.** The one thing the impatient viewer was still waiting for after the ox. Loss, and it stays lost. The scrawled names have to be said, and nothing may be hung on them |
+| **11:17** | N61, N65, N76, N49, Q12, C6 | So he can save a man's name. The clerk is called Pieri. The Italian who came in behind him is the Chevalier Frediani. The man who went in ahead of him: "An Arab". He never says why, and it might not mean anything: the news sheet had him doing it "without companions" | Behind him, a name. Ahead of him, none. No verdict is spoken, and the last word is in his favour |
+| **11:45** | N94, N100, K5, K6, K7, E1, E4, E5, K1, K8, E11, E12, E18, E10 | **The hole in the sand.** Row 20 of the list | **Five.** "It might not mean anything" was one line. Now it is two, and the second has a witness |
+| **12:57** | A4, A6, A17, N16, A1, A19, A18, N73 | **The third man in the room.** Who would know? Somebody we have already sat in a room with. "Most intimate friends." "Two servants" | **Five.** The best joke of the last act, and he comes in as an answer, not as one more man without a name |
+| 13:29 | N73, A11, M4, A8 | His name, his book, eighteen years later. Belzoni is dead, and cannot answer. "On account of his bulk" | The cold after the laugh, and the doubt before the charge |
+| 13:46 | A5, A8, A9, A14, A10 | At noon on the day of the door Belzoni was in Cairo. When he did not fit, Athanasi undressed and scraped through, and told him about the Arabic on the wall. So Belzoni was third | The same pictures again, and Belzoni's place in them is empty |
+| 14:02 | N71 | For him: by Belzoni's own book, he was in Cairo in the middle of the dig, a few days before the door | It is not proof, and it is the best evidence for the man who says that Belzoni missed it |
+| 14:08 | A22, A12, Q13, S6 | Against him: Belzoni was "but the servant of Mr. Salt", he writes, and he wants the credit back for his master. But Salt himself had given it to Belzoni | Motive and answer in one breath, and the joke of 13:20 has turned serious |
+| 14:20 | A21, N102 | He tells nearly the same story about a king's tomb. **It cuts both ways** | The fact that hurts our ending most, said before the ending. The viewer has seen Belzoni do it once, so both halves have weight now |
+| 14:37 | N41, N40, N76, S13, A6, N49, N73 | Noon we cannot settle. One man might have. He went mad, and "destroyed all his papers". So for the candle there is one witness, and we have just met him | The answer was written down, and it is gone. Do not say that nothing of his survives (L1): say what Salt heard |
+| 14:58 | N49, N21, A6, A7, A9, T2 | **The candle.** Section 8 | **Five,** kept for last |
 
-**The two finds you asked about**
-- **The slips (K13): used, at 2:28 and 14:43, both times aloud.** A minute after a newspaper that does not mention him, his name is worth a day's wage. Then it pays: he had handed his name out by the dozen, and one of the diggers is not in his list. **The false ones are out.** Nobody knows who made them, and all three viewers waited to hear.
-- **The toad (K11): used, at 3:56,** for four seconds. A man thinks that he is the first in there for a thousand years, and something walks out past him. It is the shape of the film as a joke, and the wall at 11:35 is the same thing without the joke. Nobody explains it. Never mention it again.
+**"Without companions" (C6): in, twice, one line each, both aloud.** It is the first news of the opening in print, and it does to sixty men what the papers from Europe had done to him. At 3:36 the news sheet was a detail that most viewers let go by. Now it is a joke, and seventeen seconds later a stone comes down on one of the companions. At 11:38 it comes back **for** Belzoni: he was not the only one who left them out. That replaces his days at the fair (N74), from which a listener concluded that he was ashamed, and nobody says so. **The count stays out:** it is "a news sheet in Cairo", as before.
 
-**The names the ear has to hold are six:** Belzoni, Salt, Petrie (one scene), Mohammed, Athanasi, Argian, and with the temple Finati. The Abbé de Forbin and the clerk Pieri are said once, because being named *is* their part. Everybody else is what he does. Three of these men are called Giovanni, so use only surnames.
+**The names the ear has to hold are five:** Belzoni, Salt, Mohammed, Athanasi, Argian. It was seven. Pieri, Frediani and King Cephrenes are said once, and need not be kept. **Only on the screen:** Flinders Petrie, and Giovanni Finati. Athanasi and Argian still begin alike, and stand 1 minute 50 apart. The first one has a joke, a book and a trade by then.
+
+**Why the soldier has no name in the voice.** Listeners made one man of Finati and Athanasi, and the last minute needs Athanasi word for word. In a film about names this is the one place where we could be accused of the same thing. So the voice says that he has a name, and where it stands, on the front of his own book, and at that moment the screen shows it.
 
 ### Cut list: good facts left out
 
 | id | Why |
 |---|---|
-| **The count:** his joke, the French newspaper, his book (N71 but for the one sentence, N72, C1, C2) | He was needed in three places and followed in none. What carries each thing he did: **the shame,** the pistol and all Cairo knowing (7:06). **Being wrong about who left him out,** the consul, whom we know (13:42). **The question `plan`,** nothing: `who`, `why`, `boss`, `door` and `blast` are open there. **The evidence,** Belzoni's own book, in one sentence (16:55). What is lost is "It's Belzoni", which pleased one reader of four |
-| R1, the papers that said he was dead | A laugh that turns nothing. It is from July 1818, and in the script it sounded like the summer of the sand hill |
-| S6, "his noble discovery", and S19, S21 | Salt gives him the pyramid once, and once is enough |
-| M5, the request on his grave | A second ending, two and a half minutes before the real one. The board (M6) is seen for a second at 17:04 |
-| The false slips (K13, K27) | A question that nobody can answer |
-| The race up the Nile against the French consul's men (N85, N86) as a scene | It is about getting there first and not about being written down. One picture of the ride is enough |
-| N103, "we succeeded in sending a man up", into a hole in a king's tomb | A third unnamed man is one too many next to the temple. **It is kept for the way back** |
-| K10 ninety-nine days, K14 the waistcoat, K16 the crew's tip, E15, E16 the ball in Liverpool, K17 | Each is a good joke, and the temple has its two |
-| F15, F27 visitors' names elsewhere in the pyramid | St John says it about the right room |
-| F19 "Re-opened", F16, F17, F18, V5 | Good small print about an earlier opening. The wall says it better, and "nobody can say when" is enough |
-| V6 the ghost who drove men mad, H1 Herodotus, N11 | Another film's mood, and "it was hard" once more |
-| M1, M2, M3 his wife's journey | One clause at 15:07, and that only to clear Finati |
-| T4, T6, T7, T8, R3 | His life. We tell a year of it |
-| N62, N64, N69, N75, N63, V9, V10, D1, D3, D6, P8, P9, Q14, Q16, Q17, G4, F24 | True, and they turn nothing |
+| **The contract:** S8, S15, S16, S17, S18 to S25 | One viewer left at the same words twice. It prepared "two servants", and the two who laughed there laughed at the scene itself. And it is about Upper Egypt: the pyramid is not in it (S25). If the next viewers do not laugh there, this is the line to try, **after** the joke: he would not let Salt write "while in my employ" (S15) |
+| S27, "I hope we shall continue the best friends" | A lovely end for the two of them. But after the ox nobody was waiting for one |
+| S2, S29, S28, S26 | His wages, his bill, the day Salt died. Money and paper again |
+| **Salt under the slab:** F5 (but for the date), F8, F26 | A good picture that turned nothing, straight after the best laugh |
+| **The temple as a chapter:** N89 to N93, N101, N104, N105, E6, E7, E8, K2, K3, K4, K9, K10, K13 to K27, Q20 | It stood before the door the title promises. The hired men, the slips, the heat, the list of diggers and the thanks go with it |
+| K11, the toad | All six liked it. It would come between a man in the dark and "We", and that is what the scene is for |
+| N95, N97, N98, who is in the list and who is thanked | The film's charge is now one word, "we". It never says that the book does not name the soldier, because once it does |
+| N103, "we succeeded in sending a man up"; C8, "an Arab of Qurna" | A third and a fourth man without a name. N103 is kept for section 10 |
+| N74, his days at the fair | See "without companions" |
+| N32, the Abbé and his coffee | "The coffee man I could lose", and the listener could not tell who he was. The Italian does his work at 11:21, and does it better: he came in *behind* |
+| A4, he put the men on the north side | One claim too many. His claim to the door is the noon in Cairo |
+| N85, N86, A15, the ride by night | It introduced the interpreter with somebody else's scene. He has his own |
+| **The count** (N71 but for one sentence, N72, C1, C2, C5, C10) | Out since the last round |
+| R1, M5, F15, F27, F16 to F19, V5, V6, H1, N11, M1 to M3, T4, T6 to T8, R3, N62, N64, N69, N75, N63, N88, V9, V10, D1, D3, D6, P8, P9, Q14, Q16, Q17, G4, F24, C7, C9 | True, and they turn nothing |
 
 ### Facts against us
 
-Searched in `sources.md` for: nobody, never mentions, no source, against, doubt, credit, merit, noble, disagree, differ, copied, nickname, naked, bulk, Cairo, his own, jealous, janissary, soldier, servant, first, list, without a name, dictate. I also read "Where the sources disagree" and "Looked for and not found" to the end.
+Searched in `sources.md`, its five new passes included, for: nobody, never mentions, no source, against, doubt, credit, merit, noble, disagree, differ, copied, nickname, naked, bulk, Cairo, his own, jealous, janissary, soldier, servant, first, list, without a name, compagnons, dictate, wide, coffin, inches. I also read "Where the sources disagree" and "Looked for and not found" to the end.
 
 | What weakens the idea or the ending | id | Where the film says it |
 |---|---|---|
-| He saved the stone-cutter's name himself | N61, Q11 | 12:04, as a turn |
-| He earned the credit, and his rivals said so | N35, Q13, S6, D4 | 7:56, 13:42, 17:32 |
-| **Leaving servants without a name was not his habit alone.** The captain does it too | K2, K12 | 14:54 [T] |
-| [T] Belzoni does name the soldier once, weeks before the temple is opened, by the name he went by. So does his wife, in her part of the book | N95, M7 | 14:43: he is in the book once, under another name. The name itself is only on the screen, or the ear would hear "Mohammed" twice. Never say that the book does not name him. Say that he is not in the list, and that nobody goes first |
-| [T] Only Finati says that he was first, and the hole was nearly big enough the night before | E1, K8, K9, N93, K5 | 2:49 says why they waited. 3:17: "he thinks", and then the captain. No witness puts another man first |
-| [T] He gave credit where the temple was concerned, and got it | N98, Q20 | 14:43 |
-| [T] The crew had a case | K6, E8 | 2:58 |
-| Nobody says how the Arabic went, so his name did not "win" | V2, J2 | 15:34, in so many words |
-| By 1833 other people's names were all over that room | J3 | 15:14. It proves nothing, and the film must not say that it does |
-| **Argian rests on one hostile book,** written eighteen years later, which leaves out the break-in | A6, A12, A13 | 17:04, and in so many words at 17:40, before the name is given |
-| **And its writer tells nearly the same story about another tomb** | A21, N102 | 17:15 |
+| He saved the stone-cutter's name himself | N61, Q11 | 9:17, and again at 11:17, as the step into the page about the slab |
+| He earned the credit, and his rivals said so | N35, Q13, S6, D4 | 4:52, 9:32, 14:17 |
+| His silence about the workman may mean nothing. His first report names nobody as going in | Q12 | 11:38. We do not judge it |
+| **Leaving workmen out was not his habit alone.** The first news in print does it, and the captain gives the soldier no name | C6, K2, K12 | 11:38, with the news sheet's own words. The captain's silence is not said |
+| **And one column of the same print gives the workmen their due** for the great statue | C7 | Not said. So quote "without companions", and never say that the papers always left them out |
+| **Belzoni does name the soldier once,** weeks before the temple is opened, by the name he went by. So does his wife, in her part of the book | N95, M7 | Not said. The film says that nobody goes first in his book, which is true, and **may not say that the book has no name for him** |
+| Only Finati says that he was first, and the hole was nearly big enough the night before | E1, K8, K9, N93, K5 | 11:55 and 12:20: "he thinks", and then the captain. No witness puts another man first |
+| The crew had a case | K6, E8 | 11:58 |
+| Nobody says how the Arabic went, so his name did not "win" | V2, J2 | 11:04, in so many words |
+| By 1833 other people's names were all over that room | J3 | 10:44. It proves nothing, and the film must not say that it does |
+| **Argian rests on one hostile book,** written eighteen years later, when Belzoni was dead | A6, A11, A12, A22, M4 | 13:34, 14:08, and in so many words at 14:54, before the name is given |
+| **And its writer tells nearly the same story about another tomb** | A21, N102 | 14:20 |
+| **And its writer leaves out the break-in,** which even his own master mentions | A13, Q19 | **No longer said.** The three points that are said hurt him more, and at the fourth nobody was listening |
 | **It may not be a name.** It means "naked" | A6 | the last line of the film |
-| The two books do not agree on what he reported | N49, A7 | 18:26, half a line |
-| He did get in, a couple of hours later | N50, A10 | 10:03, at once |
-| He may not have been there when the door appeared | A5, N71 | 16:40, 16:55 |
-| Athanasi says that he had told him about Arabic letters before he saw the wall | A14 | 16:48 |
-| That the papers robbed him is only his word. Salt says that he always gave him the merit | N1, N3, S4, S5 | "he says" at 0:48 and at 1:24. Salt at 1:12 |
-| His silence about the workman may mean nothing. His first report names nobody as going in | Q12 | 14:20. We do not judge it |
-| The date on the wall is a day early for the room | G8 | 12:24 |
-| He and the clerk are each given the bones, in his two accounts | Q10, N65 | 12:45 |
-| He took Egypt's things, on another man's pay, and children carried the earth | F2, N83, N22 | 1:09 and 5:39 |
+| The two books do not agree on what he reported | N49, A7 | 15:27 |
+| He did get in, a couple of hours later | N50, A10 | 7:14, at once |
+| He may not have been there when the door appeared | A5, N71 | 13:46, 14:02 |
+| Athanasi says that he had told him about Arabic letters before he saw the wall | A14 | 13:51 |
+| That the papers robbed him is only his word. Salt says that he always gave him the merit | N1, N3, S4, S5 | "he says" at 0:49, 0:54 and 0:59. Salt at 1:15 |
+| The date on the wall is a day early for the room | G8 | 9:50 |
+| He and the clerk are each given the bones, in his two accounts | Q10, N65 | 10:11 |
+| He took Egypt's things, on another man's pay, and children carried the earth | F2, N83, N22 | 1:10 and 2:57 |
 | Whose money paid for the dig: his, say Belzoni and Salt. Salt's, says Athanasi | N63, Q14, A11 | Not said. If the script says who paid, it must give both |
-| Belzoni gives Salt "much credit" for paying for the temple | N89 | Not said. So 1:24 may say what he says of the people in the papers, and never that this was all that Salt did |
-| The temple story is told elsewhere | G9 | Never call it forgotten or unknown |
+| **The coffin might have gone in on its side.** Petrie says that it "can never have been taken through the passages", and gives the width only. In the same chapter he gives its height as 38.12 inches (pp.107-108) and the passage as 47.29 high and 41.29 wide (p.104). So by his own figures the cross-section would pass, tipped over. He does not talk about it | P1, P2, and two figures that have no row yet | 7:55: it is **his** conclusion, with "he says". The doubt itself is not spoken until somebody has found a source that deals with it. I read the two figures today, in the text linked at the head of P, lines 17700 to 18210 |
 
 **Traps for the writer**
 - "An Arab" is Belzoni's word, inside a quotation. In our own voice he is a workman, a man, then Argian.
+- "Without companions" is always in quotation marks. In French it may mean partners. So never "the paper says that he did it alone". The men stand beside it, and the viewer does the rest.
 - Never "signed", of the Arabic. It *names* Mohammed, and only the first name is common to all three readings. Do not guess when, or who else was there.
 - Never "the first man in" for anybody without "that day" or "he thinks". Not "the only name in the pyramid" either (F27).
 - "He gives no name." Not "he hides it", not "he was ashamed".
-- At 9:44 to 10:03 do not say that the workman is thin. The picture shows a hand, a candle and two feet.
+- At 6:55 to 7:14 do not say that the workman is thin. The picture shows a hand, a candle and two feet. **And at 12:09 our own voice does not say that the soldier is thin:** "one of the slenderest of the party" is his word, in quotation marks. The only thin man in our voice is Argian.
 - No joke about his weight, and no comic sound at the slab.
-- C3 is "a news sheet", and we have it only as a French traveller copied it into his book. He is not named and not shown.
 - He says that he wanted writing that would explain the pyramid (N79). That he was looking for a king is ours.
 - The officer who takes the bones is "young", not a colonel yet, and a duke's son, not a king's (G1).
-- Salt's letter came out with the magazine's April 1818 number. Nobody says whether he wrote it before or after the peace.
-- Cairo, at 16:55: he was there "a few days" before the door, and after the break-in (N71). His book does not say for how long, or that he was there at noon on the day.
-- Our only witness, at 17:40: he is the only one *we have*. Never "nobody else ever named him", since the Italian may have written an account (L1, a LEAD). Never "the only book". Colonel Vyse has the name too, in 1840, and says that he has it from this man (vol. 2, p.299; no row yet, so it is not spoken).
-- Belzoni never *names* the interpreter, but he does mention him (N73, N85). The soldier's other name is never spoken, because the stone-cutter is a Mohammed as well.
-- St John's visit is March 1833. Never the day.
+- Salt's letter came out in the same number of the magazine as the report. Nobody says when he wrote it. The line on the wall was there by 9 April (F5, F9).
+- Cairo, at 14:02: he was there "a few days" before the door, and after the break-in (N71). His book does not say for how long, or that he was there at noon on the day.
+- Our only witness, at 14:54: he is the only one *we have* (V11 only repeats him). Never "nobody else ever named him", since the Italian may have written an account (L1, a LEAD).
+- Belzoni never *names* the interpreter, but he does mention him (N73, N85). So: his name is not in the book.
+- Finati *said*, *told*, *remembered*. Never *wrote*. "Without a word said" is his. The captain says only that the crew did not know: never "nobody saw". Never say that Belzoni could not fit into that hole, that he hid the soldier, or that he wrote "we" on purpose.
+- Abdil-Naby, the guide with a name (C10), was never said to have dug. He may not appear.
+- "Fifteen years later" is March 1833, never the day. "Four years after that" is March 1837.
 - Do not say how he wrote his name, how long the line is, or that it is there today.
-- [T] Finati *said*, *told*, *remembered*. Never *wrote*. "Without a word said" is his. The captain says only that the crew did not know: never "nobody saw".
-- [T] Never say that Belzoni could not fit at the temple, that he hid the soldier, or that this find was in those newspapers.
 
 ## 7. Feeling and voice map
 
-Pace is words a minute while speaking. The draft runs at 938 letters a minute with its pauses (800 to 950 is right), and this map keeps that.
+Pace is words a minute while speaking. My stand-in runs at 940 letters a minute with its pauses, and the checker stops at 950: use shorter words, and do not speak faster.
 
 | Time | The viewer feels | Is waiting for | Pace | Tone | The weight goes on | Sound |
 |---|---|---|---|---|---|---|
 | 0:00-0:20 | delight, and a puzzle | what this has to do with a pyramid | 200 | plain, lively | "be" (T1) | A crowd, coins, a chair. It stops dead on the cut to Giza |
-| 0:20-0:44 | a jolt | whose candle that is | 165, then 1.5 s of nothing | close | "name" (N49) | A man breathing in a stone passage. A page turning brings the daylight back |
-| 0:44-1:24 | the sting of being left out, then a doubt | whether he is right | 190 | plain, close on "a little vexed" | "else's" (N1) | A finger on newsprint, Cairo outside |
-| 1:24-1:49 [T] | a big, simple dare | a door | 190 | plain, bright | "find no entrance" (N89) | Wind over open sand. A lot of sky |
-| 1:49-2:14 [T] | a comic defeat | who digs now | 200 | dry | "the treasure" (N91) | Sand running back, always the same soft slide. Then nobody |
-| 2:14-2:49 [T] | effort, and liking these people | the door | 195 | plain, dry on "as good as money" | "money" (K13) | Hands in sand, breath. A slip torn off. Then one hand on stone |
-| 2:49-3:17 [T] | alarm that could still be funny | a blow, or a joke | 205 | urgent | "pistols" (K7) | Dark. Many voices coming uphill. Metal |
-| 3:17-3:44 [T] | glee, then a held breath | somebody noticing | 190, with 2 s of nothing as he goes in | close | "without a word" (E1) | The shouting drops away as if a door had shut. Heat. One man breathing |
-| 3:44-4:08 [T] | awe, then a laugh | what Belzoni does next | 180 | plain | "toad" (K11) | Feet in a huge room. One small wet hop on sand |
-| 4:08-4:47 | small, then amused | somebody blowing it up | 185 | plain | "explosions" (N8) | Wind. Raised voices behind a door. No blast is ever heard |
-| 4:47-5:27 | in on a secret | Salt finding out | 190 | close | "a little private business" (S3) | An oar, a tent rope |
-| 5:27-6:00 | heat and work, and a small shame about the children | the door | 185 | plain | "sixpence" (N21) | Hatchets, never quite together |
-| 6:00-6:29 | joy, then a dropped stomach | how far in it goes | 200, then 170 | urgent, then close | "in" (N27) | The shout. Every hatchet stops |
-| 6:29-7:06 | fear | a movement under the stone | 165, with 3 s of nothing | heavy, once | "down" (N29) | The one great stone sound of the film. Dust. A cough |
-| 7:06-7:32 | laughter, embarrassment | how he will save his face | **210, the fastest** | dry | "coffee" (N32) | Two small pops, a long way apart. A cup |
-| 7:32-8:00 | thinking alongside him, then a click | whether it is there | 165 | close | "middle" (N35) | Everything goes but his footsteps |
-| 8:00-8:36 | stubborn hope, then triumph in full sun | the door, and what is behind it | 200 | close on "magnoon", then urgent | "door" (N41) | One word along a line of men. Then noise, all of it glad |
-| 8:36-9:16 | shut in, then a small marvel | whether it can move | 175 | plain | "feet" (N46) | The day shrinks to a dot behind us |
-| 9:16-9:48 | effort, then unfairness | who can get through | 180, slowing to 155 | plain | "Belzoni" (N50) | Levers, and little stones tapped in |
-| 9:48-9:56 | held breath | him coming back | **nobody speaks: the quietest place in the film** | | | Eight seconds. The men at the levers, listening. Cloth on stone, then not even that |
-| 9:56-10:31 | relief, an itch, then wonder | what is in the room | 165, then 1.5 s of nothing | close | "still" (N53) | Breath let out. A rope. Feet on grit, and they stop |
-| 10:31-11:09 | let down, then the pleasure of a puzzle | how it got in | 180 | plain | "wide" (P1) | A hollow room. Two pins drop |
-| 11:09-11:35 | hope, narrowing | the writing | 155, then 2.5 s of nothing | close | "Arabic" (N60) | A hand along a wall. Charcoal falling |
-| 11:35-11:59 | the floor goes | what he will do | 145 | heavy | "a stone-cutter" | Nothing under the voice |
-| 11:59-12:38 | respect, then a new question | which name lasts | 180 | plain | "watches" (N61) | One pen |
-| 12:38-13:18 | comedy | the expert's answer | 200 | dry | "ox" (F14) | A ship, a tray, a small bone put down |
-| 13:18-13:42 | two men too polite to shout | who gives way | 180 | plain, close on the four words | "employ" (S15) | One pen, stopping. Then going on |
-| 13:42-13:50 | a small surprise: the boss is fair | being told that he was robbed | 195 | plain | "Belzoni" (Q13) | A page of a magazine, turned |
-| 13:50-14:27 | recognition, and it is not comfortable | him to say why | 160 | close | "candle" (N49) | The page of 0:40 turns again. No music |
-| 14:27-15:14 [T] | "wait, so that was..." then warmth | a name | 185 | plain, close on "We" | "We" (N94), then "Finati" (E1) | The sand and the far shouting of 3:17, very low, as the page is read |
-| 15:14-15:52 | loss | nothing. It is gone | 160. No silence after it: the other book cuts it off | close | "there" (V2) | The room of 11:09, with nobody in it |
-| 15:52-16:16 | curiosity: we know this man | what he wants | 195 | plain | "names" (N85) | Hooves at night, a long way off. A book put down, hard |
-| 16:16-16:36 | a laugh with an edge | Belzoni to notice | 190 | dry | "servants" (A18) | The deputy's room, the same as at 5:19 |
-| 16:36-16:55 | suspicion | proof | 200 | urgent on Cairo | "third" (A9) | The sounds of noon again, with one voice less |
-| 16:55-17:44 | leaning one way, then the other, then down to one man's word | a verdict | 190 | plain | "Cairo" (N71), "twice" (A21), then "him" (A6) | Dry. One knock for each thing laid on the table |
-| 17:44-17:57 | the last way to know, shut | | 165 | close | "papers" (S13) | Paper torn, once, far off |
-| 17:57-18:19 | leaning in | the name | 165, then 1.5 s of nothing | close | "first" | The breathing of 0:20 |
-| 18:19-18:46 | gladness, then a small sharp surprise | | 155, with 1.5 s of nothing | close, plain at the very end | "Argian" (A6), then the last word | Feet, going away. The candle is out of hearing before the last line ends |
+| 0:20-0:46 | a jolt | whose candle that is | 165, then 1.5 s of nothing | close | "name" (N49) | A man breathing in a stone passage. A page turning brings the daylight back |
+| 0:46-1:26 | the sting of being left out, a grin at Siberia, then a doubt | whether he is right | 190 | plain, close on "a little vexed" | "else's" (N1), "money" (N3) | A finger on newsprint, Cairo outside |
+| 1:26-2:06 | small, then amused | somebody blowing it up | 185 | plain | "explosions" (N8) | Wind. Raised voices behind a door. No blast is ever heard |
+| 2:06-2:46 | in on a secret | Salt finding out | 190 | close | "a little private business" (S3) | An oar, a tent rope. Then a quiet room with one lamp |
+| 2:46-3:13 | heat and work, and a small shame about the children | the door | 185 | plain | "sixpence" (N21) | Hatchets, never quite together |
+| 3:13-3:44 | joy, a dropped stomach, a dry laugh | how far in it goes | 200, then 170, then 195 | urgent, close, dry | "in" (N27), "companions" (C6) | The shout. Every hatchet stops. Then all of them again |
+| 3:44-4:20 | fear | a movement under the stone | 165, with 3 s of nothing | heavy, once | "down" (N29) | The one great stone sound of the film. Dust. A cough |
+| 4:20-4:40 | laughter, embarrassment | how he will save his face | **210, the fastest** | dry | "pistol" (N31) | Two small pops, a long way apart |
+| 4:40-5:05 | thinking alongside him, then a click | whether it is there | 165 | close | "middle" (N35) | Everything goes but his footsteps |
+| 5:05-5:46 | stubborn hope, then triumph in full sun | the door, and what is behind it | 200 | close on "magnoon", then urgent | "door" (N41) | One word along a line of men. Then noise, all of it glad |
+| 5:46-6:26 | shut in, then a small marvel | whether it can move | 175 | plain | "feet" (N46) | The day shrinks to a dot behind us |
+| 6:26-6:58 | effort, then unfairness | who can get through | 180, slowing to 155 | plain | "Belzoni" (N50) | Levers, and little stones tapped in |
+| 6:58-7:06 | held breath | him coming back | **nobody speaks: the quietest place in the film** | | | Eight seconds. Cloth on stone, going away, and **one man at the levers breathing, right to the end,** or people check their phones (lesson 40) |
+| 7:06-7:39 | relief, an itch, then wonder | what is in the room | 165, then 1.5 s of nothing | close | "still" (N53) | Breath let out. A rope. Feet on grit, and they stop |
+| 7:39-8:21 | let down, then the pleasure of a puzzle | how it got in | 180 | plain | "wide" (P1) | A hollow room. Two pins drop |
+| 8:21-8:42 | hope, narrowing | the writing | 155, then 2.5 s of nothing | close | "Arabic" (N60) | A hand along a wall. Charcoal falling |
+| 8:42-9:11 | the floor goes | what he will do | 145 | heavy | "a stone-cutter" (V4) | Nothing under the voice |
+| 9:11-9:41 | respect, then a small surprise: the boss is fair | being told that he was robbed | 185 | plain | "watches" (N61), "Belzoni" (Q13) | One pen. A page of a magazine, turned |
+| 9:41-10:05 | caught him, and a new question | which name lasts | 180 | dry, then close | "stay" (V1) | The room of 8:21 again |
+| 10:05-10:44 | comedy | the expert's answer | 200 | dry | "ox" (F14) | A ship, a tray, a small bone put down |
+| 10:44-11:17 | loss | nothing. It is gone | 160 | close | "there" (V2) | The same room with nobody in it. **No silence after it** |
+| 11:17-11:45 | recognition, and it is not comfortable | him to say why | 165 | close | "candle" (N49) | Paper. The page of 0:40 turns again. No music |
+| 11:45-12:09 | alarm that could still be funny | a blow | 205 | plain, then urgent | "pistols" (K7) | Hard cut: dark, open air, many voices coming uphill. Metal |
+| 12:09-12:28 | glee, then a held breath | somebody noticing | 175, with 2 s of nothing as he goes in | close | "in" (E1) | The shouting drops away as if a door had shut. Heat. One man breathing |
+| 12:28-12:57 | anger, in one word. Then he is given his due | whether that was the man with the candle | 170 | close, plain at the end | "We" (N94), "first" (E1) | The far shouting, very low, as the page is read. Then a calm sea |
+| 12:57-13:29 | curiosity, then a laugh with an edge | Belzoni to notice | 190 | dry | "servants" (A18) | The room with one lamp, the same as at 2:37. Two voices murmuring, one after the other |
+| 13:29-13:46 | cold | whether to believe him | 175 | plain | "answer" (M4) | Dry grass, one second. A book put down |
+| 13:46-14:02 | suspicion | proof | 200 | urgent on Cairo | "third" (A9) | The sounds of noon again, with one voice less |
+| 14:02-14:37 | leaning one way, then the other | a verdict | 185 | plain | "Cairo" (N71), "twice" (A21) | One knock for each thing laid on the table: three |
+| 14:37-14:58 | the last way to know, shut. Down to one man's word | the name, if there is one | 165 | close | "papers" (S13), "witness" (A6) | Paper torn, once, far off |
+| 14:58-15:19 | leaning in | the name | 165, then 1.5 s of nothing | close | "first" (A6) | The breathing of 0:20 |
+| 15:19-15:47 | gladness, then a small sharp surprise | nothing. It stops | 155, with 1.5 s of nothing | close, plain at the very end | "Argian" (A6), then the last word | Feet, going away. The candle is out of hearing before the last line ends |
 
-No mood runs longer than 49 seconds. **Fastest:** 7:06 to 7:32. **Quietest:** 9:48 to 9:56. **Funniest:** 2:28 and 3:56, then nothing funny at the slab. The one long dark lasts from 8:36 to 12:38, with noon on one side of it and London on the other.
+No mood runs longer than 45 seconds. **Fastest:** 4:20 to 4:40. **Quietest:** 6:58 to 7:06. **Funniest:** 10:34 and 13:20, and nothing funny at the slab. The long dark lasts from 5:46 to 10:05, with noon on one side of it and London on the other.
 
 ## 8. Last minute
 
+Word for word as it stands. Only the times are new.
+
 | Time | Seen | Said, in substance |
 |---|---|---|
-| 17:57 | The gap under the slab, exactly as at 0:20 | The first question again: so who is holding that candle? The two books cannot agree on who went in second. They agree about who was first: one of the men on sixpence a day (N49, N76, N21, A6, A9) |
-| 18:07 | Belzoni's book, open. The other is laid against it, so that the two make one spread | In this one he gets a candle and one sentence. In the other, Athanasi wants his master's honours back, and he tells who was third, who was second, and who was first (N49, A6, A9, A12) |
-| 18:17 | The far side of the slab. We have never been here before Belzoni until now. A hand, a candle, and then a very tall, very thin man gets up off the floor. **He is the last person in the film to be given a face** | A second and a half of nothing. Then the name: Argian. "A man of gigantic height, but as thin as a stock-fish." That is a dried fish. In that book, what he talks about when he comes out is all the rooms (A6, A7) |
-| 18:30 | One and a half seconds: the fair, and the thin man up on the giant's back | Nothing |
-| 18:32 | **The opening picture, turned round.** The gap, seen from inside. Low down in it is the giant's face, lit by somebody else's candle. The light moves away from him down the white passage | One book has the candle, and the other has the name (N49, A6) |
-| 18:36 | The candle, very small. Black | The last surprise. The name, he says, is the Arabic for "naked". Whether it was what his mother called him, or only what the other men did, nobody wrote down (A6). Stop |
+| 14:58 | The gap under the slab, exactly as at 0:20 | The first question again: so who is holding that candle? The two books cannot agree on who went in second. They agree about who was first: one of the men on sixpence a day (N49, N76, N21, A6, A9) |
+| 15:08 | Belzoni's book, open. The other is laid against it, so that the two make one spread | In this one he gets a candle and one sentence. In the other, Athanasi tells who was third, who was second, and who was first (N49, A6, A9) |
+| 15:18 | The far side of the slab. We have never been here before Belzoni until now. A hand, a candle, and then a very tall, very thin man gets up off the floor. **He is the last person in the film to be given a face** | A second and a half of nothing. Then the name: Argian. "A man of gigantic height, but as thin as a stock-fish." That is a dried fish. In that book, what he talks about when he comes out is all the rooms (A6, A7) |
+| 15:31 | One and a half seconds: the fair, and the thin man up on the giant's back | Nothing |
+| 15:33 | **The opening picture, turned round.** The gap, seen from inside. Low down in it is the giant's face, lit by somebody else's candle. The light moves away from him down the white passage | One book has the candle, and the other has the name (N49, A6) |
+| 15:37 | The candle, very small. Black | The last surprise. The name, he says, is the Arabic for "naked". Whether it was what his mother called him, or only what the other men did, nobody wrote down (A6). Stop |
 
-**Do not name Finati here,** or the viewer looks for him in the picture. He has done his work.
 **Answered:** who went in. How we know. What became of the two names.
 **Left open, and said:** why Belzoni gives no name; where he stood at noon; how the Arabic went; how an ox got into a king's coffin; whether Argian was called Argian.
 **What stays lost:** the writing on the wall, the papers of the one outside witness, and anything the man himself might have said about being, for a few minutes, the only person in there.
-**The new meaning.** At 0:20 the picture is about a man who is kept out. At 18:32 it is about the one who is in, and the big man in the gap is somebody looking on.
+**The new meaning.** At 0:20 the picture is about a man who is kept out. At 15:33 it is about the one who is in, and the big man in the gap is somebody looking on.
 **Nothing after the last line** but the sound going out.
 
 ## 9. The weakest minute
 
-**16:55 to 17:57: the case for and against the interpreter.** It is still this one. Four people read it, and not one could say how the count's joke helped him. It is an argument, about a door the viewer saw eight minutes ago, with the end in sight. What I did:
-- **The best evidence for him is one sentence,** and nobody new stands in it: Belzoni's own book has him in Cairo.
-- **Both dead men are named,** so nobody has to work out whose master is meant.
-- **It comes after a laugh.** "Two servants" makes the viewer like Athanasi before they have to judge him.
-- **Four exhibits, one sentence each,** and three are things they have already seen: the empty place at noon, the break-in, Salt's letter. Only the king's tomb is new.
-- **It leans both ways, and it gets narrower.** Each exhibit moves the needle, and the verdict has three parts: the door is Belzoni's, noon is nobody's, and the candle is this man's word or nothing. That last part leads into the last minute.
-- **It ends on an event,** a man who goes mad and tears up the answer, and not on "nobody knows".
-- It is 62 seconds. If the new viewers drift here, cut the break-in at 17:11, and not the king's tomb.
+**13:57 to 14:58: the case for and against the interpreter.** It has been the weakest in every version. It is still an argument, with the end in sight. What I did:
+- **Seven things to follow where there were twelve.** Two claims, three exhibits, one thing we can't settle, one witness who might have.
+- **The accused is dead before he is accused,** and not in the middle of the evidence. One death, with a place, because one viewer asked how.
+- **What he never forgave is said here,** where it is also his motive. Two viewers had carried that question for seven minutes.
+- **It comes after a laugh,** and after the hole in the sand. So when the film says that Belzoni may leave out the smaller man every time, the viewer has seen it happen.
+- **It gets narrower and ends on an event:** a man goes mad and tears up the answer. "Only witness" is now what follows from that, and the next words are the first question of the film.
+- If two of the new viewers drift here all the same, 486 goes, never the king's tomb.
 
-**Second weakest: 13:18 to 13:50.** Paper, after the best laugh in the film. It was 70 seconds and is 31: one word, one letter, and the answer to a question that has been open since 5:07. If somebody still leaves here, drop the money, never "employ".
+**Second weakest: 9:11 to 10:05.** Copying, a report, a letter, a line and a date: five papers in 54 seconds, where the impatient viewer skimmed. The checking of the copy is out. Two of the five are reversals (he sends it, the boss is fair) and one is a laugh.
 
-**Third: 14:27 to 15:14.** It carries six facts in 47 seconds. If it feels like a list, drop the magazine (Q20) and then the grudge (E14). Never the list of diggers, and never the captain.
+**Third: 11:10 to 11:27, the false end.** See the bridge in section 5. If a new viewer looks at the clock there, the photograph (448) goes, so that 452 follows closer on the loss.
 
-## 10. The way back: the film without the temple
+## 10. If the hole in the sand does not hold
 
-**When:** it stays for now. In the first round nobody left there, and all three asked where the pyramid had gone. The reason at 1:24 is the answer to that. **If two of the three new viewers still ask, it comes out.** Or if they would leave between 1:24 and 4:08, or the stone head looks like a toy in the first stills.
+**The rule, set now.** It goes if two of the three new viewers would leave between 11:45 and 12:57, or if two still take the soldier for the man with the candle after 12:52. It does not go because somebody only asks why we are in the sand.
 
-| Leaves | What closes the gap |
-|---|---|
-| **1:24 to 4:08, whole.** Turns 3 to 7, `sand`, `swords`, the slips and the toad | Line 42, as corrected, runs straight into line 44, exactly as in the first draft: "Those two don't see it the same way", then "Belzoni's nearly out of money" |
-| The clause at 4:02, "Salt had said that there was no door" | Nothing. Line 55 already gives his reason to look: the stones |
-| **14:27 to 15:14,** turn 31, Finati's name and face | One or two sentences straight after line 314, about eight seconds: it is not the only page like that. The autumn before, in a king's tomb, "we succeeded in sending a man up", through a hole two feet wide, and he does not say who (N103). `why` closes there, `unanswered` |
-| At 16:03, "one of the two servants at the temple" | "The Greek servant" and the ride stand alone (N85) |
-| Plants: the slips, and the first half of "two servants" | 16:30 needs no plant. The contract at 13:26 prepares it |
-| **Pictures:** the hill of sand, the stone head, the hole at noon and before dawn, the great hall, the crew with their weapons, the slips, the toad, Finati, the list of diggers | none. No other scene uses them |
-
-**Everything else stays word for word,** the contract, the two servants, the king's tomb and the lost papers included. The film is then about **15:25** (my stand-in, on the checker's clock). The slab beats him at 6:52 (44%). The big turn comes at 8:59 (58%). The signs still never run three the same way.
-
-**For whoever draws it:** design and draw the temple last, so that nothing is thrown away. It is one place in two lights, and one shot indoors. The new pictures that stay in either version are the contract on a table, two donkeys on a road at night, and the deputy's room with one man more.
+**What closes the gap:** two sentences after 402, about eight seconds. It is not the only page like that. The autumn before, in a king's tomb, "we succeeded in sending a man up" through a hole two feet wide, and he does not say who (N103). `[close before]` follows. In the case, the king's tomb is then "that same tomb" (A21, N102; the next day). One mark has to change, or three turns run downwards: the interpreter's own book, at 13:29, becomes a +. The film is then 14:46, and still whole.
 
 ## Rules used
 
 | skill or rule | where | what it changed |
 |---|---|---|
-| creating-story-foundations | section 1, and turn 30 at 14:09 | The first sketch was a dig that ended in the coffin room. Fixing the ending first showed that the room is not one. Now a man who wants his name in print ends up printing a book with a name missing |
-| storytelling | "Is wrong about" in section 1; 13:42, Q13 | The villain was the count, as in Belzoni's own book, and then the count and the consul both turned out to be fair (its "invert the villain"). The count is gone, so the consul carries the reversal alone, and he is the one we have been afraid of since 5:07 |
-| developmental-editor | 13:18 to 13:50, S15 and Q13 | Six papers stood here one after the other. Asking of each what it forces next, only two had an answer: the word "employ" forces the servant joke, and Salt's letter forces the page where Belzoni does not do as much for somebody else. The other four are gone |
-| rule 5 | the big idea, N61 and E11 | It was a sentence with two halves, about who writes his name and who gets there first. Now it is nine words, and all three proofs are men who were written down by somebody else |
-| rule 10 | 2:49 and 9:48 | `length.md` had the crew simply arriving with weapons. Now we know first that they are owed money, that the hole is nearly big enough and that the air may be bad, so it can go three ways when the soldier moves |
-| rule 12 | 10:55, P4 and P5 | The locked lid stood in the bank as a curiosity. Now it is the reason that he searches the walls: made never to open, but open, so somebody was here |
-| rule 13 | 7:32, turn 14 | Until here the rubble, the news sheet and the pistol happen to him. At 7:32 he stops believing the ground and goes to look at the pyramid next door, and from then on he causes the turns |
-| rule 15 | 17:15, A21 | The king's tomb was a row that nobody had asked for, and it hurts the only witness for our last name. It stands just before that name now, and it is said both ways round |
-| rule 17 | "The names the ear has to hold" | The temple brought four new men and a second Mohammed. One of them gets a name, twelve minutes after we first see him, and the other name is never spoken |
-| lesson 5 | 17:57 to 18:46 | In `facts.md` the story stopped at the last name on the wall. Now the ending collects the sixpence, the thin man and the candle, says what both books agree on, and asks the question of 0:34 again. This time there is an answer |
-| lesson 8 | 1:24, N89 | The second minute was a consul, a purse and some scholars. Now it is a hill of sand with a stone head in it, and the new people come in with their hands already digging |
-| lesson 18 | 12:38, `names` | After the room, my first list had nine loose subjects. One question is asked as soon as the wall has been read, and whatever did not answer it went on the cut list |
-| lesson 19 | 0:20 to 0:40 | Lead 3 would have opened on the film's biggest moment, the writing. This opening shows a light going away and stops, and it does not tell of the room, the report, the Arabic or the temple |
-| lesson 22 | 6:22 to 7:21, and 16:30 | The news sheet was only a comic detail. Now the viewer knows for a whole minute that Cairo has the story while he still believes in his secret. The same trick fails at the deputy's: no page says if Belzoni ever learned what was said there, so the film says that it does not know |
-| lesson 23 | 9:16 to 10:03 | The slab is over at 54%, not saved for the end. What carries the rest is why the man has no name |
-| lesson 24 | 2b, K13 | Two plants in the table were paid only in my table: the false slips, and "in Cairo". One is cut to the half that pays, and the other has become a plain sentence at 16:55 that needs no plant |
-| lesson 28 | 3:56 and 18:36 | A film that ends on a last small surprise has to teach the viewer to expect one. The temple used to end on the great hall. Now something walks out past the man who thinks that he was first |
-| lesson 34 | 7:32, 13:50 and 16:55, N71 | The count stood in three places, and it took an abbé, a consul and a cousin to bring him in. Now he is in none, and what he proved is said by Belzoni's own book |
-| lesson 35 | 14:43, K13 and N97 | The slip only lay on the page, for the eye. Now the voice says that he had handed out his own name by the dozen, before it says who is not in the list |
-| lesson 36 | 1:24, N3 and N89 | The film left the pyramid on a general remark, "what it takes to find something". Now it goes on his complaint about the people who only sent the money, to a place with no way in, for which somebody sends the money |
-| rule 14 | 15:52, V4 | A grave, two silences and "So that's the pyramid" made an ending two and a half minutes too soon. Now the last thing said of the wall is cut off by the other book, and the film has one end |
+| creating-story-foundations | the last third, 10:44 to 14:58 | Its because-of-that chain: the walls stood after the soldier and forced nothing. Now each step causes the next. He saved one name, so he could have saved another; he did not, so has he done it before; he has, so who would know |
+| storytelling | 14:08, turn 29, A22 | A contract, a motive, a death and a letter each stood alone, joined by "and". Two of them are gone, and the other two are one "but": he wants the credit back for Salt, but Salt had given it away himself |
+| developmental-editor | decision 3, lines 436 to 456 | I had treated "But there's another book" as a weak line. The root under it was that `why`, `names` and `boss` were all closed before it, so any line there would have sounded like a second film. The walls moved, and the line is gone |
+| rule 5 | 3:36 and 11:38, C6 | The news sheet carried a date and a joke about a secret, and most viewers let it go by. Now its two words say the big idea about sixty men, before anybody has explained it |
+| rule 9 | 13:34, M4 | Salt and Belzoni both died in one sentence and nobody mourned either. One man dies now, in a place, of something, and cannot answer |
+| rule 10 | 11:45, `before` | At 2:49 the viewer only wanted to know what was under the sand. Now the scene opens on a question with two answers, and each would mean something for the man with the candle |
+| rule 12 | 12:57, turn 27 | The deputy's room came because a new book had been announced. Now it comes because somebody has to know who held the candle, and this man says that he was there |
+| rule 15 | 7:55, P1 | We stated that the coffin never came in by the door. Looking for the reason it could not be tipped, I found that Petrie's own figures would let it pass on its side. The claim is his now, in the voice |
+| rule 17 | "The names the ear has to hold", 14:02 to 14:58 | Seven names and three men called "he" in one minute. Now there are five, two never leave the screen, and every sentence in the case says whose it is |
+| rule 22 | 337, 374 to 384, and 212 | I wanted to cut whatever anybody disliked. Counting showed that 337 bothers one and is the line of the minute for another, so it stays, while the coffee and the contract lost two or more |
+| lesson 38 | 1:26 | The film walked away from the door at 1:31 and came back at 4:09. Now nothing stands between the newspaper and the pyramid, and the one other place comes after the last wall |
+| lesson 34 | 11:21, N76, and 4:35 | The Abbé was planted for one word, his coffee, and nobody could say who he was. The Italian, whom everybody kept, does that work now, although it brings him to three places |
+| lesson 18 | 10:44 to 14:58 | After the ox came the consul, a contract and a letter, and then the question. The question comes first now, and nothing else is let in until the last minute |
+| lesson 39 | 12:44, E18, and 11:21 | Finati was spoken one minute before Athanasi, and Pieri after Petrie. One of each pair is on the screen only, and Pieri is said where being named is the point |
+| lesson 22 | 13:05, against 2:37 | The third man in the deputy's room used to be sprung on the viewer inside somebody else's introduction. Now the film says first that they have sat in a room with him, and they look for him |
+| lesson 23 | 6:42, 42% | With the temple in front, the title was paid at 51%. It is paid before the middle, and the deeper why has nine minutes to itself |
+| lesson 24 | 3:36, C6 | The slips and the fair were planted for a payment that either was only drawn or could be misread. They are out, and the two words that take their place are spoken both times |
+| lesson 28 | 14:54 to 15:47 | The last minute began after two closing sentences, about noon and about the witness. Only the second is left, and it is the step up to the door the film leaves through |
+| lesson 5 | 15:06 | The ending was left alone. What feeds it is not: the slips and the toad no longer ask to be collected, and the sixpence and the thin man still are |
+| lesson 25 | 11:45 to 12:57 | The soldier's scene had its set-up in minute 3, its best moment in minute 4 and its pay-off in minute 15. All three stand in 72 seconds |
