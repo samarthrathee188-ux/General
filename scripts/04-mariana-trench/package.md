@@ -10,6 +10,8 @@ Made on 27 December 2026 with `docs/packaging-rulebook.md`. The film is 12:06, f
 
 **Which beat their own channels** (`thumbcheck.py --outliers`): "7 MILES DEEP" on the picture, 2,935 and 645 times the usual; and, for this very dive, "Don Walsh and Jacques Piccard go to the Bottom of the Ocean", 155,264 views on a channel whose usual film gets 154. **That one uses the same 1960 photograph as our second and third.** So the photograph is proven, and it is not ours alone. Ours shows both men, larger, with words.
 
+**Others have told this very dive.** Of 18 films about it in our searches, three did well: Rolex (1.8 million), Deconstructed (1.7 million) and Wondermins (155,264). The other fifteen have between 8 and 17,170 views, and thirteen of those are under 600. Among those thirteen the two that lead with the crack are first and second (589 and 212; the rest 8 to 99). Too few to prove anything, and we do not know how old they are. What it does say: the subject alone does not bring views. The package and the first minute have to.
+
 ## The three, best first
 
 ### 1. The crack: stakes, fear
