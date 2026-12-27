@@ -39,7 +39,7 @@ Every step also works from its section of `docs/rulebook.md`, and shows in a "Ru
    - TOUCH-UP: the writer changes only those lines, the fact-checker checks them, and the **same** judge reads them and signs the new version.
    - FIX: to the architect if the judge says so, otherwise to the writer; then 5, 6 and 7 again **with new viewers and a new judge**. First move `viewers/`, `review.md` and `factcheck.md` to `round-1/`, `round-2/`.
    - After three FIX rounds stop. Give the owner the best version, what is still wrong, and what you would do.
-8. After SHIP, start `prompt-director`. Its prompt is what the film is built from.
+8. After SHIP, make the table read (`studio/tableread.py`), let `studio/voicecheck.py` listen to it, put any name it stumbles on in `film/say.json`, and send the owner the audio. Then start `prompt-director`. Its prompt is what the film is built from.
 9. Add the film to `research/story-ledger.json` (`status: scripted`, how it opens, its shape, how it ends). Update `STATUS.md`. Commit and push to both branches.
 
 # What nobody here may do

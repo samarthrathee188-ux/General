@@ -55,6 +55,7 @@ Not copied: ToggleOps' `youtube-script-writer`. Its terms are "for this job only
 | The gatekeeper | ours | `studio/storygate.py`: what is done, what is missing, who is next |
 | Script checker | ours | `studio/scriptcheck.py` (format: `.claude/skills/varnish-script/format.md`) |
 | Directed voice: stress, pauses, tones, whole passages | ours, needs `onnx` | `studio/scene3d/film/delivery.py`, used by `voice.py` |
+| Table read: a whole script spoken before anything is drawn | ours | `studio/tableread.py` |
 | The listener: which lines came out wrong | ours, needs `faster-whisper` | `studio/voicecheck.py` |
 
 ## Connectors

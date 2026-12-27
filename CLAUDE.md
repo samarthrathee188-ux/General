@@ -92,6 +92,7 @@ Working files live outside the repo, in `~/varnish/` (Windows:
 ```bash
 # 3D films. DATA holds timing.json, the voice track and the archive images
 python studio/scene3d/film/voice.py scripts/<slug>/film/<name>.film.txt <kokoro.onnx> <voices.bin> $DATA --jobs 3   # --first N: only the first N chapters
+python studio/tableread.py scripts/<slug>/script.md <kokoro.onnx> <voices.bin> <out>   # hear a whole script before drawing anything
 python studio/voicecheck.py $DATA       # a speech recogniser hears every line and lists the ones that came out wrong
 node studio/scene3d/film/render.js $DATA <dir> --stills 12.5,40 --threeDir <three>
 node studio/scene3d/film/render.js $DATA probe.json --probe --rw 320 --w 320 --threeDir <three>  # one-frame snaps, no drawing
@@ -129,7 +130,7 @@ python studio/scriptcheck.py scripts/<slug>/script.md
 python ytscout/scout.py channel @SomeChannel --sample 60 --dates 12
 ```
 
-Tests: `python -m pytest clipkit/tests studio/tests ytscout/tests -q` (473 tests;
+Tests: `python -m pytest clipkit/tests studio/tests ytscout/tests -q` (475 tests;
 in four parallel parts it takes two and a half minutes. `KOKORO_DIR=<voices folder>` adds the one that listens to the voice).
 
 ## Measured, not estimated

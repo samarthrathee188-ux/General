@@ -88,3 +88,10 @@ def test_the_listener_knows_numbers_and_finds_lost_words():
 def test_a_name_can_be_given_its_exact_sounds():
     assert D.phonemes(K, "the ship of pliny.", {"pliny": "/plinny/"}) == "the ship of plinny."
     assert D.phonemes(K, "the ship of piccard.", {"piccard": "peecar", "pliny": "/x/"}) == "the ship of peecar."
+
+
+def test_a_script_becomes_something_the_voice_can_speak():
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1])); import tableread as R, voice
+    t = "# Title\n== One\n> a table\n[hold 1.5]\n[gap=.5 tone=close] He *knew*. {A1 A2}\n[turn - | it falls]\nNobody spoke. {A3}\n[open x | why?]\n"
+    b = voice.parse(R.to_film(t)); L = b[0]["lines"]
+    assert [l["text"] for l in L] == ["", "He knew.", "Nobody spoke."] and L[0]["hold"] == 1.5 and L[1]["tone"] == "close" and L[1]["src_ids"] == ["A1", "A2"]
