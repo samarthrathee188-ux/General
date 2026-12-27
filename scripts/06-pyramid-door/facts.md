@@ -31,7 +31,7 @@ That the pyramids were always open. That a famous explorer walks in first. That 
 | A5 A8 A9 | Salt's interpreter says Belzoni was away in Cairo when the door appeared, and was too big to get in when he came back | 5 | A giant waiting outside his own discovery | turn, doubt |
 | N49 A6 | The first man in was a workman with a candle. Belzoni gives no name. His rival does: Argian, tall and "as thin as a stock-fish" | 5 | A candle going under a stone, and everybody waiting | turn, value |
 | P1 P2 | The coffin is 42 inches wide, the passage 41.3. It never came through the door | 5 | A lid and a doorway, less than an inch apart | value |
-| Q10 F11 F12 F14 G1 | He gave a king's son "the bones of King Cephrenes". A ship's surgeon had doubts on the way home. In London they were part of an ox | 5 | Seven bits of bone in a gentleman's luggage | turn |
+| Q10 F11 F12 F14 G1 | He gave a duke's son "the bones of King Cephrenes". A ship's surgeon had doubts on the way home. In London they were part of an ox | 5 | Seven bits of bone in a gentleman's luggage | turn |
 | F13 | The London expert noted that all the bones "have a very pungent salt taste" | 5 | A learned man, and how could he know? | colour |
 | N34 N35 P7 | The loose rubble fooled him. The answer was next door, where the entrance is not in the middle either | 4 | A man pacing out one pyramid to open another | turn |
 | N1 N2 N3 | Weeks earlier he had opened the newspapers and found his discoveries printed under other people's names | 4 | A finger going down a column that does not have him in it | value, turn |

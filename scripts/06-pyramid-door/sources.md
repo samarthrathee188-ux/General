@@ -6,7 +6,7 @@ Status: **first pass**, 27 December 2026. Every row without a mark was read that
 
 Rows marked **LEAD** come from search summaries or an encyclopaedia. **A LEAD may not be spoken.** "Our reading" and "our sum" say what we counted.
 
-**Who is who.** *Belzoni*, the digger. *Salt*, British consul, who paid him. *Athanasi* (or Yanni), Salt's Greek interpreter, who says he was there. *Frediani*, an Italian traveller, the witness Belzoni invited. *Forbin*, a French count who bought statues for the Louvre. *Fitzclarence*, a young British colonel passing through. *Richardson*, a doctor travelling with Lord Belmore. The pyramid is Khafre's; the old books write Cephrenes or Chephren.
+**Who is who.** *Belzoni*, the digger. *Salt*, British consul, who paid him. *Athanasi* (or Yanni), Salt's Greek interpreter, who says he was there. *Frediani*, an Italian traveller, the witness Belzoni invited. *Forbin*, a French count who bought statues for the Louvre. *Fitzclarence*, a young British officer passing through with despatches, a colonel by the time he published. *Richardson*, a doctor travelling with Lord Belmore. The pyramid is Khafre's; the old books write Cephrenes or Chephren.
 
 ---
 
@@ -87,13 +87,15 @@ G. Belzoni, *Narrative of the Operations and Recent Discoveries within the Pyram
 | N68 | lines 9198-9203 | On finding that others had been first: "a fact that affords no small satisfaction to the inquirer" |
 | N69 | lines 9322-9328 | Lord Belmore came "a little more than a month after", "the first British traveller who entered this" |
 | N70 | lines 9340-9343 | Salt offered to pay the costs. "this I positively refused, as I thought it would not be fair and right that he should pay for what he had nothing to do with" |
-| N71 | lines 8499-8506 | **The count's joke.** Forbin asked "in a kind of sarcastic manner" to be sent the plan when Belzoni got in. "I thought the best retaliation I could make was to send him the desired plan, and I did so" |
+| N71 | lines 8499-8507 | **The count's joke.** "at Cairo, in the house of the Austrian consul", when Belzoni "had already discovered the false passage", Forbin asked "in a kind of sarcastic manner" to be sent the plan when he got in. Forbin was to leave "the next day". "I thought the best retaliation I could make was to send him the desired plan, and I did so, as soon as I opened the pyramid, which was in a few days after his departure" |
 | N72 | lines 8506-8524 | He prints a French newspaper that said of Forbin: "some days before his departure from Cairo, he succeeded in penetrating into the second pyramid". Forbin himself says otherwise, see C1 |
 | N73 | pyramid pages, lines 8495-8530 and 8531-9130, our reading | He never mentions Salt's interpreter as present, and never mentions that he wrote his own name on the wall |
 | N74 | preface, our reading, and a search of the volume | He says that he "contrived to live on" his own industry. The stage is not mentioned |
 | N75 | lines 9310-9318 | He then began on the third pyramid, reached the granite casing at its foot, and stopped: it "required more money and time than I could spare" |
 | N76 | line 8975 | "The Chevalier Frediani followed me" |
 | N77 | lines 8743-8746 | He had promised his men "great bakshis", a big tip, if they found a way in, and more from the visitors who would come |
+| N79 | lines 9027-9029 | Why he missed the bones that day: "my attention was principally bent in search of some inscription that would throw light on the subject of this pyramid". He does not say that he was looking for a king's name |
+| N80 | lines 9200-9204 | "Some persons, who would rather let this circumstance remain in obscurity, regretted, that I should have found the inscription on the wall". What they minded was that it proved an opening "at so late a period, as very little more than a thousand years ago". He does not say who they were, or that they asked anything of him |
 
 ## Q. Belzoni's first report, spring 1818, and Salt's letter with it
 
@@ -118,6 +120,7 @@ G. Belzoni, *Narrative of the Operations and Recent Discoveries within the Pyram
 | Q15 | p.196, line 16428 | Salt: opening it "had long been considered an object of so hopeless a nature that it is difficult to conceive how any person could be found sanguine enough to make the attempt" |
 | Q16 | p.202, line 16832 | The reviewer thought the bones settled it: that pyramids were tombs was now "completely set at rest" |
 | Q17 | p.204, lines 16946-16975 | On the page where the praise of Belzoni ends, the review of John Keats's *Endymion* begins, by a critic who says he could not get "beyond the first of the four books" |
+| Q18 | p.200, lines 16696-16697 | He found the stone door "supported by small stones within 8 inches of the floor". He does not say who had put them there. His later book gives the eight inches and leaves out the small stones (N45). Fitzclarence repeats them (p.452) |
 
 ## R. The same magazine, later
 
@@ -159,6 +162,8 @@ Lt-Col. Fitzclarence, *Journal of a Route across India, through Egypt, to Englan
 | F23 | p.467 | He hoped that in a few years "every thing worth removing in these parts" would be in the British Museum |
 | F24 | p.449 | He could not see how Belzoni had chosen the spot: "I have tried without success to account for the clue" |
 | F25 | p.449 | Inside the old tunnel, stones of several tons "appeared to threaten our destruction" |
+| F26 | p.451, line 21683, two scans | The order down the first passage, all in shirts and candles in hand: Belzoni first, "Mr. Salt went next, and I followed". Salt was inside beyond the stone door too, for on p.453 Fitzclarence follows him up another passage. No word of his about the name on the wall is recorded |
+| F27 | p.455, line 21829, two scans | On the wall of the passage, "a few feet from the great chamber, two Arabic inscriptions give the names of two men who had visited this pyramid". No names given, no date |
 
 ## A. Athanasi, who says that it was not like that
 
@@ -179,6 +184,7 @@ Giovanni d'Athanasi, *A Brief Account of the Researches and Discoveries in Upper
 | A11 | p.23, lines 4093-4100 | Without Salt's name and money, he says, Belzoni "would never have been able to have struck a single axe into the ground about the pyramids" |
 | A12 | p.24, lines 4119-4124 | He calls it "the blackest ingratitude" |
 | A13 | pp.19-23, our reading | He says nothing of the false tunnel, which every other account has |
+| A14 | p.22, lines 4060-4070 | **Told before he saw it.** Athanasi says that he came back and told Belzoni "that in the chamber of the sarcophagus, there were several letters in the Arabic language". The levers were ordered after that, and Belzoni got in "at the end of a couple of hours". He does not say what the letters said |
 
 ## S. What Salt himself wrote
 
@@ -262,7 +268,7 @@ W. M. Flinders Petrie, *The Pyramids and Temples of Gizeh*, London 1883. <https:
 | Id | Page, date | What it says |
 |---|---|---|
 | T1 | J. T. Smith, *A Book for a Rainy Day*, entry for 1803, p.187 in the 1905 edition. <https://archive.org/stream/bookforainyday00smith/bookforainyday00smith_djvu.txt>; also the 1861 edition, <https://archive.org/stream/abookforarainyd01smitgoog/abookforarainyd01smitgoog_djvu.txt> | **He used to be a pyramid.** At Bartholomew Fair in London the master of the show told the crowd that if four or five of them would give "sixpence apiece, he would carry them all together round the booth, in the form of a pyramid" |
-| T2 | same, pp.187-188 | Smith paid and was carried: his legs over "Samson's" shoulders, cheek by jowl with his friend, a thin man on the back and one more in the arms. He calls it "a pyramid burlesqued" |
+| T2 | same, pp.187-188 | Smith paid and was carried: his legs over "Samson's" shoulders, cheek by jowl with his friend. "a tall skeleton of a man" was meant to stand on a small ledge on the girdle, and instead "in an instant leaped on his back", a leg over each of their shoulders. The fourth went in the arms. He calls it "a pyramid burlesqued" |
 | T3 | same, p.186 | He was "six feet six inches and a half", in splendid "Oriental dress" with white feathers |
 | T4 | same, pp.188-189 | In Edinburgh in 1810 he was hissed for not mourning his stage friend the bear tenderly enough |
 | T5 | *Memoirs of Joseph Grimaldi*, Sadler's Wells, 1803. <https://www.gutenberg.org/cache/epub/46709/pg46709.txt>, line 5882 | As "the Patagonian Samson" he put on an iron frame of 127 pounds "on which he carried eleven persons". On his benefit night he tried thirteen, but they could not all hold on |
@@ -286,7 +292,7 @@ W. M. Flinders Petrie, *The Pyramids and Temples of Gizeh*, London 1883. <https:
 
 | Id | Page, date | What it says |
 |---|---|---|
-| G1 | *Dictionary of National Biography*, vol. 19, 1889, p.106. <https://archive.org/stream/dictionaryofnati0019lesl/dictionaryofnati0019lesl_djvu.txt> | Fitzclarence was a king's son: the eldest child of the Duke of Clarence, "afterwards William IV", and Mrs Jordan the actress |
+| G1 | *Dictionary of National Biography*, vol. 19, 1889, p.106. <https://archive.org/stream/dictionaryofnati0019lesl/dictionaryofnati0019lesl_djvu.txt> | Fitzclarence was the eldest child of the Duke of Clarence, "afterwards William IV", and Mrs Jordan the actress. **In 1818 his father was a duke, not yet king.** He was not yet a colonel either: he "became a brevet lieutenant-colonel in 1819", in time for his book |
 | G2 | Baedeker, *Egypt and the Sudan*, 1914, p.132. <https://archive.org/stream/egyptsdnhand00karl/egyptsdnhand00karl_djvu.txt> | "The merit of having opened this pyramid belongs to Belzoni" |
 | G3 | Wikimedia Commons, page of the photograph *05 khafre belzoni.jpg*, Jon Bodsworth, "Copyrighted free use". <https://commons.wikimedia.org/wiki/File:05_khafre_belzoni.jpg> | A photograph dated 4 April 2007 shows "Inscription of Belzoni inside the Pyramid of Khafre". **Looked at on 27 December 2026, 667 by 500 pixels.** One line of dark letters in a thin drawn frame, "Scoperta da G. Belzoni. 2. Mar. 1818.", under a sloping ceiling. To the right of the frame the wall goes on without a word. The picture bears out the words, the language and the single line. It has nothing in it to give a scale, and it does not show the whole wall. It cannot tell us whether the letters were gone over after 1818 |
 | G4 | *Literary Gazette*, 28 April 1821. <https://archive.org/stream/sim_literary-gazette_1820-04-28_223/sim_literary-gazette_1820-04-28_223_djvu.txt> | His London exhibition opened the next Tuesday, 1 May 1821: two rooms of an Egyptian tomb in plaster, lit by lamps, in Piccadilly |

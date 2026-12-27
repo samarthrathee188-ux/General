@@ -347,3 +347,18 @@ No mood runs longer than 56 seconds. Fastest: 4:42 to 5:20. Quietest: 7:50 to 7:
 | lesson 23 | 7:18 to 8:08 | The slab is over by 57%, not saved for the end. What carries the rest is why the man has no name |
 | lesson 24 | 2b | Six small things are planted, all of them by 7:00 except the clerk. "In Cairo" and the count's joke were one anecdote; now they are two plants that pay in opposite directions, one for Belzoni and one against him |
 | lesson 28 | 14:08 to 14:20 | My first version stopped on the name. Now the first picture comes back from the other side, and the last thing we learn is that even the name may not be one |
+
+## The eight rows, as confirmed by the researcher (added by the producer; where this differs from the plan above, this wins)
+
+| | Row | What may be said |
+|---|---|---|
+| a | N71 | The count's joke was made in Cairo, at the Austrian consul's. He was leaving "the next day"; the pyramid was opened "in a few days after his departure". Count the few days from when he left |
+| b | N79 | He says that he was bent on finding "some inscription" that would explain the pyramid. That he was looking for a king is ours, not his |
+| c | N80 | Some people "regretted" that he had found the writing, because it proved an opening not much more than a thousand years earlier. They are not named, and he does not say they asked anything of him. Safe: "Some people were sorry he had found it" |
+| d | A14 | Athanasi says he told Belzoni about Arabic letters inside before the levers were ordered, and that Belzoni got in after "a couple of hours". He does not say what the letters said. The film says so |
+| e | Q18 | The slab stood on small stones, eight inches off the floor (first report). Nobody says who put them there. His later book gives the eight inches and leaves out the stones |
+| f | F26 | "Mr. Salt went next" is about the first passage. Salt was certainly inside, beyond the slab. Nothing he said or did about the name on the wall is recorded: he may be in the room, he may not be given a reaction |
+| g | T2 | "A tall skeleton of a man" who "in an instant leaped on his back" |
+| h | F27 | Two more Arabic writings, in the passage a few feet before the great chamber, named two men who had visited. Never call the stone-cutter's the only name in the pyramid |
+
+**The man who takes the bones in 1818** is "a young officer", not a colonel yet, and a duke's son, not a king's (G1).
