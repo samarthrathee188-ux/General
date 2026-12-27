@@ -74,7 +74,11 @@ def measure(p: np.ndarray, db: np.ndarray, loud: dict, timing: dict | None = Non
     m = {"seconds": end, **loud, "still": [(a, b) for a, b in zip(edges, edges[1:]) if b - a >= STILL_S and np.median(d[int(a * FPS) + 1:max(int(b * FPS) - 1, int(a * FPS) + 2)]) < STILL], "black": spans(p.mean((1, 2)) < 6, FPS, 1.0),
          "cuts": len(c), "shot": float(np.median(shots)), "long": [(a, b) for a, b in zip(edges, edges[1:]) if b - a > HOLD_S],
          "silent": spans(db < QUIET, 10, .4), "first_sound": float(np.argmax(db > QUIET)) / 10}
-    k = np.convolve(10 ** (db / 10), np.ones(30) / 30, "same"); m["loudest"] = float(np.argmax(k)) / 10 / max(end, .1)
+    k = np.convolve(10 ** (db / 10), np.ones(30) / 30, "same"); m["loudest"] = float(np.argmax(k)) / 10 / max(end, .1); top = []
+    for i in np.argsort(-k):
+        if all(abs(i - j) > 60 for j in top): top.append(int(i))
+        if len(top) == 5: break
+    m["loud5"] = [(i / 10, float(10 * np.log10(k[i] + 1e-12))) for i in top]
     if timing:
         L = [l for b in timing["beats"] for l in b["lines"] if l.get("text")]; gaps = [(x["b"], y["a"]) for x, y in zip(L, L[1:]) if y["a"] - x["b"] >= .9]
         lev = lambda a, b: float(np.median(db[int(a * 10):max(int(b * 10), int(a * 10) + 1)]))
@@ -119,7 +123,8 @@ def main(argv=None) -> int:
         p, s, g = ex.submit(picture, a.film), ex.submit(sound, a.film), ex.submit(pages, a.film, a.sheets, a.every) if a.sheets else None
         m = measure(p.result(), *s.result(), json.loads(a.timing.read_text()) if a.timing else None); shown = g.result() if g else []
     if a.json: print(json.dumps(m)); return 0
-    print(f"{a.film.name}  {clock(m['seconds'])}  {m['cuts']} cuts, median shot {m['shot']:.1f} s  |  {m['lufs']} LUFS, range {m['range']} LU, peak {m['peak']} dB, loudest at {m['loudest']:.0%}" + (f"  |  {m['wpm']:.0f} words a minute, {len(m['rests'])} pauses" if "wpm" in m else ""))
+    print(f"{a.film.name}  {clock(m['seconds'])}  about {m['cuts']} cuts (fades and hands before the lens can count too), median shot {m['shot']:.1f} s  |  {m['lufs']} LUFS, range {m['range']} LU, peak {m['peak']} dB, loudest at {m['loudest']:.0%}" + (f"  |  {m['wpm']:.0f} words a minute, {len(m['rests'])} pauses" if "wpm" in m else ""))
+    print("loudest places: " + ", ".join(f"{clock(t)} ({v:.1f} dB)" for t, v in m["loud5"]))
     bad = judge(m); print(*(f"LOOK {b}" for b in bad), sep="\n") if bad else print("ok   nothing the numbers can see")
     print(*shown, sep="\n"); return 1 if bad else 0
 

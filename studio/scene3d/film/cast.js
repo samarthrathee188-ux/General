@@ -47,7 +47,7 @@ export function person(parent,name,x=0,z=0,ry=0,o={}){
   m.hatGroup.traverse(q=>{if(q.isMesh&&q.material.metalness<.2)q.material.userData.kind="felt";});m.root.traverse(q=>{const k=q.material;if(!q.isMesh||!k?.isMeshStandardMaterial||k.userData.kind)return;k.userData.kind=k===skin?"skin":k===hm?"hair":k.metalness>=.2?"metal":k.roughness<.5?undefined:"cloth";if(k.roughness<.5&&k.metalness<.2)k.userData.plain=1;});
   stand(m,0);return m;}
 // two-bone solver in the parent's frame. sgn +1 elbows, -1 knees
-function ik(root,child,L1,L2,T,pole,sgn){const Sx=root.position,d=T.clone().sub(Sx),D=clamp(d.length(),.06,L1+L2-.002),u=d.normalize(),a=(L1*L1-L2*L2+D*D)/(2*D),h=Math.sqrt(Math.max(0,L1*L1-a*a));
+function ik(root,child,L1,L2,T,pole,sgn){const Sx=root.position,d=T.clone().sub(Sx),M_=L1+L2-.002,l_=d.length(),D=sgn<0&&l_>M_-.02?M_-.02*Math.exp(-(l_-M_+.02)/.02):clamp(l_,.06,M_),u=d.normalize(),a=(L1*L1-L2*L2+D*D)/(2*D),h=Math.sqrt(Math.max(0,L1*L1-a*a));
   const pv=pole.clone().addScaledVector(u,-pole.dot(u)).normalize(),E=Sx.clone().addScaledVector(u,a).addScaledVector(pv,h),y=Sx.clone().sub(E).normalize(),W=Sx.clone().addScaledVector(u,D),f=W.sub(E).normalize();
   let X=f.clone().addScaledVector(y,-f.dot(y));if(X.lengthSq()<1e-6)X=pv.clone().negate();X.normalize().multiplyScalar(sgn);const Z=X.clone().cross(y);root.quaternion.setFromRotationMatrix(new THREE.Matrix4().makeBasis(X,y,Z));child.rotation.set(0,0,sgn*Math.acos(clamp(-f.dot(y),-1,1)));}
 const Q=new THREE.Quaternion();

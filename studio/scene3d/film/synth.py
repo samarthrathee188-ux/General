@@ -85,7 +85,10 @@ class Mix:
             ir = filt(noise(n) * np.exp(-np.arange(n) / SR * decay), lo, hi); ir /= np.sqrt((ir ** 2).sum()); F = np.fft.rfft(ir, Lf); out = np.zeros(N + n, np.float32); x = bus[:, ch]
             for o in range(0, N, step_): y = np.fft.irfft(np.fft.rfft(x[o:o + step_], Lf) * F, Lf); e = min(N + n - o, step_ + n); out[o:o + e] += y[:e].astype(np.float32)
             bus[:, ch] += amt * out[:N]
-    def finish(self, path, tail=1.2):
+    def finish(self, path, tail=1.2, hold=0.0):
+        """The music steps back under the voice. With hold=0 it comes up again in every pause, so no pause is ever quiet (both films so far
+        were mixed that way). New films: hold=1.6 keeps music and room down across the pauses between lines; they only return
+        where nobody speaks for longer. Effects are never held: a hit in a pause must land at full weight. A note meant for a pause goes on fx."""
         N = self.N; mus, fx, amb = self.mus, self.fx, self.amb; vo, r = sf.read(self.voice, dtype="float32"); assert SR == 2 * r, r
         v = np.zeros(N, np.float32); BL, MG = 1 << 20, 1 << 13
         for o in range(0, len(vo), BL):
@@ -94,10 +97,17 @@ class Mix:
             y = filt(y, 78, 0); y = y + .30 * filt(y, 2600, 7500); k = 2 * (o - a); e = min(N, 2 * (o + BL)); v[2 * o:e] = y[k:k + e - 2 * o]
         HOP = SR // 100; nh = N // HOP
         def smooth(x, w): c = np.cumsum(np.insert(x, 0, 0.0)); i = np.arange(len(x)); h = w // 2; return (c[np.minimum(i + h, len(x))] - c[np.maximum(i - h, 0)]) / w
-        eh = np.sqrt(smooth((v[:nh * HOP].reshape(nh, HOP).astype(np.float64) ** 2).mean(1), 30).clip(0)); oh = smooth(np.clip(eh / .035, 0, 1), 26)
-        at = np.arange(nh) * HOP + HOP // 2; on = np.concatenate([np.interp(np.arange(a, min(N, a + BL)), at, oh).astype(np.float32) for a in range(0, N, BL)])
+        eh = np.sqrt(smooth((v[:nh * HOP].reshape(nh, HOP).astype(np.float64) ** 2).mean(1), 30).clip(0)); oh = np.clip(eh / .035, 0, 1)
+        k = int(hold * 100); held = np.max(np.lib.stride_tricks.sliding_window_view(np.concatenate([np.zeros(k), oh]), k + 1), axis=1) if k else oh
+        at = np.arange(nh) * HOP + HOP // 2; wide = lambda e: np.concatenate([np.interp(np.arange(a, min(N, a + BL)), at, smooth(e, 26)).astype(np.float32) for a in range(0, N, BL)])
+        on = wide(oh); stay = wide(held) if k else on
         ref = np.sqrt(np.mean(np.repeat(eh > .03, HOP) * v[:nh * HOP] ** 2) / (eh > .03).mean()); v *= .115 / ref
-        mus *= .80 * (1 - .62 * on)[:, None]; amb *= (1 - .40 * on)[:, None]; fx *= .95 * (1 - .45 * on)[:, None]
+        mus *= .80 * (1 - .62 * stay)[:, None]; amb *= (1 - .40 * stay)[:, None]; fx *= .95 * (1 - .45 * on)[:, None]
         bed = mus + amb + fx; n = int(tail * SR); bed[-n:] *= np.linspace(1, 0, n, dtype=np.float32)[:, None]; out = bed + v[:, None]
         pk = np.abs(out).max(); sf.write(path, out / max(1.0, pk / .99), SR, subtype="FLOAT"); db = lambda x: 20 * np.log10(np.sqrt((x ** 2).mean()) + 1e-9); sp = on > .9
-        print(f"peak {pk:.2f}  voice {db(v[sp]):.1f} dB  bed under voice {db(bed[sp].mean(1)) - db(v[sp]):+.1f}"); return out
+        print(f"peak {pk:.2f}  voice {db(v[sp]):.1f} dB  bed under voice {db(bed[sp].mean(1)) - db(v[sp]):+.1f}")
+        L = [l for b in self.B for l in b.get("lines", []) if l.get("text")]; cut = lambda x, a, b: x[int(a * SR):max(int(b * SR), int(a * SR) + 1)]; b1 = bed.mean(1)
+        near = sorted((round(db(cut(b1, l["a"], l["b"])) - db(cut(v, l["a"], l["b"])), 1), i + 1) for i, l in enumerate(L)); near = [x for x in near if x[0] > -10][::-1]
+        up = [(i + 1, round(r, 1)) for i, (x, y) in enumerate(zip(L, L[1:])) if y["a"] - x["b"] >= .5 for r in [db(cut(b1, x["b"] + .15, y["a"] - .05)) - db(cut(b1, x["b"] - 1, x["b"]))] if r > 1]
+        if L: print(f"lines with the bed less than 10 dB under the voice: {', '.join(f'{n} ({d})' for d, n in near[:12]) or 'none'}\npauses that swell, after line: {', '.join(f'{n} (+{r})' for n, r in up[:12]) or 'none'}")
+        return out

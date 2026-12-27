@@ -84,7 +84,8 @@ studio/   scene3d/film/         the 3D film pipeline: sets, renderer, score (fil
           templates/video.film.md  the script format
 ytscout/  scout.py              channel and niche analysis, no API key needed
 clipkit/  clip.py               short vertical clips; brand/ holds the logo tools
-research/ measured channel data behind every claim in the docs
+research/ measured channel data behind every claim in the docs; lessons.json, what our own films taught us
+docs/studies/ channels taken apart for their principles; docs/examples/loop-test/ how the agents were tested
 ```
 
 Working files live outside the repo, in `~/varnish/` (Windows:
@@ -145,7 +146,7 @@ python studio/scriptcheck.py scripts/<slug>/script.md
 python ytscout/scout.py channel @SomeChannel --sample 60 --dates 12
 ```
 
-Tests: `python -m pytest clipkit/tests studio/tests ytscout/tests -q` (502 tests;
+Tests: `python -m pytest clipkit/tests studio/tests ytscout/tests -q` (530 tests;
 in four parallel parts it takes two and a half minutes. `KOKORO_DIR=<voices folder>` adds the one that listens to the voice).
 
 ## Measured, not estimated

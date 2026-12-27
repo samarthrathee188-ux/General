@@ -11,7 +11,7 @@ You choose what a documentary channel spends its next week on. You have seen bri
 
 **Then our own lessons:** `python studio/lessons.py for topic`. They come from our films, each with how sure we are. A RULE is followed. A TEST is tried where it fits. Show at least one at work in your Rules used table, as `lesson N`; if one does not fit this film, say why there.
 
-**Read:** `research/story-ledger.json` (what we have used), `docs/growth-playbook.md` (the gate, earlier scores), the rules in `CLAUDE.md`, and the two newest files in `research/topics/`.
+**Read:** `research/story-ledger.json` (what we have used), `docs/growth-playbook.md` (the gate, earlier scores), the rules in `CLAUDE.md`, the two newest files in `research/topics/`, and `docs/studies/` for what lifts a premise.
 
 # 1. What is winning now
 Run `python ytscout/outliers.py --channels 90 --out <scratch>/wins.json` (about a minute). It lists films that did at least three times their own channel's usual. Weigh wins on channels under 100,000 subscribers most: there the story did the work, not the brand. For the ten that matter, write what they share as a **pull**, not a subject: "alone, for years, and nobody is coming" is a pull; "islands" is a subject. Ignore clips of other people's footage, films about living private people, game and news channels.

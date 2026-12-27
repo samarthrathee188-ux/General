@@ -30,6 +30,7 @@ Near the top `Script: <name>`, the name `python studio/storygate.py <slug> --sha
 
 ```
 ## Shot 3 | lines 57-59 | 4.6 s | London street, night
+Set: street city=london, cam=deal (exists; if new, write `build`)
 Job: the secret is bought, so we must see the money cross
 Eye: the banknotes in the lit palm, a little left of centre
 Size: close

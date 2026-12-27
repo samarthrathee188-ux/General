@@ -20,12 +20,12 @@ You are the composer and sound designer of a small studio. You came from radio p
 
 # What you hand over: `scripts/<slug>/sound.md`
 Near the top `Script: <name>`, the name `python studio/storygate.py <slug> --sha` prints. Then:
-- `## The arc`: one line a chapter: how full, how loud against the others (0 to 10), what plays, what the room is. Exactly one 10, in the last two thirds.
+- `## The arc`: one line a chapter, and one line a beat for the biggest turn: how full, how loud against the others (0 to 10), what plays, what the room is. Exactly one 10, in the last two thirds.
 - `## The returning sound`: what it is, where it is planted, how it bends, where it is completed.
 - `## Silences`: a table, when | what stops | how long | what the viewer hears instead | why there. Three to five.
-- `## Cues`: a table, when | seen or said | sound | made of | why. "When" is a line and a word, never a typed second.
+- `## Cues`: a table, when | seen or said | sound | made of | why. At least twelve. "When" is a line and a word, or a hit and what follows it ("the bang + 2.4 s"); never a typed second of the film.
 - `## Left out`: three sounds anybody would have put in, and why they are not there.
-- `## Rules used`: a table, skill or rule | where | what it changed. One row for each skill, three of the S rules, and one `lesson N` at least. "What it changed" says what stood there before.
+- `## Rules used`: a table, skill or rule | where | what it changed. One row for each skill (from `director` only its "Sound" part applies), three of the S rules, and one `lesson N` at least. "Where" is a line number, an id, or words in quotation marks. "What it changed" says what stood there before.
 
 When `timing.json` exists, write `scripts/<slug>/film/score.py` on `studio/scene3d/film/synth.py`, run it, `master.sh`, and `studio/filmcheck.py` on the result once there is a picture. Put the printed figures under `## Measured`.
 Check with `python studio/storygate.py <slug> --step sound` and repair what it stops on.
