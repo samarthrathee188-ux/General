@@ -85,52 +85,118 @@ def session(model: str):
     return ort.InferenceSession(m.SerializeToString(), o, providers=["CPUExecutionProvider"])
 
 
-def perform(kokoro, model: str, text: str, a: dict, voice: str, speed: float, say: dict):
-    """The audio, and [(letters of the plain text spoken so far, seconds)] so that captions follow the real voice."""
-    import numpy as np
-    tone = a.get("tone", "plain")
-    if tone not in TONES or a.get("end", "up") not in ("up", "down"):
-        raise DeliveryError(f"tone is one of {', '.join(TONES)}; end is up or down: {a}")
-    pace, semis, wide, level = TONES[tone]; pace *= speed * float(a.get("rate", 1))
-    toks, hard, brk, letters = [], [], {}, [(0, 0)]
-    vocab = kokoro.tokenizer.vocab; n = 0
-    for words, stress, pause in segments(text):
-        said = words
+VOWEL = set("aeiouyæɑɒɔəɚɛɜɝɪʊʌɐᵻɨʉAIOWYQ")
+BUNDLE = (110, 330)                  # sounds in one breath of the model: Kokoro's makers say 100 to 200 is best, short lines worst
+
+
+def sounds(kokoro, text: str, say: dict) -> tuple[list[str], list[bool], dict]:
+    """The sounds of one line, which of them are stressed, and the waits: {position: seconds}.
+
+    The whole line is turned into sounds first and the marks are found in it afterwards. Doing it piece by piece made the
+    voice read a lone "a" as "ay" (heard by the owner, 27 December 2026)."""
+    from difflib import SequenceMatcher
+    vocab = kokoro.tokenizer.vocab
+    def ph(t):
         for x, y in say.items():
-            said = said.replace(x, y)
-        t = [vocab[c] for c in " ".join(kokoro.tokenizer.phonemize(said, "en-us").split()) if c in vocab]
-        if toks:
-            toks.append(vocab[" "]); hard.append(False)
-        toks += t; hard += [stress] * len(t); n += len(words) + 1; letters.append((n, len(toks)))
-        if pause:
-            brk[len(toks)] = pause
-    if len(toks) > 500:
-        raise DeliveryError(f"line too long to perform in one breath, split it: {text[:60]}")
-    H = np.array([False, *hard, False]); N = len(H)
-    pacev = np.full(N, pace, "float32"); pacev[H] /= STRESS[0]
-    s = session(model); style = kokoro.get_voice_style(voice)[len(toks) - 1].reshape(1, -1).astype("float32")
-    feed = {"tokens": np.array([[0, *toks, 0]], dtype="int64"), "style": style, "speed": pacev}
-    _, dur, f0 = s.run(None, {**feed, "bend": np.ones((1, 1), "float32")})
+            t = t.replace(x, y)
+        return " ".join("".join(c for c in kokoro.tokenizer.phonemize(t, "en-us") if c in vocab).split())
+    whole = ph(plain(text)); segs = segments(text); hard = [False] * len(whole); waits = {}
+    if len(segs) > 1 or segs[0][1]:
+        cut, ends = "", []
+        for words, *_ in segs:
+            cut += (" " if cut else "") + ph(words); ends.append(len(cut))
+        blocks = SequenceMatcher(None, cut, whole, autojunk=False).get_matching_blocks()
+        spaces = [i for i, c in enumerate(whole) if c == " "] + [len(whole)]
+        def there(e):                                  # the same place in the line as it is really said
+            b = max((b for b in blocks if b.a <= e and b.size), key=lambda b: b.a, default=blocks[0]); q = b.b + min(e - b.a, b.size) if e >= b.a else 0
+            near = min(spaces, key=lambda x: abs(x - q)); return near if abs(near - q) <= 3 else q
+        at = [there(e) for e in ends[:-1]] + [len(whole)]; a = 0
+        for (words, stress, wait), b in zip(segs, at):
+            if stress:
+                hard[a:b] = [whole[j] != " " for j in range(a, b)]
+            if wait:
+                waits[b] = wait
+            a = b
+    return list(whole), hard, waits
+
+
+def perform_lines(kokoro, model: str, lines: list[tuple[str, dict]], voice: str, speed: float, say: dict) -> list[tuple]:
+    """Several lines said in one breath, each with its own tone, and handed back one by one: [(audio, times)].
+    times is [(letters of the plain text said so far, seconds)], so that captions follow the real voice."""
+    import numpy as np
+    vocab = kokoro.tokenizer.vocab; chars, hard, spans, waits = [], [], [], []
+    for text, a in lines:
+        tone = a.get("tone", "plain")
+        if tone not in TONES or a.get("end", "up") not in ("up", "down"):
+            raise DeliveryError(f"tone is one of {', '.join(TONES)}; end is up or down: {a}")
+        c, h, w = sounds(kokoro, text, say)
+        if chars:
+            chars.append(" "); hard.append(False)
+        spans.append((len(chars), len(chars) + len(c))); waits.append({spans[-1][0] + k: v for k, v in w.items()}); chars += c; hard += h
+    if len(chars) > 500:
+        raise DeliveryError(f"too much for one breath, split it: {lines[0][0][:60]}")
+    N = len(chars) + 2; pace = np.full(N, speed, "float32"); semis, wide, level = np.zeros(N), np.ones(N), np.zeros(N)
+    for (text, a), (b, e) in zip(lines, spans):
+        p, s, w, l = TONES[a.get("tone", "plain")]; pace[b + 1:e + 1] = speed * p * float(a.get("rate", 1)); semis[b + 1:e + 1] = s; wide[b + 1:e + 1] = w; level[b + 1:e + 1] = l
+    H = np.array([False, *hard, False]); V = np.array([False, *[c in VOWEL for c in chars], False])
+    pace[H & V] /= STRESS[0]; pace[H & ~V] /= 1 + (STRESS[0] - 1) * .3        # a stressed word is a longer vowel, not longer consonants
+    ses = session(model); style = kokoro.get_voice_style(voice)[len(chars) - 1].reshape(1, -1).astype("float32")
+    feed = {"tokens": np.array([[0, *[vocab[c] for c in chars], 0]], dtype="int64"), "style": style, "speed": pace}
+    _, dur, f0 = ses.run(None, {**feed, "bend": np.ones((1, 1), "float32")})
     dur = dur.ravel().astype(int); f0 = f0.ravel(); per = len(f0) // dur.sum(); edge = np.concatenate([[0], np.cumsum(dur)])
-    bend = np.zeros(len(f0)); on = np.repeat(np.repeat(H, dur), per); voiced = f0 > 40
-    if voiced.any():                                       # widen or narrow his own melody around its middle, then move it
-        mid = np.median(np.log2(f0[voiced])); bend[voiced] = (np.log2(f0[voiced]) - mid) * 12 * (wide - 1)
-    bend = np.clip(bend, -4, 4) + semis + on * STRESS[1]
-    if "end" in a:                                         # the last half second turns up or falls away
-        k = min(len(bend), int(.55 * RATE / 600 * per)); tail = int(np.nonzero(voiced)[0][-1]) + 1 if voiced.any() else len(bend)
-        k = min(k, tail); ramp = np.linspace(0, 1, k) ** 1.3 * (6.0 if a["end"] == "up" else -3.5); bend[tail - k:tail] += ramp; bend[tail:] += ramp[-1]
-    w = np.hanning(2 * per * 2 + 1); bend = np.convolve(np.pad(bend, len(w) // 2, mode="edge"), w / w.sum(), "valid")
-    x = s.run(None, {**feed, "bend": (2 ** (bend / 12)).astype("float32")[None]})[0].ravel()
-    hop = len(x) / edge[-1]; at = lambda i: int(edge[i + 1] * hop)          # where sound i starts; +1 skips the lead-in
-    gain = np.full(len(x), float(level)); gain[np.repeat(np.repeat(H, dur), int(round(hop)))[:len(x)]] += STRESS[2]
-    w = np.hanning(int(.05 * RATE)); gain = np.convolve(np.pad(gain, len(w) // 2, mode="edge"), w / w.sum(), "same")[len(w) // 2:][:len(x)]
-    x = x * 10 ** (gain / 20)
-    loud = np.where(np.abs(x) > .01)[0]; lo, hi = max(0, loud[0] - 480), min(len(x), loud[-1] + 1440)
-    parts, prev, shift, cuts = [], lo, 0, []
-    for i, sec in sorted(brk.items()):                     # cut where the voice is quietest near the space, and wait
-        c = min(max(at(i), lo + 1), hi - 1); a0, b0 = max(prev + 1, c - 1200), min(hi - 1, c + 2400); e = np.convolve(np.abs(x[a0:b0]), np.ones(240), "same"); c = a0 + int(np.argmin(e))
-        p = x[prev:c].copy(); f = min(120, len(p)); p[-f:] *= np.linspace(1, 0, f); parts += [p, np.zeros(int(sec * RATE))]; cuts.append((c, int(sec * RATE))); prev = c
-    parts.append(x[prev:hi]); y = np.concatenate(parts).astype("float32")
-    real = lambda q: (min(max(q, lo), hi) - lo + sum(z for c, z in cuts if c < q)) / RATE
-    times = [(0, 0.0)] + [(l, real(at(i) if i < len(toks) else hi)) for l, i in letters[1:]]
-    return np.clip(y, -1, 1), times
+    spread = lambda v: np.repeat(np.repeat(v, dur), per); voiced = f0 > 40; bend = spread(semis)
+    for (text, a), (b, e) in zip(lines, spans):
+        m = np.zeros(len(f0), bool); m[edge[b + 1] * per:edge[e + 1] * per] = True; m &= voiced
+        if not m.any():
+            continue
+        w = TONES[a.get("tone", "plain")][2]; mid = np.median(np.log2(f0[m])); bend[m] += np.clip((np.log2(f0[m]) - mid) * 12 * (w - 1), -4, 4)
+        if "end" in a:                                 # the last half second turns up or falls away
+            tail = int(np.nonzero(m)[0][-1]) + 1; k = min(tail - edge[b + 1] * per, int(.55 * RATE / 600 * per))
+            bend[tail - k:tail] += np.linspace(0, 1, k) ** 1.3 * (6.0 if a["end"] == "up" else -3.5)
+    bend += spread(H.astype(float)) * STRESS[1]
+    w = np.hanning(2 * per * 3 + 1); bend = np.convolve(np.pad(bend, len(w) // 2, mode="edge"), w / w.sum(), "valid")
+    x = ses.run(None, {**feed, "bend": (2 ** (bend / 12)).astype("float32")[None]})[0].ravel(); hop = len(x) / edge[-1]
+    gain = np.repeat(np.repeat(level + H * STRESS[2], dur), int(round(hop)))[:len(x)]; gain = np.pad(gain, (0, len(x) - len(gain)), mode="edge")
+    w = np.hanning(int(.05 * RATE)); gain = np.convolve(np.pad(gain, len(w) // 2, mode="edge"), w / w.sum(), "same")[len(w) // 2:][:len(x)]; x = x * 10 ** (gain / 20)
+    power = np.convolve(np.abs(x), np.ones(360) / 360, "same"); at = lambda i: int(edge[min(i + 1, len(edge) - 1)] * hop)
+    def quiet(i, back=.03, on=.12):                    # the quietest instant beside the space, so that no sound is cut in two
+        c = at(i); a0, b0 = max(0, c - int(back * RATE)), min(len(x) - 1, c + int(on * RATE)); return a0 + int(np.argmin(power[a0:b0]))
+    def soft(y, a=True, b=True):
+        y = y.copy(); f = min(144, len(y) // 2)
+        if f and a: y[:f] *= np.linspace(0, 1, f)
+        if f and b: y[-f:] *= np.linspace(1, 0, f)
+        return y
+    out, cuts = [], [0] + [quiet(e) for _, e in spans[:-1]] + [len(x)]
+    for (text, a), (b, e), w, lo, hi in zip(lines, spans, waits, cuts, cuts[1:]):
+        loud = np.where(np.abs(x[lo:hi]) > .01)[0]; hi = min(hi, lo + int(loud[-1]) + 1440); lo = max(lo, lo + int(loud[0]) - 480)
+        parts, prev, stops = [], lo, []
+        for i, sec in sorted(w.items()):
+            c = min(max(quiet(i), prev + 1), hi - 1); parts += [soft(x[prev:c], prev > lo), np.zeros(int(sec * RATE))]; stops.append((c, int(sec * RATE))); prev = c
+        parts.append(x[prev:hi]); y = soft(np.concatenate(parts)).astype("float32")
+        real = lambda q: (min(max(q, lo), hi) - lo + sum(z for c, z in stops if c < q)) / RATE
+        n = len(plain(text)) + 1; L = max(1, e - b); marks = sorted({0, *w, *[j for j in range(b, e) if chars[j] == " "]} - {0}) + [e]
+        out.append((np.clip(y, -1, 1), [(0, 0.0)] + [(round((j - b) / L * n), round(real(at(j)), 4)) for j in marks[:-1]] + [(n, round(real(hi), 4))]))
+    return out
+
+
+def bundles(lines: list[tuple[str, dict]], breaks: set[int]) -> list[list[int]]:
+    """Which lines to say in one breath. breaks holds the lines that must start a new one: a chapter, a long silence."""
+    out, size = [], 0
+    for i, (text, _) in enumerate(lines):
+        n = int(len(plain(text)) * 1.05) + 1
+        if not out or i in breaks or size + n > BUNDLE[1] or (size >= BUNDLE[0] and plain(lines[i - 1][0])[-1:] in ".?!"):
+            out.append([]); size = 0
+        out[-1].append(i); size += n
+    if len(out) > 1 and sum(len(plain(lines[i][0])) for i in out[-1]) < BUNDLE[0] // 2 and out[-1][0] not in breaks and sum(len(plain(lines[i][0])) for i in out[-2] + out[-1]) < BUNDLE[1]:
+        out[-2] += out.pop()
+    return out
+
+
+def perform(kokoro, model: str, text: str, a: dict, voice: str, speed: float, say: dict):
+    """One line by itself. Prefer perform_lines: short lines alone are where this voice is weakest."""
+    return perform_lines(kokoro, model, [(text, a)], voice, speed, say)[0]
+
+
+# What the voice gets before the mix: rumble out, a little less box, more edge on the consonants, some air, steadier level.
+CLEAR = ("highpass=f=75,equalizer=f=260:t=q:w=1.1:g=-2.2,equalizer=f=3600:t=q:w=1.0:g=3.0,equalizer=f=8200:t=q:w=.8:g=2.5,"
+         "deesser=i=.25:m=.5:f=.5,acompressor=threshold=-22dB:ratio=2.2:attack=8:release=140:makeup=2.2,alimiter=limit=.93:level=false")

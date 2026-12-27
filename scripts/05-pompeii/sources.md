@@ -1,6 +1,6 @@
 # Sources: Pompeii, the man who sailed in
 
-Status: **first pass**, 26 December 2026. Every row without a mark was read on the page itself, in the book that is linked at the head of its section, on that date. The number after a place, such as "line 3939", is the line in that text file, so that a checker can go straight to it.
+Status: **second pass**, 27 December 2026. Every row without a mark was read on the page itself, in the book or article that is linked at the head of its section, on 26 or 27 December 2026. The number after a place, such as "line 3939", is the line in that text file, so that a checker can go straight to it.
 
 Rows marked **LEAD** come from search summaries of pages this session could not open. **A LEAD may not be spoken in the film.** "Our reading" means that we counted or compared something ourselves; the row says what.
 
@@ -195,6 +195,9 @@ Arthur H. Norway, *Naples, Past and Present*, 1901, chapter IX, retelling the Ab
 | J4 | line 5482 | **"Some wondered and some feared, but none understood what was the terror which had come upon them, till Braccini, going into his library and taking down his Pliny, read them that vivid passage"** |
 | J5 | line 5486 | He closed the book: **"There," said Braccini, "there, in the words of sixteen centuries ago, is depicted what you see to-day."** |
 | J6 | H. M. Vaughan, *The Naples Riviera*, 1907, chapter IV, lines 2168 to 2182, <https://www.gutenberg.org/cache/epub/30634/pg30634.txt> | **Against J4.** He says that the signs were noticed and that "the majority of the people removed themselves and their property with all speed to places of safety". He also gives "the immense number, it is surmised, of 18,000" dead |
+| J7 | Norway, same chapter, lines 5525 to 5537 (link above) | **Against our ending: the reading did not calm Naples.** The same day, "Towards noon thick darkness stole down upon the city, as it had upon Misenum sixteen hundred years before" |
+| J8 | lines 5534 to 5537 | "Naples went wild with terror. The Viceroy sent drummers round the city appealing to the people to live cleanly in that which appeared to be the supreme moment of the created world." So, hours after the letter was read, the city took it for the end of the world, as the crowd in B12 had |
+| J9 | lines 5536 to 5539 | "Men and women utterly unknown to each other ran up and embraced, seeking comfort, and crying, "Gesu, misericordia !"" |
 
 ## K. The United States Geological Survey
 
@@ -292,6 +295,22 @@ Philippe Mudry, "Cendres et mystères. Encore sur la mort de Pline l'Ancien", *C
 | Z14 | p. 89 | For an autumn date: pomegranates, warm clothing on some of the dead, a coin of Titus of September 79 at the earliest, and a charcoal note dated 17 October, with no year. From these the archaeologist Massimo Osanna proposed 24 October (p. 90) |
 | Z15 | p. 90, note 15 | Against it, Foss, 2022, quoted in English: "neither has archeology yet produced secure evidence for an October or November eruption" |
 
+## W. The letter in Latin
+
+Letter 6.16, *The Latin Library*: <https://www.thelatinlibrary.com/pliny.ep6.html>. The same letter with notes, Dickinson College Commentaries, which quotes A. N. Sherwin-White and others: <https://dcc.dickinson.edu/pliny-letters/6-16>. Both read on 27 December 2026.
+
+| Id | Page | What it says |
+|---|---|---|
+| W1 | Both texts, section 8 | **The note is from a woman.** "accipit codicillos Rectinae Tasci imminenti periculo exterritae": he receives a note from Rectina, wife of Tascius, frightened by the danger close at hand. So "sailors of Retina" (G1, G3) is an old reading, and neither of these two pages prints it |
+| W2 | Both, section 7 | First he orders one light boat: "Iubet liburnicam aptari" |
+| W3 | Both, section 9 | Then the warships, in the plural: "Deducit quadriremes, ascendit ipse". Word for word: he launches four-banked galleys, he goes aboard himself. **It does not say aboard what** |
+| W4 | Both, section 11 | Ash falls "navibus", on ships in the plural, "quo propius accederent", the nearer they came |
+| W5 | Dickinson, note on section 9 | The usual view: these are "the main fleet, which Pliny the elder oversaw", "much bigger ships than the Liburnica" |
+| W6 | Dickinson, note on section 12, from Sherwin-White | **An answer to Mudry:** the wind raised a sea "too strong for Pomponianus' crews or the quadriremes". On this view the warships were out there and could do nothing |
+| W7 | Dickinson, note on section 19, from Sherwin-White | **Another answer:** "There was nothing mysterious about the cause of death". He was perhaps asthmatic and died the more quickly for it |
+| W8 | Dickinson, note on section 22, from Sherwin-White | Who told the nephew: the news came "from Pomponianus and the slaves". This is the commentator's view. The letter names nobody (A35) |
+| W9 | Both, section 12 | "aut hilaris aut (quod aeque magnum) similis hilari": cheerful, or like a cheerful man. Dickinson: "pretending to be cheerful" |
+
 ---
 
 ## Leads to open and confirm. None of these may be spoken
@@ -299,9 +318,9 @@ Philippe Mudry, "Cendres et mystères. Encore sur la mort de Pline l'Ancien", *C
 | Id | Lead | Where it should be confirmed |
 |---|---|---|
 | X1 | **Confirmed** as an argument, see Y1 to Y15 and Z1 to Z5. Whether he is right is open, and he is in a minority (Z1) | Done |
-| X2 | **LEAD.** In the Latin of the Life (F1) he goes in one "liburnica", a light ship, and not with galleys as our translation says | A Latin edition of Suetonius; `classicsforall.org.uk`, Bellaria 40, prints it |
+| X2 | **Confirmed**, see Z3: the Latin of the Life has "liburnica", one light boat, where our translation (F1) says "gallies". Mudry quotes it from the Loeb edition; the Latin page itself did not open (`penelope.uchicago.edu`, a fault in its certificate) | Done |
 | X3 | **LEAD.** Renata Copony is reported to conclude that the nephew invented the Rectina episode. That some scholars think so is confirmed in Y11; her own article is not | An abstract at `camws.org`, 2015, number 291, reports it |
-| X4 | **LEAD.** Modern Latin texts read "Rectinae Tasci", Rectina wife of Tascius. Nothing else is known of her | `www.yorku.ca`, `dcc.dickinson.edu` |
+| X4 | **Confirmed**, see W1 | Done |
 | X5 | **Confirmed**, see Z14: the charcoal note of 17 October, without a year, and the proposed 24 October | Done |
 | X6 | **LEAD.** In 2023 experts wrote their own charcoal note on the same wall. Ten months later it could still be read, so the old one may be from the year before. A conference in November 2025 did not settle the date | `www.nationalgeographic.com`, `www.history.com` |
 | X7 | **LEAD.** Pedar Foss, 2022, went through 79 early manuscripts of the letters. That he defends 24 August is confirmed in Z15; the number of manuscripts is not | `www.nationalgeographic.com` |
@@ -311,22 +330,25 @@ Philippe Mudry, "Cendres et mystères. Encore sur la mort de Pline l'Ancien", *C
 | X11 | **LEAD.** A skull in Rome has been said since about 1900 to be the admiral's. A 2020 study found that the jaw belongs to another man; several scholars reject the skull too | `www.livescience.com`, `blog.oup.com` |
 | X12 | **LEAD.** R. M. Haywood, "The Strange Death of the Elder Pliny", 1952: doubts about how he died. Others say heart, asthma or fumes | `akroterion.journals.ac.za`, `journals.ufs.ac.za` |
 | X13 | **LEAD.** Umberto Eco wrote an essay on how the first letter builds a hero. We found no page with his words | *A Portrait of the Elder as a Young Pliny* |
-| X14 | **LEAD.** One search summary says that Pomponianus and the slaves who got away told the nephew how his uncle died. The letter itself does not name his witnesses (A35) | Haywood, or a commentary on the letter |
+| X14 | **Confirmed** as a commentator's view, see W8 | Done |
 
 ## Where the sources disagree
 
 | What | One side | Other side | What to say |
 |---|---|---|---|
 | **The date** | 24 August (A1, K1, Mau) | "the end of autumn" (H1). In 1872 Curti printed 1 November in the letter itself and called the August reading an error, partly because of Dio (section G link, note 93, line 9383). Chestnuts and grapes were in the shops (P6) | "By the letter, the 24th of August. Not everybody believes the date." Never build a turn on it. L1 and L2 fall with it |
+| **Did the warships sail?** | He launches them, and ash falls on ships (A10, A13, W3, W4). The usual view (W5, W6) | They never left port; he went in one light boat (Y1 to Y7, Z1 to Z5). The Life has one light boat (Z3) | "The letter says he launched warships. Then they vanish from it. One scholar argues that they never left." Show no warship at the shore |
+| **Where did he die?** | On the shore, getting to his feet (A30, A31) | Perhaps in bed, in his friend's house (Z7 to Z11) | The shore "by his nephew's letter". The bed as one scholar's question, never as a finding |
+| **Did he choose to go on?** | "Fortune favours the brave" (A15) | The wind left him no choice (Z4) | Tell the line, then the wind |
 | **Why he sailed** | First to look, then to rescue (A6, A9, A10) | Only to look (F1) | Give both, and say that the first comes from his nephew |
-| **Who called for help** | Rectina, wife of Bassus (A8) | Rectina for a man called Naseus (G2). The sailors at Retina (G1, G3) | Safe: "In our translation the note is from a woman named Rectina. Two old editions say that it came from sailors" |
-| **How he died** | Suffocated, the nephew guesses (A32) | His slave, "some" think (F3). A collapse of nature (Q2) | Give A32 as a guess and F3 as a rumour in an old book of doubtful authorship |
+| **Who called for help** | Rectina, wife of Bassus (A8) | Rectina for a man called Naseus (G2). The sailors at Retina (G1, G3) | A woman named Rectina: the Latin texts of today have her (W1). The sailors are an old printing, worth a line at most |
+| **How he died** | Suffocated, the nephew guesses (A32); a commentator sees nothing strange in it (W7) | His slave, "some" think (F3). A collapse of nature (Q2). Asthma, sulphur and probably the heart (Z12) | Give A32 as a guess and F3 as a rumour in an old book of doubtful authorship |
 | **Was he calm?** | He slept (A23) | "or at least with every appearance of it" (A20) | This is the question the film can keep open |
 | **His age** | "fifty-sixth year" (Bostock, vol. 1, line 383) | "sixty-sixth year" (Letter XXVII, line 2143) | Born in 23 (Q5), so "in his fifties". The sixty-six is a slip in one translation |
 | **The nephew's age** | eighteen (B19) | "in my eighteenth year", so seventeen (Church and Brodribb, quoted by Vaughan, line 2041) | "seventeen" fits a birth in the year 62 (introduction, line 50). Or "still a teenager" |
 | **The dead** | 3,360 in all (K5) | About 2,000 in Pompeii alone (P2) | Give no total |
-| **When the nephew wrote** | "some eleven years after" (Vaughan, line 2004) | For books published "between 106 and 109" (I3), nearly thirty years after | "years later" |
-| **Naples in 1631** | "none understood" (J4) | Most had already moved out of the way (J6) | J4 is about people in the city watching the cloud. Say "in Naples", and give it as Braccini's own story |
+| **When the nephew wrote** | "some eleven years after" (Vaughan, line 2004) | About thirty years after (Y13), which fits books published "between 106 and 109" (I3) | "about thirty years later" |
+| **Naples in 1631** | "none understood" (J4) | Most had already moved out of the way (J6) | J4 is about people in the city watching the cloud. Say "in Naples", and give it as Braccini's own story. Never say that the letter saved or calmed anybody (J7, J8) |
 | **Was Stabiae a town?** | A friend's house with a bath and attendants (A16, A19) | "a single farmhouse" (D17) | Mau says that country seats and farms had grown up there after Sulla (chapter III, line 2036). Do not call it a town |
 | **The theatre** | Dio seats the whole city in it (H7) | Mau has most people fleeing (P2) | Leave the theatre out |
 
@@ -337,12 +359,11 @@ Philippe Mudry, "Cendres et mystères. Encore sur la mort de Pline l'Ancien", *C
 - **What the admiral himself thought the cloud was.** The letter gives his words to Pomponianus (A22), not his thoughts.
 - **What became of the notes he dictated** (A39), of Rectina, and of Pomponianus.
 - **A likeness made in his lifetime.** Not looked for in depth; nothing turned up.
-- **The Latin text of the letter** in full, on a page that opens. Hamilton prints only the passage on the cloud, in a note (<https://www.gutenberg.org/cache/epub/35433/pg35433.txt>, line 2660).
 - **A modern account of the hours** of the eruption from a page we could open. Mau's is of 1899 and some of it is out of date.
 - **The newspapers of about 1900** on the skeleton found near Stabiae. `www.loc.gov` timed out once and answered 503 once; no more were sent.
 
-**Sites that this session may not open,** for the owner to allow if the LEADs are to be closed. Refused by our own network settings: `pmc.ncbi.nlm.nih.gov`, `www.nationalgeographic.com`, `bmcr.brynmawr.edu`, `www.yorku.ca`, `www.thelatinlibrary.com`, `www.attalus.org`, `penelope.uchicago.edu`. `www.livescience.com` answered 403 itself. After these failures no others were tried, so `riviste.unime.it` (X1) is still untested. **If only one site is allowed, make it that one.** What opened: `www.gutenberg.org` and `pubs.usgs.gov`.
+**Sites.** Opened: `www.gutenberg.org`, `pubs.usgs.gov`, `riviste.unime.it`, `www.thelatinlibrary.com`, `dcc.dickinson.edu`. Allowed by the owner but not read yet: `pmc.ncbi.nlm.nih.gov` (X8, X9), `bmcr.brynmawr.edu` (X10), `www.attalus.org`. Allowed but its certificate failed: `penelope.uchicago.edu`. Refused by our network settings: `www.nationalgeographic.com`, `www.yorku.ca`. `www.livescience.com` answered 403 itself.
 
 ## Rights
 
-Every text quoted above without a mark is on Project Gutenberg, which gives it as free of copyright in the United States, or is a work of the United States Geological Survey. Quote the old translations briefly and name the translator. No picture has been looked for yet.
+Every text quoted above without a mark is on Project Gutenberg, which gives it as free of copyright in the United States, or is a work of the United States Geological Survey. Quote the old translations briefly and name the translator. Mudry's articles, the Dickinson notes and Sherwin-White are modern: use a few words at most and name them. No picture has been looked for yet.
