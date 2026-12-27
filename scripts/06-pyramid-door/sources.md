@@ -31,7 +31,7 @@ G. Belzoni, *Narrative of the Operations and Recent Discoveries within the Pyram
 | N13 | lines 8613-8618 | Second sign: the rubble "exactly in the centre of the front" was "not so compact as those on the sides" |
 | N14 | lines 8609-8612 | "no one had ever seen the spot, where it must naturally be presumed to exist, if there were any entrance at all" |
 | N15 | lines 8624-8627 | He told nobody, because it "would have excited great inquiry among the Franks at Cairo" (Franks: Europeans) |
-| N16 | lines 8640-8646 | The Pasha's deputy had one worry: whether there was ploughed ground round the pyramids |
+| N16 | lines 8640-8647 | The Pasha's deputy had one worry: whether there was ploughed ground round the pyramids. He sent to ask the local governor, who assured him "there was no cultivated land, but that on the contrary it was solid rock". With that Belzoni got his permit |
 | N17 | lines 8650-8653 | If he failed it "would have drawn on me the laughter of all the world for my presumption" |
 | N18 | lines 8669-8671 | He gave out that he was off to another mountain for a few days, and set off with a small tent and some food |
 | N19 | lines 8675-8682 | **All he had:** "my whole stock did not amount to two hundred pounds". If it ran out, he would have "prepared the way for others stronger than myself in purse" |
@@ -44,7 +44,7 @@ G. Belzoni, *Narrative of the Operations and Recent Discoveries within the Pyram
 | N26 | lines 8771-8775 | One stone was loose. Behind it was a rough hole "not more than three feet wide", choked with stones and sand |
 | N27 | lines 8788-8796 | It was "a forced passage, executed by some powerful hand", cut to reach the centre. The roof had fallen in and they could go no farther than a hundred feet |
 | N28 | lines 8800-8804 | Stones above their heads were "suspended only by their corners" |
-| N29 | lines 8806-8815 | **The near death.** A block six feet long and four wide fell on a man digging. It came to rest on two other stones, one on each side of him, higher than he was as he sat. He got out with "a slight bruise on his back" |
+| N29 | lines 8806-8815 | **The near death.** A block six feet long and four wide fell on a man digging. It came to rest on two other stones, one on each side of him, higher than he was as he sat. He was so shut in "that we had some difficulty in getting him out". He had only "a slight bruise on his back" |
 | N30 | lines 8816-8820 | They might have been buried alive: a fall could "close up the passage" |
 | N31 | lines 8830-8836 | **Caught.** On the day he meant to leave the tunnel, people on top of the Great Pyramid saw his men. "They fired a pistol as a signal, and I returned another" |
 | N32 | lines 8836-8843 | One of them was the Abbé de Forbin, the count's cousin. The hidden passage "gave the Abbé less pleasure than a cup of coffee" |
@@ -55,7 +55,7 @@ G. Belzoni, *Narrative of the Operations and Recent Discoveries within the Pyram
 | N37 | lines 8877-8890 | One more sign: the face of the pyramid itself was hollowed deeper toward that spot |
 | N38 | lines 8892-8898 | **The madman.** His men were pleased to start again, for the pay, and had no hope of a door. "I often heard them utter, in a low voice, the word 'magnoon,' in plain English, madman" |
 | N39 | lines 8898-8900 | "I was right within two feet" |
-| N40 | lines 8907-8923 | Frediani arrived, stayed two days and was about to leave when the first granite block showed. Belzoni asked him to wait until the next day |
+| N40 | lines 8907-8923 | Frediani arrived, stayed two days and was about to leave for Cairo that very day, when Belzoni saw the first block: "a large block of granite, inclining downward at the same angle as the passage into the first pyramid, and pointing towards the centre". He asked Frediani "to stay till the morrow" |
 | N41 | lines 8924-8930 | 28 February: the first granite block. 1 March: three. "on the next day, the 2d of March, at noon, we came at last to the right entrance into the pyramid" |
 | N42 | lines 8933-8938 | A granite passage four feet high and three and a half feet wide, running down 104 feet 5 inches at 26 degrees, "Nearly all this passage was filled up with large stones" |
 | N43 | lines 8941-8944 | **After the door:** clearing it "took the remainder of this day and part of the next", and only then did they reach the stone that closed it |
@@ -69,7 +69,7 @@ G. Belzoni, *Narrative of the Operations and Recent Discoveries within the Pyram
 | N51 | lines 8985-8986 | They went down a shaft of fifteen feet by a rope |
 | N52 | lines 8993-8997 | Salt crystals on the passage walls: some like ropes, some "not unlike the skin of a white lamb", some like a leaf of endive |
 | N53 | lines 8998-9006 | "I walked slowly two or three paces, and then stood still". His torch was "formed of a few wax candles" |
-| N54 | lines 9006-9010 | He looked for the coffin and "was disappointed when I saw nothing there" |
+| N54 | lines 9005-9009 | He turned to the west end of the room, looking for the coffin, "which I strongly expected to see in the same situation as that in the first pyramid; but I was disappointed when I saw nothing there" |
 | N55 | lines 9012-9014 | It was there after all, "buried on a level with the floor" |
 | N56 | lines 9017-9018 | The chamber: 46 feet 3 inches long, 16 feet 3 wide, 23 feet 6 high |
 | N57 | lines 9022-9023 | "The lid had been removed at the side, so that the sarcophagus was half open" |
@@ -96,6 +96,10 @@ G. Belzoni, *Narrative of the Operations and Recent Discoveries within the Pyram
 | N77 | lines 8743-8746 | He had promised his men "great bakshis", a big tip, if they found a way in, and more from the visitors who would come |
 | N79 | lines 9027-9029 | Why he missed the bones that day: "my attention was principally bent in search of some inscription that would throw light on the subject of this pyramid". He does not say that he was looking for a king's name |
 | N80 | lines 9200-9204 | "Some persons, who would rather let this circumstance remain in obscurity, regretted, that I should have found the inscription on the wall". What they minded was that it proved an opening "at so late a period, as very little more than a thousand years ago". He does not say who they were, or that they asked anything of him |
+| N81 | lines 8848-8850, 8858-8871 | "I had given a day's rest to the Arabs, which I dedicated to a closer inspection of the pyramid". That is probably the second pyramid. A few lines on he "strictly noticed the situation of the entrance into the first pyramid", and then "repaired to the second". He does not say in so many words that he spent the day off at the Great Pyramid. Richardson has him go back "to survey again the large pyramid" (D4), without the day |
+| N82 | lines 9009-9011 | In the room "many of the stones had been removed from their places, evidently by some one in search of treasure". He does not say which stones. His first report (Q, p.201) and Fitzclarence (p.454) say that it was the floor |
+| N83 | lines 1613-1615 | **Where he thought his finds were going.** On his first two journeys "I had no other idea in my mind, but that I was making researches for antiquities, which were to be placed in the British Museum" |
+| N84 | lines 8423-8432 | Not all of it. Some statues were his own by agreement with Salt; he "intended to send them to my native town". Forbin, Director of the French Museum, talked him into selling them instead |
 
 ## Q. Belzoni's first report, spring 1818, and Salt's letter with it
 
@@ -159,7 +163,7 @@ Lt-Col. Fitzclarence, *Journal of a Route across India, through Egypt, to Englan
 | F20 | p.465 | Belzoni's "great anxiety is to become known to the various antiquaries of Europe" |
 | F21 | p.466 | He was poor: "very far from being in even a state of mediocrity with respect to fortune" (p.465). He feared that his report to London "might not obtain publicity" |
 | F22 | p.467 | "Belzoni is married to an Englishwoman, who is at this time gone on a pilgrimage to Jerusalem" |
-| F23 | p.467 | He hoped that in a few years "every thing worth removing in these parts" would be in the British Museum |
+| F23 | p.467 | **Fitzclarence's own hope, not a plan he reports:** if the museum's trustees backed Salt and Belzoni, "every thing worth removing in these parts will have found its way to this great national repository" in a few years. See N83, N84, S9 and S10 for where the finds were really going |
 | F24 | p.449 | He could not see how Belzoni had chosen the spot: "I have tried without success to account for the clue" |
 | F25 | p.449 | Inside the old tunnel, stones of several tons "appeared to threaten our destruction" |
 | F26 | p.451, line 21683, two scans | The order down the first passage, all in shirts and candles in hand: Belzoni first, "Mr. Salt went next, and I followed". Salt was inside beyond the stone door too, for on p.453 Fitzclarence follows him up another passage. No word of his about the name on the wall is recorded |
@@ -200,6 +204,8 @@ J. J. Halls, *The Life and Correspondence of Henry Salt*, vol. 2, London 1834, "
 | S6 | p.19, line 3618 | Even in this angry paper Salt calls it "his noble discovery of the pyramid of Cephrenes" |
 | S7 | p.26, line 3887 | A colleague, Beechey, in 1833: "he was, on some points, more than half mad" |
 | S8 | p.16-19 | They made peace in Cairo in April 1818: five hundred pounds, some antiquities and a share in the alabaster coffin |
+| S9 | p.27, lines 3903-3912 | **Salt says no.** Their agreement of 20 April 1818 calls it a mistake to think that the things collected at Salt's expense were "intended for the British Museum". Salt held that they were his, because he had paid (p.19) |
+| S10 | pp.28-29, lines 3955-3970 | The same paper has Salt promise to offer the great alabaster coffin to the British Museum, "at a fair valuation", within three years. So: for sale, and London first |
 
 ## C. What Count Forbin really published
 
