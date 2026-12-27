@@ -1,12 +1,13 @@
 # Fact-check, sixth round: He Found the Pyramid's Door. He Couldn't Fit
 
-Script: d98faefe44e1
+Script: e194e3e6b5fd
 Open: 0
 
-Sixth check, 27 December 2026, of the judge's touch-up. **Nothing is wrong, over or thin.** It was made in two steps.
+Sixth check, 27 December 2026, of the judge's touch-up. **Nothing is wrong, over or thin.** It was made in three steps.
 
 1. **Version 7612c037e135: three places open** (268 with 281, 296, 354). I compared it with the last one that I had signed (117b7e2d59ea): eleven spoken lines, seven picture notes and one silence differed. I read those against their rows, and the whole passage about the wall again, in Belzoni's book (lines 9012 to 9068), in his first report (Q11) and in Professor Lee's letter (V4). Then I read every later line that counts the men on the wall or says who was first.
-2. **This version, d98faefe44e1, 16:19 by the checker's clock: all three are mended,** in the words of this report. Exactly four lines differ from the one before: 268, 281, 296 and 354. I read those and the lines on either side of them, and nothing else.
+2. **Version d98faefe44e1: all three are mended,** in the words of this report. Exactly four lines differ from the one before: 268, 281, 296 and 354. I read those and the lines on either side of them, and nothing else.
+3. **This version, e194e3e6b5fd: one line differs,** 354, at the judge's request. It is ok.
 
 **Othman was my miss.** He stands in rows N60, Q11 and V4, and I signed that wall five times without asking why the film did not say him. The judge found him.
 
@@ -14,18 +15,17 @@ The other rows of the table stand from the fifth check. **From 258 on, every num
 
 ## Lines
 
-The first three rows were open and are mended. The next nine are the other new lines of this round.
+The first three rows were open and are mended. The next eight are the other new lines of this round.
 
 | Line | The words | Id | What the source says | Verdict | The smallest honest wording |
 |---|---|---|---|---|---|
 | 296 | "That's two walls, and each one names a man who opened this pyramid." | N60 V1 Q11 | Was **over**: "two men who found the way in" left Othman out of the count, 27 lines after he had been named. It counts nobody now. "Those names" in 297 is one on each wall, and only Belzoni's stays | ok | |
 | 268, 269, 281 | "the wall says that a man called Othman was there as well". On the screen: OTHMAN, and smaller, AND A SULTAN | N60 Q11 V4 | Was **over**: all three readings have a ruler there too, "the King Alij Mohammed", "the Sultan Ali Mahomet the Ist", "El Melec Othman". He is on the screen now, both times, in the word of the first report and without a name | ok | |
-| 354 | "turn back a good many" | N49 N94 | Was **wrong**: "a few". From p.417 to p.328, eighty-nine pages, and the same words as in the picture note above it | ok | |
+| 354 | "But it isn't the only page like that. So before we go and ask who had that candle, turn back to an earlier page." | N94 N49 | It is an earlier page: p.328, and the slab is on p.417. It gives no number, so nothing in it can be wrong by one ("a few" was, in 7612c037e135). It promises to ask, and not to answer, and 393 does ask. It does not say that the man on the earlier page is the man with the candle, and 389 says that he is not | ok | |
 | 48 | "Salt says that he's only the one who's paying, and that Belzoni's always had the credit." | S4 S5 | "having given the commission and supplied the means, whilst he ... had all the merit of the actual discoveries". The house was only his comparison, and nothing in the claim went with it. The picture has lost the plan of the house | ok | |
 | 63 | "less than two *hundred* of his own, and that's everything" | N19 Q14 | "my whole stock did not amount to two hundred pounds". It says what he had. It does not say who paid for the dig, and as long as it doesn't, Athanasi's side (A11) need not stand beside it | ok | |
 | 257 | "Now Belzoni goes along the walls" | N79 | The name for "he" | ok | |
 | 258, 259 | "There's rubbish in it, and he doesn't stop to go through that." | N58 N65 N79 | "I perceived a great quantity of earth and stones, but did not observe the bones among the rubbish till the next day, as my attention was principally bent in search of some inscription" | ok | |
-| 354 | "before we go and ask who he was" | N49 | A promise to ask, and not to answer | ok | |
 | 386 | "It says Giovanni *Finati* on the front of that book, and in there, he's *first*." | E18 E1 | His title page, seen. "In there" keeps it his claim | ok | |
 | 415 | his death in a sentence of its own | A23 M4 | The same facts | ok | |
 | 432 | "another place, a king's tomb, the autumn before" | N102 A21 | 18 October 1817. "Before" is before the door | ok | |

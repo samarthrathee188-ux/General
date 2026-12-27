@@ -1,8 +1,67 @@
 # Review: He Found the Pyramid's Door. He Couldn't Fit
 
-- Script: 117b7e2d59ea
-- **Verdict: TOUCH-UP**
-- The changes below touch seven spoken lines and one silence. I tried them on a copy: the checker passes, 16:16 long, 940 letters a minute (950 is the limit).
+- Script: e194e3e6b5fd
+- **Verdict: SHIP**
+- Third reading, 27 December 2026. The file is byte for byte the copy that I read last time: one line, 354, has changed since d98faefe44e1. The checker passes all 18, 16:19, and the fact-check stands at Open: 0. Line numbers are those of this version.
+
+**Why it may be made.** No minute has two readers leaving. No check fails. No fact is wrong, and the one that was missing, Othman, is in. I could repeat the big idea from memory after one cold reading, and so could all three viewers.
+
+**What nobody has tested.** The viewers read the version before the touch-up. The new lines, 354 above all, have been read by me and by the fact-checker, and by nobody cold. If the cold screening loses somebody at 11:55, look there first.
+
+## The condition, and line 354
+
+"But it isn't the only page like that. So before we go and ask who had that candle, turn back to an earlier page."
+
+I read it from 344 to 360 and again from 387 to 395. It tells the ear all three things: this is a detour, it is about a page, and the film is coming back for the man with the candle. It promises to ask, and not to answer. When we do come back, 389 and 393 say "the man with the candle" and "who had that *candle*", so the ear is met by its own words. The condition of the first reading is met, and the temple stays.
+
+## The minute most people leave
+
+**Minute 12, line 357,** "The summer before the pyramid, far up the Nile...", is still where the film asks the most of a viewer: a new place, a new year, after the hit of the page. One of three left there, before the line that leads into it was mended. It is now a risk that we know, and no longer a fault that I can name.
+
+## Must fix
+
+Nothing.
+
+## For the production prompt
+
+Three notes for the pictures. The script stays as it is: the picture notes in it are right about what is seen, and these say when.
+
+1. **Line 258, the coffin.** The note looks inside at once, but the first sentence is about the signs *on* the coffin. Show the bare edge first, and the inside on "rubbish".
+2. **Line 268, AND A SULTAN.** It is on the screen and not in the voice. It comes after "Othman" has been heard, small, and it has stopped moving before the rough hole comes up. If the still looks crowded, keep it for the written sheet at 281, where the eye has time.
+3. **Line 385, GIOVANNI FINATI.** It has to come up on the word "Finati". The note ties only the lonely "I" to a word, "first".
+
+## The seven points, as they stand now
+
+| | Line now | How it stands |
+|---|---|---|
+| 1 | 354 | Good, on the third wording. See above |
+| 2 | 269, 282, 296 | **Good, and better than I asked.** Othman is said, and "each one names a man who opened this pyramid" counts nobody and still sets up 297. The fact-checker was right that my line broke the old 295; I had not seen it |
+| 3 | 257, 259 | Good. The name is there, and "he doesn't stop to go through that" leaves the question open for minute 10. The clerk's rummage at 302 now answers it |
+| 4 | 48 | Good. One sentence, 49 bites, and the open hand that he doesn't look at says more than the house did |
+| 5 | 216 | Good. Five seconds, still the longest silence, and the breathing is kept |
+| 6 | 386 | Good. He has a name, and one line later he is shown out |
+| 7 | 432 | Good. It is another place and another year, and the ear knows it |
+| - | 63, 415, 438 | The three from "Better if" are in, and they hold. "Of his own" next to "the one who's paying" is all that the money needed, and it does not say who paid for the dig |
+
+## Better if
+
+None of these is worth another round.
+
+1. **275, 276:** "another man's name", just after two have been named. It is true, and it is the echo of the newspaper at 33, so I would leave it.
+2. **241, the measuring rod,** comes when a viewer wants to look into the coffin. It is forgiven, because the answer is good.
+3. **209, "There isn't room for Belzoni",** waits for a surprise that the first minute has already spent. When the voice is recorded, let 211 take the weight.
+
+## Keep
+
+1. **338 to 346, the page about the slab,** up to "An Arab".
+2. **395 to 411, the third man in the room.**
+3. **449 to 474, word for word.**
+
+---
+
+# The first reading, of version 117b7e2d59ea
+
+Its line numbers are those of that version. The verdict then was a touch-up of seven lines and one silence, and this is what it asked for.
 
 **Why not SHIP.** All four readers feel the same joint (minute 12), and one of them goes. And the film leaves a man out of its own evidence: the wall has a second name on it, and we never say so.
 
@@ -10,15 +69,7 @@
 
 **One condition.** If the new line 353 does not tell the ear that we are coming back for the man with the candle, this becomes a FIX for the architect, and section 10 of `plan.md` already has the way out (N103, two sentences in the place of the temple).
 
-## The minute most people leave
-
-**Minute 12, line 356:** "The summer before the pyramid, far up the Nile, Belzoni's been digging for three weeks, to get into a temple under the sand."
-
-One viewer is gone there. The doubter's nearest exit is the same line ("I looked at the clock"). The listener: "I have to begin again, and I don't love that." My cold log, written before I read theirs, says that the cut "cost it something".
-
-The cause is older than the line. The film has told us twice that the man with the candle has no name (24 and 220), and at 343 it proves it. So everybody thinks that the question is answered, and the answer is "nobody". The checker passes "always one open" because `who` is still open in the marks. It is not open in the viewer.
-
-## Must fix
+## What had to be fixed then
 
 All seven are for the writer. The architect has nothing to do. Lines 258, 268, 385, 48 and 431 need the fact-checker's eye again.
 
@@ -31,22 +82,6 @@ All seven are for the writer. The architect has nothing to do. Lines 258, 268, 3
 | 5 | 216 | `[hold 8]` | All three viewers were pulled out of it: "I looked over to see if the phone had died"; "The first four were great"; "my thumb over the screen for the last three". Lesson 40 says that two of three thought so last round, and the cure was a breathing sound. It is in the note now, and the thumbs still moved | `[hold 5]`. It is still the longest silence in the film. Keep the breathing |
 | 6 | 385 | "It's the soldier's name on the front of that book, and in there, he's first." | The voice says that he has a name, twice, and won't say it. The listener carried it as an open question and was never paid: "In a film about names I noticed that." So did I, cold. A name that is only on the screen is not given to anybody who listens (lesson 35). Lesson 39 kept him silent because he was once mixed up with Athanasi, but he now comes and goes before Athanasi, and 388 shows him out | "It says Giovanni *Finati* on the front of that book, and in there, he's *first*." Leave 379 alone: "Mahomed" aloud would bring the stone-cutter back |
 | 7 | 431 | "And then there are the clothes. Athanasi tells nearly the same story about a king's tomb." | "Is this still the pyramid?" asks the listener, and it is the nearest she came to going. Another was lost from 426 to here. It is the third narrow hole and the third small man in three minutes, with no word of where or when | "And then there are the clothes. Athanasi tells nearly the same story about another place, a king's tomb, the autumn before." (N102, October 1817.) The rest stands |
-
-## Better if
-
-1. **Whose money it was.** Three of the four of us could not say. Then the £200 weighs less, Salt's fairness at 286 is only nice, and the grudge at 426 "was a shrug". Salt himself wrote that it was all at Belzoni's "own risk and expense" (Q14). If it goes in, Athanasi's side goes in too (A11).
-2. **414, his death.** Two viewers nearly missed that our man dies: it is half a sentence between a date and an accusation. A full stop after "door" would do it.
-3. **437, "That Italian put his bag down, and stayed."** The bag was only ever in the picture, and two viewers asked which Italian. Bring back what was said aloud: he was ready to go, and he stayed one more night.
-4. **241, the measuring rod.** It comes at the moment when two of the three want to see into the coffin. They forgive it, because the answer is good. A word that says we are leaving Belzoni standing there would help.
-5. **209, "There isn't room for Belzoni."** All three had it from the first minute, so the long gap before it waits for a surprise that isn't there. Let 211 take the weight: "who never forgave him" is the new thing, and it worked on two of them.
-
-**And one not to do.** The plan says that 424 (Belzoni's own book has him in Cairo) goes if two viewers drift in the case. Two did, but at 426 to 431. 424 is the fairest line in the case. Leave it.
-
-## Keep
-
-1. **337 to 345, the page about the slab.** He saves one name, he names the clerk and the man behind him, and then "An Arab". No line tells us what to think. It is the top of the film for one viewer, and the strongest place in its minute for all four of us.
-2. **394 to 410, the third man in the room.** "We've left him out, *too*", then "two servants". The film does to the viewer what the book did, and owns up. It won back the viewer who had left, and the other two say that it got them.
-3. **448 to 473, word for word.** The question again, the third, the second, the first, Argian, the giant's face by somebody else's candle, and a last line that takes half the prize back. All four of us remember this.
 
 ## The machine, and how it might have been fooled
 
@@ -105,16 +140,19 @@ Written straight after one reading, in order, before the script, the plan, the f
 
 ## Rules used
 
+Line numbers of the first reading, but for rule 17.
+
 | skill or rule | where | what it changed |
 |---|---|---|
 | developmental-editor | line 353, minute 12 | Its test asks whether one scene forces the next. I was weighing a FIX that takes the temple out. The chain showed that the scene works and that only the joint before it is an "and then", so I ask for one line and not for a new plan |
 | revising-stories | minutes 10, 12 and 13 | "Find the highest failure first." I had three separate sags on my list; two of them turned out to have one root, a question that the viewer believes is closed, and the must-fix list now starts there |
 | rule 15 | line 268, N60, Q11, V4 | Looking for the fact that hurts us, I found the second name on the wall. The fact-check stood at "Open: 0" and nobody had missed him; now Othman is number 2 on the list |
-| rule 17 | line 257 | "He" pointed at a man with a measuring rod who lives sixty years later. The review asks for the name in the place of the pronoun |
+| rule 17 | lines 257 and 354 | "He" pointed at a man with a measuring rod who lives sixty years later, and the name is there now. In the second reading the same test caught my own wording, "who he was", and the candle stands in the place of the pronoun |
 | rule 22 | line 216, `[hold 8]` | My own log says "the silence works", and I would have kept it. Three of three viewers were pulled out of it, so my taste gave way and the hold is on the list |
 | rule 14 | lines 448 to 473 | The doubter grew impatient in the five lines before the name, and that could have gone on the better-if list. The last minute is what people remember, and there the waiting is the point, so the whole passage stands under Keep |
-| lesson 18 | line 353 | "Let nothing else in before it is answered." The temple does come in between the question and its answer, so the least that the film can do is to say that it knows: that is what the new line is for |
+| lesson 18 | line 353 | "Let nothing else in before it is answered." The temple does come in between the question and its answer, so the least that the film can do is to say that it knows. The new line does it, and it names the candle |
 | lesson 8 | line 48 | I had passed minute 2 as "setting the table". Three of four of us sagged there, on a comparison about people nobody came for, and now it is cut to one sentence |
 | lesson 5 | lines 448 to 473 | It collects the sixpence, the thin man and the candle, gives the one thing both books agree on, and asks the first question again first and not last. I left that order alone, because here the question gets an answer |
 | lesson 34 | line 437, the Italian | He is needed at 171, 339 and 437, which the lesson warns against. He earns the second place, so I ask only that the third call him by something we have heard |
 | lesson 24 | lines 9, 11, 211 and 437 | It asks for five planted things. The sixpence, the thin man and "on account of his bulk" come back and work; the bag at 437 does not, because it was only ever drawn, and it went on the better-if list |
+| rule 18 | line 354 | The sentence stopped on "a good many", its weakest words, right before the cut. It stops on the page now, which is the thing we see next |

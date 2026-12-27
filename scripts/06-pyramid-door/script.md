@@ -351,7 +351,7 @@ Belzoni hasn't waited for that. Back by the coffin, on another wall, there's alr
 
 == The hole in the sand
 > the same book, and the pages go back, a good many of them. They stop at a page with sand between the leaves. Too blurred to read, for now
-[gap=.6] But it isn't the only page like that. So before we go and ask who he was, turn back a good many. {N94}
+[gap=.6] But it isn't the only page like that. So before we go and ask who had that candle, turn back to an earlier page. {N94 N49}
 [open before | has he done this before?]
 > hard cut to the open air, last light. A slope of pale sand against a cliff, and in it the top corner of a stone door. No giant heads: this is only a hole. TO READ: ABU SIMBEL, FAR UP THE NILE. SUMMER 1817
 [rate=1.06] The summer before the pyramid, far up the Nile, Belzoni's been digging for three weeks, to get into a temple under the sand. {N100 N89}
