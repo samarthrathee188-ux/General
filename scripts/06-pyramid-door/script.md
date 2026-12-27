@@ -49,7 +49,7 @@ What he digs up belongs to Egypt, and he thinks that it's going to the British M
 [gap=.7] Those two don't see it the same way.
 
 #T
-> the newspaper once more, the other people's names under his finger, too small to read. On "money", a plain purse, closed, is put down on top of them. The same purse comes back with Salt's letter. No coins, and nothing to read
+> the newspaper once more, the other people's names under his finger, too small to read. On "money", a plain purse, closed, is put down on top of them. No coins, and nothing to read
 [rate=1.05] The people in the papers, Belzoni says, had only sent him the *money*. {N1 N3}
 
 == The temple in the sand
@@ -377,7 +377,7 @@ But he doesn't even trust his "own pen" with it. He brings a man out from Cairo 
 > Salt's room. One table, one sheet of paper, one pen, two men standing. One line is written on the sheet, as it is said. TO READ: £500. The money is only ever that figure: no coins, no notes
 [rate=1.05] He and Belzoni make peace, on paper. Belzoni agrees to five hundred pounds. {S8 S18}
 > the contract stays on the table, too small to read, and nothing on it is crossed out. Beside it, Salt's own statement, written three years later. Four words in it light up. TO READ, large, and nothing else: "while in my employ"
-But he won't let Salt write down that it was all found "while in my *employ*." {S15}
+But he won't let Salt write down that his finds up the Nile were made "while in my *employ*." {S15}
 > the four words go dark. Salt sitting at the desk, and Belzoni on his feet in front of it, like a man who has come for his wages. Then Salt gets up, and they stand side by side
 [gap=.7] He won't be anybody's hired *man*. {S15 S17}
 > TO READ: "of infinite importance"
@@ -415,18 +415,18 @@ Salt says that he seemed to think it "of infinite importance." And he gets his w
 > three men with their faces lit, from the night with the candles. TO READ, under them: MR BEECHEY. CAPTAIN IRBY. CAPTAIN MANGLES. "GREAT CREDIT"
 The secretary and the two captains are thanked, by name. {N98}
 > an earlier page of the book, one line lit. TO READ: Mahomed, a soldier sent to us by Mr. Salt. The voice never says that name
-The soldier's in the book once, when they set off, by the name he used in Egypt. {N95 E17}
+The book names the soldier once, when they set off, by the name he used in Egypt. {N95 E17}
 > one of the paper slips, lying on the page. TO READ: Belzoni. More of them come down round it, all the same
 [rate=1.05] At the temple, Belzoni had handed out his own name by the dozen, on slips of paper. {K13 K23}
 > the slips are brushed off the page, and the list is under them, a finger going down it. TO READ, as the finger passes: two servants. three boys. The finger gets to the end, and there is nothing more
 But his list of diggers has "two servants," and three boys, and no *soldier*. {N97}
 [turn - | it is not one page, it is two]
 > the captain's letter, the same neat hand. TO READ: the janissary
-[rate=1.05] The captain's letter only says "the janissary," which is a kind of guard. {K8 K12}
+[rate=1.05] On the sand, Belzoni and the captain only say "the janissary," which is a kind of guard. {K8 K12 N92}
 > an older man, from behind, talking, with his hands. Another man, at a small table, writing as fast as he can. A pile of thin copy-books
 [rate=1.05] But nine years later, the soldier tells his whole life, out loud, and somebody else writes it *down*. {E11 E12}
 > he turns round. A lean brown face, with a turban, amused. It is the first time that we have seen it. TO READ: GIOVANNI FINATI
-[gap=.9] His real name's *Finati*. {E1 E11 E17}
+[gap=.9] His real name's *Finati*. {E1 E11 E17 E18}
 [turn + | somebody who was left out gets written down after all]
 > a sailing ship off a flat coast, no wind in the sails. On deck, Finati, looking at the shore. TO READ: MARCH 1818
 [rate=1.05] And he isn't the man with the candle. When they lifted that slab, he was on his way to *Palestine*. {E10}
@@ -491,7 +491,7 @@ Salt's dead by then. So is Belzoni, and he can't *answer*. {S12 M4 M6}
 > the rough hole, in Belzoni's book, and in Salt's letter. In Athanasi's book, a blank page
 [rate=1.05] Athanasi never mentions the break-in, and even Salt does. {A13 Q19}
 > a hole in the rock at Thebes. Athanasi, bare to the waist, and a workman go in together. We see the workman's back. Belzoni waits outside. It looks very like the slab
-[rate=1.05] And he tells nearly the same story about a king's tomb. The way in's too small, so he undresses, and goes in first, with a workman. Belzoni says that he went in there *himself*. {A21 N102}
+[rate=1.05] And Athanasi tells nearly the same story about a king's tomb. The way in's too small, so he undresses, and goes in first, with a workman. Belzoni says that he went in there *himself*. {A21 N102}
 > the two books, open at the two stories, and the same small gap drawn on both
 [gap=.9] So either Belzoni leaves out the smaller man every time, | or Athanasi's got one story, and he tells it *twice*. {A21 N102}
 > Salt's page. TO READ: "chance had nothing to do with the discovery". It is laid on Athanasi's book, and covers it

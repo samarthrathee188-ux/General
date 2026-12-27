@@ -85,3 +85,6 @@ Points 1 to 3 of `round-1/review.md` came back as the list in `plan.md`. Everyth
 | lesson 36 | 1:26 to 1:35 | We left the pyramid on a general remark. We leave it now on his own grievance, about people who only send money, and Salt's money arrives twenty-five seconds later |
 | lesson 5 | 17:44, line 502 | The last minute rests on one man's word, and the film had only said everything around that. Now it says so in one sentence before the name |
 | lesson 15 | 8:07, "Magnoon" | It still does not quite fit: a whispered word has to stand alone. It is spoken in one breath with the line before it |
+
+## Third fact-check (put in by the producer, word for word as `factcheck.md` gives them, 27 December 2026)
+Lines 380, 418, 425 (the three open points), 494 ("Athanasi" for "he"), the id E18 at 429, and one sentence out of the picture note at 52.
