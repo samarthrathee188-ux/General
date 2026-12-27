@@ -54,7 +54,8 @@ Not copied: ToggleOps' `youtube-script-writer`. Its terms are "for this job only
 | Topic scoring; films beating their own channel | ours | `ytscout/topics.py --score`; `ytscout/outliers.py` with `outlier-seeds.txt` |
 | The gatekeeper | ours | `studio/storygate.py`: what is done, what is missing, who is next |
 | Script checker | ours | `studio/scriptcheck.py` (format: `.claude/skills/varnish-script/format.md`) |
-| Directed voice: stress, pauses, tones | ours, needs `onnx` | `studio/scene3d/film/delivery.py`, used by `voice.py` |
+| Directed voice: stress, pauses, tones, whole passages | ours, needs `onnx` | `studio/scene3d/film/delivery.py`, used by `voice.py` |
+| The listener: which lines came out wrong | ours, needs `faster-whisper` | `studio/voicecheck.py` |
 
 ## Connectors
 

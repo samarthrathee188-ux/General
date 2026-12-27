@@ -44,3 +44,42 @@ def test_the_voice_obeys():
     assert len(heavy) > 1.15 * len(flat)
     assert abs(len(held) - len(flat) - .6 * D.RATE) < 100
     assert np.abs(held).max() <= 1 and all(b > a for (_, a), (_, b) in zip(times, times[1:]))
+
+
+class Tok:
+    """espeak's habit, in small: it runs little words together and says a lone "a" as "ay"."""
+    vocab = {c: i for i, c in enumerate(" abcdefghijklmnopqrstuvwxyz.,'")}
+    def phonemize(self, t, lang):
+        t = t.lower().strip()
+        if t.endswith(" a") or t == "a":
+            t = t[:-1] + "ay"
+        return t.replace("in the", "inthe")
+
+
+class K:
+    tokenizer = Tok()
+
+
+def test_a_mark_never_changes_how_the_small_words_are_said():
+    c, hard, waits = D.sounds(K, "it is a *ruby* | in the dirt.", {})
+    s = "".join(c)
+    assert s == "it is a ruby inthe dirt." and "ay" not in s
+    assert "".join(x for x, h in zip(c, hard) if h) == "ruby" and [s[k:] for k in waits] == [" inthe dirt."]
+
+
+def test_short_lines_are_said_together_but_never_across_a_chapter():
+    L = [("Short one.", {})] * 4 + [("A line that is quite a lot longer than the others, so that it fills the breath.", {})] * 6
+    g = D.bundles(L, {0, 2})
+    assert g[0] == [0, 1] and sorted(sum(g, [])) == list(range(10)) and all(sum(len(L[i][0]) for i in b) < 400 for b in g)
+
+
+@pytest.mark.parametrize("n", range(1, 40))
+def test_no_line_is_ever_lost_in_bundling(n):
+    L = [("He looks at the mountain and it looks back at him.", {})] * n
+    assert sum(D.bundles(L, {0, n // 2}), []) == list(range(n))
+
+
+def test_the_listener_knows_numbers_and_finds_lost_words():
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1])); import voicecheck as W
+    assert W.compare("In eighteen seventy-two, he had ten thousand dollars.", "In 1872 he had $10,000.")[1] == []
+    assert W.compare("He never got there.", "He got there.")[1] == ["never (not heard)"]

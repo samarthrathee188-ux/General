@@ -14,7 +14,7 @@ a pitch for every sound before it speaks, so we open its graph, change the plan,
 Nothing is pitch-shifted afterwards.
 """
 from __future__ import annotations
-import functools, re
+import functools, os, re
 
 RATE = 24000
 # pace, pitch in semitones, how wide the pitch moves (1 is his own), level in dB
@@ -81,7 +81,7 @@ def session(model: str):
     g.input.append(helper.make_tensor_value_info("bend", TensorProto.FLOAT, [1, None]))
     s = next(x for x in g.input if x.name == "speed"); s.type.tensor_type.shape.dim[0].Clear(); s.type.tensor_type.shape.dim[0].dim_param = "sounds"
     g.output.append(helper.make_tensor_value_info(DUR, TensorProto.FLOAT, None)); g.output.append(helper.make_tensor_value_info(F0, TensorProto.FLOAT, None))
-    o = ort.SessionOptions(); o.intra_op_num_threads = 1; o.log_severity_level = 3
+    o = ort.SessionOptions(); o.intra_op_num_threads = int(os.environ.get("VOICE_THREADS", 1)); o.log_severity_level = 3
     return ort.InferenceSession(m.SerializeToString(), o, providers=["CPUExecutionProvider"])
 
 
@@ -188,7 +188,7 @@ def bundles(lines: list[tuple[str, dict]], breaks: set[int]) -> list[list[int]]:
             out.append([]); size = 0
         out[-1].append(i); size += n
     if len(out) > 1 and sum(len(plain(lines[i][0])) for i in out[-1]) < BUNDLE[0] // 2 and out[-1][0] not in breaks and sum(len(plain(lines[i][0])) for i in out[-2] + out[-1]) < BUNDLE[1]:
-        out[-2] += out.pop()
+        last = out.pop(); out[-1] += last
     return out
 
 

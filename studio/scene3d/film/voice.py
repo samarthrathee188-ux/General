@@ -4,14 +4,17 @@ python voice.py <script.film.txt> <kokoro.onnx> <voices.bin> <outDir> [--jobs 3]
 Each line is cached by its text, so an edit re-speaks one line. Pace comes from the pauses.
 say.json beside the script holds how names sound. --first N builds only the first N chapters, for a demo.
 A line can also be performed: *stress*, | pause |, tone=close|urgent|heavy, end=up|down, rate=. See delivery.py.
+As soon as one line of a script is performed, all of it is spoken in passages of several lines, which is where this voice is
+clearest, and cleaned up for the mix. A script with no marks is spoken as it always was. Then listen: studio/voicecheck.py
 """
-import hashlib, json, re, shlex, sys
+import hashlib, json, re, shlex, subprocess, sys
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import delivery
 
 RATE, SPEED, VOICE, CUTIN = 24000, .90, "am_fenrir", .22
+TOGETHER = 1.08                 # lines said in one breath come out slower; this brings back the pace he has at .90 alone
 # How names sound, from say.json. Captions always use the script's own spelling.
 SAY = {}
 
@@ -49,9 +52,10 @@ def speak(job):
         from kokoro_onnx import Kokoro
         o = ort.SessionOptions(); o.intra_op_num_threads = 1
         _k = Kokoro.from_session(ort.InferenceSession(model, o, providers=["CPUExecutionProvider"]), voices)
-    if how is not None:
-        x, times = delivery.perform(_k, model, text, how, VOICE, SPEED, say)
-        Path(out).with_suffix(".json").write_text(json.dumps(times)); sf.write(out, x, RATE); return
+    if how is not None:                                   # text, out and how are lists here: one passage, line by line
+        for (x, times), o in zip(delivery.perform_lines(_k, model, list(zip(text, how)), VOICE, TOGETHER, say), out):
+            Path(o).with_suffix(".json").write_text(json.dumps(times)); sf.write(o, x, RATE)
+        return
     for a, b in say.items(): text = text.replace(a, b)
     a, r = _k.create(text, voice=VOICE, speed=SPEED, lang="en-us"); assert r == RATE
     e = np.where(np.abs(a) > .01)[0]
@@ -87,11 +91,25 @@ def main(script, model, voices, outdir, jobs=3, first=0):
     B = parse(script.read_text(encoding="utf-8"))
     if first: keep = list(dict.fromkeys(b["chapter"] for b in B))[:first]; B = [b for b in B if b["chapter"] in keep]
     key = lambda s: out / "lines" / (hashlib.sha1(f"{VOICE}{SPEED}{sorted(SAY.items())}{s}".encode()).hexdigest()[:16] + ".wav")
-    # an unmarked line keeps the name and the sound it always had; a marked one is filed under its words and its marks
-    how = lambda l: {k: l[k] for k in ("tone", "rate", "end") if k in l} if delivery.marked(l["said"], l) else None
-    name = lambda l: l["text"] if how(l) is None else f"{l['said']}{sorted(how(l).items())}{delivery.TONES}{delivery.STRESS}"
-    todo = {name(l): (l["text"] if how(l) is None else l["said"], model, voices, str(key(name(l))), dict(SAY), how(l)) for b in B for l in b["lines"] if l["text"] and not key(name(l)).exists()}
-    print(len(todo), "lines to speak", flush=True)
+    # a script with no marks keeps the names and the sound it always had
+    L = [l for b in B for l in b["lines"] if l["text"]]; directed = any(delivery.marked(l["said"], l) for l in L)
+    if directed:
+        breaks, n, seen = set(), 0, None
+        for b in B:
+            for l in b["lines"]:
+                if not l["text"]:
+                    breaks |= {n} if l["hold"] >= 1 else set(); continue
+                breaks |= {n} if b["chapter"] != seen else set(); seen = b["chapter"]; n += 1
+        how = [{k: l[k] for k in ("tone", "rate", "end") if k in l} for l in L]; todo = {}
+        for g in delivery.bundles([(l["said"], h) for l, h in zip(L, how)], breaks):
+            name = f"{[(L[i]['said'], sorted(how[i].items())) for i in g]}{delivery.TONES}{delivery.STRESS}{TOGETHER}"
+            for i in g: L[i]["_wav"] = str(key(f"{name}{i - g[0]}"))
+            if not all(Path(L[i]["_wav"]).exists() for i in g):
+                todo[name] = ([L[i]["said"] for i in g], model, voices, [L[i]["_wav"] for i in g], dict(SAY), [how[i] for i in g])
+    else:
+        for l in L: l["_wav"] = str(key(l["text"]))
+        todo = {l["text"]: (l["text"], model, voices, l["_wav"], dict(SAY), None) for l in L if not Path(l["_wav"]).exists()}
+    print(len(todo), "passages to speak" if directed else "lines to speak", flush=True)
     with ProcessPoolExecutor(jobs) as ex: list(ex.map(speak, todo.values()))
     t, parts, srt, words, spoken = 0.0, [], [], 0, 0.0
     def push(x):
@@ -103,19 +121,23 @@ def main(script, model, voices, outdir, jobs=3, first=0):
             l["t0"] = t
             if not l["text"]: push(z(l["hold"])); l["a"], l["b"] = l["t0"], t; l["t1"] = t; continue
             if i == 0: push(z(CUTIN))
-            x, _ = sf.read(str(key(name(l))), dtype="float32"); l["a"] = t; push(x); l["b"] = t
+            x, _ = sf.read(l["_wav"], dtype="float32"); l["a"] = t; push(x); l["b"] = t
             words += len(l["text"].split()); spoken += l["b"] - l["a"]
             c = chunks(l["text"]); w = [len(q) + 6 for q in c]; q0 = l["a"]; l["caps"] = []
             for q, v in zip(c, w):
                 q1 = q0 + (l["b"] - l["a"]) * v / sum(w); l["caps"].append([round(q0, 3), round(q1, 3), q]); q0 = q1
-            if how(l) is not None:                        # a pause or a slow word moves the caption with it
-                at, sec = zip(*json.loads(key(name(l)).with_suffix(".json").read_text())); done = 0
+            if directed:                        # a pause or a slow word moves the caption with it
+                at, sec = zip(*json.loads(Path(l["_wav"]).with_suffix(".json").read_text())); done = 0
                 for cap in l["caps"]:
                     cap[0] = round(l["a"] + float(np.interp(done, at, sec)), 3); done += len(cap[2]) + 1; cap[1] = round(l["a"] + float(np.interp(done, at, sec)), 3)
             l["caps"][-1][1] = round(l["b"] + min(.25, l["gap"] * .6), 3)
             srt += l["caps"]; push(z(l["gap"])); l["t1"] = t
         b["t1"] = t
     x = np.concatenate(parts); sf.write(str(out / "vo.wav"), x, RATE)
+    if directed:
+        subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", str(out / "vo.wav"), "-af", delivery.CLEAR, "-ar", str(RATE), "-ac", "1", str(out / "vo_clear.wav")], check=True)
+        y, _ = sf.read(str(out / "vo_clear.wav"), dtype="float32"); y = np.pad(y, (0, max(0, len(x) - len(y))))[:len(x)]; sf.write(str(out / "vo.wav"), y, RATE); (out / "vo_clear.wav").unlink()
+    for l in L: l.pop("_wav")
     json.dump({"dur": round(t, 3), "beats": B}, open(out / "timing.json", "w"), indent=0)
     st = lambda s: f"{int(s//3600):02}:{int(s%3600//60):02}:{int(s%60):02},{int(s*1000%1000):03}"
     (out / (script.name.split(".")[0] + ".srt")).write_text("\n".join(f"{i}\n{st(a)} --> {st(b)}\n{q}\n" for i, (a, b, q) in enumerate(srt, 1)), encoding="utf-8")

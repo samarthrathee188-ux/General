@@ -92,6 +92,7 @@ Working files live outside the repo, in `~/varnish/` (Windows:
 ```bash
 # 3D films. DATA holds timing.json, the voice track and the archive images
 python studio/scene3d/film/voice.py scripts/<slug>/film/<name>.film.txt <kokoro.onnx> <voices.bin> $DATA --jobs 3   # --first N: only the first N chapters
+python studio/voicecheck.py $DATA       # a speech recogniser hears every line and lists the ones that came out wrong
 node studio/scene3d/film/render.js $DATA <dir> --stills 12.5,40 --threeDir <three>
 node studio/scene3d/film/render.js $DATA probe.json --probe --rw 320 --w 320 --threeDir <three>  # one-frame snaps, no drawing
 python studio/scene3d/film/snaps.py $DATA/timing.json probe.json  # run both before the full render
@@ -128,7 +129,7 @@ python studio/scriptcheck.py scripts/<slug>/script.md
 python ytscout/scout.py channel @SomeChannel --sample 60 --dates 12
 ```
 
-Tests: `python -m pytest clipkit/tests studio/tests ytscout/tests -q` (431 tests;
+Tests: `python -m pytest clipkit/tests studio/tests ytscout/tests -q` (473 tests;
 in four parallel parts it takes two and a half minutes. `KOKORO_DIR=<voices folder>` adds the one that listens to the voice).
 
 ## Measured, not estimated
@@ -136,6 +137,9 @@ in four parallel parts it takes two and a half minutes. `KOKORO_DIR=<voices fold
 - **Kokoro `am_fenrir`, the settled narrator**: 196 words per minute while
   speaking, **160 overall** with its pauses, on the full SALTED script (2,973
   words, 18:38). The two Piper voices ran at 197.7 and 173.1.
+- **The voice is clearest in passages, not lines** (27 December 2026). Kokoro's own notes say so (VOICES.md: best at 100 to 200 sounds, weak on short
+  utterances). A script with voice marks is now spoken several lines at a time and cleaned up for the mix. The owner chose the directed voice and heard
+  glitches in it; the causes were a lone "a" read as "ay", a stray sound at a cut, and stretched consonants. All three are fixed and tested.
 - **3D film render, 1920x1080 at 24 fps, 4 cores, no GPU:** 0.97 s a
   frame per process on average (0.81-1.23), so about 2 h 20 min for 18:38 with
   three or four running, then 23 min to join. Run `--probe` and `snaps.py`
