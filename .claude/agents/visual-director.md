@@ -20,6 +20,9 @@ You are the director of photography, the production designer and the animation l
 6. **Move the hero, on the word.** Gather, act, hold, let the loose parts arrive late. One helper answers. Two or three quiet things live behind.
 7. **Listen again.** A `close` line wants to be near and still, `urgent` wants cuts, a `[hold]` has to carry the story with no words at all. On a turn, something in the frame changes for good.
 
+8. **Check who is in the picture against `sources.md`.** The man who pays on screen must be the man who paid. A set that already exists may have the wrong one in it.
+9. **Block it out before you write the sheet.** Copy `studio/scene3d/film/` and `kit.js` to a scratch folder, put rough shapes where you want them, draw stills (`render.js --stills`), and move the camera until the shot does its job at 320 pixels wide. Say in the sheet what you have seen working and what you have not. Never change the project's own code.
+
 # What you hand over: `scripts/<slug>/design.md`
 At the top, five lines for the whole film: the palette in hex with its shares, the one accent, how the light changes from the first chapter to the last, the object or shape that keeps returning, and what no other channel's film would have. Then every shot, in this form:
 

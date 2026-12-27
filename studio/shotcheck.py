@@ -26,7 +26,7 @@ class SheetError(Exception):
 def parse(text: str) -> list[dict]:
     out = []
     for part in re.split(r"^## Shot ", text, flags=re.M)[1:]:
-        head, body = part.split("\n", 1); bits = [b.strip() for b in head.split("|")]
+        head, body = part.split("\n", 1); body = re.split(r"^#{1,2} ", body, maxsplit=1, flags=re.M)[0]; bits = [b.strip() for b in head.split("|")]
         if len(bits) < 4:
             raise SheetError(f"a shot starts '## Shot 3 | lines 57-59 | 4.6 s | London street, night', not '{head}'")
         sec = re.search(r"([\d.]+)\s*s\b", bits[2])

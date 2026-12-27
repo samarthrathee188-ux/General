@@ -28,6 +28,11 @@ def test_two_shots_of_one_size_in_one_place_jump():
     assert any("will jump" in b for b in S.check(SHOT + "\n" + SHOT.replace("Shot 3", "Shot 4")))
 
 
+def test_the_rules_table_after_the_last_shot_is_not_an_object():
+    sheet = SHOT + "\n## Rules used\n\n| rule | shot | what it changed |\n|---|---|---|\n| V8 | 3 | a hand |\n"
+    assert S.check(sheet) == [] and len(S.parse(sheet)[0]["objects"]) == len(S.parse(SHOT)[0]["objects"])
+
+
 def test_every_word_says_what_it_does_and_whether_we_can():
     assert len(S.WORDS) >= 60 and {w["state"] for w in S.WORDS} == {"ready", "build", "blender", "prompt"}
     assert all(w["shows"] and w["use"] and w["how"] for w in S.WORDS) and len(S.BY) >= len(S.WORDS)

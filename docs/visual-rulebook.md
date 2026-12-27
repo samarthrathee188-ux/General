@@ -77,6 +77,13 @@ those numbers as a warning light. A foggy, quiet or black shot can fail them and
 1. Read the words and the voice marks. Write each shot's one job and where the eye goes. 2. Ask the nine questions of each object. 3. Pick words from `visual_words.json`; if a word is `build`, say what has to be written; if it is `prompt`, do not use it for code. 4. **Draw one still of the hardest shot first.**
 5. Look at it, run `framecheck.py`, name the three worst things from section 8. 6. Change **one** thing, look again, keep the better one. 7. If a fault survives two tries, find out how professionals build that thing and build it their way. 8. Check motion from three stills: start, middle, end. 9. Never grade your own work last: hand the stills to somebody who has not seen the plan.
 
-## 10. What nobody has proven
+## 10. What the first test taught us (London street, 27 December 2026)
+
+The old beat was three men standing in a road for twelve seconds. The new one is four shots: found, paid, sworn, sent. Before, after and the sheet: `docs/examples/visual-director-test/`. Built in `studio/scene3d/film/london.js`.
+**The largest gain came from what is shown, not from how it is drawn:** the money, the raised hand and the shop signs were all in the narration and none were in the picture. Look for that first.
+**People had no material.** `cast.js` never said what skin and cloth were, so every figure was dressed as rough stone. Fixed for all later films. Use `felt` for hats and anything lit from behind, `wool` for cloth at arm's length: a deep weave sparkles there.
+**Night needs more light than you think.** The first build failed `framecheck.py` on every frame and looked muddy small. After brightening, only the money shot passes on every number; the walk-off misses by a little, the fog of the first shot and the covered lamp by more. The covered lamp is meant to be dark; the first shot could still be better.
+
+## 11. What nobody has proven
 
 That any of this raises watch time on YouTube. The eye-tracking work shows where people look, not whether they stay. The learning research is about lessons. Our own retention graph will decide, once a film has enough views to have one.

@@ -16,6 +16,8 @@ export function tile(){if(T)return T;const n=512,d=new Uint8Array(n*n*4),r=rng(9
 const K={
  skin: {f:6.5,a:[.09,.05,0,0],r:[.16,.20,0,0],b:[.0005,.00016,0,0]},
  cloth:{f:5.0,a:[.20,.08,.26,0],r:[0,0,.10,0],b:[.004,0,.0032,0]},
+ wool: {f:15,a:[.10,.05,.20,0],r:[0,0,.08,0],b:[.0012,0,.0007,0]},  // cloth for the camera at arm's length
+ felt: {f:9,a:[.14,.12,0,0],r:[0,.05,0,0],b:[.0005,.00012,0,0]},   // hats, and anything lit from behind: a deep weave sparkles there
  hair: {f:4.0,a:[.20,.26,0,.40],r:[0,.20,0,0],b:[0,.0014,0,.003]},
  metal:{f:1.7,a:[.26,.05,0,.34],r:[.30,.05,0,-.45],b:[.003,.0004,0,.0022]},
  hull: {f:.42,a:[.34,.10,0,.42],r:[.20,.05,0,.10],b:[.010,.002,0,.006]},
@@ -33,5 +35,5 @@ export function detail(m,kind){const k=K[kind];if(!k||m.userData.dt)return m;m.u
    .replace("#include <normal_fragment_maps>","#include <normal_fragment_maps>\n{float h=dot(gD,uB);vec3 sx=dFdx(-vViewPosition),sy=dFdy(-vViewPosition),R1=cross(sy,normal),R2=cross(normal,sx);float dt=dot(sx,R1)*faceDirection;vec3 gg=sign(dt)*(dFdx(h)*R1+dFdy(h)*R2);normal=normalize(abs(dt)*normal-gg);}");};
  const key=m.customProgramCacheKey?.bind(m);m.customProgramCacheKey=()=>(key?key():"")+"|dt";m.needsUpdate=true;return m;}
 // after a set is built: everything that has not said what it is made of gets a sensible answer
-export function dress(scene){scene.traverse(o=>{if(!o.isMesh||o.isInstancedMesh)return;for(const m of[].concat(o.material)){if(!m?.isMeshStandardMaterial||m.userData.dt||m.userData.plain||m.emissiveMap)continue;if(m.transparent&&m.opacity<.6)continue;if(m.clearcoat>=.9&&m.roughness<.16)continue;
+export function dress(scene){scene.traverse(o=>{if(!o.isMesh||o.isInstancedMesh)return;for(const m of[].concat(o.material)){if(!m?.isMeshStandardMaterial||m.userData.dt||m.userData.plain||(m.emissiveMap&&!m.userData.kind))continue;if(m.transparent&&m.opacity<.6)continue;if(m.clearcoat>=.9&&m.roughness<.16)continue;
  detail(m,m.userData.kind||(m.map?"paper":m.metalness>=.2?"metal":"rough"));}});}

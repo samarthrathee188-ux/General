@@ -43,6 +43,8 @@ export function person(parent,name,x=0,z=0,ry=0,o={}){
   if(L.specs){const w=mat("#C99A4B",.35,.8);for(const s of[-1,1]){const q=mesh(m.head,new THREE.TorusGeometry(.021,.0025,8,24),w,.132,.004,s*.030);q.rotation.y=PI/2;const t=mesh(m.head,new THREE.CylinderGeometry(.002,.002,.11,6),w,.080,.006,s*.082);t.rotation.set(0,s*.5,PI/2);}}
   if(L.cap){const c=mat("#141C2C",.9);mesh(m.head,loft([[.055,.128,.112],[.095,.130,.114],[.10,.155,.142],[.128,.158,.146],[.142,.12,.11],[.146,0,0]],36),c);mesh(m.head,loft([[.052,0,0,.09],[.050,.055,.085,.09],[.060,.055,.085,.09],[.062,0,0,.09]],24),mat("#0C0C0E",.35));}
   if(L.blind){const b=mat("#D8CDB8",.95);mesh(m.head,loft([[-.026,.112,.098,.008],[-.022,.124,.106,.010],[.024,.130,.111,.008],[.030,.118,.104,.006]],40),b);for(const s of[-1,1]){const t=mesh(m.head,new THREE.BoxGeometry(.012,.12,.03),b,-.135,-.05,s*.018);t.rotation.set(s*.18,0,-.25);}}
+  // what he is made of: without this dress() gives a man the texture of rough stone
+  m.hatGroup.traverse(q=>{if(q.isMesh&&q.material.metalness<.2)q.material.userData.kind="felt";});m.root.traverse(q=>{const k=q.material;if(!q.isMesh||!k?.isMeshStandardMaterial||k.userData.kind)return;k.userData.kind=k===skin?"skin":k===hm?"hair":k.metalness>=.2?"metal":k.roughness<.5?undefined:"cloth";if(k.roughness<.5&&k.metalness<.2)k.userData.plain=1;});
   stand(m,0);return m;}
 // two-bone solver in the parent's frame. sgn +1 elbows, -1 knees
 function ik(root,child,L1,L2,T,pole,sgn){const Sx=root.position,d=T.clone().sub(Sx),D=clamp(d.length(),.06,L1+L2-.002),u=d.normalize(),a=(L1*L1-L2*L2+D*D)/(2*D),h=Math.sqrt(Math.max(0,L1*L1-a*a));
