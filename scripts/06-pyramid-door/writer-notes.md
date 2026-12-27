@@ -1,90 +1,106 @@
 # Writer's notes: the pyramid with no way in
 
-Never spoken. **Third draft: the small repair after the first judge,** 27 December 2026: 3,423 words. Our narrator speaks it in **18:52** (a table read of the whole script, 1,132 seconds; it was 19:56). The big turn is at 11:27, 61%. All times below are the voice's own, from that read, and "line" is the line in `script.md` unless it says otherwise. The draft that the viewers and the judge read is `drafts/2045c96a5924.md`. The answers to the first two fact-checks, 38 points and 18, are in git, `81a2792`.
+Never spoken. **Fourth draft, 27 December 2026,** made from the 25 points at the top of `plan.md`. 2,876 words. Our narrator speaks it in **16:09** (a table read of the whole script). The big turn is at 8:53, 55%. Times below are the voice's own. "Line" is the line in `script.md`; "was" is the third draft, `drafts/cd7d60da6615.md`.
 
-**To take the temple out:** the script has pairs of lines that say only `#T`, and lines that begin with `#W`. The command stands at the top of `script.md`. I ran it again after this repair: it comes to 15:28 on the checker's clock (I did not have it read aloud), its big turn is at 9:00, 58%, its signs never run three the same way, and all 18 checks and the gate pass. That was in a scratch copy of the project: beside the real script, `scriptcheck` says that it repeats this film.
+**How I heard it.** The narrator spoke all six tries below and then the whole film, and the speech recogniser wrote down what it heard. I went by the clock, by what the recogniser got wrong and by reading aloud in my head. I cannot hear the recordings themselves, so somebody with ears should play the two new chapters once: 11:51 to 15:19.
 
 ## Openings
 
+The opening stands word for word, as the plan asks. These are the five that were tried in the first draft; I read them again beside the new second minute, and the pick holds.
+
 | | The opening | Why it wins or loses |
 |---|---|---|
-| 1, a thing: a ride for sixpence. **Picked** | "Before he opened a pyramid, he used to be one. It's eighteen oh three, at a fair in London, and for sixpence, he'll carry you round the booth. There are two people on his shoulders, and one in his arms, and a tall skeleton of a man hanging on to his back. The showman calls it a pyramid." | The word from the title is in the first sentence, with a joke that needs an answer. It is daylight, a crowd and a body, which no pyramid film on the shelf has. It plants the sixpence and the thin man, and both come back in the last minute |
-| 2, the first line of Lead 1 | "They've got the stone up. The gap underneath is big enough for a man. It isn't big enough for the man who found the door. He's six foot six, he's been digging for three weeks, and one of his own workmen has just picked up the candle, got down on his stomach, and gone in ahead of him." | The strongest rival. It loses because films one and two both opened on a later moment and went back, and because it is a dark passage again. Its picture and its point are kept, at 0:21 to 0:44, where they arrive as a turn |
-| 3, a sentence somebody said | "\"An Arab then entered with a candle.\" That's seven words, and it's nearly all that Giovanni Belzoni has to say about the first man into his pyramid. He gives us the name of the man who came for coffee. He gives us the name of the clerk who found a bone. This man, he leaves out." | It spends the page that hurts at 14:09 before we like the man who wrote it. It also accuses him in the first ten seconds, and the film never does |
-| 4, a wrong belief | "You'd think that the first man into a pyramid would be the one whose name's on the wall. There's a name on the wall of this one, and a date, and it's there in a photograph. He wasn't the first man in. He wasn't even the first man in that week. He couldn't fit." | It argues before it shows, and it gives away the wall. The first line is about somebody in general, so there is nobody to follow |
-| 5, a choice | "The boat's ready, and the man he works for is waiting, up the Nile, for him and his tools. He can get on it. Or he can let it go without him, write a note about \"a little private business,\" and spend his last two hundred pounds looking for a door that nobody's ever seen." | A real choice with something to lose, but it takes three lines to say what the film is about, and nobody who clicked on a man too big for a door has met him yet |
-| 6, a place | "There's somebody on top of the Great Pyramid with a pistol. He fires it, and a long way down, by the pyramid next door, another little puff of smoke goes up. That's how Cairo finds out what Giovanni Belzoni's been doing, and all that he's got to show for it is a hole." | The funniest picture, in full sun. It makes you ask what he was up to, and not who got in before him, so it opens the wrong question |
+| 1, a thing: a ride for sixpence. **Picked** | "Before he opened a pyramid, he used to be one. It's eighteen oh three, at a fair in London, and for sixpence, he'll carry you round the booth." | The word from the title is in the first sentence, with a joke that needs an answer. Daylight, a crowd and a body. It plants the sixpence and the thin man, and both come back in the last minute |
+| 2, the first line of Lead 1 | "They've got the stone up. The gap underneath is big enough for a man. It isn't big enough for the man who found the door." | The strongest rival. Films one and two both opened on a later moment and went back. Its picture is kept, at 0:21, where it arrives as a turn |
+| 3, a sentence somebody said | "\"An Arab then entered with a candle.\" That's nearly all that Giovanni Belzoni has to say about the first man into his pyramid." | It spends the page that hurts at 11:40 before we like the man who wrote it |
+| 4, a wrong belief | "You'd think that the first man into a pyramid would be the one whose name's on the wall." | It argues before it shows, and it gives away the wall |
+| 5, a place | "There's somebody on top of the Great Pyramid with a pistol. He fires it, and a long way down, another little puff of smoke goes up." | The funniest picture. It asks what he was up to, and not who got in before him |
+
+## The hole in the sand, three ways
+
+| | How it runs | Spoken, with the line before it | Verdict |
+|---|---|---|---|
+| 1 | The plan's order. The night, the soldier goes in, the dark. **Then the captain's letter,** then Belzoni's page, then "We" | 81 s | Clear and fair. But a third man and a piece of paper stand between one man breathing in the dark and the word that rubs him out. By the time "We" comes, the dark is ten seconds old |
+| 2 | **The page first.** "We soon made the passage wider, and entered." So who's we? Then the night, then the page again | 79 s | The word comes back changed, which I liked. But the viewer has just heard "it isn't the only page like that", so nobody takes the first "we" for innocent. It tells the end of the scene in its second sentence |
+| 3. **Kept** | The night, the soldier goes in, the dark. **Then straight to the page, and "We. Nobody goes first."** The captain comes after that, as an answer: *but* he wrote it down | 81 s, and 74 after I had cut words | The jump from the dark to "We" is the one that won a viewer back, and here nothing stands in it. The captain no longer proves a thing that nobody has doubted yet. He contradicts a page. And the scene climbs: Belzoni says "we", a captain says who, the soldier says it himself |
+
+**It leaves the plan's order in that one place:** the letter moves from before the page to after it. Everything else in row 20 is there. "Two captains of the Navy" and "a soldier" are both in one sentence before anybody moves, so that neither has to be explained later.
+
+## The third man in the room, three ways
+
+| | How it runs | Spoken, with a line on either side | Verdict |
+|---|---|---|---|
+| 1 | The plan's order. Who would know? One man, and you've been in a room with him. Belzoni, the deputy, and somebody between them | 64 s | It works. But "one man says that he was there" sounds like the fourth man without a name in two minutes, and that was the complaint |
+| 2 | **Into the middle.** "Tell him, says Belzoni, that I'm one of the consul's most intimate friends." Tell *who*? | 58 s | The quickest, and the grammar does the unmasking. But it asks the ear to be lost on purpose at the exact line where the listener left last time, not knowing who was in the room. And the explanation comes between the two halves of the joke |
+| 3. **Kept** | **The film owns up.** "There's a man who says that he was there, and we've left him out, *too*." "We gave you Belzoni and the deputy, because that's how Belzoni tells it" | 64 s, before cuts | He comes in as somebody who was missing and not as somebody new. It is the big idea, done to the viewer: they sat through that scene and did not miss him. It says in advance what the doubter would have said. And it is fair to Belzoni, because now we have done it as well. The two halves of the joke stand next to each other |
+
+**One change of order.** "You've heard from him already" comes straight after the name, and Belzoni's death after that, not before. In the plan's order "him" would have been Belzoni, who had just died in the sentence before. The accused is still dead before he is accused, and his "he can't *answer*" now runs straight into the accusation.
 
 ## Passes
 
-All from this round, on the new lines only. "Before" is how the line first stood. "After" is the script.
-
 | Pass | One line before | The same line after |
 |---|---|---|
-| (a) clear | "He never mentions the break-in, and even Salt does." Belzoni had been the last man named, so "he" was Belzoni | "Athanasi never mentions the break-in, and even Salt does." |
-| (b) so what | "But there's another book about all of this, by a man that Belzoni never *names*." The four words in the middle say what the picture shows | "But there's another book, by a man that Belzoni never *names*." |
-| (c) concrete | "All that the people in those papers had done, Belzoni says, was send him the *money*." | "The people in the papers, Belzoni says, had only sent him the *money*." People, papers, money, in that order, and three words fewer |
-| (d) feeling | "He's nobody's hired *man*." It is the film saying so, and he is on Salt's money | "He won't be anybody's hired *man*." Now it is his pride, and "two servants" has something to prick |
-| (e) ear | "But Athanasi's writing eighteen years later." The recogniser heard "riding", a minute after a ride by night | "But Athanasi writes this eighteen years later" |
+| (a) clear | "His name's *Athanasi*." The last man spoken of was Belzoni | "The interpreter's called *Athanasi*." |
+| (b) so what | "He isn't the only one, either. That news sheet in Cairo had him doing it \"without companions.\"" | "Even that news sheet in Cairo had him doing it \"without companions.\"" One word does the work of a sentence |
+| (c) concrete | "Belzoni says it to him, and he's supposed to say it to the deputy." | "Belzoni talks to him, and he talks to the deputy." |
+| (d) feeling | "One of the captains has it in a letter, too." It stood between the dark and the page | "But one of those captains writes that the soldier had \"squeezed himself through the hole.\"" It stands after "We" and hits back |
+| (e) ear | "And he's done it, it says, \"without companions.\"" Two its, side by side | "And he did it, the sheet says, \"without *companions*.\"" |
 
-**Where the viewers left** was "Credit", 70 seconds of paper. It is 35 now, with one word on a contract and one letter.
+## The list, point by point
 
-## After the first judge
+| | Lines now | What was done |
+|---|---|---|
+| 1 | - | The temple, the marks, the three `#W` lines and the command at the top are out |
+| 2 | 35 to 42 | The Siberia joke, in two breaths, and it stops on the money. The line before it is now "As far as he can see, they don't mention him once" and not "he says": with it there would have been four of them in five lines |
+| 3 | 54 | "he says" |
+| 4 | 70 | "But he's supposed to be somewhere else" |
+| 5 | 85, 86 | "permission", stressed, and on the screen. In the picture there is a gap between the two men that a third could stand in |
+| 6 | 99 to 100 | One sentence, with "middle" and "looser" in it |
+| 7 | 114 to 119 | The hole first and the joke last, so that the chapter stops on "companions" and the next one begins with "They go in" |
+| 8 | 146 to 147 | One line. The chapter is called "Hello" |
+| 9 | 215 | Picture only: one man at the levers breathes to the last second, and the light still moves |
+| 10 | 240 to 245 | Nobody is named. "He says, and to him, that only leaves one thing" makes the two sentences after it his. Nothing about tipping it over (P10) |
+| 11 | 272 | Picture only |
+| 12 | 280 to 281 | "his" is "Belzoni's": the last man in the line before is the copyist |
+| 13 | 283 to 286 | "By now, other people have told Salt what that private business was." It answers "It doesn't say what the business *is*" aloud |
+| 14 | 290 to 291 | "Belzoni hasn't waited for that", and "back by the coffin", because we come from London |
+| 15 | 300 to 301 | The clerk is a clerk |
+| 16 | - | Out |
+| 17 | 317 to 333 | "The stone-cutter's" and "Belzoni's". The years are on the screen. No blame |
+| 18 | 336 to 346 | No silence after the copy. "Ahead of them *both*": the last man named is the Italian |
+| 19 | 348 | One sentence in his favour |
+| 20 | 351 to 386 | See above |
+| 21 | 388 to 413 | See above |
+| 22 | 415 to 433 | "Then there are the clothes" is new: after the sentence about credit, "the same story" had nothing to point at |
+| 23 | 435 to 442 | "Which leaves Athanasi", because "So on who had the candle" would have stood right before "So who's holding that candle?" |
+| 24 | 444 to 471 | Word for word, notes included |
+| 25 | the notes | Done. Every page we have not seen is in our lettering, and rule (4) at the top says so once for all |
 
-Points 1 to 3 of `round-1/review.md` came back as the list in `plan.md`. Everything on it is made, and points 4 to 7 as well. "Was" is the line in the draft the judge read.
+**Beside the list:** the men's two numbers, the hundred feet, the three feet of straw and the three weeks had no words on the screen. They have now. `film/say.json` has one name more, **Frediani**: the narrator said it with the weight on the first part.
 
-| Point | Was | Is | What was done |
-|---|---|---|---|
-| Plan 1, and review 5 | 54 | 53, 57 | "So look at what it takes to find something" is gone. First his complaint, over the newspaper: the people in the papers had only sent him the money. Then another place with no way in, "before the pyramid", so that nobody thinks the pyramid is lost. The first half stands before the chapter's heading, and inside the `#T` marks |
-| Review 5 | 29 | 29 | "It had happened to him" is "it was the *giant's* name that got left out" |
-| Plan 2 | 75 to 78 | 78 to 81 | No false slips. On "money" a slip goes in, and two small coins come out |
-| Plan 3 | 209 to 220 | 213, 217 | The count is out, with his question. "But Belzoni's been wrong" is "And Belzoni's been wrong": all Cairo knows, and on top of that he is wrong. A slightly longer wait before it |
-| Plan 4 | 379 to 390 | 376 to 384 | The consul, on his belly. Peace, five hundred pounds, and "while in my employ". The plain word for what he won't be called is "hired man" |
-| Plan 5 | 391 to 411 | 385 to 388 | Salt's letter only, one turn mark, and the question about the boss closes there |
-| Plan 6 | 413 to 417 | 390 to 394 | "Salt wrote his name down, and he'd *complained* about Salt." The coffee and the bone are now in "his own book", with its title page in the picture |
-| Plan 7, and review 4 | 440, 441, 448 | 417 to 422, 429 | The soldier is in the book once, "by the name he used in Egypt", and twenty-five seconds later "his real name's *Finati*". The other name is on the screen and never in the voice. Between the two, the slips are paid aloud: his own name by the dozen, and no soldier in the list |
-| Plan 8 | 472 to 480 | 452 to 456 | No silence, no grave, no "So that's the pyramid". The second book comes in the breath after the stone-cutter's name |
-| Plan 9 | 510 to 512 | 485, 486 | One sentence: Belzoni's own book has him in Cairo. Nobody else is in it |
-| Plan 10, and review 7 | 513 to 516, 522 | 487 to 492, 498 | Both deaths, once, by name. "His dead master", "his own master" and "his own master's" are all Salt |
-| Plan 11 | after 524 | 501, 502 | "And on who had the candle, Athanasi's our only witness." |
-| Review 6 | 450, 451 | 431, 432 | Belzoni's wife is out, in the voice and in the picture |
-| Better if, the list of diggers | 72, 74, 82 | 75, 77, 86 | Three men digging, then two servants and the soldier round one bowl, and then the crew, when they put out their hands for a tip |
-| Better if, the salt | 379 | 376 | "Here comes the consul, Henry Salt" |
-| Better if, the slips | 78, 441 | 81, 420 | Planted aloud and paid aloud |
-| `picture-notes.md` | 45, 75 | 45, 78, 80 | The label has no question mark, since it is in his own hand. A slip is worth two small coins. The file is deleted |
+**If it has to be shorter:** the scholars first (56), then the photograph.
 
-**Not touched:** every line under Keep in the review, word for word.
+**What the recogniser heard wrong,** 21 of 196 lines, spelling and short forms left out: **Magnoon** ("magnum"), madman ("madmen"), **Argian** ("argean"), Cephrenes, Frediani ("Freddyani", right but for the spelling), Belzoni's ("Belzonese"), "news sheet" ("new sheet"), "the second of March" ("two March"). And one that matters: **"An Arab," it says** came back as "an Arabic says". Spoken with fewer lines round it, the same words came through. I put a short wait after "Arab", and the wave shows a quarter of a second of silence there, so I think that it is the machine and not the voice. Somebody should listen to 11:37 all the same.
 
-**Where I chose for myself**
-- **"Credit" for the plan's "honours"** (488). It is the word that Salt used of the architect at 1:19, and Salt himself is against Athanasi thirty seconds later.
-- **The boat's crew say what they are owed for when they ask for the tip** (86), and no longer in the list. That the gentlemen did not dig alone is said 25 seconds later than before.
-- **Finati and Athanasi have only their surnames in the voice.** All three Giovannis have their first names on the screen.
+**Length.** 16:09 is 22 seconds over the plan's 15:47. Fourteen of them are in the third man and the case: the room, the clothes and both claims with their "he says". Nothing before the wall grew by more than three.
 
-**If it has to be shorter:** `plan.md`, section 4, has the order: the scholars, then the five hundred pounds. The pace is 949 letters a minute, and 950 is the most the checker lets through, so make room by cutting words and never by speaking faster.
-
-**For `say.json`, when the voice is made.** The recogniser took 197 of 222 lines word for word. **Finati** came out as "fine naughty" and **Argian** as "Arjun", and both are names that the film has been waiting for. Then Magnoon ("magnum"), piastre ("piester"), Forbin, Pieri, Cephrenes. All the new lines came through but for "Henry Salt, who was never told", heard as "is", and the name Finati.
-
-**Rows I would still like**
-- One with an id for the title page of Finati's book, "native of Ferrara; who, under the assumed name of Mahomet". It stands in `sources.md` above the table (line 363) and has no number, and "his real name" at 429 rests on it. The line cites E1, E11 and E17.
+**A row I would like:** the title page of Athanasi's book. It stands in the heading of part A of `sources.md` and has no number, and "he's got a book of his own" (410) leans on A17 for it.
 
 ## Rules used
 
 | skill or rule | where | what it changed |
 |---|---|---|
-| viral-hooks | 0:40, line 29 | Its CONFUSION test: "it had happened to *him*" made two of three viewers go back and look for "it". The line now says what was done, and to whom |
-| spoken-script | 13:51, line 392 | "The man he'd complained about has written his name down" kept its point for whoever could sort out three men. "Salt wrote his name down, and he'd *complained* about Salt" can be said in one breath and understood in it |
-| copy-editing | 13:16 to 13:51 | The so-what sweep asked of each paper what it forces. The auspices, the boss and the backer, the coffin and the statue forced nothing, and "He won't be anybody's hired *man*" does the work of all of them |
-| line-editor | lines 53, 86, 418, 422, 456, 502 | Reading my own new lines for habits, I found one: a clause that repeats the picture. "Who've been digging for pay", "that he used", "in it", "about all of this" and "that we've got" went, and with them nearly four seconds |
-| ai-slop-detector | 13:30, line 380 | Pattern S-07, the colon reveal, stood in my first try: "there's one thing that he won't have in writing", and then the thing. Now he simply won't let Salt write it down |
-| rule 10 | 2:42, line 86 | The crew stood last in a list of seven, wanting pay. Now they hold out their hands while the door is still shut, so when the swords come, thirteen seconds later, it can go either way |
-| rule 14 | 15:49 to 15:54 | A grave, two silences and a closing sentence made the listener reach for the phone. The stone-cutter's name now runs straight into the second book, and the film ends once |
-| rule 17 | lines 488 to 502 | "His dead master", "his own master" and "his own master's" were one man whom nobody had said was dead. He is Salt now, all three times, and dead once |
-| rule 18 | line 81 | The slips ended on "false", a question that nobody can answer. The line now stops on "*money*", which the picture pays at that moment |
-| lesson 34 | 7:30, 13:51 and 16:58 | The count was in three places and followed in none. He is gone from all three, and what he proved is one sentence from Belzoni's own book |
-| lesson 35 | 14:47, line 420 | The slip only lay on the page, for the eye. The voice now says that he had handed out his own name by the dozen, just before the list with no soldier in it |
-| lesson 36 | 1:26 to 1:35 | We left the pyramid on a general remark. We leave it now on his own grievance, about people who only send money, and Salt's money arrives twenty-five seconds later |
-| lesson 5 | 17:44, line 502 | The last minute rests on one man's word, and the film had only said everything around that. Now it says so in one sentence before the name |
-| lesson 15 | 8:07, "Magnoon" | It still does not quite fit: a whispered word has to stand alone. It is spoken in one breath with the line before it |
-
-## Third fact-check (put in by the producer, word for word as `factcheck.md` gives them, 27 December 2026)
-Lines 380, 418, 425 (the three open points), 494 ("Athanasi" for "he"), the id E18 at 429, and one sentence out of the picture note at 52.
+| viral-hooks | 13:07, "and we've left him out, *too*" | Its contrast test asks for what they believe against what is so. "One man says that he was there" had only the second half. Now they have to give up something they believed for ten minutes, that there were two men in that room |
+| spoken-script | "And he did it, the sheet says" | The breath test. "And he's done it, it says" could be read and could not be said. The source is a word now, "the sheet", in the place of the second "it" |
+| copy-editing | 11:21 to 11:50 | The so-what sweep: "He isn't the only one, either" said what the next sentence shows. It went, and "even" does its work |
+| line-editor | stressed words, 0:46 to 15:19 | A habit of my own: I had a stressed word in almost every new line, 47% of the film, so none of them stood out. Fifteen are gone, and "too", "between" and "friends" are left where the turn is |
+| ai-slop-detector | "He's got a soldier with him" | R-05, the list dump. The crew had sticks, swords, daggers and pistols, and five kinds of men dug. Now there are swords and "two old rusty *pistols*", a soldier and two captains |
+| rule 10 | "They say that they've had half of what they've earned" | In my shortest version the crew only came with swords, and they were villains. With this line back in, the shouting can go either way, and the soldier goes in past people who have a case |
+| rule 17 | 13:07 to 15:18 | "Him" had been three men in one minute. In the new scene there are three men and each is called by his work until the joke is over: Belzoni, the deputy, the interpreter |
+| rule 18 | lines 40 and 42, Siberia | It ended on "it", and the money stood in the middle of the sentence. The money now has a sentence to itself, and Salt, who is paying, comes straight after it |
+| lesson 37 | "in *behind* Belzoni", "them both", "the clothes" | After every cut I read the next line again. Six of them had begun to point at the wrong man or the wrong thing, and these three were the worst |
+| lesson 40 | line 215, the note for the eight seconds | The note said "and then not even that", which was a frozen picture with no sound. Now one man breathes and the light goes on getting smaller |
+| lesson 39 | 12:54 and 13:46, the soldier and the interpreter | Finati is on the screen only. I also took "the front of his own book" away from Athanasi, since the soldier has just had it, and two men with the same sentence are one man to the ear |
+| lesson 36 | "But it isn't the only page like that" | The sand came with a heading and a hill before. Now that one sentence says why we go, and the scene starts in the next breath |
+| lesson 35 | "what that private business was" | The answer to the letter was going to be only in the picture. It is said aloud now, in the words the letter used |
+| lesson 5 | 15:14 to 15:19 | It is not touched. What leads up to it stops on the word "witness", and the first question of the film follows with nothing in between |
