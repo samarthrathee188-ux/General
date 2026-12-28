@@ -45,7 +45,7 @@ async function sunk(D){await room(D,{...K0,west:null,pulled:0});const C=coffin(D
  const pose=t=>{let p;if(t<461.40)p=go(t);else{const h=hip(t),k=kn(t),x=from[0]-h;p=stand(x,from[1],-PI/2,{bend:.05+.42*k+.68*io((t-463.7)/1.0)});p.pel[1]=lerp(1.05,.56,k);p.rot[1]=lerp(.02,.30,k);p.aL=[from[0]-2.62+.10*k*0,.09,from[1]+.105];p.aR=[from[0]-hang(t),hy(t),from[1]-.105];p.kR=[-1,.25,-.18];p.kL=[-1,-.2,.15];p.tR=[-1,-.10+.25*io((t-HA+.3)/.3)*(1-io((t-HA-.5)/.4)),-.1];p.tL=[-1,-.1,.1];
    // left knee to the floor
    const kk=k;p.aL=[lerp(p.aL[0],p.aL[0]+.42,kk),lerp(.09,.13,kk),p.aL[2]];p.tL=[-1,lerp(-.1,-1.4,kk),.1];p.kL=[-1,lerp(-.2,-.9,kk),.15];}
-  const c=c0(t,p),a=palm(t),w=wipe(t);gripBar(BZ,p,{L:[[c[0],c[1]+.01,c[2]],[0,-1,0]]},1.13,.020);if(t>463.4){const r0=p.wR,tp=[X1+.050-.02*w,.046,-.56-.26*w];p.wR=r0.map((v,i)=>lerp(v,tp[i],a)+(i===1?.10*Math.sin(PI*a):0));p.dR=[lerp(-.3,-1,a),lerp(-1,-.12,a),lerp(0,-.35,a)];p.bR=[lerp(0,-.12,a),lerp(.2,1,a),lerp(-1,0,a)];p.eR=[.7,.2,-.8];}
+  const c=c0(t,p),a=palm(t),w=wipe(t);gripBar(BZ,p,{L:[[c[0],c[1]+.01,c[2]],[0,-1,0]]},1.13,.020);if(t>463.4){const r0=p.wR,tp=[X1+.050-.02*w,.046,-.56-.26*w];p.wR=r0.map((v,i)=>lerp(v,tp[i],a)+(i===1?.10*Math.sin(PI*a):0));const m=io((t-463.4)/.7),L_=(u,v,k)=>u.map((q,i)=>lerp(q,v[i],k));p.dR=L_(p.dR,[-1,-.12,-.35],a);p.bR=L_(p.bR,[-.12,1,0],a);p.eR=L_(p.eR,[.7,.2,-.8],m);}
   p.hd=lookAt(BZ,p,[-1,lerp(-.25,-1.05,io((t-HA+.1)/.5)),.02+.12*kn(t)]);p.br=.006*Math.sin(t*2);return p;};
  const B=belzoni(D,solve(BZ,pose(462.9)),{cell:.0095,head:{cell:.0034,beard:{n:3600}}}),c=bundle(D,4,{I:1.8,decay:1.25,d:14,map:1024});const amb=new THREE.PointLight("#FFD9B0",.10,16,.9);amb.position.set(8,2.5,1);D.add(amb);
  // the line of light: brighter grains along three sides
