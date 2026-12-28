@@ -21,7 +21,7 @@ The rough stills had dolls because a person was forty separate pieces, and every
 - `palm.js`: the hand. Bones, pads, tendons, nails, the three lines of the palm, and poses that blend: `flat`, `rest`, `offer`, `grip`, `fist`.
 - `face1818.js`: six skulls, thin lids that move by themselves, brows, beards and moustaches of single hairs, the turban.
 - `folk1818.js`: cloth with folds that run along a pull or across a crush, bare arms, caps, hair, the candle and its flame, and how to set a head or a hand on a body.
-- `slab6.js`, `gapA.js`, `argA.js`, `fairA.js`, `coinA.js`: the five stills. `surface.js` has two new kinds, `granite` and `lime`. `t_hand.js`, `t_head.js`, `t_body.js`, `t_carry.js`: the tests and the stopwatch. `mk.py` and `st.sh` draw them from a copy of `studio/scene3d/`; the set names go into `MOD` in the copy's `film.js`.
+- `slab6.js`, `gapA.js`, `argB.js`, `fairB.js`, `coinB.js`: the stills that count. (`argA.js`, `fairA.js`, `coinA.js` are the tries before; do not build from them.) `tri.py` lays the real pyramid's outline over a still and measures. `surface.js` has two new kinds, `granite` and `lime`. `t_hand.js`, `t_head.js`, `t_body.js`, `t_carry.js`: the tests and the stopwatch. `mk.py` and `st.sh` draw them from a copy of `studio/scene3d/`; the set names go into `MOD` in the copy's `film.js`.
 
 **What a frame costs, measured** on 28 December 2026 on this machine, picture 1,600 wide inside, second and later frames. Four drawings at the same time cost the same per frame as one alone (tried with Argian: 1.36 to 1.41 s), so these are the numbers for the film.
 
@@ -40,27 +40,29 @@ The last two columns are added up from the parts in the next table.
 | a long robe | 1.33 s (5.5 mm) | .44 s (9 mm) | .18 s (14 mm) |
 | turban 2.0 s, once; 7,000 hairs of beard .03 s; both pairs of lids .003 s | | | |
 
-**So a surface may not be found again on every frame** where a body moves: with two people that is 4 s a frame against a limit of 1.5. **Find it once and carry it by its bones.** I tried that with the hand (`film/rough/hands-second-try.jpg`: upper row found again in each pose, lower row found once, half closed, and carried to the same five poses): it takes **.004 s instead of .48** and shows no seam. The knuckles of the full fist go a little square, so a fist gets its own surface. A whole robe, found once with the arms half raised and carried by nine bones to three other poses, takes .007 s and does not tear at the shoulder (`film/rough/robe-carried-first-try.jpg`: red found again, blue carried). **So a frame of the film should cost about .92 s with one person, 1.05 with two and 1.6 with five**: that is the drawing plus the carrying, worked out, not yet drawn as a film. Not tried: a man lying down, a man getting up. The five stills cost, a frame: coin 1.06 s, Argian 1.36, five men 1.49, `gapin` 1.66, `gap` 1.78 (2.13 while a light moves, because every shadow is then drawn again). The two gap pictures are over the limit of 1.5 s: draw the shadows of the resting lamp only once, and take the coat at 9 mm instead of 6.
+**So a surface may not be found again on every frame** where a body moves: with two people that is 4 s a frame against a limit of 1.5. **Find it once and carry it by its bones.** I tried that with the hand (`film/rough/hands-second-try.jpg`: upper row found again in each pose, lower row found once, half closed, and carried to the same five poses): it takes **.004 s instead of .48** and shows no seam. The knuckles of the full fist go a little square, so a fist gets its own surface. A whole robe, found once with the arms half raised and carried by nine bones to three other poses, takes .007 s and does not tear at the shoulder (`film/rough/robe-carried-first-try.jpg`: red found again, blue carried). **So a frame of the film should cost about .92 s with one person, 1.05 with two and 1.6 with five**: that is the drawing plus the carrying, worked out, not yet drawn as a film. Not tried: a man lying down, a man getting up. The stills cost, a frame: pyramid on the cut .54 s, coin 1.05, fair seated 1.41, fair dark 1.48, Argian close 1.62, `gapin` 1.66, `gap` 1.78 (2.13 while a light moves, because every shadow is then drawn again). The crowd in `fair` moves as whole shapes, so its getting up costs nothing more. The two gap pictures and Argian are over the limit of 1.5 s: draw the shadows of the resting lamp only once, and take the coat at 9 mm instead of 6.
 
 **Rules for using them.** (a) Find a surface once for each pose family, in the middle of the movement, and carry it at most 45 degrees at a joint; past that, change to the next one on a cut or behind another object. Lids and hair move by themselves and cost .003 and .03 s. **Not solved: a mouth that talks.** Jaw and lips are part of the one skin, so either the head is found again (.6 s at medium) or it gets a jaw bone; try that first at 166 to 168 and 151. (b) Cell size follows the picture: a hand that fills the frame 1.4 mm, a face at medium 2 mm, a body at full size 6 to 8 mm, a man in a line 14 mm and never again after the first frame. (c) What is touched pushes back: give the coin, the stone, the floor to the hand as a carving shape (`cut`), so that flesh goes flat against it. (d) The bump of the skin hangs on the bone and not on the room, or it swims.
 
 ### 2. The six faces and the hand: what has to be made new
 
-Drawn: `film/rough/six-heads-second-try.jpg`, in front, from the side and from behind. Six skulls, six noses, six mouths, and six shapes on the head, so that nobody has to look for a face to know a man.
+Drawn: `film/rough/six-heads-third-try.jpg`, in front, from the side and from behind. Six men with ordinary faces, told apart by age, beard, build, what is on the head, and what they do. The first two sheets made them different by pushing noses and jaws; that was wrong, and the numbers are pulled back towards life.
 
 | who | how you know him from behind and at phone size | skull and face, as built (`FACE` in `face1818.js`) | what the builder still has to make |
 |---|---|---|---|
-| **Belzoni** | the widest shoulders, a pale turban .33 m wide, a beard that shows on both sides of the neck | broad skull 1.04, long straight nose 1.12, lids that cover a third of the iris (.46), moustache turned out at the ends, beard to the chest | the beard in locks and not in single threads; the band on the turban; wide eyes for line 114 (lid .95); jaw and beard moving together at 166 |
-| **Salt** | narrow, a white collar up to the ears, brown hair combed forward | high narrow skull 1.07, fine nose .78 wide, thin lips, fair | **the hair: it has a bald patch above the forehead** and needs to grow from one map of the scalp; the collar with two points |
-| **the deputy** | a wide triangle, the biggest turban (.37 m), a grey beard cut square | skull 1.12 wide, jaw 1.42, nose 1.42 wide, lids nearly shut (.40), heavy cheeks | the sitting robe in one piece with the bench; a thumb and a string of beads |
-| **Athanasi** | small, a red felt cap, ears that stand out | short round skull .90, small chin .74, short nose turned up, wide quick eyes, small moustache, corners of the mouth up | the left brow alone up 3 mm (168); the bare back of 163 and 175 with shoulder blades that slide |
-| **Finati** | lean, a tall narrow red turban, a hooked nose from the side | long face 1.12, thin hooked nose with a hump, hollow cheeks, grey stubble and moustache | the scar through one brow; the turn of 159 and 160 with eyes, head and shoulders one after another |
-| **Argian** | a long thin neck, a white skullcap low on a long skull | skull 1.10 long and .90 wide, high cheekbones, broad flat nose 1.34, full mouth, a tuft on the chin only, skin #6A4632 | the unfolding of 193 on carried bones; his eyes calm: in the still they are still a little too wide |
+| **Belzoni** | the widest shoulders, a pale turban .33 m wide, a beard that shows on both sides of the neck | broad, a long straight nose 1.09, lids that cover a third of the iris (.50), moustache turned out at the ends, beard to the chest | the beard in locks and not in single threads; the band on the turban; wide eyes for line 114 (lid .95); jaw and beard moving together at 166 |
+| **Salt** | narrow, a white collar up to the ears, brown hair combed forward | fine-boned, fair, thin lips .72, about forty | the bald patch is gone: hair now grows from one map of the scalp (`scalp`); the collar with two points |
+| **the deputy** | a wide triangle, the biggest turban (.37 m), a full grey beard | heavy, sixty, a clever tired face, lids half down (.50) | the sitting robe in one piece with the bench; a thumb and a string of beads |
+| **Athanasi** | small, a red felt cap, black hair in the neck | young, round, quick eyes, a small moustache, corners of the mouth up | the left brow alone up 3 mm (168); the bare back of 163 and 175 with shoulder blades that slide |
+| **Finati** | lean, a red turban, wound high | an older man, lean, a small bridge on the nose, crow's feet, grey stubble and moustache | the scar through one brow; the turn of 159 and 160 with eyes, head and shoulders one after another |
+| **Argian** | very tall and thin: long forearms, collarbones, a cotton cap, always folded | about thirty, an ordinary good face, a beard of a few days, tired and thinking; all numbers between .92 and 1.06 | getting up on carried bones; the light climbing up him; a mouth that talks at 194 |
 | **the hand** | Belzoni's: a scar at the base of the thumb, 1.17 times an ordinary hand; Argian's: thinner by 15 percent, long | one skin; five poses; nails, tendons, veins, the three lines of the palm, which now lie on the skin and no longer break off in a hole; the wrist bone is a rise and not a ball | the pinch for the straw (82) and for the pen (117); the scar; dirt under the nails; what is held pushes the flesh in (`cut`) |
 
 Everybody else at the fair, at the heap and in the sand is grown the same way from other numbers, 5 to 14 mm coarse, and has no eyes in the light.
 
-### 3. Ten things that hold for every shot
+### 3. Eleven things that hold for every shot
+
+**0. The law of this film: nobody is drawn as a type** (V16). It holds for every people and every small part: Argian, the deputy, the diggers, the children, the crew who shout at 742, the Italian, the English officer, the crowd at the fair. Proportions from life; calm eyes with the lids at rest; an ordinary nose and mouth. What is special about a man is in his body, his hands, his clothes and what he does, and **never in a feature made bigger**. In `FACE` no number for a nose, a mouth, a jaw or a cheek goes below .7 or above 1.2. Nobody is lit from below, unless the light really lies on the floor, and then not in close-up. The question before any face goes into the film: would his grandchildren hang this picture on the wall?
 
 1. **Candlelight is #FFCE9A, not amber.** Flame core #FFE2B0 times 4, edge #FFB45E. One flame has one shadow light. Flicker: intensity times 1 +.05 sin(9t) +.03 sin(23t), position still, unless somebody carries it: a flame that shifts by itself makes every shadow be drawn again, .1 to .35 s a frame.
 2. **Granite is not `rough`.** `kind:"rough"` makes it glitter like foil. It needs its own surface: roughness .22, clearcoat .3, flecks in the colour and none in the height.
@@ -76,14 +78,14 @@ Everybody else at the fair, at the heap and in the sand is grown the same way fr
 # The giant, 0.0 to 46.2
 
 ## Shot 1 | line 1 | 3.2 s | the fair, a packed booth
-Set: `fair`, cam=crowd (tried: blocking and the light)
+Set: `fair`, cam=crowd (tried: `film/rough/five-men-third-try-lit.jpg` has the place, the light and the crowd in its seats)
 Says: "used to be one"
 Reads: in a packed fairground tent an enormous man in a feathered cap gets up from a small chair, and goes on getting up until his feathers touch the canvas
 Hits: the chair is far too small for him, the feathers bend against the roof on "be" 2.2, and a row of heads in front tips back
 Job: he is the biggest thing anybody here has seen, and we find it out with them
 Eye: the white feathers, middle of the frame, rising
 Size: full, from the second row
-Camera: fov 32, .95 m high, 6.2 m from him; still for .4 s, then tilts up 9 degrees half a second behind him and is late on purpose
+Camera: fov 32, .75 m high, 8 m from him, the place of shot 4; still for .4 s, then tilts up 9 degrees half a second behind him and is late on purpose
 Sound: a chair creaking under a big weight; a crowd without words; one coin in a tin; the creak stops when he is up
 Light: the sun, outside, behind the canvas, a little left of him: the whole wall glows. No light on his face
 Air: dust and pipe smoke, thin, in the glow; .05 m a second to the right
@@ -95,11 +97,11 @@ Type: LONDON, 1803 on the plate at 3.4, so that it falls into shot 2
 |---|---|---|---|---|---|---|
 | the giant | HERO, "he used to be one" | 1.99 m; belted robe of worn plum velvet #4A2C3A, sheen .5; cap #7A2C2A with three white ostrich feathers .30 m long; roughness .9 | elbows rubbed pale; a costume that many shows have sweated in | sun from behind through canvas: a bright edge all round, his front dark | gathers forward .3 s, rises in 1.7 s with hands on his knees, feathers bend .15 s after his head stops | silhouette, rim light, sheen, anticipation, follow-through |
 | the chair | the ruler: a chair everybody knows | turned ash wood #6B4A2E, seat .43 m high, roughness .6; build, physics: one damped swing about its back feet | one rung replaced with a paler stick | glow from behind, its legs draw thin black lines | rocks back 4 degrees and settles in .5 s when he leaves it | silhouette, contact shadows, physics |
-| nine heads and bonnets | we sit among them; they tell us how high to look | black felt, straw and wool, roughness 1, each .25 m; no two the same | bonnet ribbons creased, a hat with a dent | none: black against the canvas | tip back one after another, .1 s apart, from 1.4 | silhouette, depth of field, procedural instancing |
+| the crowd in its seats | we sit among them; they tell us how high to look | black felt, straw and wool, roughness 1, each .25 m; sixty of them, no two the same: they sit now, and in shot 4 they stand up | bonnet ribbons creased, a hat with a dent | none: black against the canvas | tip back one after another, .1 s apart, from 1.4 | silhouette, depth of field, procedural instancing |
 | the canvas | "a booth": the light of the place | sailcloth #E3D3AE, .6 m strips with a double seam, roughness 1, 14 by 8 m | patched twice, brown tide line of old rain | sun through it; shadows of two people walking outside | breathes 3 cm in and out over 4 s | ambient motion, volumetric light, forward scattering |
 
 ## Shot 2 | line 2 | 5.4 s | the palm, at the fair
-Set: `palm`, cam=palm (tried); the same camera comes back at 38, 39 and 189
+Set: `palm`, cam=palm (tried: `film/rough/coin-second-try.jpg`); the same camera comes back at 38, 39 and 189
 Says: "for sixpence"
 Reads: somebody lays one small silver coin, a sixpence with a king's head, in an enormous open hand, and the hand closes on it
 Hits: on "sixpence" 5.8 the silver sixpence is there, no bigger on that palm than a button; on "carry" 6.8 the fingers shut and he is hired
@@ -116,9 +118,9 @@ Type: LONDON, 1803 until 6.4
 
 | object | why | made of | used by | light on it | moves | words |
 |---|---|---|---|---|---|---|
-| the silver sixpence | HERO, "for sixpence" | silver, 19 mm across, 1 mm thick, metalness .4 and a clear coat (tried: with metalness 1 it mirrors the dark tent and turns black), roughness .32, a man's head in low relief, no letters | worn: the high spots of the head are the smoothest | canvas glow runs over it as it tips | comes from the right, **below the caption**, in a woman's fingers, touches at 5.80, tips over in .2 s and lies flat; slides 3 mm as the palm cups | metalness, clearcoat, bump mapping, contact shadows |
+| the silver sixpence | HERO, "for sixpence" | silver, 19 mm across, 1 mm thick, metalness 1, roughness .20, with **a small bright picture of its own to mirror**: a white card above left of the camera (tried: mirroring the dark tent it turned black, and without metal it turned grey), a man's head in low relief, no letters | worn: the high spots of the head are the smoothest | canvas glow runs over it as it tips | comes from the right, **below the caption**, in a woman's fingers, touches at 5.80, tips over in .2 s and lies flat; slides 3 mm as the palm cups | metalness, clearcoat, bump mapping, contact shadows |
 | his right palm | "a very big hand"; it returns eleven times | one skin, .23 m from wrist to fingertip, #C98F6B, palm #D9A98A, roughness .5; build, subsurface scattering: done in `clay.js`, light wraps red round the shadow edge | rope-hardened pads, a white scar 14 mm long at the base of the thumb: **his mark, so that we know this hand every time** | soft from the upper left, warm red in the shadow edge | gives 5 mm under the coin; fingers close from the little one to the first, .06 s apart, 6.7 to 7.2 | subsurface scattering, bump mapping, follow-through |
-| her hand | somebody ordinary pays, and she is the ruler: half his size | one skin, .165 m, sleeve of striped cotton #8A6E78, roughness .9 | ink or fruit on one fingertip | canvas glow, from the upper left | arrives .5 s before the word, goes away in .6 s | depth of field, ease out |
+| her hand | somebody ordinary pays, and she is the ruler: half his size | one skin, .165 m, sleeve of striped cotton #8A6E78, roughness .9 | ink or fruit on one fingertip | canvas glow, from the upper left | comes in from the right at the height of his fingertips, below the caption, .5 s before the word; goes away in .6 s | depth of field, ease out |
 | the stage boards | something under the hand | pine #7A5E40, .15 m wide, roughness .8 | hobnail dents, sawdust in the joints | glow from the left, his shadow across | still, because only the coin may move | bump mapping, contact shadows |
 
 ## Shot 3 | line 3 | 6.3 s | the fair, the climb
@@ -144,25 +146,27 @@ Still: his feet, because they never step: that is his strength
 | the giant's knees | they take the weight: the whole cost of the trick | white breeches #D8CFBC, roughness .9, calves .44 m round | knees grey from kneeling | from the left | 2 cm down in .15 s and back in .35 s at each landing | weight, anticipation, contact shadows |
 
 ## Shot 4 | line 4 | 2.5 s | the fair, from the front
-Set: `fair`, cam=dark (tried)
+Set: `fair`, cam=dark (tried: `film/rough/five-men-third-try-dark.jpg`; with the real outline over it: `five-men-third-try-with-the-real-outline.jpg`)
 Says: "calls it a pyramid"
-Reads: five men piled on top of one another turn into one black triangle with a bright edge
-Hits: on "pyramid" 16.0 the sun comes out behind the canvas and five people become one black shape: the men are gone and a pyramid stands there
-Job: the word becomes the thing, and the point of the triangle is ready for the cut
-Eye: the thin man's head, x 960 y 190, then down both sides
+Reads: the audience jumps to its feet in front of the pile of men, the tent wall lights up behind them, and all of them together, men, heads and hats, are one great black pyramid
+Hits: on "pyramid" 16.0 the sun comes out behind the canvas and the crowd is on its feet: sixty people and five men become one black shape with a wide base, and there it stands
+Job: the word becomes the thing, and its outline is the outline of the real one in the next shot
+Eye: the thin man's head, x 960 y 190, then down both sides, hat by hat, like steps
 Size: wide, low, dead centre
-Camera: fov 32, .75 m high, 6.2 m away, looking at 1.66 m (tried: the head stands at y 150 of 1080; 3 cm lower brings it to 190); does not move at all, so that the cut fits
-Sound: the showman's stick on a board at 14.9; a big laugh that starts at 16.3 and is cut off in the middle at 17.3
-Light: canvas goes from .8 to 1.7 of its colour in .35 s from 15.9; everything in front falls to black but for a rim of light 6 px wide
+Camera: fov 32, .75 m high, 8 m away, looking at 1.49 m; does not move at all, so that the cut fits
+Sound: the showman's stick on a board at 14.9; benches, sixty people getting up, 15.0 to 15.8; a big laugh that starts at 16.3 and is cut off in the middle at 17.3
+Light: canvas goes from .7 to 1.0 of its colour, and the sun's disc comes up in it, in .35 s from 15.9; everything in front falls to black but for a thin edge on heads and hats
 Air: smoke lit from behind, so that the edge is soft and not cut out
-Lens: ap 1, focus on them; bloom .3 th 1.1
-Still: all five hold their breath for 1.2 s, because the shape has to be read; only the feathers and one foot move
+Lens: ap 1.6, focus on them; bloom .4 th 1.05
+Still: all of them hold for 1.0 s, 16.3 to 17.3, because the shape has to be read; only two hats and one foot move
 
 | object | why | made of | used by | light on it | moves | words |
 |---|---|---|---|---|---|---|
-| the five men | HERO, "a pyramid" | bodies in cloth, 3.0 m high together, base 1.6 m, roughness .95; the thin man sits highest, with a leg over a shoulder of each of the two {T2}: that makes the point of the triangle | the same coats as in shot 3 | sun from behind only; **an edge round every body**, or they become a hill | breathing 4 mm; one boot swings 3 degrees over 1.1 s | silhouette, rim light, light change, forward scattering |
-| the crowd | finishes the lower corners of the triangle: five bodies alone are a tower | twenty-six black heads and hats, .25 m, rising to the middle by 14 cm a head | bonnets, one child on a neck | none, black against the glow | the outer ones lean in 5 cm in .5 s on "calls" | procedural instancing, silhouette, parallax |
-| the canvas | the light that makes the joke | sailcloth #E3D3AE, seams .6 m apart, roughness 1 | patched twice, rained on | the sun itself, a soft disc 1.2 m wide behind the thin man | brightens in .35 s | light change, volumetric light, emissive bloom |
+| the pyramid of men and hats | HERO, "a pyramid" | the pile, 3.0 m high, and the crowd on its slope: point at x 960, y 190, sides 1.243 down for 1 across, as the real one is from 1,650 m; roughness .95 | the same coats as in shot 3 | sun from behind only; an edge on every hat | the shape closes from the outside inwards, 15.0 to 15.8, .05 s from head to head, and stands | silhouette, rim light, light change, forward scattering |
+| the crowd | it finishes the shape: five bodies alone are a tower | sixty heads, four rows a side; the inner ones stand (tops 1.7 m), the outer ones kneel on benches or sit; caps, top hats, bonnets, hair, ears, collars; .25 m each | they have paid sixpence too | none, black against the glow | each has a seat and a place on the slope in the code; goes up in .5 s with a small overshoot of 2 cm | procedural instancing, silhouette, anticipation, follow-through |
+| the canvas | the light that makes the joke | sailcloth #E3D3AE, seams .6 m apart, roughness 1; three soft shadows of people outside | patched, rained on | the sun itself, a soft disc 1.2 m wide behind the thin man | brightens in .35 s | light change, volumetric light, emissive bloom |
+
+**Measured on the still:** the edge of the dark shape is off the real pyramid's outline by .8 percent of the frame's width on average, 1.6 at the 90th percentile, 2.5 at worst (`film/new/tri.py`); 16 percent of the triangle is still light, mostly the two slits beside the giant's legs. The second try was off by 4.4, 9.6 and 18.1 percent.
 
 ## Shot 5 | line 5 | 4.3 s | Giza, 1818
 Set: `giza`, cam=match (new)
@@ -172,10 +176,10 @@ Hits: on the cut 17.3 the men have turned to stone, and he, who filled a tent, i
 Job: from the biggest man in the room to the smallest thing in the picture, in one cut
 Eye: the point of the pyramid where his head was, then down to the one thing that moves
 Size: vast
-Camera: fov 32, 1.7 m high, 420 m away; still for .6 s, then sinks in 2 percent; the point at x 960 y 190, the sides at 53 degrees, as in shot 4
+Camera: **a long lens**, fov 8, 1.7 m high, 1,650 m away; still for .6 s, then sinks in 2 percent; the point at x 960 y 190, the sides 1.243 down for 1 across, as in shot 4. From 420 m with fov 32 the base is too wide and the cut does not fit (blocked out: `film/rough/pyramid-on-the-cut-first-try.jpg`; stone, sand and sky are not finished there)
 Sound: dead stop at 17.3; .3 s of nothing; then wind over sand and, far away, one kite
 Light: one winter sun, high, from the left and a little behind us; sky #B9C4C9 as bright as the canvas was
-Air: thin haze #C9CCC4, density .0014, so the point is paler than the foot; a thread of dust at the foot
+Air: thin haze #C9CCC4, so the point is paler than the foot; a thread of dust at the foot
 Lens: ap 0; ao=.6 aoR=8
 Still: the pyramid, because nothing has ever moved it
 Type: GIZA, EGYPT. 1818 on the plate at 17.7
@@ -183,7 +187,7 @@ Type: GIZA, EGYPT. 1818 on the plate at 17.7
 | object | why | made of | used by | light on it | moves | words |
 |---|---|---|---|---|---|---|
 | the second pyramid | HERO, "a real one" | limestone #CDBFA0, courses about .6 m high, every block its own tone within 8 percent, roughness .95; smooth cap #D8CDB2 on the top quarter with a torn lower edge | four thousand years: edges eaten, a dark band of fallen stone along the foot | sun from the left: left face bright, right edge drops to #7C7566 | still, because the joke is that it does not move; two cloud shadows cross it at 12 m a second | procedural instancing, bump mapping, soft shadows, volumetric fog |
-| Belzoni, a dot | "he": the ruler | 1.99 m, 9 px high; dark coat, pale turban, roughness .95 | walks as he walks everywhere, long and slow | sun from the left; his shadow is longer than he is | walks 5 m to the right, .95 m a second, and is behind a block at 20.2 | silhouette, contact shadows |
+| Belzoni, a dot | "he": the ruler | 1.99 m, 10 px high; dark coat, pale turban, roughness .95 | walks as he walks everywhere, long and slow | sun from the left; his shadow is longer than he is | walks 5 m to the right, .95 m a second, and is behind a block at 20.2 | silhouette, contact shadows |
 | the heap | what hides the way in | blocks .6 to 2.4 m, #B7A888, roughness .95, 900 instanced; build, displacement: each block has its corners pushed in by up to 6 cm | broken from the face above them, so the breaks are paler | hard shadows between them | a little dust slides off one, .5 s, where he goes in | procedural instancing, displacement, contact shadows |
 
 ## Shot 6 | line 6 | 7.1 s | the granite passage, the slab
@@ -209,7 +213,7 @@ Still: the walls and roof, because the room must feel solid when the slab moves
 | three small stones | they hold the slab; they come back in 81 and 113 | granite chips, .10 to .16 m, roughness .8, in the grooves at both sides; build, physics: they settle 5 mm as the slab comes down on them | fresh faces | in the slab's shadow | pushed in .15 m in .4 s after each heave | contact shadows, physics |
 
 ## Shot 7 | lines 7-9 | 11.9 s | the granite passage, the gap
-Set: `slab`, cam=gap (tried: `film/rough/gap-second-try.jpg`)
+Set: `slab`, cam=gap (tried: `film/rough/gap-third-try.jpg`)
 Says: "There isn't room for him"
 Reads: a very big man lies on his front at a gap under a stone. His shoulders do not go in. Somebody with a candle is on the other side, and goes away with it
 Hits: his shoulder meets the granite on "him" 29.5 and stops dead; then the light of a candle that is not his comes up behind him, and leaves
@@ -712,7 +716,7 @@ Type: PERMISSION TO DIG in grey #8E8A80 under the deputy at 160.0
 
 | object | why | made of | used by | light on it | moves | words |
 |---|---|---|---|---|---|---|
-| the deputy | HERO, "only got one worry" | wide triangle of robes, wool #4A3A5A over cotton #D9D2C2, turban .33 m, grey beard; broad heavy face #B57E5A, hooded lids | never gets up; the bench has taken his shape | lamp from above right: lids and nose bright, eyes in shade until 163.6 | one bead a second with the thumb; at 162.3 the eyes come up; at 164.0 the thumb stops | key light, chiaroscuro, bump mapping, follow-through |
+| the deputy | HERO, "only got one worry" | wide triangle of robes, wool #4A3A5A over cotton #D9D2C2, turban .33 m, grey beard; a broad, tired, clever face #B57E5A, lids half down | never gets up; the bench has taken his shape | lamp from above right: lids and nose bright, eyes in shade until 163.6 | one bead a second with the thumb; at 162.3 the eyes come up; at 164.0 the thumb stops | key light, chiaroscuro, bump mapping, follow-through |
 | Belzoni, bent under the lamp | he asks | blue-black wool coat #26344F, roughness .95, weave 1 mm, folds that run from the armpit and the elbow; cotton #C6BAA2, .33 m wide, nine soft rolls with creases along them, roughness .92 (tried); the lamp is 9 cm above it | he has brushed his coat | lamp on the crown of the turban, face half dark | bends 4 cm lower on "permission"; breath | weight, silhouette, rim light |
 | the green field | "ploughed": what the other sees | a window of light 1.1 m wide in the dark gap: wheat #6E9A3E, one brown ox, a furrow; the greenest thing in the film, roughness 1 | one furrow, freshly turned | its own noon sun | opens from a point in .5 s at 163.9, wheat waves, the ox flicks an ear at 164.5, gone on the cut | reveal, ambient motion, colour grading |
 | the empty floor between them | a man's width, .9 m: he comes at 811 | rug of dull red and blue #4E3038, pile 1 cm, roughness 1 | worn in the very middle, where somebody stands every day | the lamp's bright ring lies on it | still, because the place must be seen and not understood; one moth goes through it at 161.5 | soft shadows, chiaroscuro |
@@ -782,7 +786,7 @@ Type: 1 PIASTRE at 173.8 and A DAY'S WORK at 175.2; then SIXPENCE and ONE RIDE a
 |---|---|---|---|---|---|---|
 | the small worn piastre | HERO, "a piastre a day" | thin base-silver coin, 22 mm, .6 mm thick, #8E8474, metalness .9, roughness .5, a line of worn writing that cannot be read, no head | thin as a leaf, bent a little: a thousand hands | sun from the upper left, grey shine, no sparkle | put down at 173.8, rocks once, .2 s | metalness, bump mapping, contact shadows |
 | the labourer's palm | a day's work | one skin, .185 m, #7A4A30, palm #A8765A, roughness .7; build, surface imperfections: calluses as shapes in `palm.js`, dirt in the paint | four yellow calluses, lines black with dust, a split first finger bound with thread | sun from the left deep in every line | sinks 2 mm; the thumb covers the coin at 176.0 and uncovers it on "fair" | bump mapping, surface imperfections |
-| the silver sixpence in his palm | "that was one ride" | silver, 19 mm, metalness .4 with a clear coat, roughness .32, a man's head worn smooth, no letters | as at the fair | the same light, and here it does sparkle | comes in with his hand at 176.9, still from 177.5 | metalness, clearcoat |
+| the silver sixpence in his palm | "that was one ride" | silver, 19 mm, metalness 1, roughness .20, mirroring a white card above left, a man's head worn smooth, no letters | as at the fair | the same light, and here it does sparkle | comes in with his hand at 176.9, still from 177.5 | metalness, clearcoat |
 | his right hand | the scar says that it is the hand of shot 2 | one skin, .23 m from wrist to fingertip, #C98F6B, palm #D9A98A, roughness .5, the scar at the base of the thumb, sunburnt, dust in the lines; build, subsurface scattering: in `clay.js` | fifteen years older than at the fair: veins, a broken nail | sun from the upper left | gives, .5 s; comes back open, .7 s | subsurface scattering, ease out |
 
 ## Shot 33 | line 40 | 4.2 s | the foot of the heap, at a child's height
@@ -1654,7 +1658,7 @@ Still: the men; their shadows are not
 | object | why | made of | used by | light on it | moves | words |
 |---|---|---|---|---|---|---|
 | the candle | HERO, "a candle" | beeswax #E6D3A8, 22 mm thick, roughness .5; flame core #FFE2B0, edge #FFB45E, 24 mm tall, .19 m tall, new | first drops of wax | it is the light | taken at 419.55 with both hands on it for .2 s; the flame leans back when it is carried; on the floor and in at 420.4; goes away 2.6 m in the hold with a sway at each knee-step, **and is still moving at 426.7** | practical light, light change, emissive bloom, follow-through |
-| the thin hand and the two soles | "one of the workmen": no face, no shoulder turned to us | one skin, #6A3E28, .205 m, long fingers; soles #A8765A cracked at the heel, roughness .8; build, subsurface scattering: in `clay.js` | feet that have never had shoes on | flame close: red between the fingers; then soles lit from inside, dark edges | hand comes in with the palm open at 418.9, closes at 419.6; soles go in .35 s after the light, 420.6 to 421.5 | subsurface scattering, ease out, silhouette |
+| the thin hand and the two soles | "one of the workmen": no face, no shoulder turned to us | one skin, #6A4632, .205 m, long fingers; soles #A8765A cracked at the heel, roughness .8; build, subsurface scattering: in `clay.js` | feet that have never had shoes on | flame close: red between the fingers; then soles lit from inside, dark edges | hand comes in with the palm open at 418.9, closes at 419.6; soles go in .35 s after the light, 420.6 to 421.5 | subsurface scattering, ease out, silhouette |
 | four shadows on the wall | they show that the light is moving | soft black on Aswan granite #4A4744, roughness .22, clearcoat .3, 3 mm flecks of pink and black (`kind` granite, not `rough`) on all four sides, 1.07 m wide and 1.22 m high, sloping 26 degrees, "polished as smooth as glass" {D1}, up to 1.2 m high | men who are left behind | the candle, lower and further with each second | slide 1.1 m along the wall from 421.7 to 426.7, longer and paler, never stopping | soft shadows, light change, ambient motion |
 | one man's ribs | he breathes: the film has not stopped | a bare back #7A4A30, 1.66 m, sweat, roughness .5 | he has been on the lever all day | an edge from the gap below | breath every 2.6 s, 14 mm; the last one is half as deep | ambient motion, rim light |
 
@@ -1676,7 +1680,7 @@ Still: the slab
 | object | why | made of | used by | light on it | moves | words |
 |---|---|---|---|---|---|---|
 | the light under the slab | HERO, "He comes back" | beeswax #E6D3A8, 22 mm thick, roughness .5; flame core #FFE2B0, edge #FFB45E, 24 mm tall, a finger shorter | wax on the thin fingers | it is the light | grows from a point from 426.8, stands on the sill at 428.0, steadies in .4 s | practical light, light change, volumetric light |
-| the thin hand | it is all that we get of him | one skin #6A3E28, .205 m, roughness .55; build, subsurface scattering: in `clay.js` | a graze across the knuckles that was not there before | flame from 6 cm | puts the candle down at 428.0, stays round it; one finger lifts on "fine" 428.7 | subsurface scattering, contact shadows |
+| the thin hand | it is all that we get of him | one skin #6A4632, .205 m, roughness .55; build, subsurface scattering: in `clay.js` | a graze across the knuckles that was not there before | flame from 6 cm | puts the candle down at 428.0, stays round it; one finger lifts on "fine" 428.7 | subsurface scattering, contact shadows |
 | Belzoni's eyes and beard | he has to be told | the head of shot 14, low down, turned sideways | dust, one clean line of sweat | from below: brow, nose and beard bright, forehead dark | comes into the light at 427.6; lids up 2 mm at 428.7 | light change, bounce light |
 
 ## Shot 74 | line 92 | 3.7 s | his book, one sentence
@@ -2048,7 +2052,7 @@ Still: the stones: nothing is different, and that is the point
 ## Shot 91 | lines 114-115 | 8.6 s | his face, reading
 Set: `room` cam=reading (new)
 Says: "another man's name on it"
-Reads: a big bearded face, very close, lit by candles from below, reads something, and his heavy eyes are wide open for the first time; then he looks away and looks back
+Reads: a big bearded face, very close, lit by candles from one side, reads something, and his heavy eyes are wide open for the first time; then he looks away and looks back
 Hits: on "name" 551.5 his eyes open further than we have ever seen them, and they do not close to slits again
 Job: he has lost the thing that he came for, and nobody has taken it
 Eye: his eyes
@@ -2063,7 +2067,7 @@ Still: all of him but the eyes and lids
 | object | why | made of | used by | light on it | moves | words |
 |---|---|---|---|---|---|---|
 | his eyes | HERO, he reads "another man's name" | sculpted lids over a wet ball, iris #6A4A2C, a flame in each, clearcoat 1 | red from two days of dust | candles from below right | read from right to left in four small jumps, 548.8 to 550.4; lids up 2.4 mm at 551.5; away to the left 552.9; back at 554.3, and the light with them | clearcoat, key light, ease out |
-| his face and beard | what the news does | the head of shot 14, forehead creased 1 mm; build, subsurface scattering: in `clay.js` | dust; a black smear of charcoal by the nose, from his own finger | from below: brows cast shadows upwards | the crease between the brows comes at 550.9 and stays; mouth opens 1.5 mm at 555.0 | bounce light, subsurface scattering, weight |
+| his face and beard | what the news does | the head of shot 14, forehead creased 1 mm; build, subsurface scattering: in `clay.js` | dust; a black smear of charcoal by the nose, from his own finger | his candles from the right, at the height of his chest: the writing's light on his face | the crease between the brows comes at 550.9 and stays; mouth opens 1.5 mm at 555.0 | bounce light, subsurface scattering, weight |
 
 # His own pen, 557.5 to 614.1
 
@@ -2641,7 +2645,7 @@ Eye: the candles; the blades; the pistols; the palm
 Size: wide, then macro
 Camera: fov 36, .5 m high at the top of the slope, looking down 12 degrees; still; at 738.7 shot 32's camera to the pixel
 Sound: many feet in sand, iron against iron; no voices yet
-Light: candles in hands, warm from below on beards; night sky #1B2433
+Light: candles in hands, held up to see the way, warm on one side of each face; night sky #1B2433
 Air: sand from their feet
 Lens: ap 3, then 10; ao=.8 aoR=.1
 Still: the palm
@@ -2652,26 +2656,26 @@ Type: "two old rusty pistols" in the serif at 737.0; then 2 PIASTRES A DAY at 73
 | two piastres and two empty places | HERO, "half of what they've earned" | thin base-silver coin, 22 mm, .6 mm thick, #8E8474, metalness .9, roughness .5, a line of worn writing that cannot be read, no head twice; beside them two round dents in the sand on the palm, the same size | the coins rubbed thin | candle from the upper left, as in shot 32 | the thumb touches coin, coin, dent, dent: 739.7, 740.0, 740.4, 740.7 | metalness, contact shadows, hit stop |
 | the pistols | "two old rusty pistols" | flintlocks, rust #6A3E28, metalness .5, roughness .8, one without a lock, bound with string | would not go off, and everybody knows | candle in the other hand | come up into the light at 737.3, .4 s, one is pushed back into a belt | roughness variation, silhouette |
 | the swords | "with swords" | curved blades .8 m, metalness 1, roughness .35, notched | used for cutting reeds | candles from below | the first one comes over the edge at 736.0 | metalness, anisotropic reflections, reveal |
-| the crew | "the crew of their boat" | eight men, turbans, gowns, beards, 1.65 to 1.8 m; six sculpted | tired, unpaid | from below, eyes in shade | climb, sliding back half of every step, .8 s each | silhouette, weight, procedural instancing |
+| the crew | "the crew of their boat" | eight men, turbans, gowns, beards, 1.65 to 1.8 m; six sculpted | tired, unpaid | candles from the side, eyes in shade | climb, sliding back half of every step, .8 s each | silhouette, weight, procedural instancing |
 
 ## Shot 119 | line 151 | 2.1 s | the shouting
 Set: `sand` cam=shout (new)
 Says: "all shouting"
 Reads: a crowd of men with candles and blades all shout at once with open mouths, arms in the air
 Hits: on "shouting" 742.6 every mouth is open; the picture is full to its edges, for the first time in the film
-Job: the loudest place in the film, so that something can be done quietly in the next
+Job: the loudest place in the film, so that something can be done quietly in the next. They are right about the money, and they look it: angry, not savage
 Eye: everywhere: that is the idea
 Size: close
 Camera: fov 30, in the middle of them, 1.5 m high, pushed 6 cm to the left by a shoulder at 742.8
 Sound: the loudest moment of the film: voices without words, iron; at 743.6 it drops away as if a door had shut
-Light: candles from below, six, moving: beards, teeth, palms
+Light: six candles held up at the height of the shoulder, moving: each face has a bright side and a dark side; none is lit from under the chin
 Air: spit and sand in the candlelight
 Lens: ap 5; shutter=.5; ao=.7 aoR=.08
 Still: at the right edge, behind them, a ring of candles in the sand with a dark hole in it, and nobody looking
 
 | object | why | made of | used by | light on it | moves | words |
 |---|---|---|---|---|---|---|
-| the shouting faces | HERO, "all shouting" | six sculpted heads, all different: jaws open .6 to 1, brows down 4 mm, beards black, grey, red; #7A4A30 to #B57E5A; none held longer than half a second; build, subsurface scattering: in `clay.js` | sleepless and unpaid | candles from below, shadows upwards | jaws at 3 to 5 a second, each his own; arms throw up .3 s | motion blur, key light, subsurface scattering |
+| the shouting faces | HERO, "all shouting" | six sculpted heads, six men, no types (V16): a boy of eighteen, a father, an old helmsman, a man who is ashamed to shout; proportions from life, jaws open .5 to .8, brows down 3 mm, one clean-shaven; #7A4A30 to #B57E5A; none held longer than half a second; build, subsurface scattering: in `clay.js` | sleepless and unpaid | candles from one side, at the height of the shoulder | jaws at 3 to 5 a second, each his own; arms throw up .3 s | motion blur, key light, subsurface scattering |
 | hands and blades | one shout looks like another; hands do not | fists, palms, two fingers held up for two coins, one curved blade, metalness 1, roughness .4 | rope burns | candles from below, blade flashes twice | 2 to 4 moves a second, never together | metalness, silhouette, motion blur |
 
 ## Shot 120 | line 152 and the hold | 9.0 s | the hole, at the edge of the light
@@ -2822,7 +2826,7 @@ Type: GIOVANNI FINATI on the plate at 786.5; on his title page only the line wit
 
 | object | why | made of | used by | light on it | moves | words |
 |---|---|---|---|---|---|---|
-| Finati's face | HERO, "Giovanni Finati" | long narrow skull, hooked thin nose, deep-set amused eyes, hollow cheeks, grey stubble and a short grey moustache, one brow cut by a scar {ours}; skin #A8704C, roughness .5; red turban #8E3B2E faded; build, subsurface scattering: in `clay.js` | forty years of sun: crow's feet | window from the right, three quarters | turns 784.7 to 785.5: eyes, .1 s, head, .1 s, shoulders; one lid comes down 1 mm at 786.8 | key light, light change, subsurface scattering, follow-through |
+| Finati's face | HERO, "Giovanni Finati" | an older man's lean face, a straight nose with a small bridge, amused eyes with crow's feet, grey stubble and a short grey moustache, one brow cut by a scar {ours}; skin #A8704C, roughness .5; red turban #8E3B2E faded; build, subsurface scattering: in `clay.js` | forty years of sun: crow's feet | window from the right, three quarters | turns 784.7 to 785.5: eyes, .1 s, head, .1 s, shoulders; one lid comes down 1 mm at 786.8 | key light, light change, subsurface scattering, follow-through |
 | the front of his book | "on the front of that book" | paper #E2D8C2, .2 by .12 m, roughness .85, set again from `pages.md` 1, line for line, all blurred but his name | a library's thumb mark | window from the left | comes to rest 787.2 to 787.5 | bump mapping, depth of field |
 | the letter I | "he's first" | our serif as on page 205, 5 mm high on the paper, 240 px on the screen, paper roughness .85 | nobody noticed it for a long time | ours, on one letter | everything else blurs in .3 s, 789.1 to 789.4 | reveal, depth of field, hit stop |
 
@@ -2909,7 +2913,7 @@ Type: PERMISSION TO DIG as before; caption AS BELZONI TELLS IT to 810.4, then AS
 
 | object | why | made of | used by | light on it | moves | words |
 |---|---|---|---|---|---|---|
-| the interpreter | HERO, "Salt's interpreter" | small, slight, 1.60 m; round quick face #BE8660, short nose with a turned tip, one brow always 3 mm higher, small black moustache, small ears that stand out; red felt cap, short blue jacket #2F4A5E with braid, metalness .6 on the braid; roughness .5; build, subsurface scattering: in `clay.js` | he polishes his shoes himself | the lamp from above, full on his face, the only one so far lit from the front | looks from one mouth to the other, .8 s each; at 813.0 at us, .5 s; back | reveal, key light, bump mapping, subsurface scattering |
+| the interpreter | HERO, "Salt's interpreter" | small, slight, 1.60 m; a young, round, quick face #BE8660, one brow always 3 mm higher, a small black moustache; red felt cap, short blue jacket #2F4A5E with braid, metalness .6 on the braid; roughness .5; build, subsurface scattering: in `clay.js` | he polishes his shoes himself | the lamp from above, full on his face, the only one so far lit from the front | looks from one mouth to the other, .8 s each; at 813.0 at us, .5 s; back | reveal, key light, bump mapping, subsurface scattering |
 | the deputy | as we knew him | as shot 29, roughness .9 | the bench has taken his shape | lamp from above right | one bead every 1 s | ambient motion |
 | Belzoni, bent | as we knew him: up to his chest stands the other | blue-black wool coat #26344F, roughness .95, weave 1 mm, folds that run from the armpit and the elbow; cotton #C6BAA2, .33 m wide, nine soft rolls with creases along them, roughness .92 (tried) | he has brushed his coat | lamp on the turban | breath, as shot 29 | silhouette |
 
@@ -2994,7 +2998,7 @@ Type: GIOVANNI D'ATHANASI on the plate at 831.4; the caption changes with it to 
 
 | object | why | made of | used by | light on it | moves | words |
 |---|---|---|---|---|---|---|
-| Athanasi's face | HERO, "Athanasi" | short round skull, small chin, turned-up nose, wide-set quick eyes #5A4426, clean-shaven but for a small moustache, ears that stand out; skin #BE8660, roughness .5; build, subsurface scattering: in `clay.js` | not a line in it yet | lamp from the front and above | looks at us 830.6, brow up again 831.5, chin 4 mm forward | key light, subsurface scattering, clearcoat |
+| Athanasi's face | HERO, "Athanasi" | short round skull, an open face, quick eyes #5A4426, a small moustache, the corners of the mouth up; skin #BE8660, roughness .5; build, subsurface scattering: in `clay.js` | not a line in it yet | lamp from the front and above | looks at us 830.6, brow up again 831.5, chin 4 mm forward | key light, subsurface scattering, clearcoat |
 | the room behind | Cairo | whitewash #D8CFBC, turned cedar lattice #4B3220, 12 mm beads, 30 mm holes, roughness .7, soft | smoke-brown near the lamp | lamp from in front | still, because he has the stage; the lamp's ring on the wall trembles 3 times a second | depth of field, ambient motion |
 
 ## Shot 135 | line 171 | 4.3 s | the levers, he turns round
@@ -3296,7 +3300,7 @@ Type: SIXPENCE on the plate at 941.2
 
 | object | why | made of | used by | light on it | moves | words |
 |---|---|---|---|---|---|---|
-| the silver sixpence on the worn piastre | HERO, "sixpence a day" | silver, 19 mm, metalness .4 with a clear coat, roughness .32, a man's head worn smooth, no letters; thin base-silver coin, 22 mm, .6 mm thick, #8E8474, metalness .9, roughness .5, a line of worn writing that cannot be read, no head | both rubbed by thousands | soft from the upper left, one shines, one does not | the piastre lies there; the sixpence comes down on it at 941.2, tips once, .2 s | metalness, contact shadows, hit stop |
+| the silver sixpence on the worn piastre | HERO, "sixpence a day" | silver, 19 mm, metalness 1, roughness .20, mirroring a white card above left, a man's head worn smooth, no letters; thin base-silver coin, 22 mm, .6 mm thick, #8E8474, metalness .9, roughness .5, a line of worn writing that cannot be read, no head | both rubbed by thousands | soft from the upper left, one shines, one does not | the piastre lies there; the sixpence comes down on it at 941.2, tips once, .2 s | metalness, contact shadows, hit stop |
 | a long thin palm | "one of the men" | one skin #6A3E28, palm #9A6A50, .205 m, long fingers, roughness .65; build, subsurface scattering: in `clay.js` | rope and hatchet: calluses at the root of each finger, clean wax on the thumb | soft from the upper left | closes over both at 942.2, .5 s | subsurface scattering, bump mapping |
 
 ## Shot 149 | lines 190-191 | 9.1 s | two books that make one page
@@ -3323,33 +3327,33 @@ Type: An Arab then entered with a candle, serif, as shot 113
 | the big book | one sentence | book 1, G. Belzoni: quarto, .30 by .24 m open to .50, calf spine #5A3A26, paper #E9DFC8, roughness .85 | a hand has opened it here twice now | ours, then the join | still, because it has said all that it will; its page lifts 5 mm towards the flame at 951.6 | light change, bump mapping |
 
 ## Shot 150 | lines 192-193, and the hold before them | 10.2 s | the far side of the slab
-Set: `slab` cam=far (tried: `film/rough/argian-first-try.jpg`)
+Set: `slab` cam=far (tried: `film/rough/argian-second-try.jpg`, and the whole figure in `argian-second-try-whole-figure.jpg`)
 Says: "He calls him Argian"
-Reads: a long thin hand sets a candle on the stone floor in a dark low passage; behind it a very tall, very thin man gets up, his face comes into the light: ARGIAN; he goes on getting up, folded under the roof, until his head is out of the picture; then a dried fish on a string
-Hits: on "Argian" 954.8 the light reaches his face and the plate that stayed empty twice has a name on it: he is the last man in the film to be given a face
-Job: gladness: there he is
-Eye: the hand; the flame; his eyes; then the elbow, the shoulder, the back at the roof
+Reads: a long hand sets a candle on a stone floor, takes it up again, and its light climbs to the face of a tall, thin, tired man of about thirty, who sits on his heels under a roof too low for him and looks at something we cannot see: ARGIAN; then he gets up as far as the roof lets him, until his head is out of the picture; then a dried fish on a string
+Hits: on "Argian" 954.8 the light of his own candle reaches his face, and the plate that stayed empty twice has a name on it: he is the last man in the film to be given a face
+Job: gladness: there he is. The whole film was made to show this man
+Eye: the hand; the flame, going up; his eyes; then the way he folds himself
 Size: close, and he outgrows it
-Camera: fov 34, .22 m high, 1.7 m from him, on the floor; still, so that he leaves it by his own length at 957.8; the fish: fov 22, still, .9 s
-Sound: a candle's foot on granite, 952.9; bare feet, cloth; his back finds the roof, 957.6; a string creaks
-Light: his candle, on the floor between us and him, a little to the left: from below, warm, close. Nothing else
-Air: his breath bends the flame towards us
-Lens: ap 7, focus on his eyes; ao=.9 aoR=.05
-Still: his face, from 954.8 to 956.6: he looks at the room, not at us
-New: 952.6 the hand; 954.1 he raises his head; 954.8 his face and his name; 956.8 he gets up; 957.8 his head leaves; 961.2 the fish; 962.4 back
+Camera: fov 32, .80 m high, 1.25 m from him; still from 952.6 to 957.8; he goes up out of the frame; the fish: fov 22, still, .9 s
+Sound: a candle's foot on granite, 952.9; lifted, 954.0; a palm laid on stone, 956.9; his back finds the roof, 957.6; a string creaks
+Light: his candle, in his left hand at the height of his chin, .3 m to the side: it models one half of the face and leaves the other to the dark. **Never from below: light from below makes a man look like a threat.** Behind him, on the floor, the line of Belzoni's lamp under the slab
+Air: his breath bends the flame
+Lens: ap 6, focus on his eyes; ao=.7 aoR=.05
+Still: his face, from 954.8 to 956.6: he has seen something fine and is thinking about it, and he does not look at us
+New: 952.6 the hand and the candle on the floor; 954.0 he lifts it; 954.8 his face and his name; 956.8 he gets up; 957.8 his head leaves; 961.2 the fish; 962.4 back
 Type: ARGIAN on the plate, 954.8, in the place of the empty plate; the caption AS ATHANASI TELLS IT comes back at 954.1
 
 | object | why | made of | used by | light on it | moves | words |
 |---|---|---|---|---|---|---|
-| Argian's face | HERO, "Argian" | long narrow skull, high cheekbones over hollow cheeks, broad flat nose, full calm mouth, wide-set eyes a little open, long neck; skin #6A3E28 darker at the temples, thin beard on the chin only; roughness .45; white skullcap; build, subsurface scattering: in `clay.js` | dust in the brows, a graze on the forehead from the roof | candle from below left: chin, lips, cheekbones, a flame in each eye; the crown dark | head comes up from the floor 954.1 to 954.8, slowing; eyes go round the room 955.4, 956.1; one blink | key light, subsurface scattering, bump mapping, clearcoat |
-| the candle and his hand | "with a candle" | beeswax #E6D3A8, 22 mm thick, roughness .5; flame core #FFE2B0, edge #FFB45E, 24 mm tall; one skin #6A3E28, .205 m, fingers as long as the candle; build, subsurface scattering: warm emissive where the flame is behind the fingers | wax on the thumb | it is the light; his fingers glow round it | set down 952.9; the hand shields the flame 954.0, opens on 954.8: that is what lets the light on to his face | subsurface scattering, practical light, light change |
-| his long body | "a man of gigantic height, but as thin" | cotton tunic #B9AE98, bare arms like poles, 2.02 m folded into 1.22 m, elbows that stand out, ribs under the cloth, roughness .9 | torn at one shoulder by the slab | candle from below, his shadow bends over the roof | elbow 956.9, other elbow 957.2, shoulders 957.4, back at the roof 957.6, head out of the frame 957.8 | weight, follow-through, silhouette, soft shadows |
-| a stock-fish on its string | "That's a dried fish": nobody knows the word | split cod, dried grey-gold #A8987A, .75 m long, .12 m wide, fins like paper, roughness .7 | salt in its folds, a loop of string through the tail | daylight from the left | turns 15 degrees and back, 1.8 s, from 961.2 | bump mapping, ambient motion |
+| Argian's face | HERO, "Argian" | a man, not a type (V16): proportions from life, an ordinary nose and mouth, lids at rest over dark brown eyes, a beard of a few days; skin #6E4A35, roughness .5; a plain cotton cap #A79C86; build, subsurface scattering: in `clay.js` | dust on the brow and cheekbones, shadows under the eyes: he has pulled a lever for a day | candle from his left, level with his chin; a flame in each eye; the far side in the dark | the light climbs from his chest to his eyes 954.0 to 954.8; the eyes move from the flame to the room, 955.4, .2 s; one blink at 956.3 | key light, chiaroscuro, subsurface scattering, clearcoat |
+| his hands | "gigantic height, but as thin": it is in the hands and the forearms, .31 m long | one skin #6A4632, .205 m, thin wrists with the bone showing; the right one flat on the wall, the left round the candle; build, subsurface scattering: in `clay.js` | wax on the thumb, dust in the lines, a healed cut | the flame just above the left one: fingertips and thumb red at the edges; the right one throws a shadow on the wall | left: sets down 952.9, takes up 954.0; right: laid on the wall at 956.9, and he pushes himself up by it | subsurface scattering, practical light, contact shadows, soft shadows |
+| the way he folds himself | the roof is 1.22 m and he is 2 m tall | **one long shirt in one piece** from the shoulders to the floor, cotton #8C816C, roughness .95, sleeves to the elbow; collarbones in the neck of it; he sits on his heels, his head bent under the roof | mended at the shoulder, grey at the knees | candle from the left, the folds run down from the shoulder | up from 956.8: weight on the right hand, one knee, shoulders against the roof 957.6, head out of the frame 957.8 | weight, follow-through, silhouette, bump mapping |
+| a stock-fish on its string | "That's a dried fish": nobody knows the word. A second, plain, and never in one picture with his face | split cod, dried grey-gold #A8987A, .75 m long, .12 m wide, fins like paper, roughness .7 | salt in its folds, a loop of string through the tail | daylight from the left | turns 15 degrees and back, 1.8 s, from 961.2 | bump mapping, ambient motion |
 
 ## Shot 151 | line 194 and the hold | 5.4 s | he talks; and one second and a half of the fair
 Set: `slab` cam=tells (new); `fair` cam=behind 966.7 to 968.2 (shot 3)
 Says: "all the rooms"
-Reads: the thin man crouches among three others by the candle and shows with long arms: this way, that way, and that way; then, without a word, the thin man of the fair on the giant's back, black against the canvas
+Reads: the tall man sits on his heels among three others by his candle and shows with long arms: this way, that way, and that way; then, without a word, the thin man of the fair on the giant's back, black against the canvas
 Hits: on "rooms" 965.7 his whole arm goes out, and the shadow of it goes further than the light: he has seen something fine; the others lean in
 Job: what he talks about is the place, and not himself. Then a thought that nobody says aloud
 Eye: his hands; the arm; the back of the thin man, in the same place in the frame
@@ -3364,12 +3368,12 @@ Type: none
 
 | object | why | made of | used by | light on it | moves | words |
 |---|---|---|---|---|---|---|
-| Argian's arms | HERO, "all the rooms" | one skin #6A3E28, .84 m each, thin, the elbow the thickest place, roughness .5 | a scrape along one forearm | candle from below, both hands bright | points left 963.7, back 964.5, right 965.0, the whole arm 965.7 in .4 s; his fingers show a pointed roof at 966.1 | follow-through, soft shadows, silhouette |
+| Argian's arms | HERO, "all the rooms" | one skin #6A4632, .87 m each, long and thin, the forearm swelling a little below the elbow, roughness .5 | a scrape along one forearm | candle from below, both hands bright | points left 963.7, back 964.5, right 965.0, the whole arm 965.7 in .4 s; his fingers show a pointed roof at 966.1 | follow-through, soft shadows, silhouette |
 | the men who listen | what he does to them | backs of cotton tunic #B9AE98 tied at the hips, roughness .95, washed thin and one big blue-black wool coat #26344F, roughness .95, weave 1 mm, folds that run from the armpit and the elbow | tired, awake now | an edge from the candle in front | lean in 6 cm at 965.8, one .15 s after the other | rim light, anticipation |
 | the thin man of the fair | the second planted thing comes back | shot 3's back, black tailcoat #1E1B19, long legs over two men's shoulders, roughness .95 | the button is missing | canvas sun from behind | hangs on; one foot swings 3 degrees | silhouette, rim light |
 
 ## Shot 152 | lines 195-196 | 7.9 s | the opening picture, turned round
-Set: `slab` cam=gapin (tried: `film/rough/gapin-second-try.jpg`)
+Set: `slab` cam=gapin (tried: `film/rough/gapin-third-try.jpg`)
 Says: "One book's got the candle"
 Reads: from the inside we look out through the low gap: a big bearded face lies sideways on the floor under the edge of the stone, lit by a candle in a thin hand near us, and looks at the flame; then the candle is lifted and carried away, and the face goes dark
 Hits: on "naked" 974.5 the light leaves his face from the chin up: the giant, who was somebody all through the film, lies in the dark, and the other man goes on
@@ -3387,7 +3391,7 @@ Type: none; no plate, no caption
 | object | why | made of | used by | light on it | moves | words |
 |---|---|---|---|---|---|---|
 | Belzoni's face under the stone | HERO, he sees who has "the candle" | the head of shot 14, cheek on the granite, turban pushed up by the edge, beard fanned on the floor, both eyes on the flame; skin #C98F6B, a flame in each eye; build, subsurface scattering: in `clay.js` | everything he has done is on it: dust, salt, a graze | candle from the left and in front, low; the slab's edge puts a shadow over his brow | eyes follow the flame from 972.9: up, left; the light leaves chin 973.4, mouth, nose, and the eyes last at 975.4; a blink at 974.9 | light change, clearcoat, subsurface scattering, contact shadows |
-| the candle and the thin hand | "the other one's got the name" | beeswax #E6D3A8, 22 mm thick, roughness .5; flame core #FFE2B0, edge #FFB45E, 24 mm tall, a stump of .08 m; one skin #6A3E28; build, subsurface scattering: warm emissive round the flame | we know this hand | it is the light; red between the fingers | the hand closes round it 972.5, lifts 972.9, shields it, carries it out to the left by 975.6 | practical light, subsurface scattering, follow-through |
+| the candle and the thin hand | "the other one's got the name" | beeswax #E6D3A8, 22 mm thick, roughness .5; flame core #FFE2B0, edge #FFB45E, 24 mm tall, a stump of .08 m; one skin #6A4632; build, subsurface scattering: warm emissive round the flame | we know this hand | it is the light; red between the fingers | the hand closes round it 972.5, lifts 972.9, shields it, carries it out to the left by 975.6 | practical light, subsurface scattering, follow-through |
 | the slab from inside | the same edge | Aswan granite #4A4744, roughness .22, clearcoat .3, 3 mm flecks of pink and black (`kind` granite, not `rough`); the levers' chips are on the other side: here the edge is whole | nobody has touched this side | candle from below along it | its shadow climbs down over his face as the light goes, 973.4 to 975.4 | light change, contact shadows |
 
 ## Shot 153 | line 197 | 5.8 s | down the passage
@@ -3415,7 +3419,7 @@ Still: we are
 
 ## The hardest still, to be drawn first
 
-It was `gap`, shot 7, and it is drawn: `film/rough/gap-second-try.jpg` beside the first `gap.jpg`. **The next one to draw is shot 72**, the hold of five seconds with the thin hand on the candle, two soles and four sliding shadows, because it carries the longest silence of the film and nothing of it has been seen in movement.
+It was `gap`, shot 7, and it is drawn: `film/rough/gap-third-try.jpg` beside the first `gap.jpg`. **The next one to draw is shot 72**, the hold of five seconds with the thin hand on the candle, two soles and four sliding shadows, because it carries the longest silence of the film and nothing of it has been seen in movement.
 
 ## The stills I drew, and what is still wrong with each
 
@@ -3423,19 +3427,20 @@ All in `film/rough/`, 1280 wide, beside the producer's `gap.jpg`, `gapin.jpg` an
 
 | still | what it does already | what is still wrong | the one change that would help most |
 |---|---|---|---|
-| `gap-second-try.jpg`, shots 6 and 7 | at 320 px: a big man in a turban, his shoulders under a stone, a candle in another hand on the far side | the light on the right-hand wall is still brighter than the flame; his own hand is half hidden in the cuff; the lamp shows his cheek, and he may have no face before line 17 | right-hand wall: its colour down to .3, and his lamp to 1.2 from 28.7 on |
-| `gapin-second-try.jpg`, shot 152 | he lies there and looks at somebody else's light; the only one that passes `framecheck.py` on every number | a ring round the eye; the candle's hand is burnt out at the wrist; the floor looks like concrete | the hand 6 cm further from the flame |
-| `argian-first-try.jpg`, shot 150 | tall, thin, folded under a roof, with a light of his own; the shadow of his hand on the wall came for nothing | eyes a little too wide, shins like poles, no hem on the tunic; flat dark walls | lid from .56 to .48, eyes on the far wall and not at us |
-| `five-men-second-try-lit.jpg`, `-dark.jpg`, shots 3 and 4 | five people, five coats, and then one black shape with a bright edge | the triangle is a little steep: the crowd closes the corners only half-way; faces carved like wood at full size; coats without tails | move the crowd's heads up by 12 cm on both sides of the middle |
-| `coin-first-try.jpg`, shot 2 | a hand one believes, a coin one can find | the coin is grey and not silver; a floor of boards that is only brown; the giver's hand stands under the caption | a white card out of the picture, above left, for the coin to mirror |
-| `six-heads-second-try.jpg` | six men, from any side | Salt's bald patch; the test busts have no arms | the map of the scalp |
+| `gap-third-try.jpg`, shots 6 and 7 | at 320 px: a big man in a turban, his shoulders under a stone, a candle in another hand on the far side | the light on the right-hand wall is still brighter than the flame; his own hand is half hidden in the cuff; the lamp shows his cheek, and he may have no face before line 17 | right-hand wall: its colour down to .3, and his lamp to 1.2 from 28.7 on |
+| `gapin-third-try.jpg`, shot 152 | he lies there and looks at somebody else's light; the only one that passes `framecheck.py` on every number | the candle's hand is burnt out at the wrist; the floor looks like concrete | the hand 6 cm further from the flame |
+| `argian-second-try.jpg`, `argian-second-try-whole-figure.jpg`, shot 150 | a tired man of about thirty with a good face, a candle and a roof too low for him; at 320 px the face, the flame and the hand on the wall are all there. The first try is withdrawn: it was a caricature | the hand with the candle is a dark shape; sleeve ends are ragged; the cloth is a little like felt; the walls are flat and dark; not yet the moment when the light climbs up him | a second, weaker glow from the wax into his fingers |
+| `five-men-third-try-lit.jpg`, `five-men-third-try-dark.jpg`, shots 3 and 4 | seated: a giant with four men on him. Dark: one black pyramid, .8 percent off the real one's outline | two slits of light beside the giant's legs; some of the inner crowd are pillars with a head on; the carried man is stiff | two people close to the stage with their arms up, in front of the slits |
+| `pyramid-on-the-cut-first-try.jpg`, shot 5 | the same outline on the same pixels | a blockout: stripes in the sand, a cap like paper, no shadow side | the light further round to the left |
+| `coin-second-try.jpg`, shot 2 | a big open hand, a bright silver coin with a head on it, the giver's hand clear of the caption | the floor of boards is only brown; the giver's sleeve is out of the frame | sawdust and hobnail marks on the boards |
+| `six-heads-third-try.jpg` | six ordinary men, told apart from any side | the busts have no arms and stand like chess pieces; turbans with single dark threads | the turban's creases half as deep |
 | `hands-second-try.jpg`, `robe-carried-first-try.jpg` | what is found once and carried looks like what is found again | the carried fist has square knuckles; the robe is a plain test shape | a surface of its own for the fist |
 
 ## What has to be made new, in this order
 
 1. **`carry` for the two hard bodies**: Belzoni going down on his chest and into the gap (shot 7) and Argian getting up (shot 150). A standing robe with moving arms works already. If cloth tears or shrinks here, say so before anything else is built.
 2. **The hand**: pinch, scar, and flesh that gives way to what it holds; then the strip of twelve frames of the coin (shot 2).
-3. **The six faces**, faults as in the table above; blink, brow, jaw.
+3. **The six faces**, by V16 and the table above; blink, brow, jaw.
 4. **`slab`**: both sides, one number for the gap, `gap`, `gapin`, `levers`, `stones`, `far`, `away`.
 5. **Type**: 30 px captions, serif, the empty plate, `nocap`.
 6. **`giza`** with limestone in real courses, two pyramids, heap, `noon`; then the line of men as one instanced shape.
@@ -3454,14 +3459,15 @@ Three times the same plate opens in the same place: 39.1 (empty), 709.0 (empty),
 
 1. **People are not repaired, they are made another way.** The build list wanted one mesh for the hand and a new `folk.js` on top of `cast.js`. The seams come from `cast.js` itself, so nothing is left of it but the idea of the joints.
 2. **Candlelight is paler than the flame** (#FFCE9A against #FFB45E). Amber light made stone, skin and cloth one colour, and then the flame was nothing special any more. The accent is stricter now, not looser.
-3. **The thin man sits at the very top**, a leg over a shoulder of each of the two, as the man who was carried tells it {T2}. In the first try he hung on the giant's back; the triangle had no point.
+3. **The audience finishes the pyramid.** The thin man sits at the very top, a leg over a shoulder of each of the two {T2}, and on "calls it" the crowd in front gets to its feet along the slope. Five bodies alone are a tower. The camera stands 8 m away instead of 6.2, and the real pyramid is seen from 1,650 m through a long lens, or the two outlines do not fit.
 4. **23, the scholars:** seen from the top, with the pyramid's own shadow running over them like the hand of a clock. A crowd that walks about says "crowd"; the shadow says how long they looked.
-5. **25, who is in charge:** the chair falls over and nobody has it. Five fingers on a chair are a gesture.
-6. **33 and 34:** the lie is a donkey that goes the other way with his tent; the laugh of the fair, which was cut off at 17.3, is heard to its end here.
-7. **105, 113, 128, 131:** each has one thing to find: a splintered edge, a flake somebody pushed in, a ham bone beside the king, a glass that is half empty.
-8. **109 to 112, the Arabic stands in six short lines**, not in two long ones: in the book it is a tall block beside twenty-four short lines {N108}. We light the first Mohammed, the stone-cutter's place and Othman, and never the second Mohammed, who is the king.
-9. **156 and 188:** a pair of slippers beside the hole, three pairs of soles under the slab: proof of a man where no name is.
-10. **About 185 set-ups are written as 153 shots**; a shot with cuts inside it says at which second they fall.
+5. **Argian lifts his candle.** He sets it on the floor as ordered (952.9), and then takes it up again, so that the light climbs to his face on his name. Lit from the floor he looked like a threat. He sits on his heels under the roof in one long shirt, and gets up from there.
+6. **25, who is in charge:** the chair falls over and nobody has it. Five fingers on a chair are a gesture.
+7. **33 and 34:** the lie is a donkey that goes the other way with his tent; the laugh of the fair, which was cut off at 17.3, is heard to its end here.
+8. **105, 113, 128, 131:** each has one thing to find: a splintered edge, a flake somebody pushed in, a ham bone beside the king, a glass that is half empty.
+9. **109 to 112, the Arabic stands in six short lines**, not in two long ones: in the book it is a tall block beside twenty-four short lines {N108}. We light the first Mohammed, the stone-cutter's place and Othman, and never the second Mohammed, who is the king.
+10. **156 and 188:** a pair of slippers beside the hole, three pairs of soles under the slab: proof of a man where no name is.
+11. **About 185 set-ups are written as 153 shots**; a shot with cuts inside it says at which second they fall.
 
 ## What must not be in any picture
 
@@ -3485,6 +3491,7 @@ Three times the same plate opens in the same place: 39.1 (empty), 709.0 (empty),
 | V13 | 2, 20, 22, 32, 148 | Money says which money: a silver sixpence with a head, a worn piastre with writing and no head, pounds only as figures on paper, one long sum over one short one |
 | V14 | 16, 57, 88, 96 | "Credit" is a lamp that changes sides. "Madman" stops a line of men talking. "Opened" makes a man's arm sink |
 | V15 | 19, 21, 54, 103 | Four lines that would have been a wide view or a card have something to find: a shadow that runs over the scholars, a chair that falls over, a line that drops into the wrong hole, a glass that is half empty |
+| V16 | 119, 126, 130, 150, all people | Argian's first face was a type: wide eyes, heavy lips, a tuft on a long chin. Now every number of his face lies between .92 and 1.06, and his height is in his forearms, his collarbones and the way he folds himself. The other five were pulled back towards life as well |
 | V5 | 42, 43, 72 | In the three tense places one thing is in the middle, and there are no words on the screen |
 | lesson 13 | 32, 37, 51, 142 | The arm and the stick are the workman's, the coin leaves Belzoni's hand, and the man with the bag is only a hat and a bag |
 | lesson 24 | 3, 7, 12, 58, 66 | Five small true things of the first third come back and do work at the end: the thin back, the empty plate, the sixpence, the striped bag, the small stones |

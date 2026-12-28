@@ -1,6 +1,6 @@
 import json
 # one 10 s beat per set; line cams
-S=[("t_hand",["x"]),("t_head",["a","b","c"]),("gapA",["gap","gapin","lev"]),("argA",["arg","argw"]),("fairA",["lit","dark","coin"]),("coinA",["palm"]),("t_body",["x","y"]),("t_carry",["x"])]
+S=[("t_hand",["x"]),("t_head",["a","b","c"]),("gapA",["gap","gapin","lev"]),("argA",["arg","argw"]),("fairA",["lit","dark","coin"]),("coinA",["palm"]),("t_body",["x","y"]),("t_carry",["x"]),("t_eye",["x"]),("argB",["arg","argw"]),("fairB",["lit","dark","giza"]),("coinB",["palm"])]
 b=[];t=0
 for s,c in S:
     L=[]
