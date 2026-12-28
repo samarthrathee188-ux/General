@@ -35,10 +35,10 @@ export function plaster(w,h,k,o={}){const W=Math.round(w*k),H=Math.round(h*k),R=
 export function plasterMat(P,o={}){const m=new THREE.MeshStandardMaterial({map:P.map,bumpMap:P.bump,bumpScale:o.bump??3.2,roughness:.92,color:o.c||"#FFFFFF"});m.userData.kind="lime";return m;}
 // ---- the writing that Belzoni printed, as it is: only its edge is uneven, as on a wall, and the last word is blotted. Returns a canvas with ink in it. gone: 0 whole .. 1 only flecks
 let ARC=null;async function arabicAlpha(){if(ARC)return ARC;const im=await image("/film/wall-arabic.png"),w=1640,h=Math.round(1640*716/2735),[c,x]=cnv(w,h);x.drawImage(im,0,0,w,h);const d=x.getImageData(0,0,w,h),a=new Float32Array(w*h);for(let i=0;i<w*h;i++)a[i]=1-d.data[i*4]/255;return ARC={a,w,h};}
-export async function arabicInk(o={}){const{a,w,h}=await arabicAlpha(),[c,x]=cnv(w,h),q=x.createImageData(w,h),g=o.gone||0,R=rng(4),C=o.c||(g?[84,66,46]:[42,33,29]),bl=[];
+export async function arabicInk(o={}){const{a,w,h}=await arabicAlpha(),[c,x]=cnv(w,h),q=x.createImageData(w,h),g=o.gone||0,R=rng(4),C=o.c||(g?[66,50,34]:[42,33,29]),bl=[];
  for(let j=0;j<h;j++)for(let i=0;i<w;i++){const k=j*w+i;let v=a[k];if(v>.01||g){const n1=noise(i*.045,j*.045),n2=noise(i*.17,j*.17+7),n3=noise(i*.5,j*.5+3);v=clamp(v*1.5-.30-.10*n2)*(.90+.10*n1-.10*clamp(n2*1.6-.5))*(1-.35*clamp(n3*2-1.1));
    if(g){// what is left: islands of paler flecks, no letter whole
-    const m=noise(i*.020+3,j*.028+9)*.55+noise(i*.075,j*.075+21)*.45,f=noise(i*.24+5,j*.24);v=a[k]*clamp((m-.10)*5)*clamp((f+.28)*3)*.95;v=Math.max(v,.42*clamp((noise(i*.012,j*.020+4)-.05)*2)*clamp((f)*2)*(j>h*.03&&j<h*.95?1:0));}}
+    const m=noise(i*.020+3,j*.028+9)*.55+noise(i*.075,j*.075+21)*.45,f=noise(i*.24+5,j*.24);v=a[k]*clamp((m-.03)*5)*clamp((f+.28)*3)*.95;v=Math.max(v,.50*clamp((noise(i*.012,j*.020+4)-.05)*2)*clamp((f)*2)*(j>h*.03&&j<h*.95?1:0));}}
   q.data[k*4]=C[0];q.data[k*4+1]=C[1];q.data[k*4+2]=C[2];q.data[k*4+3]=clamp(v)*255*(o.a??.93);}
  x.putImageData(q,0,0);
  // the last word, at the left of the last line, so blotted that it can hardly be seen (N78)
