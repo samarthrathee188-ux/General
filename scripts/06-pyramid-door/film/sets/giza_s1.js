@@ -1,0 +1,20 @@
+// Shots 5, 17, 18, 19, 23, 28, 30: the pyramid, and one man in front of it
+import {THREE,V,clamp,lerp,noise,fbm,rng,mesh,group} from "/kit.js";
+import {dolly,cam} from "/film/cams.js";
+import {track} from "/film/rig.js";
+import {HIT,RUN} from "/film/hits.js";
+import {earth,limestone,sandMat,worn,broken,many,pyramid,land,sky,sun,haze,kite,cloud,sst,B2,H2,GP,B1,H1,TOP1} from "/film/giza_land.js";
+import {northY,plainY,heapY,crest,stones,faceZ} from "/film/giza_heap.js";
+export const S1={};const Q=new URLSearchParams(location.search),qn=(k,d)=>+(Q.get(k)??d),CX=qn('cx',140),CZ=qn('cz',60),CS=qn('cs',900);
+const lens=(near,far)=>{cam.near=near;cam.far=far;cam.updateProjectionMatrix();};
+// ---- 5. The cut. From eight kilometres, through a very long lens: the outline of the pile of people is the outline of the pyramid (tri.py: point 960,190, sides 1.243 down for 1).
+// Seen 4.6 degrees from the west, so that beside the lit face a strip of the other one lies in shade; that also makes the slope fit
+S1.match=async()=>{const D=new THREE.Scene(),ph=4.6*Math.PI/180,d=8000,eye=30,at=[Math.sin(ph)*d,eye,Math.cos(ph)*d],FOV=1.6566;haze(D,"#D3D3CA",.000045);
+ sky(D,{zoom:26,cl:.80,h:"#E4DFD0",m:"#C4CCCD",u:"#8DA3B1",w:"#F3F0E6",sun:[-.8,.5,.3],gk:.03,band:[.16,.62],i:1.06});
+ pyramid(D,{faces:"NW",cap:[.745,9.5],ch:.70,near:null});
+ land(D,{at:[at[0],at[2]],dir:ph+Math.PI,half:.031,r:u=>1/lerp(1/2900,1/8300,u),rows:520,cols:420,y:(x,z)=>northY(x,z)+(z>240?5.5*sst(240,1100,z)*(noise(x*.0062,z*.0013,3)+.6*noise(x*.017,z*.0042,7)+.30*noise(x*.05,z*.014)+.10*noise(x*.14,z*.05)):0),mat:sandMat({s:[9,60,420],a:[.12,.16,.20],b:[.10,.7,0],rip:null,far:90000,c:"#CDBB94"})});
+ const farM=new THREE.MeshStandardMaterial({color:"#CDBB94",roughness:1});farM.userData.plain=1;land(D,{at:[at[0],at[2]],dir:ph+Math.PI,half:.03,r:u=>lerp(8240,26000,u),rows:60,cols:60,y:(x,z)=>-1.5+3*noise(x*.004,z*.002,5),mat:farM});
+ stones(D,{n:900,seed:31,x:[-230,230],size:[.8,4],pw:4,z:(x,u)=>B2/2+30+u*u*900,sink:-.05,kinds:4});stones(D,{n:5200,x:[-114,114],size:[.7,4.2],pw:2.4,low:.85,k:1.12});
+ const su=sun(D,{dir:[-.86,.46,.17],i:7.4,box:135,boxY:110,at:[0,45,70],map:4096,far:900,hemi:.62,sky:"#B4CBE4",nb:.12,bias:-.0003});
+ return{scene:D,draw(s){const t=s.t,k=sst(17.93,21.56,t);cloud.value.set(-t*12+CX,CZ,.62,CS);
+  dolly(at,at,[0,68.5,0],[0,68.5,0],FOV*(1-.02*k),{...s,u:0},0);lens(1500,40000);return{ap:0,ex:.92,bloom:.12,th:1.25,grain:.03,vig:.32,ao:.5,aoR:6};}};};

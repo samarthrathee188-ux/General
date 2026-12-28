@@ -58,3 +58,9 @@
               "for scholarship and research purposes only"; the answer there is
               that uploaders' own restrictions are what to look for, and here there
               are none.
+
+### typeface-libre-caslon-text : film/sets/serif.woff2, a small part of the letters
+    Used for: quotations from printed pages, in our own lettering.
+    Found at: npm package @fontsource/libre-caslon-text 6.0.0
+    Licence:  SIL Open Font License 1.1 (free for commercial use; the font alone may
+              not be sold). The package's own licence file says so; read 28 December 2026.
