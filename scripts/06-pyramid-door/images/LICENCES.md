@@ -86,3 +86,10 @@
     In film:  Traced onto the wall and onto the sheet of paper, in two lines. Nothing
               added, mended or typed.
     Notes:    Gutenberg's typed version has wrong letters. Do not use it (N108).
+
+### film/sets/room-line.png : 2,639 x 349, PNG (rows G3, G10)
+
+    What:     Belzoni's line "Scoperta da G. Belzoni. 2. Mar. 1818.", the ink only,
+              traced by us from the photograph of 2007 above and set square. The
+              licence is that of the photograph; the lettering itself is of 1818.
+    In film:  Shots 97, 99, 106, 107, 108, on our drawn wall.

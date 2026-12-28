@@ -38,3 +38,10 @@ Small clips of a shot: `shots.py $VOICE $DATA 88`, copy `belzoni-2007.jpg` to `$
 | 86 | good | the mark falls to dust under his finger |
 | 91 | good | eyes go wide on "name", away, back. No charcoal smear by his nose |
 | 100 | good | legs in the air, rubbish flies, the arm comes up with a bone |
+
+## Measured (28 December 2026)
+- Full size, picture 1,600 wide inside, second and later frames: 88 1.35 s, 100 1.5 s, 142a 1.6 to 1.8 s (over the limit of 1.5: three men in daylight). A wall without a man is far quicker: at 384 wide .06 s against .3 to .6. Building a set takes 7 to 15 s, once.
+- `--probe` over all shots: nothing that is not planned. Repaired because of it: heads that turned in one frame (92, 93), hands that popped up inside the picture (44b, 85), the workman of 142 who appeared from nothing, a roll of the shoulders at the first pace of a crawl.
+- `jumps.py` on small clips of every shot. What it still names is meant: plates that open (88), the fold and the seal of 94 (.4 s each, as the sound sheet wants; drawn with an open shutter), the block and its dust (42), the flash of the photograph (108), the shirt leaving his hands (142), eyes and a blink (91), flies, the rod and the thumb of 80.
+- Weakest: 41 (only one of the three men can be made out) and 93 (the page is half hidden by the copyist).
+- Not measured: full size stills held against `framecheck.py`, and nobody but me has looked at them.
