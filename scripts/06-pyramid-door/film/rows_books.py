@@ -1,5 +1,7 @@
 """Every shot on paper: sets `books` (sets/books.js and books_*.js) and `drawing`. shot -> (set, camera or [(camera, from), ...], from, to), seconds of the film, voice v7"""
 ROWS = {
+    "39": ("books", [("date", 215.9371), ("foot", 217.90)], 215.9371, 220.3380),
+    "40b": ("books", "without", 221.9500, 226.0),
     "74": ("books", "sentence", 430.0432, 433.7332),
     "109": ("books", "copysheet", 680.2989, 685.9289),
     "110": ("books", "copysheet", 685.9289, 688.7639),
@@ -10,6 +12,8 @@ ROWS = {
     "115": ("books", "turn", 711.7432, 719.3772),
     "122": ("books", "sentence", 760.8782, 767.1592),
     "124a": ("books", "sentence", 770.1702, 774.9732),
+    "126b": ("books", "title", 787.20, 788.90),
+    "126c": ("books", "first", 788.90, 790.3432),
     "136": ("books", "two", 837.4410, 850.8868),
     "140": ("books", "two", 868.9486, 875.6732),
     "141b": ("books", "two", 884.1785, 887.2270),
