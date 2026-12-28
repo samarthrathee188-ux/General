@@ -129,6 +129,7 @@ He took antiquities out of Egypt, for Salt and to sell. One admirer hoped to see
 - **What he wrote his name with,** or that it is there today. Say: still there when Vyse worked in 1837, and in a photograph dated 2007 (V1, G3).
 - **That his name fills the wall.** Only Fitzclarence says so (F9). The photograph shows one framed line, then bare wall (G3). Draw that.
 - **That the Arabic was charcoal, or came off at a touch.** Those were other scrawls (N59). Nobody says how it went.
+- **The Arabic, mended.** Copy N106 as it stands. The stone-cutter's word there is spelt "stones" (N107).
 - **Who opened it first, or when.** 1196, about 1200 and 1372 are guesses or LEADs (V5, L2, L3).
 - **That the bones are in the British Museum.** They were meant for it (F11).
 - **How heavy the stone was.** Nobody gives a weight.
@@ -142,13 +143,14 @@ He took antiquities out of Egypt, for Salt and to sell. One admirer hoped to see
 
 | skill or rule | where | what it changed |
 |---|---|---|
-| made-to-stick | the big idea, V1 and V2 | It was "a front door that every learned visitor missed". Now it is one sentence about credit, which viewers can test at work |
-| made-to-stick, the curse of knowledge | "What a stranger already believes", P1 | The coffin's width stood among Petrie's measurements. It is now the first thing the viewer takes away, because everyone assumes it came in by the door |
-| rule 5 | V1, N34 | The topic sheet had two ideas, the clever clue and the stolen credit. The clue proved false, so credit alone is left |
-| rule 6 | the turns, 0 to 13 | Facts stood alone before. Each turn now starts with what people expected |
+| made-to-stick | the big idea, V1 and V2 | It was "a front door that every learned visitor missed". Now it is one sentence about credit |
+| made-to-stick, the curse of knowledge | "What a stranger already believes", P1 | The coffin's width stood among Petrie's measurements. It is now the first takeaway: everyone assumes it came by the door |
+| rule 5 | V1, N34 | There were two ideas, clever clue and stolen credit. The clue proved false, so credit is left |
+| rule 6 | the turns, 0 to 13 | Facts stood alone. Each turn now starts with what people expected |
 | rule 7 | N46, N49, T1 | "He probed the slab" became a barley straw. "He was a performer" became four people riding on him |
-| rule 8 | N21 N22 T1, P1 | "Sixpence a day" now has a size, one ride at the fair. "0.7 inches" became less than an inch |
+| rule 8 | N21 N22 T1 | "Sixpence a day" now has a size, one ride at the fair. |
 | rule 9 | Who we could follow, N19 | The sheet offered four claimants as equals. Now one man wants something and can lose it |
 | rule 15 | "Say it ourselves", S3, G8 | His absence from his job, the date that does not fit and the threepence for children were small print. Now they are in use |
 | lesson 30 | E1, K8, K9 | "Nobody is watching the hole" was one man's version. Read beside it, the captain's letter says only that the crew did not know |
-| lesson 1 | The turns, N1 to V1 | A row of finds became a man who wants his name on something, and what each find does to that wish |
+| lesson 30 | N106, N108 | The Arabic was "two lines, as printed". A scan's line breaks show a tall block beside the text; the layout is now a doubt |
+| lesson 1 | The turns, N1 to V1 | A row of finds became a man who wants his name on something |

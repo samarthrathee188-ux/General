@@ -8,6 +8,8 @@ Status: **four passes**, 27 December 2026. **Second pass**, after the first fact
 
 **Fifth pass, by eye**, 27 December 2026: S25 to S29, A22 and C6 to C11 added; S2, S3, C3 and Q13 mended.
 
+**Sixth pass**, 27 December 2026, for the gaps G1 to G4 of `production-prompt.md`: N106 to N115, C12 to C15, G10 and a LEAD added; G3 and points 9 and 20 of "Where the sources disagree" mended or added.
+
 **How far it was checked.** Archive.org gave the machine-read text of scanned books. Three books have now also been looked at as page pictures: Finati vol. 2 (E), Halls vol. 2 (S; second edition, 1834, the same pages and line breaks as the text we cite) and Forbin's folio (C). Their rows say **Eye-checked** and give the page. **Every other row is still machine text only**, among them V1, F9, F13, A5, A6, A8, P1, Q13, K7 and K8. How each page looks is in `pages.md`. "Two scans" means the same words stand in two separately scanned copies. In quotations I have mended obvious machine errors ("anda half" to "and a half") and nothing else. Page numbers in N are those of the third edition, as Gutenberg marks them.
 
 Rows marked **LEAD** come from search summaries or an encyclopaedia. **A LEAD may not be spoken.** "Our reading" and "our sum" say what we counted.
@@ -127,6 +129,49 @@ G. Belzoni, *Narrative of the Operations and Recent Discoveries within the Pyram
 | N103 | p.361, lines 7870-7872 | The next day, at a pit inside that tomb, "by means of a long beam we succeeded in sending a man up into the aperture", a hole two feet wide (line 7855). He does not say who |
 | N104 | lines 7063-7067 | **Why the sand has to be drawn away from the sides.** "if the sand were taken from the centre, that from the sides would continually run". That is his reason for a plan, not a report of what happened. What he saw at the end of the first day is that "the little sand they removed could scarcely be perceived" (lines 7080-7081) |
 | N105 | p.126, lines 3325-3332 | **A hole in the water.** From his first visit, in 1816: to cut "straight through it to the door would have been like making a hole in the water", because "the sand from above would continue to fall on the place whence that below was removed, and render it an endless task" |
+| N106 | p.421 and p.422 with its footnote 7, opened 27 December 2026. <https://www.gutenberg.org/cache/epub/77277/pg77277-images.html> | **The Arabic on the wall, as Gutenberg's edition prints it,** in Arabic type, after "I perceived the annexed inscription in Arabic". Read from right to left. **First line:** و فتحم المعلم محمد احمد احجار و ذلك المعلم **Second line:** عثمان حض والملك علي محمد اولا ولعلاك **The translator, "Mr. Salame", makes of it:** "The Master Mohammed Ahmed, lapicide, has opened them; and the Master Othman attended this (_opening_); and the King Alij Mohammed at first (_from the beginning_) to the closing up." **His note on the last word,** signed A. S.: the Arabic for "to the closing up" "is not spelled correctly in the paper I saw, a fault which I attribute to the transcriber from the stone. It ought to be" ولَلعلاق "instead of" ولعلاك "the latter word not being found in the Arabic language." The words in brackets "are not in the original". The letters one by one, to copy from, stand under this table |
+| N107 | the same Arabic, our reading of 27 December 2026 | **Read by us, not by an Arabist.** *First line, from the right:* and / (no word we know) / the master / **Mohammed** (محمد, fourth word) / **Ahmed** (احمد, fifth) / **the stone-cutter's place** (احجار, sixth) / and / that / the master. *Second line:* **Othman** (عثمان, first word) / (see below) / and the king / Ali / Mohammed / first / (the misspelt word). **Print and translation agree** on every name, on their order, on two "masters" and one king. **They do not agree letter for letter in three more words,** which Salame passes over: his "has opened them" needs one letter more than فتحم; احجار as spelt means "stones", and "the stone-cutter" would be الحجار; his "attended" needs one letter more than حض, which as spelt means "urged". So the trade rests on Salame, on Professor Lee (V4) and perhaps on the first report's "El Aghar" (Q11), not on the letters alone. **Two men called Mohammed stand in it:** the stone-cutter in the first line, the king in the second. The master's title ends the first line, and his name, Othman, begins the second |
+| N108 | p.421; the line breaks of a scanned copy of the same edition, Wellcome's: <https://archive.org/stream/b33281014_0001/b33281014_0001_djvu.txt>. The edition of 1820, p.272: <https://archive.org/stream/narrativeofopera00belz/narrativeofopera00belz_djvu.txt> | **Nobody here has seen the printed Arabic itself.** The letters of N106 were typed by Gutenberg's volunteers. In the printed book of 1822, twenty-four short lines of English run beside the inscription, so it stands in a tall block at the side of the page, and **its real line breaks may not be Gutenberg's two.** The edition of 1820 sets it straight after "an inscription in Arabic, as follows:". Belzoni does not say how many lines there were on the wall. The machine text of both books leaves the Arabic out |
+| N109 | p.415, lines 8925-8927 | **The first blocks.** "on the 1st of March we uncovered three large blocks of granite, two on each side, and one on the top, all in an inclined direction towards the centre". Three blocks, and "two on each side", do not add up. The edition of 1820 has the same words (three scans). Do not give a number on each side |
+| N110 | p.418, lines 8974-8976 | **The passage beyond the slab.** "after passing under the portcullis we entered a passage not higher or wider than the first. It is twenty-two feet seven inches long". The first is four feet high and three feet six inches wide (N42) |
+| N111 | p.418, lines 8976-8977 | "the works including the portcullis occupy six feet eleven inches in all" |
+| N112 | p.419, lines 8990-8992 | **The passage with the white crystals.** "The passage leading toward the centre is five feet eleven inches high, and three feet six inches wide." The crystals of N52 are in this one |
+| N113 | p.420, lines 9018-9022 | **The coffin.** "The sarcophagus is eight feet long, three feet six inches wide, and two feet three inches deep in the inside. It is surrounded by large blocks of granite, apparently to prevent its removal, which could not be effected without great labour." Petrie's measures are P1 and P10: 42.0 inches wide, the same three feet six |
+| N114 | edition of 1820, p.271, three scans (`narrativeofopera00belz`, `narrativeoperat00belzgoog`, `10222217bsb` on archive.org, machine text) | **He changed his mind about the lid.** In 1820 "The lid had been broken at the side, so that the sarcophagus was half open". In 1822 the word is "removed" (N57, two scans). No reason given |
+| N115 | edition of 1820, p.271, the same three scans | **And about the ceiling.** In 1820 "The chamber has a painted ceiling". The second edition of 1821 and the third have "a pointed or sloping ceiling" (lines 9007-9008). Our guess: a printer's slip put right. Do not paint the ceiling |
+
+### The Arabic of N106, to copy from
+
+Copy these two lines; do not type them again. They run from right to left, and the letters of a word must join. **Nothing in them may be mended:** the odd spellings stand in the text we have.
+
+```
+و فتحم المعلم محمد احمد احجار و ذلك المعلم
+عثمان حض والملك علي محمد اولا ولعلاك
+```
+
+| First line, word | As Gutenberg has it | Its letters, first to last | Unicode |
+|---|---|---|---|
+| 1 | و | waw | 0648 |
+| 2 | فتحم | feh teh hah meem | 0641 062A 062D 0645 |
+| 3 | المعلم | alef lam meem ain lam meem | 0627 0644 0645 0639 0644 0645 |
+| 4 | محمد | meem hah meem dal | 0645 062D 0645 062F |
+| 5 | احمد | alef hah meem dal | 0627 062D 0645 062F |
+| 6 | احجار | alef hah jeem alef reh | 0627 062D 062C 0627 0631 |
+| 7 | و | waw | 0648 |
+| 8 | ذلك | thal lam kaf | 0630 0644 0643 |
+| 9 | المعلم | alef lam meem ain lam meem | 0627 0644 0645 0639 0644 0645 |
+
+| Second line, word | As Gutenberg has it | Its letters, first to last | Unicode |
+|---|---|---|---|
+| 1 | عثمان | ain theh meem alef noon | 0639 062B 0645 0627 0646 |
+| 2 | حض | hah dad | 062D 0636 |
+| 3 | والملك | waw alef lam meem lam kaf | 0648 0627 0644 0645 0644 0643 |
+| 4 | علي | ain lam yeh | 0639 0644 064A |
+| 5 | محمد | meem hah meem dal | 0645 062D 0645 062F |
+| 6 | اولا | alef waw lam alef | 0627 0648 0644 0627 |
+| 7 | ولعلاك | waw lam ain lam alef kaf | 0648 0644 0639 0644 0627 0643 |
+
+In the note on p.422: "It ought to be" ولَلعلاق (waw lam (fatha, the small stroke above) lam ain lam alef qaf) "instead of" ولعلاك. Gutenberg types a stray Arabic semicolon in front of the second word. The corrected word has no dot on its *ain*; with a dot it would be the usual word for closing. Whether the book leaves the dot out, or the typing, we cannot see.
 
 ## Q. Belzoni's first report, spring 1818, and Salt's letter with it
 
@@ -281,6 +326,10 @@ Forbin, *Voyage dans le Levant*, Paris 1819, two editions, both read. Folio: <ht
 | C9 | folio p.126, right column. **Eye-checked:** <https://archive.org/download/gri_33125008675338/page/n141_w1800.jpg> | **It was not certain yet.** Further down under the heading of the news sheet: he will be given full justice "s'il parvient à trouver un passage dans l'intérieur de la seconde pyramide", **if** he manages to find a passage inside. He calls the tunnel where he is working "la voie d'Orphée", the way of Orpheus. "Trop de mysticité finirait par ressembler à du charlatanisme": too much mystery would end by looking like quackery |
 | C10 | folio p.74, footnote 1. **Eye-checked:** <https://archive.org/download/gri_33125008675338/page/n89_w1800.jpg> | **A guide with a name.** Forbin advises travellers who want to go into the tunnels lately found in the second pyramid "de s'y faire guider par un jeune Arabe nommé Abdil-Naby", to be guided there by a young Arab named Abdil-Naby. **He does not say that Abdil-Naby had dug for Belzoni or was first in.** Never put him on the dig |
 | C11 | folio, plate after pl. 78, lower half, "Découvertes de M. BELZONI dans la Seconde des Grandes Pyramides de Gizé". **Eye-checked:** <https://archive.org/download/gri_33125008675338/page/n304_w1800.jpg> | **A plan of the opening, engraved in Paris by 1819, with both holes on it.** A: "Premières ouvertures faites par M. Belzoni, et ensuite abandonnées, comme aboutissant à des conduits sans issue", first openings, then given up, because they led to passages with no way out. B: the second opening, "à la distance de 40 à 50 pieds du milieu de la Pyramide", 40 to 50 (French) feet from the middle. Compare Petrie, P6. D, the slab: a kind of granite door "en forme de trappe". H: the chamber, with a coffin "dont le couvercle est renversé dans le monument" |
+| C12 | archive.org's own record of the folio, <https://archive.org/details/gri_33125008675338>, opened 27 December 2026 | **Who scanned the print, and what is said about reuse.** "Contributor", "Sponsor" and "Scan-center": the Getty Research Institute, scanned on 12 June 2018. The one line about rights: "Possible copyright status NOT_IN_COPYRIGHT". No licence, no condition and no credit line is asked for on the page |
+| C13 | the same scan, file `gri_33125008675338_0304.tif` inside `gri_33125008675338_images.zip`, opened | **The largest picture there is.** The untouched TIFF is 2,059 by 3,000 pixels too, 300 to the inch, 18.6 MB. It is no bigger than the JPEG, only cleaner. Pyramid, title and key together take up about 1,310 by 770 pixels of it |
+| C14 | the same picture. **Eye-checked** | **Who made it.** Signed at the right end of the ground line: "Leisnier sculp.t", engraved by Leisnier. No draughtsman is named. Letter **A** is two black dots, one above the other, over the middle; **B** stands twice, once as a small arched opening to the left of A and once at the slope. The upper half of the sheet shows a tomb on Melos and has nothing to do with Belzoni |
+| C15 | archive.org's own forum, <https://archive.org/post/1101677/terms-of-use-scholarship-and-research-purposes-only>, June 2019, opened 27 December 2026 | **What archive.org says about reuse.** A user quotes its terms: access to the collections "is granted for scholarship and research purposes only". Jeff Kaplan answers: "materials on archive.org are available to all. please be aware of any usages restrictions or licenses that the uploader may specify in their item." The uploader here specifies none (C12). The terms page itself came to us empty |
 
 ## D. Dr Richardson, who came with Lord Belmore
 
@@ -440,7 +489,8 @@ C. L. Irby and J. Mangles, *Travels in Egypt and Nubia, Syria, and Asia Minor; d
 |---|---|---|
 | G1 | *Dictionary of National Biography*, vol. 19, 1889, p.106. <https://archive.org/stream/dictionaryofnati0019lesl/dictionaryofnati0019lesl_djvu.txt> | Fitzclarence was the eldest child of the Duke of Clarence, "afterwards William IV", and Mrs Jordan the actress. **In 1818 his father was a duke, not yet king.** He was not yet a colonel either: he "became a brevet lieutenant-colonel in 1819", in time for his book |
 | G2 | Baedeker, *Egypt and the Sudan*, 1914, p.132. <https://archive.org/stream/egyptsdnhand00karl/egyptsdnhand00karl_djvu.txt> | "The merit of having opened this pyramid belongs to Belzoni" |
-| G3 | Wikimedia Commons, page of the photograph *05 khafre belzoni.jpg*, Jon Bodsworth, "Copyrighted free use". <https://commons.wikimedia.org/wiki/File:05_khafre_belzoni.jpg> | A photograph dated 4 April 2007 shows "Inscription of Belzoni inside the Pyramid of Khafre". **Looked at on 27 December 2026, 667 by 500 pixels.** One line of dark letters in a thin drawn frame, "Scoperta da G. Belzoni. 2. Mar. 1818.", under a sloping ceiling. To the right of the frame the wall goes on without a word. The picture bears out the words, the language and the single line. It has nothing in it to give a scale, and it does not show the whole wall. It cannot tell us whether the letters were gone over after 1818 |
+| G3 | Wikimedia Commons, page of the photograph *05 khafre belzoni.jpg*, Jon Bodsworth. **Terms read on the page, 27 December 2026.** <https://commons.wikimedia.org/wiki/File:05_khafre_belzoni.jpg> | A photograph dated 4 April 2007 shows "Inscription of Belzoni inside the Pyramid of Khafre". **Looked at on 27 December 2026, 667 by 500 pixels.** One line of dark letters in a thin drawn frame, "Scoperta da G. Belzoni. 2. Mar. 1818.", under a sloping ceiling. To the right of the frame the wall goes on without a word. The picture bears out the words, the language and the single line. It has nothing in it to give a scale, and it does not show the whole wall. It cannot tell us whether the letters were gone over after 1818. **The licence in its own words:** "Copyrighted free use". "The copyright holder of this work allows anyone to use it for any purpose including unrestricted redistribution, commercial use, and modification." **The photographer's, quoted there:** "All the photographs on this site are from my own originals and are copyright free. They can be reproduced in any medium. If you use any on the web I would appreciate an email." No credit is demanded; the name to give is Jon Bodsworth, Egypt Archive. **Largest size offered: 667 by 500 pixels, 86 KB**, put there on 20 April 2007 |
+| G10 | the photograph of G3, enlarged. **Eye-checked** | **The letters of his line, for the artist.** The frame is one thin line, drawn by hand. The G is narrow, with a short bar on top, and looks so much like an S that the Commons page itself writes "S. Belzoni". The z has a tail below the line. "Mar." starts with a round m. A full stop follows G, Belzoni, 2, Mar and 1818. The letters grow from left to right, probably because the camera stood nearer to that end |
 | G4 | *Literary Gazette*, 28 April 1821. <https://archive.org/stream/sim_literary-gazette_1820-04-28_223/sim_literary-gazette_1820-04-28_223_djvu.txt> | His London exhibition opened the next Tuesday, 1 May 1821: two rooms of an Egyptian tomb in plaster, lit by lamps, in Piccadilly |
 | G5 | Our sum, from N21 and T8 | Eighty men at sixpence are two pounds a day: what one writer says he earned in a week on the stage |
 | G6 | Our sum, from N21 and S2 | A thousand piastres at sixpence are twenty-five pounds a month |
@@ -460,6 +510,7 @@ C. L. Irby and J. Mangles, *Travels in Egypt and Nubia, Syria, and Asia Minor; d
 | L6 | Beston, line 1378; Burton's own page not found | **LEAD** Richard Burton called Belzoni's copy of the Arabic mostly unintelligible |
 | L7 | Search summary of Madain Project | **LEAD** His name can still be seen on the wall today |
 | L8 | Search summary of a University of Leicester library blog (site not open to us) | **LEAD** On 1 August 1817 Belzoni was the first to set foot inside the Great Temple of Abu Simbel |
+| L9 | Search summary of the Getty library's page "Reproductions & Permissions", <https://www.getty.edu/research-conservation/library/reproductions-permissions/> | **LEAD** No permission is needed if the Getty Research Institute holds the copyright or the material is in the public domain |
 
 ## Where the sources disagree
 
@@ -471,7 +522,7 @@ C. L. Irby and J. Mangles, *Travels in Egypt and Nubia, Syria, and Asia Minor; d
 6. **What the Arabic said.** Three readings (Q11, N60, V4). All agree on a master named Mohammed and an Othman. The date is open.
 7. **Had anyone written of an earlier opening?** Yes (F16). No (V5, C4).
 8. **Did Forbin claim it?** A newspaper said so (N72). His own book says the opposite (C1).
-9. **The lid.** Unbroken (Petrie, p.106; "quite entire" in 1818, D6); "broken" (Baedeker, p.133). Trust Petrie.
+9. **The lid.** Unbroken (Petrie, p.106; "quite entire" in 1818, D6); "broken" (Baedeker, p.133). Trust Petrie. Belzoni himself wrote "broken" in 1820 and "removed" in 1822 (N114, N57).
 10. **How long his name is.** "from one end to the other" of the wall (F9). In the photograph it is one framed line and the wall goes on past it (G3). Never say or draw it as filling the wall.
 11. **His height.** "above six feet six" (F1); six feet six and a half (T3); six feet seven (R3's page).
 12. **What stood over his grave.** "lines", on nothing in particular (M5); "a board" (M6). The day he fell ill also differs: "20th" November in the machine text of M5, 26 November in M6. A board may be drawn if M6 is cited. Only M5 has the request to Europeans.
@@ -482,6 +533,7 @@ C. L. Irby and J. Mangles, *Travels in Egypt and Nubia, Syria, and Asia Minor; d
 17. **Who was first into the king's tomb at Thebes, October 1817.** Belzoni says that he went in himself (N102). Athanasi says that he and an Arab did (A21). Nobody else tells it. It cuts both ways: either Belzoni does leave out the smaller man each time, or Athanasi tells one story twice.
 18. **What they wore to dig.** "to the skin" (E6); "to the waist", "without shirts" (K25). Draw the waist: Mangles is older, and Finati's words allow it.
 19. **Alone, or not.** The first report in print says "sans compagnons", without companions (C6). Belzoni counts eighty men (N20), and his first report sixty (Q3).
+20. **The Arabic and its translations.** Salame: Mohammed Ahmed, and a king Ali Mohammed (N106). Lee: Mohammed son of Ahmed, a king Othman, and a "Mohammed Lugleik" (V4), whose second name may be the misspelt last word (our guess). Print and translation differ in three words more (N107). All agree on a master Mohammed, a stone-cutter, and a master Othman.
 
 ## Looked for and not found
 
@@ -497,8 +549,10 @@ C. L. Irby and J. Mangles, *Travels in Egypt and Nubia, Syria, and Asia Minor; d
 - **Whether the travellers saw the soldier go in.** Finati says that "the attention of all" was elsewhere (E1); Mangles says only that the crew did not know (K8).
 - **Beechey's or Irby's own account of the temple,** and what the modern lives of Belzoni and Bankes say about it. Not opened. Salt's papers in Halls and the two *Quarterly* articles do not say who was first.
 - **Page pictures still not seen:** V1, V2, F9, F13, A5, A6, A8, A18, A19, P1, Q11, Q13, K7, K8 and the title page of Belzoni's first edition of 1820. Archive.org sends these books to servers that are closed to us; `pages.md` lists them. Of Gutenberg's edition of N there is only the typed text and the portrait.
+- **The printed page with the Arabic,** 1822, p.421, or 1820, p.272. Looked for on 27 December 2026. The scans exist: archive.org `b33281014_0001` (servers `ia600607` and `ia800607`) and `narrativeofopera00belz` (`ia601908` and `ia801908`), all `.us.archive.org`, and New York University, `mc.dlib.nyu.edu/files/books/ifa_egypt000233/`. Our own network refuses NYU and is not open for those servers. Until one of them opens, N108 holds.
+- **Closed on 27 December 2026:** `mc.dlib.nyu.edu`, `www.getty.edu`, `help.archive.org`. `commons.wikimedia.org` answered this time.
 - **Closed to this session:** `digi.ub.uni-heidelberg.de` (Vyse in scans; opened for us later, but every page now answers with a check for robots, so we stopped there), `www.britishmuseum.org`, `gallica.bnf.fr`, `books.google.com`, `www.treccani.it`, `madainproject.com`, `www.nilemagazine.com.au`, `giza.fas.harvard.edu`, `en.wikisource.org`; in the third pass `staffblogs.le.ac.uk`, `aucpress.com`, `www.lindahall.org`. `babel.hathitrust.org` answered 403, twice. `www.loc.gov` did not answer. `upload.wikimedia.org` answered "too many requests" at first; later it gave us G3.
 
 ## Pictures to ask for
 
-Nothing is licensed yet; each needs its line in `images/LICENCES.md`. Belzoni's own plates 9 (the entrance) and 12 (the great chamber), 1820, are on Wikimedia Commons by name. So is a portrait of him as the strong man. Smith (T1's page 188) names Van Assen's full-length engraving of 1804. Fitzclarence's 1819 plate shows both ways in and carries the word "Re-opened" (F19). G3 is a modern photograph marked "Copyrighted free use"; check its terms.
+Two pictures are cleared, G3 and C11: `images/LICENCES.md`. Every other one needs its line there first. Belzoni's own plates 9 (the entrance) and 12 (the great chamber), 1820, are on Wikimedia Commons by name. So is a portrait of him as the strong man. Smith (T1's page 188) names Van Assen's full-length engraving of 1804. Fitzclarence's 1819 plate shows both ways in and carries the word "Re-opened" (F19). G3 is a modern photograph; its terms are in its row.
