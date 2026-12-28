@@ -8,7 +8,7 @@ import * as K from "/film/books_kit.js";
 import {inkMan} from "/film/books_things.js";
 import {bareHand} from "/film/books_table.js";
 const {sm,eo,ei,lp,flick}=K,INK="#3A2A1C",RED="#8E4A3A";
-function board(env,o={}){const D=new THREE.Scene();D.environment=env;D.environmentIntensity=.16;D.background=new THREE.Color("#E9DFC8");const W=1920,H=1080,[c,x]=K.cnv(W,H),t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;t.generateMipmaps=false;t.minFilter=THREE.LinearFilter;const m=new THREE.MeshStandardMaterial({map:t,roughness:.9});m.userData.plain=1;const P=mesh(D,new THREE.PlaneGeometry(1,1),m);P.rotation.x=-PI/2;P.castShadow=false;
+function board(env,o={}){const D=new THREE.Scene();D.environment=env;D.environmentIntensity=.16;D.background=new THREE.Color("#E9DFC8");const W=1920,H=1080,[c,x]=K.cnv(W,H),t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=4;const m=new THREE.MeshStandardMaterial({map:t,roughness:.9});m.userData.plain=1;const P=mesh(D,new THREE.PlaneGeometry(1,1),m);P.rotation.x=-PI/2;P.castShadow=false;
  const pt=K.paperTex(1400,1400,{seed:o.seed||9,fox:0,edge:0})[0];{const y=pt.getContext("2d");for(let i=0;i<240;i++){const R=rng(i);const X=R()*1400,Y=R()*1400,r=1+R()*2.4;y.fillStyle=`rgba(150,110,60,${.05+.10*R()})`;y.beginPath();y.arc(X,Y,r,0,7);y.fill();}}
  const L=new THREE.DirectionalLight("#EAF0F2",2.1);L.castShadow=true;L.shadow.mapSize.set(2048,2048);L.shadow.radius=7;L.shadow.bias=-.0006;L.shadow.normalBias=.002;const sc=L.shadow.camera;sc.left=sc.bottom=-.35;sc.right=sc.top=.35;sc.near=.05;sc.far=3;D.add(L,L.target);D.add(new THREE.HemisphereLight("#DDE4E8","#B8AA90",.85));
  const Q={D,x,t,L,S:1,cx:0,cz:0};
@@ -61,10 +61,10 @@ async function grow(env){const Q=board(env,{seed:14}),x=Q.x,T1=HIT["81 one pen"]
  return{scene:Q.D,draw(s){const t=s.t;const d=.30*Math.pow(5.6/.30,EE(t))*(1+.10*(1-sm(477.4,482.4,t)));const cz=lerp(.012,-1.035,clamp((d-.30)/5.3));Q.view(0,cz,d,30);Q.L.shadow.camera.far=3;
   const pu=sm(482.42,483.30,t);
   // the course on course, lowest first, each from the middle outwards. The rock below is a wash
-  Q.fill([[-B*1.5,g],[-.030,g],[-.030,.036],[.030,.036],[.030,g],[B*1.5,g],[B*1.5,.9],[-B*1.5,.9]],"#8A6B4A",.30*sm(482.5,483.4,t));
+  Q.fill([[-B*4,g],[-.030,g],[-.030,.036],[.030,.036],[.030,g],[B*4,g],[B*4,2],[-B*4,2]],"#8A6B4A",.30*sm(482.5,483.4,t));
   const nib=Q.poly(PIT,.0011,pu);if(t>483.0){Q.hatch([[-.12,g],[-.030,g],[-.030,.036],[-.12,.036]],.0042,1.0,.0004,{a:.5*sm(483,483.5,t)});Q.hatch([[.030,g],[.12,g],[.12,.036],[.030,.036]],.0042,1.0,.0004,{a:.5*sm(483,483.5,t),s:6});}
   if(t>T3-.1){Q.line([-B-.05,g],[-.120,g],.005,sm(T3-.1,T3+.35,t));Q.line([.120,g],[B+.05,g],.005,sm(T3-.1,T3+.35,t));}
-  if(t>T3){x.save();for(let i=0;i<N;i++){const a=tc(i),v=clamp((t-a)/.16);if(v<=0)break;const y0=-HH*i/N,y1=-HH*(i+1)/N,w0=B*(1-i/N),w=w0*eo(0,1,v);if(i===0){}Q.fill([[-w,y0],[w,y0],[Math.min(w,w0*(1-1/(N-i))),y1],[-Math.min(w,w0*(1-1/(N-i))),y1]],i%2?"#D9C49A":"#D0B98C",.85);x.strokeStyle=INK;x.globalAlpha=.75;x.lineWidth=Math.max(1.05/Q.S,.0022);x.beginPath();const ov=.010;x.moveTo(-w-ov,y1);x.lineTo(w+ov,y1);const bw=.034+.010*Math.abs(noise(i,2)),of=(i%2)*bw/2;if(bw*Q.S>7)for(let X=-w+of;X<w;X+=bw){x.moveTo(X,y0);x.lineTo(X+.001,y1);}x.stroke();x.globalAlpha=1;}x.restore();
+  if(t>T3){x.save();for(const ps of[0,1])for(let i=0;i<N;i++){const a=tc(i),v=clamp((t-a)/.16);if(v<=0)break;const y0=-HH*i/N,y1=-HH*(i+1)/N,w0=B*(1-i/N),w=w0*eo(0,1,v);if(!ps){Q.fill([[-w,y0],[w,y0],[Math.min(w,w0*(1-1/(N-i))),y1],[-Math.min(w,w0*(1-1/(N-i))),y1]],i%2?"#D9C49A":"#D0B98C",1);continue;}x.strokeStyle=INK;x.globalAlpha=.75;x.lineWidth=Math.max(1.05/Q.S,.0022);x.beginPath();const ov=.010;x.moveTo(-w-ov,y1);x.lineTo(w+ov,y1);const bw=.034+.010*Math.abs(noise(i,2)),of=(i%2)*bw/2;if(bw*Q.S>7)for(let X=-w+of;X<w;X+=bw){x.moveTo(X,y0);x.lineTo(X+.001,y1);}x.stroke();x.globalAlpha=1;}x.restore();
    // the two long sides, once they are there
    const sd=sm(T3+.2,T4,t);Q.line([-B-.012,g+.004],[-B*(1-sd),-HH*sd],.0085,1,{am:.004,s:1});Q.line([B+.012,g+.004],[B*(1-sd),-HH*sd],.0085,1,{am:.004,s:2});}
   // the room and its roof stay open in the middle of all that, and never get smaller than a thumbnail
