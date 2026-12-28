@@ -1,6 +1,6 @@
 # Notes: the great room and the old tunnel (shots 77 to 80, 83 to 89, 91 to 94, 97, 99, 100, 105 to 108; 41 to 44, 46, 142)
 
-Rows: `film/rows_room.py`. Sets: `room_kit.js` (the room, plaster, both writings, coffin, lid, chain, candles), `room_wall.js` (87, 88, 89a), `room_names.js` (97, 99, 105, 106, 107, 108), `room_copy.js` (92, 93, 94).
+Rows: `film/rows_room.py`. Sets: `room_kit.js` (the room, plaster, both writings, coffin, lid, chain, candles), `room_wall.js` (87, 88, 89a), `room_names.js` (97, 99, 105, 106, 107, 108), `room_copy.js` (92, 93, 94), `room_empty.js` (77, 78, 79, 80), `room_coffin.js` (83, 84, 85, 86, 91, 100), `room_men.js` (a walk with footsteps; a man in shirt and trousers), `tunnel_old.js` (41 to 44, 46, 89b, 142).
 West wall is x=0, south wall z=2.5. `room-line.png` is Belzoni's line, traced from the photograph of 2007 (`images/LICENCES.md`) and set square; the photograph itself must lie in the data folder as `belzoni-2007.jpg` (shot 108 reads `/data/belzoni-2007.jpg`).
 
 ## Next command
@@ -21,3 +21,13 @@ See the table: draw the first shot that is marked open.
 | 106a, 106b | good | Belzoni's line alone can be read; the Arabic is flecks |
 | 107a, 107b | good | chain tight across bare plaster; corner with one name |
 | 108 | good | our wall shrinks into the photograph, letters on letters. The camera has to move to the photographer's place, because he stood at an angle |
+| 77 | good | comes out of the passage, three steps, stands; then the room opens up from left to right with its pointed roof. No workmen behind us |
+| 78 | good | the room next door is left out: a white outline of a box stands where the coffin ought to be and goes out when his light reaches the empty wall |
+| 79 | good | boot over the edge, kneels, palm on the red rim. His face is overlit by his own candles for a second |
+| 80 | good | Petrie, the rod, the outline goes to the door, LESS THAN 1 INCH with a thumb beside the strip that does not go in. The door stands near the coffin, which it does not in the real room |
+| 83 | good | lid half off with rubbish under it; the broken edge with his thumb on it |
+| 84 | good | fingers from right to left, stop at a crack |
+| 85 | good | his palm wipes the rim, his light goes over the rubbish and away. The bone is easy to see |
+| 86 | good | the mark falls to dust under his finger |
+| 91 | good | eyes go wide on "name", away, back. No charcoal smear by his nose |
+| 100 | good | legs in the air, rubbish flies, the arm comes up with a bone |
