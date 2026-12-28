@@ -1,6 +1,8 @@
-import {THREE,V,mat,mesh,group} from "/kit.js";import {dolly} from "/film/cams.js";import {skinOf,flesh} from "/film/clay.js";import {handField,handPaint,POSE,blendPose} from "/film/palm.js";
+// row 1: a hand found again in each pose. Row 2: found once, half closed, and carried by its bones to the same poses
+import {THREE,V,mat,mesh,group} from "/kit.js";import {dolly} from "/film/cams.js";import {skinOf,flesh,bind,carry} from "/film/clay.js";import {handField,handPaint,handBones,POSE,blendPose} from "/film/palm.js";
 export async function make(env,b){const D=new THREE.Scene();D.environment=env;D.environmentIntensity=.22;D.background=new THREE.Color("#1A1712");const sk=flesh({vc:true});
- const P=[["flat",0,1],["flat",Math.PI,1],["offer",Math.PI*.80,1],["rest",Math.PI*.35,1],["grip",Math.PI*1.1,1],["fist",.5,1]];
- P.forEach(([p,ry,s],i)=>{const t=performance.now(),H=handField(POSE[p],s),g=skinOf(H.F,{cell:.0014,paint:handPaint(H),ao:[.003,.008,.018]});console.warn(p,(performance.now()-t).toFixed(0)+" ms",g.userData.cells);const G=group(D,((i%3)-1)*.17,i<3?.02:-.20,0);G.rotation.set(-.15,ry,0,"YXZ");mesh(G,g,sk);});
+ const P=[POSE.flat,POSE.offer,POSE.rest,POSE.grip,POSE.fist],mid=blendPose(POSE.rest,POSE.grip,.35);
+ P.forEach((p,i)=>{const H=handField(p,1),g=skinOf(H.F,{cell:.0016,paint:handPaint(H),ao:[.003,.008,.018]});const G=group(D,(i-2)*.150,.03,0);G.rotation.set(-.15,i<2?Math.PI*.88:i*.55-.6,0,"YXZ");mesh(G,g,sk);
+  const Hm=handField(mid,1),q=bind(skinOf(Hm.F,{cell:.0016,paint:handPaint(Hm),ao:[.003,.008,.018]}),handBones(mid,1),.006);const B=handBones(p,1),t=performance.now();for(let k=0;k<5;k++)carry(q,B);console.warn("COST carry a hand",((performance.now()-t)/5).toFixed(1),"ms",q.attributes.position.count);const R=group(D,(i-2)*.150,-.21,0);R.rotation.copy(G.rotation);mesh(R,q,sk);});
  const k=new THREE.SpotLight("#FFD9B0",4,4,.9,.8,1.4);k.position.set(-.7,.6,.7);k.castShadow=true;k.shadow.mapSize.set(2048,2048);k.shadow.bias=-.0003;k.shadow.normalBias=.002;D.add(k,k.target);const f=new THREE.PointLight("#7FA8C8",.35,3,1.4);f.position.set(.7,.2,.4);D.add(f);
- return{scene:D,norecon:1,draw(s){dolly([0,-.04,1.0],[0,-.04,1.0],[0,-.04,0],[0,-.04,0],28,{...s,u:0},0);return{focus:1,ap:0,ex:1.1,nocap:1,vig:.3,ao:.5,aoR:.02};}};}
+ return{scene:D,norecon:1,draw(s){dolly([0,-.03,1.0],[0,-.03,1.0],[0,-.03,0],[0,-.03,0],27,{...s,u:0},0);return{focus:1,ap:0,ex:1.1,nocap:1,vig:.3,ao:.5,aoR:.02};}};}

@@ -27,7 +27,7 @@ export function handField(p,s=1,o={}){const B=bones(p,s),t=o.thin??1,G=[],nails=
  for(const c of(o.veins===0?[]:[[[.010,-.02,.0125],[.014,.02,.0125],[.022,.048,.0118],[.0245,.070,.0100]],[[-.014,.012,.0118],[-.012,.036,.0122],[.002,.058,.0122],[.0045,.080,.0115]]]))S.push(tube(curve(c.map(m),10),.0010,{k:.0042}));
  // creases of the palm, drawn from above so that they always lie on the skin
  const CR=[[[-.034,.072],[-.014,.064],[-.0045,.042],[-.006,.014]],[[-.034,.073],[-.008,.066],[.012,.056],[.027,.043]],[[.038,.064],[.018,.073],[-.002,.081],[-.012,.092]]].map(c=>curve(c.map(q=>m([q[0],q[1],0])),9));
- const wr=o.wrist??.06;S.push(cone(m([.001,.030,.000]),m([0,-.018,0]),.0290,.0245,{k:.016,sq:[0,0,1,.66]}));S.push(cone(m([0,-.012,0]),[0,-wr,0],.0245,.0265,{k:.014,sq:[0,0,1,.74]}));S.push(ell(m([.0180,-.016,.0095]),[.0085,.0105,.0075],{k:.013}));for(const x of[-.004,.004])S.push(cone(m([x,.018,-.013]),m([x*.8,-wr,-.0185]),.0028,.0030,{k:.009}));
+ const wr=o.wrist??.06;S.push(cone(m([.001,.030,.000]),m([0,-.018,0]),.0290,.0245,{k:.016,sq:[0,0,1,.66]}));S.push(cone(m([0,-.012,0]),[0,-wr,0],.0245,.0265,{k:.014,sq:[0,0,1,.74]}));S.push(ell(m([.0155,-.020,.0085]),[.0080,.0140,.0070],{k:.018}));for(const x of[-.004,.004])S.push(cone(m([x,.018,-.013]),m([x*.8,-wr,-.0185]),.0028,.0030,{k:.009}));
  G.push({k:.0085,s:S});
  for(const q of o.cut||[])G.push(q);
  const seg=(P,x,y)=>{let D=1;for(let i=1;i<P.length;i++){const A=P[i-1],C=P[i],bx=C[0]-A[0],by=C[1]-A[1],L=bx*bx+by*by,t=clamp(((x-A[0])*bx+(y-A[1])*by)/L);D=Math.min(D,Math.hypot(x-A[0]-bx*t,y-A[1]-by*t));}return D;};
@@ -45,3 +45,5 @@ export const POSE={flat:{f:[[.06,.08,.05],[.05,.08,.05],[.06,.10,.05],[.10,.12,.
  fist:{f:[[1.35,1.60,1.0],[1.40,1.62,1.0],[1.42,1.62,1.0],[1.42,1.58,1.0]],th:[1.15,.75,.5,.85],sp:[-.02,0,.02,.04]},
  grip:{f:[[1.00,1.02,.62],[1.04,1.06,.62],[1.08,1.08,.62],[1.12,1.08,.6]],th:[1.0,.75,.25,.45],sp:[-.05,0,.03,.08]}};
 export const blendPose=(a,b,k)=>({f:a.f.map((q,i)=>q.map((v,j)=>lerp(v,b.f[i][j],k))),th:(a.th).map((v,j)=>lerp(v,b.th[j],k)),sp:[0,1,2,3].map(i=>lerp(a.sp?.[i]??[-.10,-.02,.06,.16][i],b.sp?.[i]??[-.10,-.02,.06,.16][i],k)),cup:lerp(a.cup||0,b.cup||0,k)});
+// the bones of a pose, for carrying a hand that has been found once (bind, carry in clay.js)
+export function handBones(p,s=1){const B=bones(p,s),L=[{a:[0,-.06,0],b:[0,.030,0],r:.02,nb:[]}],P=[1,2,3,4].map((_,i)=>L.push({a:[0,.02,0],b:B.F[i][0],r:.010,nb:[]})-1);B.F.forEach((J,i)=>{const k=L.length;for(let j=0;j<3;j++)L.push({a:J[j],b:J[j+1],r:.008,nb:[]});L[k].nb=[P[i],k+1];L[k+1].nb=[k,k+2];L[k+2].nb=[k+1];L[P[i]].nb=[0,k,...P.filter(q=>Math.abs(q-P[i])===1)];});const t=L.length;for(let j=0;j<3;j++)L.push({a:B.T[j],b:B.T[j+1],r:.011,nb:[]});L[t].nb=[t+1,P[0],0];L[t+1].nb=[t,t+2];L[t+2].nb=[t+1];L[0].nb=[...P,t];return L;}
