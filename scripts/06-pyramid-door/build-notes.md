@@ -15,6 +15,12 @@ Film: not joined yet
 
 The clips are in the scratch folder `build6/clips/` and will vanish with this machine. "How to draw one again" makes them in a few minutes.
 
+## The second run: shots 1 to 8 and 63 to 73, and all type (28 December 2026, in work)
+
+- **`film/rows_slab.py`** holds the rows of these shots, `film/rows_giza.py` those of the other builder; `shots.py` reads every `rows_*.py`. A camera may be a list `[(camera, from), ...]` where a shot has cuts in it.
+- **`film/titles.py`**: every word on the screen for the whole film, in seconds of the film, with whose account it is, where RECONSTRUCTION is off and where the caption steps aside. `python film/titles.py` holds each word against the TO READ notes of the script. **`film/sets/type.js`** draws them; `render.js --sets` takes it instead of the studio's `type.js`, so every set of this film has it without doing anything. A set can move a title: `draw()` returns `at:{name:[x,y]}` in 1920 by 1080. The serif is Libre Caslon Text (OFL, `studio/fonts/`).
+- **`film/sets/levering.js`** (the bars, the stepped stone, grit, dust; one number for the gap), **`crew.js`** (arms and workmen), **`lift.js`** (shot 6).
+
 ## Next command
 
 `python scripts/06-pyramid-door/film/shots.py $VOICE $DATA 6` and then

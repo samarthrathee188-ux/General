@@ -129,7 +129,7 @@ He took antiquities out of Egypt, for Salt and to sell. One admirer hoped to see
 - **What he wrote his name with,** or that it is there today. Say: still there when Vyse worked in 1837, and in a photograph dated 2007 (V1, G3).
 - **That his name fills the wall.** Only Fitzclarence says so (F9). The photograph shows one framed line, then bare wall (G3). Draw that.
 - **That the Arabic was charcoal, or came off at a touch.** Those were other scrawls (N59). Nobody says how it went.
-- **The Arabic, mended.** Copy N106 as it stands. The stone-cutter's word there is spelt "stones" (N107).
+- **The Arabic, typed.** Trace the print, two lines (N106). Gutenberg's letters are wrong (N108).
 - **Who opened it first, or when.** 1196, about 1200 and 1372 are guesses or LEADs (V5, L2, L3).
 - **That the bones are in the British Museum.** They were meant for it (F11).
 - **How heavy the stone was.** Nobody gives a weight.
@@ -152,5 +152,5 @@ He took antiquities out of Egypt, for Salt and to sell. One admirer hoped to see
 | rule 9 | Who we could follow, N19 | The sheet offered four claimants as equals. Now one man wants something and can lose it |
 | rule 15 | "Say it ourselves", S3, G8 | His absence from his job, the date that does not fit and the threepence for children were small print. Now they are in use |
 | lesson 30 | E1, K8, K9 | "Nobody is watching the hole" was one man's version. Read beside it, the captain's letter says only that the crew did not know |
-| lesson 30 | N106, N108 | The Arabic was "two lines, as printed". A scan's line breaks show a tall block beside the text; the layout is now a doubt |
+| lesson 30 | N106, N108 | We had typed letters, with slips in four words. The printed page has a drawing of handwriting; now the film traces it |
 | lesson 1 | The turns, N1 to V1 | A row of finds became a man who wants his name on something |

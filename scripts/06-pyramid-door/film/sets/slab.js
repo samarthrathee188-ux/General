@@ -1,81 +1,59 @@
-// The gap under the slab, seen from both sides. One number for the gap at any time: gapAt(t).
-// cam gap: shots 6 and 7. Belzoni kneels in front of the stone, leans aside, heaves, goes down on his chest, and does not fit.
+// The gap under the slab, seen from our side: he lies in front of it, and he does not fit. cam gap: shot 7, and again in 71 (then it is dark on the far side).
+// The picture is the still that was approved: film/rough/gap-second-try.jpg. gapAt is the one number for the slab.
 import {THREE,V,clamp,lerp,noise,rng,mat,mesh,group} from "/kit.js";
 import {dolly} from "/film/cams.js";
-import {candle,cloth,clothMat,handFrame,hand,POSE,blendPose} from "/film/folk1818.js";
-import {cone} from "/film/clay.js";
-import {track,tracks,warp,at,sprung,solve,floor,block} from "/film/rig.js";
+import {candle,clothMat,handFrame,POSE,blendPose} from "/film/folk1818.js";
+import {track,tracks,at,sprung,solve,floor,block} from "/film/rig.js";
 import {HIT,RUN} from "/film/hits.js";
-import {oilLamp,passage,slab,chock,granite,W,H,T} from "/film/granite.js";
-import {BZ,belzoni,liveHand,lp} from "/film/people.js";
-const PI=Math.PI;
-const LEAN=HIT["6 he leans on the wall"],H1=HIT["6 first heave"],H2=HIT["6 second heave"],TAP=HIT["6 stone tapped in"],IN=HIT["7 his shoulder goes in"],STOP=HIT["7 his shoulder stops dead"],BREATH=HIT["7 he breathes"],AWAY=HIT["8 the other man goes away"],DRAG=RUN["8 his drags, the light sways at each"];
-// .20 m when he finds it, .36 m for the workman. Two heaves; at the end of the second he holds it up until the stones are under, and it comes down on them
-export const gapAt=track([[H1+.02,.20],[H1+.34,.292],[H1+.52,.280,"hit"],[H2+.02,.280],[H2+.38,.374],[TAP-.07,.372],[TAP,.360,"hit"]]);
-// the keys below were set by eye; these are the moments that the sound list gives them
-const Wp=warp([[21.5,21.5],[22.36,LEAN-.66],[23.05,LEAN],[24.75,H1-.30],[25.08,H1],[25.46,H1+.36],[26.45,H2-.42],[26.90,H2],[27.30,H2+.38],[27.52,TAP+.02],[28.05,TAP+.50],[28.62,IN-.33],[28.98,IN],[29.52,STOP],[40,40+STOP-29.52]]);
-// ---- what he does, in seconds of the film
-const M=tracks(Wp.all({
- pel:[[21.5,[-.03,.335,1.24]],[22.36,[-.02,.340,1.24]],[23.05,[-.235,.350,1.25]],[24.75,[-.235,.36,1.26]],[25.05,[-.225,.42,1.25]],[25.46,[-.225,.33,1.19]],[26.45,[-.225,.35,1.22]],[26.86,[-.225,.42,1.24]],[27.30,[-.225,.325,1.17]],[27.62,[-.225,.36,1.18]],[28.05,[-.225,.47,1.08]],[28.62,[-.220,.255,1.10]],[28.98,[-.215,.185,1.175]],[29.52,[-.205,.172,1.035],"hit"],[30.6,[-.205,.172,1.050]]],
-
- rot:[[21.5,[PI,.72,0]],[22.36,[PI,.72,0]],[23.05,[PI-.05,.70,-.16]],[24.75,[PI-.04,.66,-.12]],[25.05,[PI-.04,.58,-.08]],[25.46,[PI-.04,.86,-.05]],[26.45,[PI-.04,.70,-.08]],[26.86,[PI-.04,.60,-.08]],[27.30,[PI-.04,.90,-.05]],[27.62,[PI-.03,.95,0]],[28.05,[PI,1.30,0]],[28.62,[PI+.03,1.50,.02]],[28.98,[PI+.05,1.54,.02]],[29.52,[PI+.06,1.54,.02],"hit"]],
- sp:[[21.5,[.30,0,0]],[22.36,[.30,0,0]],[23.05,[.36,.12,-.10]],[24.75,[.32,.05,-.06]],[25.05,[.22,0,-.03]],[25.46,[.46,0,0]],[26.45,[.34,.04,-.04]],[26.86,[.22,0,-.03]],[27.30,[.48,0,0]],[27.62,[.35,0,0]],[28.05,[.10,.05,-.05]],[28.62,[-.12,.12,-.24]],[28.98,[-.10,.16,-.38]],[29.52,[-.08,.18,-.46],"hit"]],
- hd:[[21.5,[-.05,-.55,0]],[22.36,[-.10,-.62,0]],[23.05,[-.28,-.55,-.05]],[24.75,[-.15,-.45,0]],[25.46,[-.10,-.62,0]],[26.45,[-.18,-.50,0]],[27.30,[-.10,-.66,0]],[28.05,[-.15,-.75,0]],[28.62,[-.30,-.62,.10]],[28.98,[-.42,-.56,.20]],[29.52,[-.46,-.60,.26]],[30.3,[-.46,-.56,.28]],[31.1,[-.56,-.60,.32]],[34.4,[-.56,-.60,.32]],[36.2,[-.52,-.50,.34]]],
- shR:[[21.5,[.02,.03]],[22.36,[.02,.03]],[23.05,[0,0]],[27.6,[0,0]],[28.05,[.02,.02]],[28.98,[.05,.02]],[29.52,[.065,.02],"hit"]],shL:[[21.5,[0,0]],[28.05,[.02,0]],[28.98,[.0,0]]],
- // right hand: flat on the stone; down to the bar; both heaves; to the floor; in under the slab
- wR:[[21.5,[.27,.655,.235]],[22.45,[.27,.655,.235]],[22.95,[.02,.60,.36]],[23.9,[-.09,.55,.76]],[24.75,[-.09,.575,.76]],[25.08,[-.09,.58,.76]],[25.46,[-.09,.305,.76]],[26.5,[-.09,.39,.76]],[26.90,[-.09,.58,.76]],[27.30,[-.09,.29,.76]],[27.52,[-.02,.24,.70]],[27.92,[.10,.050,.50]],[28.55,[.10,.050,.50]],[28.72,[.13,.085,.26]],[28.98,[.150,.058,.03]],[29.52,[.170,.052,-.175],"hit"]],
- eR:[[21.5,[.9,-.5,.2]],[23.05,[.8,-.3,.5]],[27.5,[.8,-.2,.6]],[28.05,[1,.1,.5]],[28.7,[1,.1,.3]],[29.1,[.8,-.5,.1]]],
- wL:[[21.5,[-.235,.30,.86]],[22.36,[-.235,.30,.86]],[23.05,[-.36,.36,.80]],[23.7,[-.25,.46,.62]],[24.75,[-.25,.485,.62]],[25.08,[-.25,.49,.62]],[25.46,[-.25,.285,.62]],[26.5,[-.25,.345,.62]],[26.90,[-.25,.49,.62]],[27.30,[-.25,.275,.62]],[27.52,[-.34,.20,.58]],[27.98,[-.40,.050,.46]],[31,[-.40,.050,.46]]],
- eL:[[21.5,[-.7,-.1,.7]],[23.2,[-.8,-.2,.6]],[27.5,[-.8,-.2,.6]],[28.05,[-1,.1,.5]],[28.98,[-1,.4,.5]]],
- aR:[[21.5,[.10,.10,1.33]],[22.36,[.10,.10,1.33]],[23.05,[-.09,.10,1.36]],[27.75,[-.09,.10,1.36]],[28.15,[-.06,.13,1.52]],[28.65,[.0,.085,1.98]],[29.0,[.0,.085,2.00]],[29.52,[.0,.085,1.955]]],
- aL:[[21.5,[-.17,.10,1.33]],[22.36,[-.17,.10,1.33]],[23.05,[-.37,.10,1.36]],[27.95,[-.37,.10,1.36]],[28.35,[-.38,.13,1.60]],[28.85,[-.38,.085,2.02]],[29.52,[-.38,.085,1.96]]],
- kR:[[21.5,[.30,.3,-1]],[27.9,[.30,.3,-1]],[28.4,[.6,-.5,-.6]],[28.7,[.3,-1,-.1]]],kL:[[21.5,[-.30,.3,-1]],[28.1,[-.30,.3,-1]],[28.6,[-.6,-.5,-.6]],[28.9,[-.3,-1,-.1]]],
- tR:[[21.5,[.12,-.25,1]],[31,[.15,-.25,1]]],tL:[[21.5,[-.12,-.25,1]],[31,[-.15,-.25,1]]],
- dR:[[21.5,[-.10,1,-.05]],[22.42,[-.10,1,-.05]],[22.95,[-.3,.4,-1]],[24.0,[-1,.15,-.35]],[27.30,[-1,.15,-.35]],[27.6,[-.4,-.5,-1]],[27.92,[.10,.02,-1]],[28.98,[.05,.08,-1]],[29.52,[.16,.05,-1]]],
- bR:[[21.5,[0,.05,1]],[22.42,[0,.05,1]],[22.95,[0,1,.4]],[24.0,[-.1,1,.3]],[27.30,[-.1,1,.3]],[27.92,[.1,1,0]],[29.52,[.18,1,.1]]],
- dL:[[21.5,[.35,-.35,-.8]],[23.05,[.5,-.3,-.7]],[24.0,[1,.15,-.35]],[27.30,[1,.15,-.35]],[27.6,[.3,-.4,-1]],[27.98,[-.15,.02,-1]]],bL:[[21.5,[.3,1,.2]],[24.0,[.1,1,.3]],[27.30,[.1,1,.3]],[27.98,[0,1,0]]],
-}));
-// where the stones are, and how far the fist is from the one on the right
-const PUSH=track([[H2-1.25,[.375,1.75]],[H2-.10,[.375,0]],[H2+.40,[.375,0]],[TAP-.10,[.045,0]],[TAP+.10,[.045,0]],[TAP+1.15,[.045,1.75]]]);
-// how far the candle is on the other side. It is carried nearer; from "somebody" it goes away and does not stop
-// each drag is a knee put forward: the light goes on by a jerk, dips and swings to one side, and rests
-const candleZ=track([[30.10,-3.6],[31.38,-.66],[AWAY,-.66],...DRAG.slice(1).flatMap((d,i)=>{const z=-.66-[.16,.36,.70,1.25,1.95,2.75,3.6,4.5,5.4,6.3,7.2][i];return[[DRAG[i]+.40,z],[d,z]];}),[40.7,-8.6]]),sway=t=>{let s=0,h=0;DRAG.forEach((d,i)=>{const u=t-d;if(u<0||u>.75)return;const k=Math.sin(Math.PI*Math.min(1,u/.55))*Math.exp(-u*1.4);s+=(i%2?-1:1)*k;h+=k;});return[s,h];};
-// closed on the bar, flat on stone
-const BR=track([[21.5,0],[LEAN,.006],[H1-.5,0],[H1-.06,.012],[H1+.15,.010],[H1+.55,-.004],[H2-.4,0],[H2-.05,.012],[TAP-.05,.011],[TAP+.12,-.004],[IN-.5,.004],[IN-.05,.013],[BREATH,.012],[BREATH+.42,-.003],[31.7,.012],[32.9,0],[34.2,.009],[35.6,0],[37.0,.009],[38.5,0],[39.8,.009],[41,0]]);
-const poseAt=t=>{const p=at(M,t);p.br=BR(t);return p;};
-const FIST=blendPose(POSE.grip,POSE.fist,.25),FL=blendPose(POSE.flat,POSE.rest,.35),RE=blendPose(POSE.flat,POSE.rest,.18);
-const SPREAD={...RE,sp:[-.20,-.05,.10,.26],f:RE.f.map(q=>q.map(v=>v*.35))};const reachK=track([[AWAY-.04,0],[AWAY+.32,1],[AWAY+.95,1],[AWAY+1.8,0]]);
-const gripR=track(Wp.keys([[22.9,0],[23.2,.15],[24.2,.15],[24.6,1],[27.34,1],[27.6,0]])),gripL=track(Wp.keys([[23.6,.2],[24.1,1],[27.34,1],[27.62,0]]));
-const REST={pel:[-.2,.46,1.15],rot:[PI,1.15,0],sp:[.10,0,0],hd:[-.1,-.55,0],shR:[.02,.01],shL:[.02,.01],wR:[.06,.16,.40],eR:[1,-.1,.5],wL:[-.44,.16,.42],eL:[-1,-.1,.5],aR:[-.04,.10,1.62],aL:[-.36,.10,1.62],kR:[.3,-.6,-1],kL:[-.3,-.6,-1],tR:[.12,-.25,1],tL:[-.12,-.25,1],dR:[0,0,-1],bR:[0,1,0],dL:[0,0,-1],bL:[0,1,0]};
+import {passage,slab,chock,granite,W,H,T} from "/film/granite.js";
+import {BZ as BZ0,belzoni} from "/film/people.js";
+import {WM,workman,gripBar,lookAt,crawl,mixPose} from "/film/crew.js";
+import {gap6,motes,grit,puff} from "/film/levering.js";
+export const gapAt=gap6;
+const BZ={...BZ0,n2h:[0,.182,.052]}; // he lifts his head as high as his neck allows
+const PI=Math.PI,IN=HIT["7 his shoulder goes in"],STOP=HIT["7 his shoulder stops dead"],BREATH=HIT["7 he breathes"],AWAY=HIT["8 the other man goes away"],DRAG=RUN["8 his drags, the light sways at each"];
+const DT=HIT["71 the same stop"]-STOP; // the second time, 377 seconds later, he does exactly the same
+const G=.36,io=u=>{u=clamp(u);return u*u*(3-2*u);};
+// ---- he lies along the left wall, his head up against the stone, his right arm in under it. d: how far he still has to go
+const LIE={rot:[PI-.532,1.699,0],sp:[-.444,.367,-1.041],shR:[.05,.05],shL:[.01,.0],eR:[-.4,-1,.1],eL:[-1,.35,.5],dR:[.22,.40,-1],bR:[.30,1,.45],dL:[-.10,.02,-1],bL:[0,1,0],kR:[.35,-1,-.1],kL:[-.35,-1,-.1],tR:[.14,-.30,1],tL:[-.14,-.30,1]};
+const go=track([[28.4,-.235],[IN,-.230],[IN+.24,-.115],[IN+.38,-.105],[STOP,0,"hit"],[STOP+.55,.014],[BREATH,.014],[41,.014]]),roll=track([[28.4,0],[IN+.05,0],[IN+.30,.15],[STOP,-.05,"hit"],[STOP+.6,.0]]);
+const BR=track([[28.4,0],[IN-.05,.012],[IN+.1,.013],[STOP,.006,"hit"],[BREATH-.02,.007],[BREATH+.10,.012],[BREATH+.62,-.004],[31.9,.012],[33.1,0],[34.4,.009],[35.8,0],[37.2,.009],[38.7,0],[40.0,.009],[41,0]]);
+const lookK=track([[AWAY-.1,0],[AWAY+1.2,1],[36,1.35]]),head=track([[STOP,0],[STOP+.10,.10],[STOP+.5,0],[31.0,0],[31.7,-.06],[34,-.06],[38,.05]]);
+const poseAt=t=>{const d=go(t),r=roll(t),h=head(t),k=lookK(t);const p={...LIE,pel:[-.147,.171,.960-d],rot:[LIE.rot[0],LIE.rot[1],r*.5],sp:[LIE.sp[0]+r*.3,LIE.sp[1]+r*.6,LIE.sp[2]],
+  wR:[.128+.010*clamp(d/-.11),.068,-.170-d],wL:[-.37,.052,.40],aR:[.02,.085,1.90-d*.8],aL:[-.30,.085,1.92-d*.55],br:BR(t)};p.hd=lookAt(BZ,p,[.72-.10*k,-.26+h,-.64-.12*k],[.10,.90,-.40]);return p;};
+const FL=blendPose(POSE.flat,POSE.rest,.35),RE=blendPose(POSE.flat,POSE.rest,.42),SPREAD={...blendPose(POSE.flat,POSE.rest,.16),sp:[-.22,-.06,.11,.28]};
+// the fingers open when the light starts to go, and lie down one after another
+const reachK=track([[AWAY-.04,0],[AWAY+.32,1],[AWAY+1.1,1],[AWAY+2.2,0]]);
+// ---- the man on the far side. He kneels against the right-hand wall and holds the candle down to the floor, so that the light comes to us under the stone; then he turns, takes it with him and goes on, on hands and knees
+const MB=WM(1.88,{sw:.165}),MK=MB.k,SIT={pel:[.33,.205,-1.40],rot:[-PI/2+.42,.80,-.34],sp:[.36,.10,-.22],hd:[0,.1,0],shR:[0,.03],shL:[.02,.06],aR:[.455,.06,-1.50],aL:[.450,.06,-1.30],kR:[-1,.1,-.25],kL:[-1,.1,.25],tR:[.5,-.3,-.15],tL:[.5,-.3,.10],wR:[-.06,.045,-1.56],wL:[.29,.05,-.66],eR:[.2,.6,-1],eL:[.6,.5,.3],dR:[-1,-.05,-.2],bR:[0,1,0],dL:[-.8,0,.6],bL:[.6,0,.8]};
+const ZS=[1.50,1.80,2.2,2.65,3.15,3.7,4.4,5.2,6.0,6.8,7.6,8.4],walk=crawl(DRAG.map((d,i)=>[d,-ZS[i]]),{x:.315,k:MK*.97,legs:.085,hands:.13,carry:"L",from:-1.42,first:1,dur:.46}),turn=track([[AWAY-.05,0],[AWAY+.80,1]]);
+// where the candle stands: brought from behind him, set down on this side, taken along on his left, beside him, so that its light still comes back to us along the floor
+const cand=track([[30.05,[-.12,.10,-1.95]],[30.50,[-.06,.085,-1.55]],[31.10,[.25,.03,-.72]],[31.30,[.29,.002,-.66]],[AWAY,[.29,.002,-.66]],[AWAY+.36,[.20,.045,-.95]],[AWAY+.80,[.03,.04,-1.55]],...DRAG.slice(1).map((d,i)=>[d+.40,[-.04,.040,-ZS[i+1]-.42]])]);
+const swayAt=t=>{let s=0,h=0;DRAG.forEach((d,i)=>{const u=t-d;if(u<0||u>.75)return;const k=Math.sin(PI*Math.min(1,u/.55))*Math.exp(-u*1.4);s+=(i%2?-1:1)*k;h+=k;});return[s,h];};
+const manAt=t=>{const k=io(turn(t)),p=mixPose(SIT,walk(t),k),c=cand(t),h=[c[0],c[1]+.052,c[2]];p.rot[0]=lerp(SIT.rot[0],-PI,k);if(k<1&&k>0)p.pel[1]+=.05*Math.sin(PI*k);p.eL=[lerp(1,-.8,k),lerp(-.55,.3,k),lerp(.1,.6,k)];return gripBar(MB,p,{L:[h,[0,-1,0]]},.98*MK/.95,.0135);};
+const DBG=new URLSearchParams(location.search).get("dbg");
 export async function make(env,b){const D=new THREE.Scene();D.environment=env;D.environmentIntensity=.035;D.background=new THREE.Color("#040405");const t0=performance.now();
- passage(D);const SL=group(D);slab(SL,0);for(const[x,z,h,s]of[[-.49,.05,.20,3],[.49,-.03,.20,8]])chock(D,x,z,h,s);
- const C2=chock(D,.50,.02,.36,8),C1=chock(D,-.50,.02,.36,3);
- // beyond the stone: a candle in a thin hand. It comes, and it goes away, and it takes the light with it
- const c=group(D),cd=candle(c,{h:.165,r:.0135,seed:6,fh:.040,k:3.2,foot:0}),cl=new THREE.SpotLight("#FFCE9A",1,8,.84,.75,2);cl.castShadow=true;cl.shadow.mapSize.set(1024,1024);cl.shadow.bias=-.0008;cl.shadow.normalBias=.004;cl.shadow.radius=4;cl.shadow.camera.near=.06;cl.position.set(0,.200,.0);cl.target.position.set(-.28,.10,1);c.add(cl,cl.target);const cb=new THREE.PointLight("#FFCE9A",.3,3,2);cb.position.set(0,.21,-.02);c.add(cb);
- const HN={skin:"#6A4632",palm:"#8A6048",crease:"#24130C",nail:"#A88672",tip:"#7A4A38",thin:.86,cell:.0027,wrist:.42,w:[.20,.13,.09]},th=hand(c,POSE.grip,-1,HN);handFrame(th,[.075*.80+.035*.60,.052,-.075*.60+.035*.80],[-.80,0,.60],[.60,0,.80]);
- // his iron bar: its foot under the edge of the stone, its head in his fists
- const bar=mesh(D,new THREE.CapsuleGeometry(.014,1.05,6,14),mat("#3A3836",.45,.9));bar.geometry.translate(0,.525,0);
- // the man beside us, of whom we see an arm
- const shove=hand(D,FIST,1,{skin:"#7A4A30",palm:"#94664A",crease:"#2C160C",nail:"#A88672",tip:"#7E4C36",scale:1.03,cell:.0025,wrist:.46,dirt:"#9A8E7A",dirtK:.3,w:[.16,.11,.08]});cloth(shove,[{k:.01,s:[cone([0,-.235,0],[0,-.60,.01],.050,.060,{k:.02}),cone([0,-.60,.01],[0,-1.35,.03],.060,.085,{k:.03})]},{k:.004,op:-1,s:[cone([0,-.15,0],[0,-.30,0],.040,.040)]}],{c:"#A89C84",dark:"#2A2118",dustK:.2,cell:.007,folds:[{a:[0,-.22,0],b:[0,-1.2,.02],R:.12,n:24,amp:.008,x:1}]});
- let gap=.2;const P0=solve(BZ,REST),hit=[floor(0),p=>block([0,gap+.6,0],[.8,.6,T/2])(p)];
- // nobody sees his face from here: a coarse head and a third of the beard
- const B=belzoni(D,P0,{hit,coat:{sheen:0,mat:clothMat({sheen:0})},head:{cell:.0040,beard:{n:1700,w:.0007},turban:{w:.150,h:.145,n:9,color:"#C6BAA2",dust:"#8F846F",cell:.0036}},hand:{cell:.0027},loose:(x,y,z)=>.75*clamp((y-.45)/.18)*clamp((z-.55)/.25)});
- B.head.traverse(o=>{if(o.isMesh&&o.geometry===B.head.g)o.castShadow=false;});
- // the lamp stands on the floor by the right-hand wall, between us and the stone: we can point at it. It shows the slab, and it draws his right side and leaves his back to the dark
- const LP=[.43,.0,1.12],oil=oilLamp(D,...LP),lamp=new THREE.SpotLight("#FFD8B0",1,6,1.28,.55,1.35);lamp.position.set(LP[0]-.012,.150,LP[2]);lamp.target.position.set(-.35,.34,.55);lamp.castShadow=true;lamp.shadow.mapSize.set(1024,1024);lamp.shadow.bias=-.0008;lamp.shadow.normalBias=.005;lamp.shadow.radius=5;lamp.shadow.camera.near=.05;lamp.shadow.autoUpdate=false;D.add(lamp,lamp.target);
- const near=new THREE.PointLight("#FFCE9A",.05,1.1,1.6);near.position.set(LP[0]-.05,.22,LP[2]+.05);D.add(near);
- const day=new THREE.DirectionalLight("#9DB4CC",.16);day.position.set(-.9,.9,3);D.add(day);
- // a second lamp behind us on the left, out of the picture: an edge down his left side, and the wall behind him
- const rim=new THREE.PointLight("#FFC890",.55,3.2,1.5);rim.position.set(-.46,.62,2.05);D.add(rim);
- if(new URLSearchParams(location.search).get("lit")){D.environmentIntensity=.5;const q=new THREE.DirectionalLight("#fff",2.2);q.position.set(1.5,1.6,2);D.add(q);D.traverse(o=>{if(o.isMesh&&o.geometry.type==="BoxGeometry"&&o.position.y>1)o.visible=false;});}
- console.warn("slab built",(performance.now()-t0).toFixed(0),"ms; he has",B.cells(),"points");
- const grit=(()=>{const R=rng(77),n=260,q=[],g=new THREE.InstancedMesh(new THREE.DodecahedronGeometry(1,0),mat("#8E867C",.9),n),o=new THREE.Object3D();g.frustumCulled=false;g.castShadow=false;D.add(g);for(const[t0,k,x0,x1]of[[H1+.05,70,-.5,.5],[H2+.06,70,-.5,.5],[TAP,40,-.5,.5],[STOP,120,-.30,.18]])for(let i=0;i<k;i++)q.push({t:t0+R()*R()*.35,x:lerp(x0,x1,R()),z:.19+R()*.012,vx:(R()-.5)*.25,vz:.05+R()*.30,s:.0009+R()*R()*.0030,r:R()*6});return t=>{q.forEach((p,i)=>{const u=t-p.t,h=gapAt(p.t);if(u<0){o.scale.setScalar(1e-5);o.position.set(0,-1,0);}else{const T1=Math.sqrt(2*h/9.8),f=Math.min(u,T1),b=clamp((u-T1)/.16),hop=.020*4*b*(1-b)*(p.s>.002?1:.4);o.position.set(p.x+p.vx*(f+.3*b*.16),Math.max(p.s*.6,h-4.9*f*f+hop),p.z+p.vz*(f+.35*b*.16));o.rotation.set(p.r+u*9*(b<1?1:0),p.r,0);o.scale.setScalar(p.s);}o.updateMatrix();g.setMatrixAt(i,o.matrix);});g.instanceMatrix.needsUpdate=true;};})();
- let ms=0,nf=0;
- return{scene:D,draw(s){const t=s.t;lamp.shadow.needsUpdate=t<30.7||!lamp.shadow.map; // once he lies still, the shadow of the resting lamp is drawn no more
-  gap=gapAt(t);SL.position.y=gap;// the tall stones stand ready in front of the grooves, and a fist shoves each of them under while the slab is up. It was .20 m, it is .36 m
-  {const q=PUSH(t);C1.position.z=C2.position.z=q[0];handFrame(shove,[.478,.175,q[0]+.168+q[1]],[-.03,-.02,-1],[.30,1,.05]);shove.visible=q[1]<1.74;}
-  {const m=at(M,Math.min(t,TAP-.02)),lay=clamp((t-TAP-.02)/.28)**2,h=V(lerp(-.17,-.34,lay),lerp((m.wR[1]-.032),.022,lay),.76),f=V(lerp(-.17,-.30,lay),lerp(gap-.016,.02,lay),.16);bar.position.copy(f);bar.quaternion.setFromUnitVectors(V(0,1,0),h.sub(f).normalize());}
-  const P=solve(BZ,poseAt(t)),Pl=solve(BZ,{...sprung(M,t,2.4,.32),br:BR(t)});grit(t);B.pose(P,Pl,{R:t>28?blendPose(RE,SPREAD,reachK(t)):blendPose(RE,FIST,gripR(t)),L:blendPose(FL,FIST,gripL(t))});ms+=B.ms();nf++;if(nf%8===1)console.warn("carry ms",(ms/nf).toFixed(0));
-  const fl=1+.05*Math.sin(9*t)+.03*Math.sin(23*t),dn=lerp(1,.40,clamp((t-28.7)/1.3));lamp.intensity=1.5*fl*dn;near.intensity=.07*fl*dn;rim.intensity=.55*lerp(1,.45,clamp((t-28.7)/1.3));oil.flame.scale.set(1,(.93+.07*Math.sin(17*t)*Math.sin(5*t))*lerp(1,.6,1-dn),1);
-  const zc=candleZ(t),on_=t>30.10&&t<40.63;c.visible=on_;const sw=sway(t);c.position.set(.29+.026*sw[0],.008-.012*sw[1]+.004,zc);c.rotation.z=-.10*sw[0];const cf=(1+.05*Math.sin(9*t+1)+.03*Math.sin(23*t))*clamp((t-30.35)/.7)*(1-clamp((t-38.6)/1.9));cl.intensity=1.8*cf;cb.intensity=.30*cf;
-  const f=(()=>{const q=clamp((t-23.6)/5.2),e=q*q*(3-2*q);return dolly([.30,lerp(.62,.50,e),lerp(2.50,1.74,e)],[.30,lerp(.62,.50,e),lerp(2.48,1.68,e)],[lerp(.0,.06,e),lerp(.44,.345,e),0],[lerp(.0,.06,e),lerp(.44,.345,e),0],40,{...s,u:clamp((t-21.56)/19)},.002);})();return{focus:f-.25,ap:3,ex:lerp(2.35,2.05,clamp((t-28.7)/1.5)),grain:.03,vig:.45,bloom:.35,th:1.4,ao:.9,aoR:.10};}};}
+ passage(D,{right:.30,rr:.55});const SL=group(D);slab(SL,0);SL.position.y=G;chock(D,-.50,.06,G,3);chock(D,.50,-.02,G,8);chock(D,.485,.11,G*.55,5);
+ // beyond the stone: the candle
+ const c=group(D);candle(c,{h:.165,r:.0135,seed:6,fh:.044,k:3.0});const cl=new THREE.PointLight("#FFCE9A",2,9,1.5);cl.castShadow=true;cl.shadow.mapSize.set(1024,1024);cl.shadow.bias=-.0006;cl.shadow.normalBias=.004;cl.shadow.radius=4;cl.shadow.camera.near=.03;cl.shadow.camera.far=7;cl.position.set(-.012,.202,.030);c.add(cl);
+ const hit=[floor(0),p=>block([0,G+.6,0],[.8,.6,T/2])(p)];
+ const P0=solve(BZ,poseAt(BREATH)),B=belzoni(D,P0,{hit,coat:{sheen:.35,sheenC:"#7A8296",mat:clothMat({sheen:.35})},dust:.34,head:{cell:.0030,beard:{n:4200},turban:{w:.150,h:.145,n:9,color:"#C6BAA2",dust:"#8F846F",cell:.0030}},hand:{cell:.0021,wrist:.022},loose:(x,y,z)=>.75*clamp((y-.20)/.12)*clamp((z-.45)/.3)});
+ const m0=manAt(BREATH+.9),MAN=workman(D,solve(MB,m0),{hit:[floor(0)],cell:.0085,skin:"#5A3B2A",c:"#5C5444",cap:"cap",hc:.0021,foot:.0040,hcell:.005,head:0,thick:.90,girth:.88});
+ // only the hand that holds the candle throws a shadow: his knees would put the light out and on again at every step
+ MAN.K.forEach(k=>{if(k!=="aL")MAN[k].castShadow=false;});MAN.hR.m.castShadow=false;
+ // his own lamp, held behind us on the left by somebody: it shows his back, his turban and the stone
+ const lamp=new THREE.PointLight("#FFD3A4",3.1,4.5,1.6);lamp.position.set(-.22,.84,2.15);lamp.castShadow=true;lamp.shadow.mapSize.set(1024,1024);lamp.shadow.bias=-.001;lamp.shadow.normalBias=.006;lamp.shadow.radius=4;lamp.shadow.autoUpdate=false;D.add(lamp);
+ const bo=new THREE.PointLight("#FFC892",.10,1.2,1.4);bo.position.set(.36,.30,.60);D.add(bo);const day=new THREE.DirectionalLight("#9DB4CC",.16);day.position.set(.15,.75,3);D.add(day);
+ const gr=grit(D,()=>G,[[STOP,150,-.30,.20]]),pf=puff(D,()=>G,[[STOP,160,-.28,.20]],{k:.010,size:24}),mo=motes(D,120,[0,.19,.1],[.5,.17,.75],{size:.0015,a:.45,v:[0,0,.02]});
+ console.warn("gap built",(performance.now()-t0).toFixed(0),"ms; he has",B.cells(),"points");let still=0;if(DBG){D.environmentIntensity=.8;D.add(new THREE.HemisphereLight("#fff","#888",1.5));}
+ return{scene:D,draw(s){const again=s.t>300,t=again?s.t-DT:s.t;
+  const P=solve(BZ,poseAt(t)),M_={go,x:t=>0};
+  // cloth and turban go on for a fifth of a second when the shoulder has stopped
+  const late=t>STOP&&t<STOP+1.2?.020*Math.exp(-(t-STOP)*7)*Math.sin((t-STOP)*15):0,p2=poseAt(t);p2.pel=[p2.pel[0],p2.pel[1]-late*.5,p2.pel[2]-late];const Pl=solve(BZ,p2);
+  B.pose(P,Pl,{R:again?RE:blendPose(RE,SPREAD,reachK(t)),L:FL});gr(t);pf(t);mo(s.t);
+  const fl=1+.05*Math.sin(9*t)+.03*Math.sin(23*t);lamp.intensity=3.1*(1+.02*Math.sin(5.3*t));lamp.shadow.needsUpdate=t<BREATH||still<2;if(t>=BREATH)still++;else still=0;
+  const on_=!again&&t>30.05&&t<40.62;c.visible=on_;MAN.show(on_);const sw=swayAt(t),cp=cand(t);c.position.set(cp[0]+.02*sw[0]*io(turn(t)),cp[1],cp[2]);c.rotation.z=-.08*sw[0]*io(turn(t));if(on_){const p=manAt(t),Q=solve(MB,p);MAN.pose(Q,Q,{L:POSE.grip,R:FL});}
+  bo.intensity=lerp(.42,.10,clamp((t-30.4)/.8));cl.intensity=2.0*(1+.05*Math.sin(9*t+1)+.03*Math.sin(23*t))*clamp((t-30.3)/.8)*(1-clamp((t-38.6)/1.9));
+  if(DBG){SL.visible=false;const f=dolly([-.35,.75,.1],[-.35,.75,.1],[.2,.25,-1.4],[.2,.25,-1.4],62,s,0);return{ex:1.2,ap:0};}
+  const u=clamp((t-28.7)/12),f=dolly([.30,.50,1.76],[.30,.50,1.70],[.06,.345,0],[.06,.345,0],40,{...s,u},.002);
+  return{focus:f-.25,ap:3,ex:1.6,grain:.03,vig:.45,bloom:.42,th:1.3,ao:.9,aoR:.10};}};}

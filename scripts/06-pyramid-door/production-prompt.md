@@ -592,13 +592,13 @@ Most important first. `story-researcher` closes them; until then the last column
 
 | | What is missing | Until then |
 |---|---|---|
-| **G1** | **The Arabic on the wall, letter by letter.** I found it today in the very text we cite for N: Gutenberg's edition, p.421, prints it in Arabic type (`https://www.gutenberg.org/cache/epub/77277/pg77277-images.html`, after "the annexed inscription in Arabic"). *Mohammed* and *Othman* stand in it. A note on p.422 says that its last word is misspelt in the copy. It has no row in `sources.md`: it needs one, checked against the page picture if possible, and somebody who reads Arabic | Draw no letters in the final shot. Marks for the rough stills |
+| **G1** | **Closed on 28 December.** The page was seen: a drawing of the handwriting in two lines. It is `film/sets/wall-arabic.png` {N106}. Still open: a reader of Arabic should look at the finished wall | Trace the picture, never type the letters |
 | **G2** | Four measurements on pp.415 to 420 of the same text that have no row: the three blocks were "two on each side, and one on the top"; beyond the slab the passage is "not higher or wider than the first" and 22 feet 7 inches long; the white passage is 5 feet 11 high; the coffin is 8 feet long, 3 feet 6 wide and 2 feet 3 deep inside, "surrounded by large blocks of granite" | Build to these numbers, and say none of them |
 | **G3** | A larger copy of the photograph of 2007, and its exact terms. "Copyrighted free use" stands on the page {G3} and nobody has checked it | Keep it small on the screen |
 | **G4** | A sharper scan of the 1819 print (archive.org's largest is 2,059 by 3,000), and the library's terms | Rings of ours, as in section 8 |
 | **G5** | What he looked like in 1803: the full-length engraving by Van Assen, 1804, named in `sources.md` under "Pictures to ask for" | Chin and face dark at the fair |
 | **G6** | Whether the coffin could have gone in on its side. Petrie gives the width only {P2}. On its side it would pass a straight stretch, but by our own sum it could not get round the bend {P10}; no source says either. A viewer will ask | The drawing never tips it, and the film says it as his claim |
-| **G7** | The printed pages of A5, A6, A8, F13, K7, K8, P1, Q13 and V1. The servers are closed to us | Our lettering only |
+| **G7** | **Closed on 28 December:** all these pages have been seen (`pages.md`) | They may be drawn |
 
 ---
 ## 14. Work orders

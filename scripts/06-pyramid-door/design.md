@@ -75,6 +75,8 @@ Everybody else at the fair, at the heap and in the sand is grown the same way fr
 9. **Type** as in production prompt 8. `Type:` in a shot gives the words; they are copied from the script.
 10. **RECONSTRUCTION** and the account caption are on in every shot with people unless the shot says otherwise.
 
+**Added on 28 December, after the pages were seen.** The granite passage is dressed, not polished: Petrie, who measured it, found "none of it polished" {P11}, though Richardson had called it "polished as smooth as glass" {D1}. So a lamp gives it a soft sheen and never a mirrored flame; the two approved gap stills are the measure. The lid and the coffin stay polished. Every printed page that the film quotes has now been seen and may be drawn (`pages.md`); the slip in Q13, "do to with", stays on a drawn page and is put right in our own lettering.
+
 # The giant, 0.0 to 46.2
 
 ## Shot 1 | line 1 | 3.2 s | the fair, a packed booth
@@ -207,7 +209,7 @@ Still: the walls and roof, because the room must feel solid when the slab moves
 
 | object | why | made of | used by | light on it | moves | words |
 |---|---|---|---|---|---|---|
-| the slab | HERO, "a slab of granite" | Aswan granite #4A4744, roughness .22, clearcoat .3, 3 mm flecks of pink and black (`kind` granite, not `rough`); 1.83 by 1.52 m, .38 m thick, front dressed flat, lower edge broken by iron; build, bevelled edges: rounded box, 4 mm | bright chips 1 to 3 cm along the lower edge: the only fresh marks in the passage | lamp from low left, so its flat front shines like a dark mirror and the edge catches a line | up .16 m in two heaves, 25.1 to 27.5; each .35 s up, a 1 cm drop on to the stones, still | weight, Fresnel, bevelled edges, contact shadows |
+| the slab | HERO, "a slab of granite" | Aswan granite #4A4744, roughness .5, no clearcoat, 3 mm flecks of pink and black (`kind` granite, not `rough`); 1.83 by 1.52 m, .38 m thick, front dressed flat, lower edge broken by iron; build, bevelled edges: rounded box, 4 mm | bright chips 1 to 3 cm along the lower edge: the only fresh marks in the passage | lamp from low left, so its flat front shines like a dark mirror and the edge catches a line | up .16 m in two heaves, 25.1 to 27.5; each .35 s up, a 1 cm drop on to the stones, still | weight, Fresnel, bevelled edges, contact shadows |
 | Belzoni's back | "he": he fills the corridor | blue-black wool coat #26344F, roughness .95, weave 1 mm, folds that run from the armpit and the elbow; cotton #C6BAA2, .33 m wide, nine soft rolls with creases along them, roughness .92 (tried) | sand in every fold, a tear at the shoulder seam | lamp behind him: an edge down the left of his coat | leans aside in .7 s on "slab"; shoulders load .2 s before each heave | rim light, silhouette, anticipation, follow-through |
 | two levers and a fist on each | "they lever it up" | iron bars #3A3836, 30 mm, 1.1 m long, metalness .9, roughness .45; two hands in one skin #7A4A30 | polished where they are held | lamp glints along them | bend 4 mm, go down .3 m in .35 s | metalness, weight, anisotropic reflections |
 | three small stones | they hold the slab; they come back in 81 and 113 | granite chips, .10 to .16 m, roughness .8, in the grooves at both sides; build, physics: they settle 5 mm as the slab comes down on them | fresh faces | in the slab's shadow | pushed in .15 m in .4 s after each heave | contact shadows, physics |
@@ -234,7 +236,7 @@ Type: the empty plate at 39.1 in the place of all name plates, 420 px wide, no w
 | his shoulders and arm | HERO, "There isn't room for him" | blue-black wool coat #26344F, roughness .95, weave 1 mm, folds that run from the armpit and the elbow; the shoulder .56 m wide, the gap .36 m high | dust-grey across the back where the roof has rubbed him | black against the gap; candle edge along the sleeve and fingers | goes 9 cm in, .5 s, stops in one frame; the cloth and the turban's end run on for .2 s; one breath lifts his back 12 mm at 31.2 | weight, hit stop, follow-through, silhouette |
 | the candle beyond | "somebody else goes in first, with a candle" | beeswax #E6D3A8, 22 mm thick, roughness .5; flame core #FFE2B0, edge #FFB45E, 24 mm tall, held in a thin hand we see to the wrist | burnt down a third, wax run down one side | it is the light | comes up 30.6 to 31.4 as if carried nearer; goes away from 32.3, sways 2 cm at each knee-step, a thread at 37, gone at 40.4 | practical light, emissive bloom, light change, chiaroscuro |
 | his right hand | he reaches for it: what he cannot have | one skin, .23 m, #C98F6B, flat on the granite, roughness .5; build, subsurface scattering: in `clay.js` | the scar at the base of the thumb; nails broken by stone | candle from beyond: red light at the edges of the fingers | fingers spread 8 mm when the light starts to go, then lie down one after another | subsurface scattering, contact shadows, ambient motion |
-| the slab's lower edge | it stops him | Aswan granite #4A4744, roughness .22, clearcoat .3, 3 mm flecks of pink and black (`kind` granite, not `rough`), chips 1 to 3 cm; build, bevelled edges: 4 mm | iron marks | candle from below runs along it: the brightest line in the picture after the flame | still, because it is the thing that does not give | bevelled edges, Fresnel, contact shadows |
+| the slab's lower edge | it stops him | Aswan granite #4A4744, roughness .5, no clearcoat, 3 mm flecks of pink and black (`kind` granite, not `rough`), chips 1 to 3 cm; build, bevelled edges: 4 mm | iron marks | candle from below runs along it: the brightest line in the picture after the flame | still, because it is the thing that does not give | bevelled edges, Fresnel, contact shadows |
 
 ## Shot 8 | line 10 | 5.6 s | outside the gap, his hands
 Set: `slab`, cam=hands (new), matched to shot 9
@@ -255,7 +257,7 @@ Still: his knees and the wall, because the hands must speak
 |---|---|---|---|---|---|---|
 | two empty hands | HERO, "the giant's name that got left out" | one skin each, .23 m, #C98F6B, palms #D9A98A, roughness .5; build, subsurface scattering: in `clay.js` | granite dust in the lines, a split nail, the scar | lamp from low left: every line of the palm has a shadow | rest until 44.3; turn over in .8 s, the right .12 s before the left; fingers uncurl last | subsurface scattering, bump mapping, follow-through |
 | his knees | "the giant": cloth we saw in the gap | blue-black wool coat #26344F, roughness .95, weave 1 mm, folds that run from the armpit and the elbow over wide cotton trousers #6E6656, roughness .95 | worn thin at the knees, grey with dust | lamp from the left | rise 3 mm with his breath every 3 s | contact shadows, ambient motion |
-| the wall behind him | where he is | Aswan granite #4A4744, roughness .22, clearcoat .3, 3 mm flecks of pink and black (`kind` granite, not `rough`) | smooth where no man has touched it | a long soft streak of the lamp | the streak trembles with the flame, 2 to 4 times a second | Fresnel, roughness variation |
+| the wall behind him | where he is | Aswan granite #4A4744, roughness .5, no clearcoat, 3 mm flecks of pink and black (`kind` granite, not `rough`) | smooth where no man has touched it | a long soft streak of the lamp | the streak trembles with the flame, 2 to 4 times a second | Fresnel, roughness variation |
 
 # Other people's names, 46.4 to 87.1
 
@@ -1370,7 +1372,7 @@ New: 331.2 the ring; 333.8 the slope and a line of ours pointing into the pyrami
 
 | object | why | made of | used by | light on it | moves | words |
 |---|---|---|---|---|---|---|
-| the granite block | HERO, "granite" | Aswan granite #4A4744, roughness .22, clearcoat .3, 3 mm flecks of pink and black (`kind` granite, not `rough`), 2.1 m of it uncovered, sloping 26 degrees | one bright scratch from the hatchet, the only mark on it | low sun from the right runs along it like water | sand runs off it, 331.4 to 332.2 | clearcoat, Fresnel, particles, contact shadows |
+| the granite block | HERO, "granite" | Aswan granite #4A4744, roughness .5, no clearcoat, 3 mm flecks of pink and black (`kind` granite, not `rough`), 2.1 m of it uncovered, sloping 26 degrees | one bright scratch from the hatchet, the only mark on it | low sun from the right runs along it like water | sand runs off it, 331.4 to 332.2 | clearcoat, Fresnel, particles, contact shadows |
 | four hands clearing it | everybody wants to touch it | one skin each, #7A4A30 and one very large #C98F6B with the scar, roughness .6; build, subsurface scattering: in `clay.js` | nails broken | low sun from the right, warm edges | sweep left and right, .4 s each; the big one arrives last and lies down flat on it at 332.0 | subsurface scattering, follow-through |
 | the bag | "one more night" | the carpet bag, .48 m, roughness 1 | still tied for the road | sun from the right, long shadow | goes down at 338.2, sinks into itself in .4 s; the straw hat is pushed back | weight, contact shadows |
 
@@ -1392,7 +1394,7 @@ Type: 1 MARCH on the plate at 339.3
 
 | object | why | made of | used by | light on it | moves | words |
 |---|---|---|---|---|---|---|
-| the three blocks | HERO, "three blocks" | Aswan granite #4A4744, roughness .22, clearcoat .3, 3 mm flecks of pink and black (`kind` granite, not `rough`), two sloping sides and one across, opening 1.07 m wide and 1.22 m high, filled with pale rubble | cleaned with a sleeve | sun from the left, the top edge bright | the last sand slides off, .8 s | clearcoat, silhouette, contact shadows |
+| the three blocks | HERO, "three blocks" | Aswan granite #4A4744, roughness .5, no clearcoat, 3 mm flecks of pink and black (`kind` granite, not `rough`), two sloping sides and one across, opening 1.07 m wide and 1.22 m high, filled with pale rubble | cleaned with a sleeve | sun from the left, the top edge bright | the last sand slides off, .8 s | clearcoat, silhouette, contact shadows |
 | the ring of men | they see what it looks like | cotton tunic #B9AE98 tied at the hips, roughness .95, washed thin; nine near ones from behind, 1.6 to 1.75 m | hatchets hang | sun from the left on their left sides | one steps back at 340.4, the next .2 s later | silhouette, follow-through |
 
 ## Shot 61 | line 75 | 4.4 s | noon, the door
@@ -1413,7 +1415,7 @@ Type: 2 MARCH 1818, NOON on the plate at 342.7
 
 | object | why | made of | used by | light on it | moves | words |
 |---|---|---|---|---|---|---|
-| the door | HERO, "the door" | a square of black 1.07 by 1.22 m in Aswan granite #4A4744, roughness .22, clearcoat .3, 3 mm flecks of pink and black (`kind` granite, not `rough`) | nobody for a very long time: a tongue of old sand on the sill | noon sun on the sill only, black behind | the last stone .5 m rolls out 343.9 to 344.4; cool dust follows it for 1.5 s | reveal, chiaroscuro, contact shadows, weight |
+| the door | HERO, "the door" | a square of black 1.07 by 1.22 m in Aswan granite #4A4744, roughness .5, no clearcoat, 3 mm flecks of pink and black (`kind` granite, not `rough`) | nobody for a very long time: a tongue of old sand on the sill | noon sun on the sill only, black behind | the last stone .5 m rolls out 343.9 to 344.4; cool dust follows it for 1.5 s | reveal, chiaroscuro, contact shadows, weight |
 | Belzoni | he is not looking at us; he is looking at a door | blue-black wool coat #26344F, roughness .95, weave 1 mm, folds that run from the armpit and the elbow; cotton #C6BAA2, .33 m wide, nine soft rolls with creases along them, roughness .92 (tried); 1.99 m, both hands open | everything he owns is on him | rim from behind, bounce from the sand on his face | goes down on one knee at 344.8, .9 s, palm on the sill | weight, rim light, bounce light |
 | the crowd of diggers | everybody is there | fourteen sculpted, thirty instanced, cotton tunic #B9AE98 tied at the hips, roughness .95, washed thin, two children on a block; the straw hat with the bag at his feet, on the right | a morning's dust | rims from behind | heads go down to the opening .1 s apart from 344.4; arms go up at 344.9, not all | procedural instancing, silhouette, follow-through |
 | a kneeling man beside the opening | the ruler: it is as high as he is on his knees | cotton tunic #B9AE98 tied at the hips, roughness .95, washed thin, 1.24 m kneeling | he pulled the last stone out | rim from behind | falls back on his heels with the stone in his arms, 344.4 | weight, contact shadows |
@@ -1454,7 +1456,7 @@ Eye: the bright square; the dot; then the hands with the stone
 Size: wide
 Camera: fov 50, .6 m high, slides down backwards 14 m in 5 s; at 355.5 turns round in .5 s
 Sound: the joy of noon shuts behind us like a lid by 351; feet that slip; stone handed on, grunt by grunt
-Light: the day, a square of #EDE8DA 1.07 by 1.22 m, runs in long streaks down the polished walls; later two lamps
+Light: the day, a square of #EDE8DA 1.07 by 1.22 m, runs in long soft streaks down the dressed walls; later two lamps
 Air: stone dust in the light of the door
 Lens: ap 2, focus on the far door; ao=.8 aoR=.1; rays from the door k .4 r .3
 Still: the walls: nothing in them but the reflection of the door
@@ -1463,7 +1465,7 @@ Type: 100 FEET along the wall at 351.7
 | object | why | made of | used by | light on it | moves | words |
 |---|---|---|---|---|---|---|
 | the shrinking door | HERO, "a hundred feet long" | daylight in a square, from 60 percent of the frame down to 14 px | black heads come and go in it | it is the light | shrinks all the way, slower and slower, 350 to 355 | light change, volumetric light, silhouette |
-| the polished walls | the opposite of the break-in | Aswan granite #4A4744, roughness .22, clearcoat .3, 3 mm flecks of pink and black (`kind` granite, not `rough`) on all four sides, 1.07 m wide and 1.22 m high, sloping 26 degrees, "polished as smooth as glass" {D1} | no one: "as if untouched" {D1} | the door runs along them in four long streaks | the streaks slide with us, 2.8 m a second, and grow thin by 355 | Fresnel, clearcoat, roughness variation |
+| the dressed walls | the opposite of the break-in | Aswan granite #4A4744, roughness .5, no clearcoat, 3 mm flecks of pink and black (`kind` granite, not `rough`) on all four sides, 1.07 m wide and 1.22 m high, sloping 26 degrees, dressed by hand and dull, a soft sheen only where the lamp grazes it {P11} | no one: "as if untouched" {D1} | the door runs along them in four long streaks | the streaks slide with us, 2.8 m a second, and grow thin by 355 | Fresnel, clearcoat, roughness variation |
 | stones from hand to hand | "jammed with stones" | limestone #CDBFA0, courses about .6 m high, every block its own tone within 8 percent, roughness .95 blocks .3 to .5 m, pale, rough, wrong in here; three pairs of hands, tunics | forearms bloody at one knuckle | two lamps low, from below on their arms | one stone every 1.4 s, each hand-over .3 s with both pairs of hands on it | weight, follow-through, contact shadows |
 
 ## Shot 64 | line 78 | 3.1 s | the passage, cut open from the side
@@ -1485,15 +1487,15 @@ Type: 4 FEET on the wall at 357.7; 6 FEET 6 beside him at 358.9
 | object | why | made of | used by | light on it | moves | words |
 |---|---|---|---|---|---|---|
 | the bent giant | HERO, "he's six foot six" | blue-black wool coat #26344F, roughness .95, weave 1 mm, folds that run from the armpit and the elbow; cotton #C6BAA2, .33 m wide, nine soft rolls with creases along them, roughness .92 (tried); folded into 1.22 m; clay oil lamp, .11 m long, brown #6A4630, roughness .7, one flame 20 mm tall | the back of the coat is polished by the roof | lamp in front of him: his front bright, his back an edge | four short steps, knees bent, palm on the wall; at 359.1 the roof stops him for .2 s | weight, rim light, follow-through |
-| the roof | what he meets | Aswan granite #4A4744, roughness .22, clearcoat .3, 3 mm flecks of pink and black (`kind` granite, not `rough`) on all four sides, 1.07 m wide and 1.22 m high, sloping 26 degrees, "polished as smooth as glass" {D1} | a grey smear of wool on it now | his lamp's streak runs ahead of him | still, because it does not make room | Fresnel, contact shadows |
+| the roof | what he meets | Aswan granite #4A4744, roughness .5, no clearcoat, 3 mm flecks of pink and black (`kind` granite, not `rough`) on all four sides, 1.07 m wide and 1.22 m high, sloping 26 degrees, dressed by hand and dull, a soft sheen only where the lamp grazes it {P11} | a grey smear of wool on it now | his lamp's streak runs ahead of him | still, because it does not make room | Fresnel, contact shadows |
 | the two lines | 4 FEET and 6 FEET 6: we see the difference | ours, white, 3 px; 1.22 m and 1.99 m to the same scale; the long one bends at the roof | nobody, they are the film's | none, they stay flat and clear | grow from the floor, .35 s each | ease out |
 
 ## Shot 65 | lines 79-80 | 10.8 s | the end of the passage
 Set: `slab` cam=face (new)
 Says: "there's a slab"
-Reads: the last stone is pulled away and there is a flat dark wall of polished granite from side to side; a lamp comes up to it and all it shows is the lamp
+Reads: the last stone is pulled away and there is a flat dark wall of granite from side to side; a lamp comes up to it and all it shows is the lamp
 Hits: on "face" 367.2 the granite fills the whole picture, and the slab gives him back his own small light: there is nowhere further to look
-Job: a dead end, polished
+Job: a dead end
 Eye: the last stone; the reflection of the lamp in the middle of the slab
 Size: medium, then close
 Camera: fov 36, .7 m high, from 3 m to .8 m in 6 s, eased; still from 367.2
@@ -1507,7 +1509,7 @@ Type: "stared me in the face" in the serif, 366.4 to 369.4
 
 | object | why | made of | used by | light on it | moves | words |
 |---|---|---|---|---|---|---|
-| the slab | HERO, "there's a slab" | Aswan granite #4A4744, roughness .22, clearcoat .3, 3 mm flecks of pink and black (`kind` granite, not `rough`), front dead flat, 1.07 m of it showing between the walls | not one mark on it | a lamp and a dim big shape reflected in it | still, because it was made for that; his breath fogs a patch .2 m wide at 370.2 and it shrinks in 1 s | Fresnel, clearcoat, roughness variation, contact shadows |
+| the slab | HERO, "there's a slab" | Aswan granite #4A4744, roughness .5, no clearcoat, 3 mm flecks of pink and black (`kind` granite, not `rough`), front dead flat, 1.07 m of it showing between the walls | not one mark on it | a lamp and a dim big shape reflected in it | still, because it was made for that; his breath fogs a patch .2 m wide at 370.2 and it shrinks in 1 s | Fresnel, clearcoat, roughness variation, contact shadows |
 | the last stone | "They drag the stones out" | limestone #CDBFA0, courses about .6 m high, every block its own tone within 8 percent, roughness .95, .45 m | the men's hands have made it dark | lamp from the left | rolled away to the right, 363.9 to 364.8 | reveal, weight |
 | his lamp in his hand | what we go by | clay oil lamp, .11 m long, brown #6A4630, roughness .7, one flame 20 mm tall; one skin, .23 m from wrist to fingertip, #C98F6B, palm #D9A98A, roughness .5, the scar at the base of the thumb | shaking a little: two days of this | it is the light | rises .3 m on "stared", stops .4 m from the stone | practical light, light change |
 
@@ -1529,7 +1531,7 @@ Type: 8 INCHES in the gap at 373.9
 
 | object | why | made of | used by | light on it | moves | words |
 |---|---|---|---|---|---|---|
-| the gap | HERO, "eight inches off the floor" | black, .20 m high from wall to wall, edge of Aswan granite #4A4744, roughness .22, clearcoat .3, 3 mm flecks of pink and black (`kind` granite, not `rough`) | the dust on the sill has never been stepped in | lamp from low left, a bright line along the edge | dust grains run out of it towards us, .05 m a second | contact shadows, chiaroscuro, particles |
+| the gap | HERO, "eight inches off the floor" | black, .20 m high from wall to wall, edge of Aswan granite #4A4744, roughness .5, no clearcoat, 3 mm flecks of pink and black (`kind` granite, not `rough`) | the dust on the sill has never been stepped in | lamp from low left, a bright line along the edge | dust grains run out of it towards us, .05 m a second | contact shadows, chiaroscuro, particles |
 | his hand | one hand high, and his hand is the measure | one skin, .23 m from wrist to fingertip, #C98F6B, palm #D9A98A, roughness .5, the scar at the base of the thumb; build, subsurface scattering: in `clay.js` | the scar; granite dust | lamp from the left, a huge shadow of it goes in ahead | goes in flat to the wrist, 373.0 to 374.2, turns, feels the underside | subsurface scattering, contact shadows, weight |
 | three small stones | "on some small stones" | granite chips .20 m high, rough #6A645E, roughness .9, one leaning on the next | placed: two of them wedged with a flake, nobody drops stones like that | lamp from the left, each with a clean shadow | still, because they carry the slab | bump mapping, contact shadows, silhouette |
 
@@ -1554,7 +1556,7 @@ Type: 3 FEET beside the straw at 384.4
 |---|---|---|---|---|---|---|
 | the straw | HERO, "a piece of barley straw" | barley #D9B45A, 3 mm thick, 1.05 m, two knots, roughness .5; the yellowest thing in the film | from somebody's bed or donkey: a bit of chaff on it | lamp from below left, a shine along it | in 1 m in four pushes, 381.8 to 384.6, each .5 s; between pushes the fingers go back along it and it never bends, jumps or goes through them | contact shadows, anticipation, reveal |
 | finger and thumb | the largest hand and the lightest touch | one skin, .23 m from wrist to fingertip, #C98F6B, palm #D9A98A, roughness .5, the scar at the base of the thumb in the pinch pose, drawn in twelve frames; build, subsurface scattering: in `clay.js` | a burn, the scar at the edge of the frame | lamp from below left, light red through the fingertips | slide back 25 cm, close, push; the little finger is held away | subsurface scattering, ease out, contact shadows |
-| the slab cut open from the side | "that slab can go up" | Aswan granite #4A4744, roughness .22, clearcoat .3, 3 mm flecks of pink and black (`kind` granite, not `rough`), cut faces hatched in white by us, the slot above it 1.83 m high and empty, the straw standing in it | dust of ages lies in the slot | the lamp shines up into it from the left | slides up .9 m in .6 s from 387.6, stops, comes down in .4 s by 388.9, lands without a bounce | weight, reveal, chiaroscuro |
+| the slab cut open from the side | "that slab can go up" | Aswan granite #4A4744, roughness .5, no clearcoat, 3 mm flecks of pink and black (`kind` granite, not `rough`), cut faces hatched in white by us, the slot above it 1.83 m high and empty, the straw standing in it | dust of ages lies in the slot | the lamp shines up into it from the left | slides up .9 m in .6 s from 387.6, stops, comes down in .4 s by 388.9, lands without a bounce | weight, reveal, chiaroscuro |
 
 ## Shot 68 | line 84 | 5.0 s | the stage, and back
 Set: `slab` cam=face, flash `stage` 392.0 to 393.7 (new)
@@ -1594,7 +1596,7 @@ Still: the walls
 | object | why | made of | used by | light on it | moves | words |
 |---|---|---|---|---|---|---|
 | the elbow between two backs | HERO, "can't even move" | blue-black wool coat #26344F, roughness .95, weave 1 mm, folds that run from the armpit and the elbow on one side, a bare back #7A4A30 on the other, roughness .55; 1.07 m for 1.1 m of shoulders | sweat has made both dark | a line of lamplight over the shoulders from in front | up 5 cm from 397.9, stops at 398.6, down in .5 s; the other man's head turns away | weight, anticipation, rim light, contact shadows |
-| the walls | why | Aswan granite #4A4744, roughness .22, clearcoat .3, 3 mm flecks of pink and black (`kind` granite, not `rough`) on all four sides, 1.07 m wide and 1.22 m high, sloping 26 degrees, "polished as smooth as glass" {D1} | wet where they breathe on it | the streak of the lamp, broken by their bodies | still, because they have the last word; a drop of water runs 9 cm down in 2 s | Fresnel, contact shadows |
+| the walls | why | Aswan granite #4A4744, roughness .5, no clearcoat, 3 mm flecks of pink and black (`kind` granite, not `rough`) on all four sides, 1.07 m wide and 1.22 m high, sloping 26 degrees, dressed by hand and dull, a soft sheen only where the lamp grazes it {P11} | wet where they breathe on it | the streak of the lamp, broken by their bodies | still, because they have the last word; a drop of water runs 9 cm down in 2 s | Fresnel, contact shadows |
 
 ## Shot 70 | lines 86-87 | 6.2 s | the levers
 Set: `slab` cam=levers (new; returns at 163 and 171)
@@ -1613,7 +1615,7 @@ Still: the gap between the second man and the third, one man wide, .5 m: nobody 
 
 | object | why | made of | used by | light on it | moves | words |
 |---|---|---|---|---|---|---|
-| the slab going up | HERO, "They lift it" | Aswan granite #4A4744, roughness .22, clearcoat .3, 3 mm flecks of pink and black (`kind` granite, not `rough`); the gap from .20 to .36 m, from one number in the code | grit falls from its upper edge for the first time | lamp from the left, its lower edge bright | up 9 cm in .4 s at 400.0 and 402.1, down 1 cm on to the stones | weight, hit stop, contact shadows |
+| the slab going up | HERO, "They lift it" | Aswan granite #4A4744, roughness .5, no clearcoat, 3 mm flecks of pink and black (`kind` granite, not `rough`); the gap from .20 to .36 m, from one number in the code | grit falls from its upper edge for the first time | lamp from the left, its lower edge bright | up 9 cm in .4 s at 400.0 and 402.1, down 1 cm on to the stones | weight, hit stop, contact shadows |
 | four men on two levers | "They" | Belzoni at the far left, his back the biggest; three workmen in cotton tunic #B9AE98 tied at the hips, roughness .95, washed thin, arms #7A4A30; bars of iron 1.1 m, metalness .9, roughness .45 | cloth wound round the bars where the hands go | lamp from the front, edges behind | weight on at 399.9, .35 s before the slab moves; all four breathe out when it is down | weight, anticipation, silhouette, follow-through |
 | the small stones | "push a stone in" | granite chips .1 to .16 m, roughness .9, into the grooves at the sides {N48} | knocked in with a heel of iron | lamp from the left | pushed in at 401.2 and 402.7, two taps, .15 s apart | contact shadows, weight |
 
@@ -1659,7 +1661,7 @@ Still: the men; their shadows are not
 |---|---|---|---|---|---|---|
 | the candle | HERO, "a candle" | beeswax #E6D3A8, 22 mm thick, roughness .5; flame core #FFE2B0, edge #FFB45E, 24 mm tall, .19 m tall, new | first drops of wax | it is the light | taken at 419.55 with both hands on it for .2 s; the flame leans back when it is carried; on the floor and in at 420.4; goes away 2.6 m in the hold with a sway at each knee-step, **and is still moving at 426.7** | practical light, light change, emissive bloom, follow-through |
 | the thin hand and the two soles | "one of the workmen": no face, no shoulder turned to us | one skin, #6A4632, .205 m, long fingers; soles #A8765A cracked at the heel, roughness .8; build, subsurface scattering: in `clay.js` | feet that have never had shoes on | flame close: red between the fingers; then soles lit from inside, dark edges | hand comes in with the palm open at 418.9, closes at 419.6; soles go in .35 s after the light, 420.6 to 421.5 | subsurface scattering, ease out, silhouette |
-| four shadows on the wall | they show that the light is moving | soft black on Aswan granite #4A4744, roughness .22, clearcoat .3, 3 mm flecks of pink and black (`kind` granite, not `rough`) on all four sides, 1.07 m wide and 1.22 m high, sloping 26 degrees, "polished as smooth as glass" {D1}, up to 1.2 m high | men who are left behind | the candle, lower and further with each second | slide 1.1 m along the wall from 421.7 to 426.7, longer and paler, never stopping | soft shadows, light change, ambient motion |
+| four shadows on the wall | they show that the light is moving | soft black on Aswan granite #4A4744, roughness .5, no clearcoat, 3 mm flecks of pink and black (`kind` granite, not `rough`) on all four sides, 1.07 m wide and 1.22 m high, sloping 26 degrees, dressed by hand and dull, a soft sheen only where the lamp grazes it {P11}, up to 1.2 m high | men who are left behind | the candle, lower and further with each second | slide 1.1 m along the wall from 421.7 to 426.7, longer and paler, never stopping | soft shadows, light change, ambient motion |
 | one man's ribs | he breathes: the film has not stopped | a bare back #7A4A30, 1.66 m, sweat, roughness .5 | he has been on the lever all day | an edge from the gap below | breath every 2.6 s, 14 mm; the last one is half as deep | ambient motion, rim light |
 
 ## Shot 73 | line 91 | 3.8 s | the gap, he comes back
@@ -1981,7 +1983,7 @@ Still: the writing, because it has waited
 
 | object | why | made of | used by | light on it | moves | words |
 |---|---|---|---|---|---|---|
-| the Arabic writing | HERO, "something in Arabic" | the letters of N106, copied by their Unicode numbers from `sources.md`, set in six short lines, right-aligned, a block .9 m wide and 1.1 m tall {N108}; drawn by brush with an uneven edge, dark brown-black #2A2320, no material named, roughness .95 | worn; the last word at the left of the last line so blotted that it can hardly be seen {N78} | the pool of light goes over it from right to left | light 519.6 to 521.1; the letters never move | light change, reveal, bump mapping |
+| the Arabic writing | HERO, "something in Arabic" | the drawing that Belzoni printed, `film/sets/wall-arabic.png` {N106}, exactly as it is, in its two long lines, 1.6 m wide and .42 m high; no letter typed, none made neater; an uneven edge, dark brown-black #2A2320, no material named, roughness .95 | worn; the last word at the left of the last line so blotted that it can hardly be seen {N78} | the pool of light goes over it from right to left | light 519.6 to 521.1; the letters never move | light change, reveal, bump mapping |
 | his shadow | "he's not first" before anybody says it | turban, shoulder and arm, 2.2 m tall on pale plaster over limestone #C9B79A, roughness .92, hairline cracks, patches 2 mm proud, soft edge | we know it by now | made by his own candles | comes in from the right at 522.8, stops 10 cm beside the last letters at 523.4, breathes | soft shadows, silhouette, follow-through |
 | his arm with the candles | his own light shows it to him | blue-black wool coat #26344F, roughness .95, weave 1 mm, folds that run from the armpit and the elbow; beeswax #E6D3A8, 22 mm thick, roughness .5; flame core #FFE2B0, edge #FFB45E, 24 mm tall times four | soot on one fingertip | his own flames, from above | up .5 m from 519.3 to 520.2; a drop of wax falls at 524.2 | practical light, weight |
 
@@ -2004,7 +2006,7 @@ Type: OPENED on the plate, left of the writing, 527.7; MOHAMMED, STONE-CUTTER at
 
 | object | why | made of | used by | light on it | moves | words |
 |---|---|---|---|---|---|---|
-| the writing | HERO, "already been opened" | N106 as in shot 87; at 532.4 word 4 of line 1, the first Mohammed, and at 532.9 word 6, the stone-cutter's place, are lifted by our light; the second Mohammed is the king and stays dark | worn, unchanged | candles from the lower right; then our light on two words only | the two words brighten in .35 s and stay 12 percent brighter | light change, bump mapping |
+| the writing | HERO, "already been opened" | N106 as in shot 87; at 532.4 word 3 of line 1, Mohammed, the one above the bar, and at 532.9 word 5, the stone-cutter, are lifted by our light (their places in pixels: `sources.md`, "The Arabic of N106, to draw from"); the second Mohammed is the king and stays dark | worn, unchanged | candles from the lower right; then our light on two words only | the two words brighten in .35 s and stay 12 percent brighter | light change, bump mapping |
 | his arm and candles | his arm sinks: that is the blow | blue-black wool coat #26344F, roughness .95, weave 1 mm, folds that run from the armpit and the elbow; beeswax #E6D3A8, 22 mm thick, roughness .5; flame core #FFE2B0, edge #FFB45E, 24 mm tall times four | wax to the wrist | his own flames | from 527.8 down 11 cm in 1.1 s, slowing; stops; the flames straighten .2 s after | weight, light change, follow-through |
 | his face in profile | what goes dark | the head of shot 14; beard edge | plaster dust on the nose | lit from below until 527.8, by 528.6 only a line along brow and nose | lids half, then still; one swallow at 530.4 | rim light, chiaroscuro |
 
@@ -2047,7 +2049,7 @@ Still: the stones: nothing is different, and that is the point
 | object | why | made of | used by | light on it | moves | words |
 |---|---|---|---|---|---|---|
 | the three small stones | HERO, "those small stones" | granite chips .20 m, rough #6A645E, roughness .9 | placed by somebody: a flake pushed in with a thumb | lamp from the left | still, because nobody has touched them since; the light on them sinks 20 percent in 4 s | contact shadows, bump mapping, light change |
-| the edge of the slab | what they carry | Aswan granite #4A4744, roughness .22, clearcoat .3, 3 mm flecks of pink and black (`kind` granite, not `rough`) | two bright chips from his levers were not there yet | a line of lamplight | dust runs out under it, .05 m a second | Fresnel, particles |
+| the edge of the slab | what they carry | Aswan granite #4A4744, roughness .5, no clearcoat, 3 mm flecks of pink and black (`kind` granite, not `rough`) | two bright chips from his levers were not there yet | a line of lamplight | dust runs out under it, .05 m a second | Fresnel, particles |
 
 ## Shot 91 | lines 114-115 | 8.6 s | his face, reading
 Set: `room` cam=reading (new)
@@ -2241,7 +2243,7 @@ Type: none
 |---|---|---|---|---|---|---|
 | the candle in the corner | HERO: one light for "two walls" | beeswax #E6D3A8, 22 mm thick, roughness .5; flame core #FFE2B0, edge #FFB45E, 24 mm tall, on a flat stone | left there by somebody | it is the light | stands from 605.5; leans 35 degrees to the right 612.1 to 612.7; comes back in .5 s, a little smaller | practical light, light change, anticipation |
 | his line, left | "each one names a man who opened this pyramid" | Scoperta da G. Belzoni. 2. Mar. 1818. in its frame, black on pale plaster over limestone #C9B79A, roughness .92, hairline cracks, patches 2 mm proud | the wall flakes under it | candle from the lower right | our light lifts it 5 percent at 606.6 | light change, bump mapping |
-| the Arabic, right | "each one names a man" | N106, six short lines, #2A2320 on pale plaster over limestone #C9B79A, roughness .92, hairline cracks, patches 2 mm proud | worn, last word blotted | candle from the lower left; dims at 612.1 | our light lifts it 5 percent at 607.1; at 612.1 a shadow goes over it for .6 s | light change, soft shadows |
+| the Arabic, right | "each one names a man" | N106 as in shot 87, #2A2320 on pale plaster over limestone #C9B79A, roughness .92, hairline cracks, patches 2 mm proud | worn, last word blotted | candle from the lower left; dims at 612.1 | our light lifts it 5 percent at 607.1; at 612.1 a shadow goes over it for .6 s | light change, soft shadows |
 
 # The king, 614.3 to 654.0
 
@@ -2460,7 +2462,7 @@ Still: the pen, because the copy is finished
 
 | object | why | made of | used by | light on it | moves | words |
 |---|---|---|---|---|---|---|
-| the copyist's sheet | HERO, "the copy" | rag paper #E9DFC8, .30 by .2 m, roughness .85; N106 in brown ink, six short lines, the last word a blot; word 4 of line 1 lit by us | folded once, a corner soft, a ring from a cup that just missed it | candle from the left; warm through the paper's edge | the free corner lifts 8 mm and lies down, every 2 s, in the candle's draught | forward scattering, light change, bump mapping |
+| the copyist's sheet | HERO, "the copy" | rag paper #E9DFC8, .30 by .2 m, roughness .85; N106 in brown ink, its two lines, from the same picture; word 3 of line 1 lit by us | folded once, a corner soft, a ring from a cup that just missed it | candle from the left; warm through the paper's edge | the free corner lifts 8 mm and lies down, every 2 s, in the candle's draught | forward scattering, light change, bump mapping |
 | the reed pen | "had made": it was work | reed #A8834E, .18 m, black at the tip, roughness .5 | bitten at the end | candle from the left, a long shadow over the last line | still, because the work is done; its shadow swings 3 mm with the flame | contact shadows, ambient motion |
 
 # The page about the slab, 686.1 to 711.7
@@ -2872,7 +2874,7 @@ Still: the stone
 | object | why | made of | used by | light on it | moves | words |
 |---|---|---|---|---|---|---|
 | the candle beyond | HERO, "who had that candle" | beeswax #E6D3A8, 22 mm thick, roughness .5; flame core #FFE2B0, edge #FFB45E, 24 mm tall | burnt down a third, by somebody | it is the light | stands from 796.3; at 797.9 it is moved 3 cm to the right in .4 s | practical light, light change, volumetric light |
-| the slab's edge | what lies between us and the answer | Aswan granite #4A4744, roughness .22, clearcoat .3, 3 mm flecks of pink and black (`kind` granite, not `rough`), chips along the edge | iron marks | candle from below: a bright line | still, because it has given all it will; three grains of dust fall from it at 797.2, .5 s | Fresnel, contact shadows |
+| the slab's edge | what lies between us and the answer | Aswan granite #4A4744, roughness .5, no clearcoat, 3 mm flecks of pink and black (`kind` granite, not `rough`), chips along the edge | iron marks | candle from below: a bright line | still, because it has given all it will; three grains of dust fall from it at 797.2, .5 s | Fresnel, contact shadows |
 
 ## Shot 129 | line 163 | 3.9 s | the levers, one man more
 Set: `slab` cam=levers: shot 70 to the pixel
@@ -3065,7 +3067,7 @@ Type: IN CAIRO on the plate over the empty place, 854.5
 |---|---|---|---|---|---|---|
 | the empty place | HERO, "Belzoni was in Cairo" | sand #C6B38A, grains 1 mm, roughness 1 and air, .9 m wide, 2 m high, between two men | nobody has trodden there | noon sun, no shadow falls there | the men on both sides look down at the door through where he would be, .1 s apart, 851.1 | reveal, silhouette |
 | the crowd | it does not miss him | as shot 61, frame for frame, cotton tunic #B9AE98 tied at the hips, roughness .95, washed thin | a morning's dust on them | rims from behind | heads down, arms up, as at 344.4 to 345.4 | procedural instancing, rim light, follow-through |
-| the door | the same door | black in Aswan granite #4A4744, roughness .22, clearcoat .3, 3 mm flecks of pink and black (`kind` granite, not `rough`) | the sill has a tongue of sand | noon on the sill | cool dust for 1.5 s | contact shadows, chiaroscuro |
+| the door | the same door | black in Aswan granite #4A4744, roughness .5, no clearcoat, 3 mm flecks of pink and black (`kind` granite, not `rough`) | the sill has a tongue of sand | noon on the sill | cool dust for 1.5 s | contact shadows, chiaroscuro |
 
 ## Shot 138 | line 175 | 8.5 s | past him, along the floor
 Set: `slab` cam=gap: shot 7
@@ -3392,7 +3394,7 @@ Type: none; no plate, no caption
 |---|---|---|---|---|---|---|
 | Belzoni's face under the stone | HERO, he sees who has "the candle" | the head of shot 14, cheek on the granite, turban pushed up by the edge, beard fanned on the floor, both eyes on the flame; skin #C98F6B, a flame in each eye; build, subsurface scattering: in `clay.js` | everything he has done is on it: dust, salt, a graze | candle from the left and in front, low; the slab's edge puts a shadow over his brow | eyes follow the flame from 972.9: up, left; the light leaves chin 973.4, mouth, nose, and the eyes last at 975.4; a blink at 974.9 | light change, clearcoat, subsurface scattering, contact shadows |
 | the candle and the thin hand | "the other one's got the name" | beeswax #E6D3A8, 22 mm thick, roughness .5; flame core #FFE2B0, edge #FFB45E, 24 mm tall, a stump of .08 m; one skin #6A4632; build, subsurface scattering: warm emissive round the flame | we know this hand | it is the light; red between the fingers | the hand closes round it 972.5, lifts 972.9, shields it, carries it out to the left by 975.6 | practical light, subsurface scattering, follow-through |
-| the slab from inside | the same edge | Aswan granite #4A4744, roughness .22, clearcoat .3, 3 mm flecks of pink and black (`kind` granite, not `rough`); the levers' chips are on the other side: here the edge is whole | nobody has touched this side | candle from below along it | its shadow climbs down over his face as the light goes, 973.4 to 975.4 | light change, contact shadows |
+| the slab from inside | the same edge | Aswan granite #4A4744, roughness .5, no clearcoat, 3 mm flecks of pink and black (`kind` granite, not `rough`); the levers' chips are on the other side: here the edge is whole | nobody has touched this side | candle from below along it | its shadow climbs down over his face as the light goes, 973.4 to 975.4 | light change, contact shadows |
 
 ## Shot 153 | line 197 | 5.8 s | down the passage
 Set: `slab` cam=away (new)
@@ -3404,7 +3406,7 @@ Eye: the light, exactly in the middle
 Size: wide
 Camera: fov 34, .16 m high, turned round from shot 152's place, still; we do not follow
 Sound: bare feet, cloth, further and further; out of hearing before "wrote" 980.2; after the last word nothing
-Light: the candle in front of him: it runs along the four polished walls in long lines that draw together
+Light: the candle in front of him: it runs along the four dressed walls in long lines that draw together
 Air: nothing
 Lens: ap 0; ao=.8 aoR=.1; grain .05
 Still: we are
@@ -3413,7 +3415,7 @@ Still: we are
 |---|---|---|---|---|---|---|
 | the light going away | HERO, what "nobody wrote down" | beeswax #E6D3A8, 22 mm thick, roughness .5; flame core #FFE2B0, edge #FFB45E, 24 mm tall, hidden by his legs, seen as a glow round them, then a point of 3 px | it was never his own for long | it is the light | 8 m in 4.4 s, bent, with a sway at each step; a point at 980.2, out at 980.6 | light change, practical light, emissive bloom |
 | two bare feet and a bent back | "what the other men did": they called him | one skin, soles #8A5A44; tunic #B9AE98, folded under the roof, roughness .9 | the scrape of the slab | edge from his own light in front | steps .6 s each, heels first, slower at the end | silhouette, rim light, weight |
-| the four walls | fine work, and nobody in it | Aswan granite #4A4744, roughness .22, clearcoat .3, 3 mm flecks of pink and black (`kind` granite, not `rough`) on all four sides, 1.07 m wide and 1.22 m high, sloping 26 degrees, "polished as smooth as glass" {D1} | as if untouched by hand or foot {D1} | four long reflections of the flame | the lines draw together and go out from near to far, 976.1 to 980.6 | Fresnel, clearcoat, light change |
+| the four walls | fine work, and nobody in it | Aswan granite #4A4744, roughness .5, no clearcoat, 3 mm flecks of pink and black (`kind` granite, not `rough`) on all four sides, 1.07 m wide and 1.22 m high, sloping 26 degrees, dressed by hand and dull, a soft sheen only where the lamp grazes it {P11} | as if untouched by hand or foot {D1} | four long reflections of the flame | the lines draw together and go out from near to far, 976.1 to 980.6 | Fresnel, clearcoat, light change |
 
 # After the shots
 
@@ -3444,7 +3446,7 @@ All in `film/rough/`, 1280 wide, beside the producer's `gap.jpg`, `gapin.jpg` an
 4. **`slab`**: both sides, one number for the gap, `gap`, `gapin`, `levers`, `stones`, `far`, `away`.
 5. **Type**: 30 px captions, serif, the empty plate, `nocap`.
 6. **`giza`** with limestone in real courses, two pyramids, heap, `noon`; then the line of men as one instanced shape.
-7. **`room`** with the two walls (the Arabic by its Unicode numbers from `sources.md`), then **`books`**, then **`cairo`**.
+7. **`room`** with the two walls (the Arabic from the picture `wall-arabic.png`), then **`books`**, then **`cairo`**.
 8. **`fair`**, **`tunnel`** (and Thebes in it), **`sand`**, **`drawing`**, **`river`**, and last the flashes.
 
 ## What I would drop first, in this order
@@ -3465,7 +3467,7 @@ Three times the same plate opens in the same place: 39.1 (empty), 709.0 (empty),
 6. **25, who is in charge:** the chair falls over and nobody has it. Five fingers on a chair are a gesture.
 7. **33 and 34:** the lie is a donkey that goes the other way with his tent; the laugh of the fair, which was cut off at 17.3, is heard to its end here.
 8. **105, 113, 128, 131:** each has one thing to find: a splintered edge, a flake somebody pushed in, a ham bone beside the king, a glass that is half empty.
-9. **109 to 112, the Arabic stands in six short lines**, not in two long ones: in the book it is a tall block beside twenty-four short lines {N108}. We light the first Mohammed, the stone-cutter's place and Othman, and never the second Mohammed, who is the king.
+9. **109 to 112, the Arabic is the drawing of the handwriting that Belzoni printed,** seen by eye on 28 December: two long lines, Mohammed above a bar and Ahmed under it, Othman at the start of the second line. The typed letters we had before were wrong in four words {N106 N107}. We light Mohammed, the stone-cutter and Othman, and never the second Mohammed, who is the king.
 10. **156 and 188:** a pair of slippers beside the hole, three pairs of soles under the slab: proof of a man where no name is.
 11. **About 185 set-ups are written as 153 shots**; a shot with cuts inside it says at which second they fall.
 

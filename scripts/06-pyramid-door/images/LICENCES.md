@@ -64,3 +64,25 @@
     Found at: npm package @fontsource/libre-caslon-text 6.0.0
     Licence:  SIL Open Font License 1.1 (free for commercial use; the font alone may
               not be sold). The package's own licence file says so; read 28 December 2026.
+
+### arabic-belzoni-1820-1822 : two lines of handwriting, cut from a page (rows N106 to N108)
+    Shows:    The Arabic writing from the west wall of the burial chamber, as printed
+              in Belzoni's book from the copy that a Copt made for him in 1818.
+    Made by:  Not named. Printed in G. Belzoni, Narrative of the Operations and Recent
+              Discoveries..., London, John Murray: 1820, p.272, and third edition,
+              1822, p.421. The same picture in both.
+    Holder:   1822: Wellcome Library. 1820: New York University, Institute of Fine
+              Arts Library. Both scans through archive.org, read 28 December 2026.
+    File:     1822, sharper, lies on its side:
+              https://archive.org/download/b33281014_0001/page/n470_w1800.jpg
+              (2153 x 4110; cut out x 1162-1937, y 965-3740, turn a quarter right)
+              1820, lies flat:
+              https://archive.org/download/narrativeofopera00belz/page/n301_w1800.jpg
+    Licence:  1822: the item's rights field links the Public Domain Mark 1.0,
+              creativecommons.org/publicdomain/mark/1.0. 1820: "Possible copyright
+              status NOT_IN_COPYRIGHT". Out of copyright by age (our reading).
+    Credit:   Not demanded. Courtesy line: "Arabic inscription from Belzoni's
+              Narrative, 1822: Wellcome Library, via the Internet Archive".
+    In film:  Traced onto the wall and onto the sheet of paper, in two lines. Nothing
+              added, mended or typed.
+    Notes:    Gutenberg's typed version has wrong letters. Do not use it (N108).
