@@ -44,7 +44,7 @@ async function names(env){const D=K.world(env,{env:.04}),S=await copySheet(D),B=
  const AG=group(D),h=K.skinHand(AG,K.blendPose(K.POSE.grip,K.POSE.fist,.25),1,{skin:"#A8704C",palm:"#C08E6C",crease:"#4A2A1A",tip:"#96583E",dirt:"#1E1812",dirtK:.75,cell:.0017,wrist:.05});K.sleeve(AG,{c:"#8C8066",dark:"#1C1610",l:.34,r:.047,s0:.085,dust:.5,amp:.008});const bo=K.bone(AG,0,{cell:.0012});bo.scale.setScalar(1.3);bo.position.set(-.052,.076,-.034);bo.rotation.set(.35,PI,.05);
  const G=bag(D);G.position.set(.715,0,-.10);G.rotation.y=-.18;G.scale.setScalar(.82);const mo=K.motes(D,60,[-.3,.02,-.2,.8,.3,.2],{a:.3});
  const up=track([[690.35,0],[690.72,1.04],[690.85,1]]),wv=track([[691.72,0],[691.90,.34],[692.10,-.26],[692.30,.12],[692.5,0]]),by=track([[694.22,.80],[T2-.22,0,"hit"]]);
- return{scene:D,draw(s){const t=s.t,a=up(t),k1=sm(T1-.05,T1+.25,t)*(1-.75*sm(693.6,694.6,t)),k2=sm(T2-.05,T2+.25,t);L.intensity=.62*flick(t);l1.intensity=.62*k1;l2.intensity=1.5*k2;
+ return{scene:D,draw(s){const t=s.t,a=up(t),k1=sm(T1-.05,T1+.25,t)*(1-.75*sm(693.6,694.6,t)),k2=sm(T2-.05,T2+.25,t);L.intensity=.62*flick(t);l1.intensity=.62*k1;l2.intensity=.95*k2;
   AG.visible=t>690.3&&t<695;K.place(AG,[lerp(-.36,-.130,a),lerp(-.16,.070,a),lerp(.28,.105,a)],[.50,.70+wv(t)*.45,-.42],[.10+wv(t)*.1,.42,.86]);
   const q=clamp((t-T2+.22)/.4);G.visible=t>694.2;G.position.y=by(t);G.sink(t<T2-.22?0:1-.45*Math.exp(-q*5)*Math.cos(q*9));
   B.L.lit(.30*k1,.5,.53,.36,.02,.16,.06);B.R.lit(.30*k2,.5,.53,.36,.02,.16,.06);

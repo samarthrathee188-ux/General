@@ -4,11 +4,18 @@ Rows: `film/rows_room.py`. Sets: `room_kit.js` (the room, plaster, both writings
 West wall is x=0, south wall z=2.5. `room-line.png` is Belzoni's line, traced from the photograph of 2007 (`images/LICENCES.md`) and set square; the photograph itself must lie in the data folder as `belzoni-2007.jpg` (shot 108 reads `/data/belzoni-2007.jpg`).
 
 ## Next command
-See the table: draw the first shot that is marked open.
+All 28 shots have one good version; three stills of each are in `stills/`. Next: the stranger's reading with the sound off, `python studio/silent.py scripts/06-pyramid-door/stills blind/`; then repair only what it names.
+Small clips of a shot: `shots.py $VOICE $DATA 88`, copy `belzoni-2007.jpg` to `$DATA`, `render.js $DATA out.mp4 --from 525.0794 --to 534.5935 --rw 384 --w 384 --sets scripts/06-pyramid-door/film/sets --threeDir studio/scene3d/node_modules/three`, `python studio/jumps.py out.mp4 525.0794`.
 
 ## Shots
 | shot | state | what I saw at small size, and the fault that stays |
 |---|---|---|
+| 41 | good | men on hands and knees under the block, grit runs from its corner on "hanging". Only the first man is well lit; they creep on their knees, not bent double |
+| 42 | good | he sits with his back to us, the block drops, dust swallows the lamp |
+| 43 | good | dust thins, the stone lies across two others, a pick, a sandal, and the dark under it. The iron head of the pick is hard to see |
+| 44a, 44b | good | a back under the stone, breathing; pulled out, a bruise, a clean hand. He is stripped to the waist from shot 42 on, so that the bruise can be seen |
+| 46, 89b | good | the wall of fallen stones; the light goes off it. The body of his lamp hides behind the fingers, only the flame shows |
+| 142a, 142b | good | shirt over the head, thrown on a rock, he goes in, a workman after him; then the giant alone. The camera stands further back than in shot 7, or nobody could see the shirt come off |
 | 87 | good | light goes over the writing from right to left, turban shadow comes up beside it. He holds the candles in his left hand (as in 84), so that the arm is in the picture |
 | 88 | good | OPENED, his arm sinks, his face goes dark, MOHAMMED lit. The plates stand above the writing, not left of it: there is no room left of it |
 | 89a | good | OTHMAN lit; he stands as at the end of 88 |
