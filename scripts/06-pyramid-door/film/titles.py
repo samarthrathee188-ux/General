@@ -52,7 +52,7 @@ TITLES = [
     (351.70, 355.30, L, "100 FEET", dict(at="hundred", x=1220, y=560, size=60)),
     (357.70, 360.63, L, "4 FEET", dict(at="four", x=1340, y=420, size=58, cut=1)),
     (358.90, 360.63, L, "6 FEET 6", dict(at="six", x=900, y=250, size=58, cut=1)),
-    (366.40, 369.40, S, '"stared me in the face"', dict(x=960, y=300, size=72, align="c")),
+    (366.40, 369.40, S, '"stared me in the face"', dict(x=1130, y=230, size=72, align="c")),
     (373.90, 377.20, L, "8 INCHES", dict(at="eight", x=1300, y=500, size=58)),
     (384.40, 385.64, L, "3 FEET", dict(at="three", x=960, y=420, size=66, align="c", cut=1)),
     (415.20, 417.95, S, '"on account of his bulk"', dict(x=960, y=220, size=60, align="c")),

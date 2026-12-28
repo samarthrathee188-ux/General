@@ -1,6 +1,0 @@
-import {THREE,rng} from "/kit.js";import {solve,build} from "/film/rig.js";
-export async function make(){const BZ=build(1.99,{sw:.212,hw:.108});const PI=Math.PI,R=rng(4);const T={nk:[-.17,.315,.47,1],sR:[.045,.258,.325,3],sL:[-.40,.235,.60,1],hd:[-.19,.425,.42,1]};
- const mk=v=>({pel:[v[0],v[1],v[2]],rot:[PI+v[3],v[4],0],sp:[v[5],v[6],v[7]],hd:[-.72,v[8],.1],shR:[v[9],.05],shL:[.0,0],wR:[.115,.07,-.08],wL:[-.4,.05,.6]});
- const cost=v=>{const P=solve(BZ,mk(v));let c=0;for(const k in T){const q=P.J[k];c+=T[k][3]*((q[0]-T[k][0])**2+(q[1]-T[k][1])**2+(q[2]-T[k][2])**2);}c+=.6*Math.max(0,.17-P.J.pel[1])**2*50+ .002*(v[6]**2+v[7]**2+v[3]**2)+.002*(v[8]+.8)**2;c+=2*Math.max(0,.19-P.J.che[1])**2;c+=.35*(v[0]+.20)**2+.02*(v[4]-1.5)**2+.004*(v[8]+.8)**2;return c;};
- let b=[-.27,.18,1.0,-.2,1.45,-.3,.1,-.4,-.8,.02],bc=cost(b),h=.12;for(let i=0;i<60000;i++){const v=b.map((x,j)=>x+(R()-.5)*h*(j===9?.2:1));v[1]=Math.max(.165,v[1]);v[9]=Math.max(-.02,Math.min(.05,v[9]));const c=cost(v);if(c<bc){b=v;bc=c;}if(i%6000===5999)h*=.6;}
- const P=solve(BZ,mk(b));console.warn(bc.toFixed(5),b.map(v=>v.toFixed(3)).join(),"\n",["pel","che","nk","hd","sR","sL","eR","eL"].map(k=>k+":"+P.J[k].map(v=>v.toFixed(3)).join(",")).join("  "));return{scene:new THREE.Scene(),draw(){return{black:1,nocap:1}}};}
