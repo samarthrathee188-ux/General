@@ -65,6 +65,10 @@ Not copied: ToggleOps' `youtube-script-writer`. Its terms are "for this job only
 | The words for pictures, and what our renderer does with each | ours | `studio/visual_words.json`, `python studio/shotcheck.py --words` |
 | Is every object designed? Does a still look like a film? | ours | `studio/shotcheck.py`; `studio/framecheck.py` |
 | Contact shadows, light shafts, motion blur, wet floors | ours | `ao`, `rays`, `shutter` in `studio/scene3d/film/stage.js`; `wet.js` |
+| People sculpted in one skin: hands, heads, cloth, hair, candles | ours | `studio/scene3d/film/`: `clay.js` (soft shapes that melt into one surface), `palm.js`, `face1818.js`, `folk1818.js` |
+| Bodies that move: bones of fixed length, planted hands and feet, cloth that crumples at a joint and goes flat where it is pulled | ours; the folds after Müller and Chentanez, *Wrinkle Meshes* (2010) | `rig.js`: `track`, `solve`, `skin`. A man costs .05 to .15 s a frame |
+| Hands that pinch, open, shut and are pressed by what they hold; heads that look about, blink and talk | ours | `fingers.js`: `skinHand`, `pinch`; `live.js`: `liveHead`. Shapes of the mouth from the narrator's words: `scripts/06-pyramid-door/film/mouth.py` |
+| Jumps in the finished picture, which `--probe` cannot see in a carried skin or a shadow | ours | `python studio/jumps.py clip.mp4 <first second>` |
 | Open sea, sky, splashes and blasts | ours, after Tessendorf's published method | `studio/scene3d/film/water.js`: `openSea`, `heaven`, `burst`; used in `blast.js` |
 | Thumbnails: the real shelf, outliers, legibility, a feed with ours hidden in it | ours | `studio/thumbcheck.py`; words are set with `studio/packaging/lay.js`; fonts in `studio/fonts/` (OFL) |
 | The gatekeeper | ours | `studio/storygate.py`: what is done, what is missing, who is next |

@@ -4,7 +4,7 @@ import {THREE,V,clamp,lerp,noise,rng,mat,mesh,group} from "/kit.js";
 import {dolly} from "/film/cams.js";
 import {ell,cone,box,half,tube,curve,lin,mix} from "/film/clay.js";
 import {cloth,hand,headOf,headFrame,handFrame,candle,candleLight,skullcap,skinPart,POSE,blendPose} from "/film/folk1818.js";
-import {passage,slab,chock} from "/film/slab6.js";
+import {passage,slab,chock} from "/film/granite.js";
 import {shortBeard} from "/film/face1818.js";
 const lp=(a,b,k)=>a.map((v,i)=>lerp(v,b[i],k));
 export async function make(env,b){const D=new THREE.Scene();D.environment=env;D.environmentIntensity=.03;D.background=new THREE.Color("#040405");const t0=performance.now();passage(D);slab(D,.36);chock(D,-.50,.06,.36,3);chock(D,.50,-.02,.36,8);

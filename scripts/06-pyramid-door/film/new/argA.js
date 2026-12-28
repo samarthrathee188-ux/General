@@ -3,7 +3,7 @@ import {THREE,V,clamp,lerp,noise,rng,mat,mesh,group} from "/kit.js";
 import {dolly} from "/film/cams.js";
 import {ell,cone,box,half,tube,curve,lin,mix} from "/film/clay.js";
 import {cloth,hand,headOf,headFrame,handFrame,candle,candleLight,skullcap,skinPart,POSE,blendPose} from "/film/folk1818.js";
-import {passage,slab,chock} from "/film/slab6.js";
+import {passage,slab,chock} from "/film/granite.js";
 import {hairs,rootsOn} from "/film/face1818.js";
 export async function make(env,b){const D=new THREE.Scene();D.environment=env;D.environmentIntensity=.03;D.background=new THREE.Color("#040405");const t0=performance.now();passage(D);
  // he comes up off the floor on his left hand, folded under the roof: head, shoulders, knees, long arms. He faces +z, towards us; his right is -x
