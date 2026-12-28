@@ -35,14 +35,14 @@ def cat(parts, d):
     """[(time, sound, gain)] into one sound of d seconds."""
     y = np.zeros(int(d * SR), np.float32)
     for t, x, g in parts:
-        i = int(t * SR); x = x[:max(0, len(y) - i)]; y[i:i + len(x)] += x * g
+        i = max(0, int(t * SR)); x = x[:max(0, len(y) - i)]; y[i:i + len(x)] += x * g
     return y
 
 # ---------------------------------------------------------------- rooms: a room is what comes back
 ROOM = {                 # seconds, how fast it dies, low cut, high cut, how much comes back, first echo in ms, how much of that
     "open": (.25, 14., 200, 2500, .03, 0, 0), "giza": (1.3, 4.0, 150, 1300, .05, 420, .10), "tent": (.35, 15., 150, 2200, .22, 9, .1),
     "lattice": (.5, 11., 160, 4500, .20, 7, .15), "lamp": (.4, 13., 150, 3200, .18, 6, .15), "table": (.3, 17., 200, 4200, .12, 4, .1), "bank": (.3, 13., 200, 3000, .05, 0, 0),
-    "rubble": (.35, 17., 120, 1500, .24, 3, .2), "passage": (1.4, 5.2, 170, 3800, .42, 3, .45), "chamber": (3.6, 2.0, 110, 2600, .50, 16, .25), "sandroom": (3.2, 2.1, 100, 1500, .40, 30, .1),
+    "rubble": (.35, 17., 120, 1500, .24, 3, .2), "passage": (1.4, 5.2, 170, 3800, .42, 3, .45), "chamber": (4.8, 1.45, 110, 2600, .55, 16, .25), "sandroom": (3.2, 2.1, 100, 1500, .40, 30, .1),
     "ship": (.35, 14., 120, 1800, .25, 5, .2), "door": (.6, 8., 80, 420, .9, 0, 0)}
 IR = {}
 def room(x, name, far=0., wet=1.):
@@ -82,7 +82,8 @@ def mouth(d, f0, vow, effort=.5, breathy=.1, tract=1., seed=0, curve=None, open_
     fr = lambda i: np.array(F[i]); air = shape(nn, lambda ff, t: reson(ff, [np.interp(t, cq, fr(i)) for i in range(5)], B * 1.6) * (ff > 250)); y = y / (rms(y) + 1e-9) + breathy * 1.6 * air / (rms(air) + 1e-9)
     Q = np.arange(len(y)) / SR; e = np.minimum(Q / (.05 - .025 * effort), 1) * np.clip((d - Q) / min(.16, d * .3), 0, 1) ** 1.2 * np.interp(Q, cq, .35 + .65 * open_); return (y * e).astype(np.float32)
 def person(d, kind, seed):
-    """One of many: somebody who shouts, is glad, laughs or mutters for d seconds, with his own height, age and temper."""
+    """One of many: somebody who shouts, is glad, laughs or mutters for d seconds, with his own height, age and temper.
+    Who is glad holds one open cry; four openings a second is how people talk, and the recogniser then guessed at sentences."""
     r = R(seed); tract = r.uniform(.93, 1.08); low = r.random(); y = np.zeros(int(d * SR) + SR, np.float32); vs = "aAeoxE"
     def put(t, x, g=1.):
         i = int(t * SR); x = x[:max(0, len(y) - i)]; y[i:i + len(x)] += x * g
@@ -100,7 +101,7 @@ def person(d, kind, seed):
         if kind == "shout": L, f, eff, br, cv = r.uniform(.3, .95), 185 + 170 * low, r.uniform(.85, 1.), .12, (.8, r.uniform(1.05, 1.3), r.uniform(.95, 1.15), .72); gap = r.uniform(.03, .22)
         elif kind == "glad": L, f, eff, br, cv = r.uniform(.5, 1.3), 150 + 170 * low, r.uniform(.6, .85), .22, (.8, 1.25, r.uniform(1.1, 1.4), .8); gap = r.uniform(.1, .7)
         else: L, f, eff, br, cv = r.uniform(.35, 1.2), 95 + 75 * low, r.uniform(.12, .3), .3, (1., r.uniform(.95, 1.15), r.uniform(.88, 1.02), .84); gap = r.uniform(.15, .9)
-        w = r.choice(["aa", "aA", "Aa", "ea", "AA"]) if kind == "shout" else r.choice(["aa", "AA", "aA", "ee", "Ao"]) if kind == "glad" else "".join(r.choice(list(vs), int(r.integers(2, 5)))); a = max(t, 0); put(a, mouth(L, f, w, eff, br, tract, int(r.integers(1 << 30)), cv), r.uniform(.45, 1.25) if kind == "shout" else r.uniform(.7, 1.1)); t = a + L + gap
+        w = r.choice(["aa", "aA", "Aa", "ea", "AA"]) if kind == "shout" else r.choice(["aa", "AA", "aA", "ee", "Ao"]) if kind == "glad" else "".join(r.choice(list(vs), int(r.integers(2, 5)))); a = max(t, 0); put(a, mouth(L, f, w, eff, br, tract, int(r.integers(1 << 30)), cv, (.45, 1, .9, .8, .4) if kind == "glad" else None), r.uniform(.45, 1.25) if kind == "shout" else r.uniform(.7, 1.1)); t = a + L + gap
     return y[:int(d * SR)]
 def crowd(d, n, kind, seed=0, deep=False, wash=.5, near=6):
     """Stereo. n different people: `near` of them close and somewhere to the left or right, the others further back, and behind them the same
@@ -147,13 +148,14 @@ def cloth(d, heavy=.4, seed=0, stone=.5, skin=False):
     g = grains(d, 60 + 520 * stone * v[::480], 1300, 6500, seed + 1, .0016); g = g / (rms(g) + 1e-9) * v; y = x + (.25 + .5 * stone) * g
     if skin: y = y + .8 * norm(filt(nz(n, r), 900, 3800) * v * (np.sin(TAU * np.cumsum(70 + 70 * v) / SR) > .3))
     return norm(y)
-def crawl(steps, every, near, far, heavy=.3, seed=0, where="passage", stone=.55, limp=.12, fade_to=None):
+def crawl(steps, every, near, far, heavy=.3, seed=0, where="passage", stone=.55, limp=.12, log=None):
     """Stereo. A body going away through a gap, on its elbows: a drag, a knee, a drag, a knee. From `near` to `far` (0 to 1): each one quieter,
-    duller and with more of the room in it. This is the film's sound."""
+    duller and with more of the room in it. This is the film's sound. `log` gets the start of every drag, for the picture."""
     r = R(seed); d = steps * every + 4; y = np.zeros((int(d * SR), 2), np.float32); t = 0.
     for i in range(steps):
+        if log is not None: log.append(t)
         k = i / max(1, steps - 1); f = near + (far - near) * k; L = every * r.uniform(.60, .74); a = cloth(L, heavy, seed + 7 * i, stone); a = a / loud(a, .2) * .2; b = thud(.16, 150 - 50 * heavy, seed + 7 * i + 1); s = cat([(0, a, r.uniform(.92, 1.08)), (L * .92, b, .10 + .30 * heavy)], L + .3)
-        x = room(s, where, f); j = int(t * SR); x = x[:len(y) - j]; y[j:j + len(x)] += x * (1 if fade_to is None else 1 + (fade_to - 1) * k); t += every * r.uniform(1 - limp, 1 + limp)
+        x = room(s, where, f); j = int(t * SR); x = x[:len(y) - j]; y[j:j + len(x)] += x; t += every * r.uniform(1 - limp, 1 + limp)
     return y
 def thud(d=.2, f=110, seed=0, click=.12):
     """Something soft and heavy that is put down: a knee, a purse, a bag."""
@@ -170,7 +172,7 @@ def rolling(times, size=.2, seed=0, down=.9, grit=.4):
     d = times[-1] + .6; r = R(seed); y = cat([(t, stone(size * r.uniform(.8, 1.2), seed + i), down ** i * r.uniform(.6, 1)) for i, t in enumerate(times)], d); return norm(y) + grit * norm(grains(d, np.interp(np.linspace(0, d, 40), [0, times[-1], times[-1] + .3], [260, 160, 0]), 900, 6000, seed + 90))
 def slide(d=.8, seed=0, n=26, size=.05):
     """A patch of loose stones that runs away under a foot, the last one alone. The same sound twice in the film."""
-    r = R(seed); t = np.sort(d * r.beta(1.4, 2.0, n)); t = np.append(t, d * 1.18); return norm(norm(cat([(a, stone(size * r.uniform(.5, 1.9), seed + i, .09), r.uniform(.25, .9)) for i, a in enumerate(t)], d * 1.18 + .4)) + .30 * norm(grains(d * 1.18 + .4, np.interp(np.linspace(0, 1, 30), [0, .2, .7, .85, 1], [0, 900, 500, 0, 0]), 700, 5000, seed + 50)))
+    r = R(seed); t = np.sort(d * r.beta(1.1, 2.0, n)); t[0] = 0; t = np.append(t, d * 1.18); return norm(norm(cat([(a, stone(size * r.uniform(.5, 1.9), seed + i, .09), r.uniform(.25, .9)) for i, a in enumerate(t)], d * 1.18 + .4)) + .30 * norm(grains(d * 1.18 + .4, np.interp(np.linspace(0, 1, 30), [0, .2, .7, .85, 1], [600, 900, 500, 0, 0]), 700, 5000, seed + 50)))
 def fall(seed=0):
     """The one great stone of the film: two and a half tonnes, .9 m down, on to two others. Low, short, dead: no boom and no tail, because
     broken stone swallows it. The middle of it (200 to 900 Hz) is there on purpose: a telephone plays nothing below that."""
@@ -240,7 +242,10 @@ def steps(times, kind="grit", seed=0, heavy=.6, away=None, where="open"):
         x = room(step(kind, seed + 3 * i, heavy) * R(seed + i).uniform(.75, 1), where, 0 if away is None else away * i / max(1, len(times) - 1)); j = int(t * SR); y[j:j + len(x)] += x[:len(y) - j]
     return y
 def bead(seed=0): a = modal((2300, 3850, 5400), (95, 120, 160), .07, seed, .3); return cat([(0, a, .6), (.045, a, 1.)], .15)
-def beads(n, every=1., seed=0): r = R(seed); return cat([(i * every + r.uniform(-.03, .03) * (i > 0), bead(seed + i), r.uniform(.7, 1)) for i in range(n)], n * every + .2)
+def beads(n, every=1., seed=0, log=None):
+    r = R(seed); L = [(i * every + r.uniform(-.03, .03) * (i > 0), bead(seed + i), r.uniform(.7, 1)) for i in range(n)]
+    if log is not None: log += [t for t, _, _ in L]
+    return cat(L, n * every + .2)
 def pistol(near=False, seed=0):
     """far: a small dry crack, and then the desert answers from three sides. near: close, sharp, no tail."""
     r = R(seed); q = T_(.25); c = filt(nz(len(q), r), 350, 9000 if near else 3000) * np.exp(-q * (55 if near else 80)) + .7 * filt(nz(len(q), r), 90, 500) * np.exp(-q * 32) * (1.3 if near else .5); c = norm(c * np.minimum(q / .0006, 1))

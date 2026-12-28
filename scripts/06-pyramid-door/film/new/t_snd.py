@@ -31,9 +31,9 @@ def main():
     out = Path(sys.argv[1]); out.mkdir(parents=True, exist_ok=True)
     c = save(shout(), "crowd", out); a, t = again(c); 
     print(f"crowd  {len(c) / SR:.1f} s, crest {db(np.abs(c).max() / rms(c)):.1f} dB, middle of the sound {centroid(c):.0f} Hz, 500 to 4000 Hz holds {share(c, 500, 4000):.0%}, 2 to 5 kHz {share(c, 2000, 5000):.0%} (the narrator has 8%), loudness from one twentieth of a second to the next +-{np.std(db(lev(c))[4:-4]):.1f} dB, repeats itself {a:.2f} (after {t:.2f} s), telephone keeps {db(rms(phone(c)) / rms(mono(c))):+.1f} dB, left and right alike {np.corrcoef(c[:, 0], c[:, 1])[0, 1]:.2f}")
-    k = save(going(), "cloth", out); L = [np.sqrt((phone(k)[int(i * .62 * SR):int((i + 1) * .62 * SR)].astype(np.float64) ** 2).mean()) for i in range(9)]; C = [centroid(k[int(i * .62 * SR):int((i + 1) * .62 * SR)], 300) for i in range(9)]
+    k = save(going(), "cloth", out); L = [np.sqrt((phone(k)[int(i * .635 * SR):int((i + 1) * .635 * SR)].astype(np.float64) ** 2).mean()) for i in range(10)]; C = [centroid(k[int(i * .635 * SR):int((i + 1) * .635 * SR)], 300) for i in range(10)]
     print("cloth  each drag against the first, dB: " + " ".join(f"{db(x / L[0]):+.0f}" for x in L) + "\n       and the middle of it, Hz:          " + " ".join(f"{x:.0f}" for x in C))
-    s = save(fall(), "stone", out); e = lev(s, .01); pk = e.max(); on = int(np.argmax(e > pk * .1)); print(f"stone  from a tenth to full in {(int(np.argmax(e)) - on) * 10} ms, 20 dB down after {int(np.argmax(e[int(np.argmax(e)):] < pk * .1)) * 10} ms, 60 to 120 Hz {share(s, 30, 120):.0%}, 200 to 900 Hz {share(s, 200, 900):.0%}, telephone keeps {db(loud(phone(s)) / loud(s)):+.1f} dB")
+    s = save(fall(), "stone", out); e = lev(s, .01); pk = e.max(); on = int(np.argmax(e > pk * .1)); print(f"stone  from a tenth to full in {(int(np.argmax(e)) - on) * 10} ms, 20 dB down after {int(np.argmax(e[int(np.argmax(e)):] < pk * .1)) * 10} ms, 30 to 120 Hz {share(s, 30, 120):.0%}, 200 to 900 Hz {share(s, 200, 900):.0%}, telephone keeps {db(loud(phone(s)) / loud(s)):+.1f} dB")
     if "--heard" in sys.argv:
         from faster_whisper import WhisperModel
         w = WhisperModel("small", device="cpu", compute_type="int8", cpu_threads=2)
@@ -43,5 +43,5 @@ def main():
 # the three as the film uses them
 def shout(d=3.2): y = crowd(d, 34, "shout", 151, wash=.4, near=9); return y
 def laugh(): return crowd(2.0, 18, "laugh", 4, wash=.35, near=6)
-def going(): return crawl(9, .62, .10, .74, .25, 90, "passage", .6)
+def going(): return crawl(10, .635, .10, .66, .22, 90, "passage", .6)
 if __name__ == "__main__": main()
