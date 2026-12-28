@@ -15,23 +15,40 @@ Film: not joined yet
 
 The clips are in the scratch folder `build6/clips/` and will vanish with this machine. "How to draw one again" makes them in a few minutes.
 
-## The second run: shots 1 to 8 and 63 to 73, and all type (28 December 2026, in work)
+## The second run: shots 1 to 8 and 63 to 73, and all type (28 December 2026). Stopped in good order at the usage limit
 
-- **`film/rows_slab.py`** holds the rows of these shots, `film/rows_giza.py` those of the other builder; `shots.py` reads every `rows_*.py`. A camera may be a list `[(camera, from), ...]` where a shot has cuts in it.
-- **`film/titles.py`**: every word on the screen for the whole film, in seconds of the film, with whose account it is, where RECONSTRUCTION is off and where the caption steps aside. `python film/titles.py` holds each word against the TO READ notes of the script. **`film/sets/type.js`** draws them; `render.js --sets` takes it instead of the studio's `type.js`, so every set of this film has it without doing anything. A set can move a title: `draw()` returns `at:{name:[x,y]}` in 1920 by 1080. The serif is Libre Caslon Text (OFL, `studio/fonts/`).
-- **`crew.js`**: `arms()` (two arms that work while the man is out of the picture), `workman()` (a whole man in a cotton tunic, or bare to the waist: bare arms, legs, feet with soles), `gripBar` (fists that close round a bar and follow their own forearm), `crawl` (hands and knees, or flat on the belly), `lookAt`, `hisHand` (Belzoni's hand of the coin, with the scar). **`levering.js`**: the bars, the stones that go under, grit, dust, floating specks, the passage with our wall taken away; `gap6` and `gap70`, the one number for the slab in each scene.
-- Sets: `lift.js` (6), `slab.js` (7 and 71a), `knees.js` (8), `levers.js` (70; its CAM, LOOK, FOV are the camera of 163 and 171), `after.js` (71b, 72).
-- Scratch: `build6/g.sh <name> "<shots>" stills|clip|probe ...` draws from a copy of the sources; `l.sh` makes a sheet.
+**Files.** `film/rows_slab.py` has the rows of these shots, `film/rows_giza.py` those of the other builder; `shots.py` reads every `rows_*.py`. A camera may be a list `[(camera, from), ...]` where a shot has cuts in it.
+`film/titles.py` holds every word on the screen for the whole film, whose account it is, where RECONSTRUCTION is off and where the caption steps aside (`python film/titles.py` holds each word against the script); `film/sets/type.js` draws them for every set. A set moves a title with `draw()` -> `at:{name:[x,y]}`, in 1920 by 1080. Serif: Libre Caslon Text.
+`crew.js`: `arms()` (two arms at work, the man out of the picture), `workman()` (a whole man, tunic or bare back, feet with soles), `gripBar` (fists that close round a bar), `crawl` (hands and knees, or flat), `lookAt`, `hisHand` (the hand of the coin, with its scar). `levering.js`: bars, stones that go under, grit, dust, the passage with our wall away, `gap6` and `gap70`. The granite is dull now (P11): no clear coat, roughness .47 to .5.
 
-**Done so far, looked at in stills and in movement, small:** 6, 7, 8, 71, 72; 70 in stills. **Not begun:** 63 to 69, 73, 1, 3; 2 and 4 want their second half and their men that move; 5 comes from the other builder.
+| shot | set, cameras | state | what is still wrong, or missing |
+|---|---|---|---|
+| 6 | `lift`: way, lift | **done** | nothing that I know of |
+| 7 | `slab`: gap | **done** | after the last repair (the light went out for two frames at 33.29 and 37.33: his arm stood in it; no part of him but the hand throws a shadow now) nobody has run `jumps.py` again |
+| 8 | `knees`: hands | **done** | the hands could be dustier. `HANDS` in `knees.js` is the place on the screen for shot 9 |
+| 65 | `face`: face | good in stills | not seen in movement; at 361 the two arms that drag the stone end in the air at the shoulder; the breath on the slab (370.2) is too grey; the lamp floats a finger above his palm |
+| 66 | `foot`: stones | good in stills | not seen in movement. The same picture serves 113 |
+| 67 | `face`: straw, cut | half | the straw reads; the left of the picture is empty black, thumb and finger lie beside the straw more than round it, `straw` needs a strip of twelve frames. `cut` is too dark and the hatching too strong: one does not see that the slab goes up into an empty slot |
+| 68 | `face`: look | half | only slab and lamp. Wanted: he looks at his own arm. No flash of the stage (left out by the producer) |
+| 70 | `levers`: levers | good in stills | not seen in movement. CAM, LOOK, FOV in `levers.js` are the camera of 163 and 171. The place between second and third man is narrow |
+| 71 | `slab`: gap, then `after`: still | good in stills | not seen in movement; the small man leans over Belzoni's back in the first second |
+| 72 | `after`: take, under | good in stills | one clip was looked at by `jumps.py`: the light flickered at 421.71, 424.62 and worst at 425.58. The cause was probably the arm that carries the candle; its shadow is off now, look again; the shadows on the far wall are weak; when the voice comes back the light under the stone is nearly gone |
+| 73 | `foot`: back | good in stills | not seen in movement; his collar hides half the beard |
+| 1, 3 | `fair` | **not begun** | 1: he gets up from the chair; 3: the climb. The five men are statues still: give them `rig.js` skins (`man` in `fair.js` has their clothes) |
+| 2 | `coin` | to 7.75, as before | the camera pulling back, 6.9 to 8.5 |
+| 4 | `fair`: pile | as proof 4 | the giant's face can be made out in the lit half |
+| 5 | `giza`: match | the other builder's | its first picture must fit the outline of shot 4 |
+| 63, 64, 69 | none | **not begun** | the slope and the day that shrinks; the bent giant with 4 FEET and 6 FEET 6; two backs and an elbow. `passageCut`, `workman` and `belzoni` are ready for 64 and 69 |
+
+After these: 75, 76, 90, 128, 129, 135, 138, 139, 147, 150 to 153. 90 is 66 again, 128 and 147 are `slab` without him, 129 and 135 are `levers` with one man more.
+
+**Changed against the design:** 6 is two pictures (the slab from wall to wall; then only fists, bars and the stone), because behind his back nobody saw the stone move. 70 is seen from the side and a little from behind, or the men hide the gap. 72 has a cut at 420.30 between the hand and the soles.
+**Seconds a frame** at 640 wide, two drawings at once: 6 .56, 7 .78, 8 .68, 72 1.47 (four bodies, two lights with shadows). At film size nothing of this run has been measured.
+Sheets: `film/rough/shots-06-07-08.jpg`, `shots-65-66-67.jpg`, `shots-70-to-73.jpg`; three stills of each in `stills/` (not in git). Points 1, 7 and 9 of "Still wrong" below are older than this table.
 
 ## Next command
 
-Go on with the shots of `rows_slab.py` that have no row yet (see "Not begun"). To look at what stands: `python scripts/06-pyramid-door/film/shots.py $VOICE $DATA 6 7 8 70 71a 71b 72` and then
-
-`node studio/scene3d/film/render.js $DATA out --stills 25.4,31.6,45.9,400.4,417.4,419.8,424 --rw 960 --w 960 --sets scripts/06-pyramid-door/film/sets --threeDir studio/scene3d/node_modules/three`
-
-
+`python scripts/06-pyramid-door/film/shots.py $VOICE $DATA 7 65 66 70 71a 71b 73` and then clips of 640 wide of each (`render.js $DATA out.mp4 --from 28.7083 --to 40.625 --rw 640 --w 640 --sets scripts/06-pyramid-door/film/sets --threeDir studio/scene3d/node_modules/three`), `python studio/jumps.py out.mp4 28.7083`. Then shots 1 and 3, then 63, 64, 69, 68, 67.
 
 ## How to draw one again
 
@@ -79,7 +96,7 @@ Only what has been drawn. The other shots of the design have no row, because nob
 | 2, to 7.75 | `coin` | new, from `coinB.js` | A thread of skin between her thumb and finger when they opened; the coin was a white button; the coin still lay there when the hand was shut; her hand covered RECONSTRUCTION | Her hand is found open and closed on the coin, not the other way round; dark in the hollows of the coin, so that the head is seen; the fist closes further; she comes from the right, below the caption |
 | 4 | `fair` | new crowd, pile from `fairB.js` | A raised hat broke the outline; a stage floor cut the heads off; the faces glowed red in the dark; light beside the giant's legs | Only hats inside the triangle go up; no floor, a black bench at the lowest edge; skin goes to a tenth on the word; two people with their arms up stand before the light. Outline off by .8 percent on average, 2.7 at worst |
 | 5, first second | `fair`, cam `giza` | the designer's blockout | The point and the sides fit | nothing yet |
-| 6 and 7 | `slab` | new, from `gapA.js` | The sash came through the coat; hand and light hidden behind the sleeve; the tall stone was suddenly there (27.2); the second man's fist went out like a lamp (28.17); the candle appeared (30.6); the wall was brighter than the flame | Coat and sash are one surface; the arm lies nearly straight, so that the hand is seen reaching; the stones stand ready from the start and a fist shoves them; it leaves the picture before it goes; the candle comes from far off under the edge; that wall is matt |
+| 6 and 7, the proof of the first run, drawn again since | `slab` | new, from `gapA.js` | The sash came through the coat; hand and light hidden behind the sleeve; the tall stone was suddenly there (27.2); the second man's fist went out like a lamp (28.17); the candle appeared (30.6); the wall was brighter than the flame | Coat and sash are one surface; the arm lies nearly straight, so that the hand is seen reaching; the stones stand ready from the start and a fist shoves them; it leaves the picture before it goes; the candle comes from far off under the edge; that wall is matt |
 | 132, 133 | `talk` | new, only for the proof | Ten single teeth like pegs; hair through the cap; the interpreter's eyes stared | One row of teeth, the upper one shown; hair only below the cap; lids at rest |
 | 150, to 957.9 | `far` | new, from `argB.js` | The lap was a box, then a dome; lace at the sleeve ends; scales at the edge of the light; the candle's hand hung in the air beside his knee | The cloth hangs from thigh to thigh; the sleeve is a tube with a wall; a closed skin throws its shadow from its far side; the hand lies on the thigh |
 
