@@ -2,10 +2,11 @@
 import {THREE,PI,clamp,lerp,V,rng,noise,mesh,group} from "/kit.js";
 import {cam} from "/film/cams.js";
 import {ell,cone,box,half,tube,curve,field,skinOf,lin,mix,flesh} from "/film/clay.js";
-import {cloth,candle,flame} from "/film/folk1818.js";
+import {cloth,candle,flame,handFrame} from "/film/folk1818.js";
 import {skinHand,pinch,POSE,blendPose} from "/film/fingers.js";
 export {candle,flame,skinHand,pinch,POSE,blendPose,cloth,ell,cone,box,half,tube,curve,field,skinOf,lin,mix,flesh};
 export const sm=(a,b,t)=>{const u=clamp((t-a)/(b-a));return u*u*(3-2*u);},eo=(a,b,t)=>1-(1-clamp((t-a)/(b-a)))**3,ei=(a,b,t)=>clamp((t-a)/(b-a))**2;
+export const place=handFrame;
 export const lp=(a,b,k)=>a.map((v,i)=>lerp(v,b[i],k));
 export const cnv=(w,h)=>{const c=document.createElement("canvas");c.width=w;c.height=h;return[c,c.getContext("2d")];};
 export const tex=(c,o={})=>{const t=new THREE.CanvasTexture(c);if(o.lin!==1)t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=o.an||8;if(o.rep){t.wrapS=t.wrapT=o.mir?THREE.MirroredRepeatWrapping:THREE.RepeatWrapping;t.repeat.set(...o.rep);}return t;};
@@ -101,7 +102,7 @@ export function sleeve(HG,o={}){const l=o.l||.30,r=o.r||.040,s=o.s0??.045,shp=[{
  if(o.buttons){const m=new THREE.MeshStandardMaterial({color:"#C9A24E",roughness:.25,metalness:1});for(let i=0;i<o.buttons;i++){const q=mesh(HG,new THREE.SphereGeometry(.0052,16,10),m,-r*.55,-s-.012-i*.019,r*1.02);q.scale.z=.5;}}return c;}
 // ---- seven pieces of a king
 export function bone(parent,k=0,o={}){const R=rng(k*7+3),n=o.n||1,L=[.09,.062,.05,.041,.034,.028,.022][k%7],G=group(parent);const S=[];const j=(p,r,op=1,kk=.006)=>ell(p,r,{k:kk,op});
- if(k%7===0)S.push({k:.004,s:[cone([-.040,0,0],[.012,.002,.002],.0095,.0120,{k:.004}),j([.030,.004,.007],[.0165,.0135,.0125]),j([.030,.002,-.010],[.0150,.0125,.0120]),j([.040,.012,-.001],[.010,.010,.006],-1,.004),cone([-.060,.0,0],[-.018,.0,0],.0062,.0045,{op:-1,k:.002}),box([-.052,.012,.004],[.012,.012,.02],.001,{op:-1,k:.003,rot:[0,.3,.5]})]});
+ if(k%7===0)S.push({k:.004,s:[cone([-.040,0,0],[.006,.001,.0],.0072,.0076,{k:.004,sq:[0,0,1,1.25]}),cone([.004,0,0],[.026,.002,.0],.0076,.0125,{k:.008,sq:[0,0,1,1.7]}),j([.031,.003,.0165],[.0125,.0115,.0115],1,.007),j([.028,.001,-.0170],[.0115,.0105,.0110],1,.007),j([.045,.002,-.0005],[.012,.020,.0075],-1,.005),cone([-.060,.0,0],[-.018,.0,0],.0062,.0045,{op:-1,k:.002}),box([-.052,.012,.004],[.012,.012,.02],.001,{op:-1,k:.003,rot:[0,.3,.5]})]});
  else if(k%7===1)S.push({k:.004,s:[box([0,0,0],[.024,.0035,.011],.0035,{k:.004,rot:[.1,.2,.05]}),j([.018,.004,.002],[.012,.007,.011]),j([0,.018,0],[.03,.0135,.02],-1,.003),box([-.03,0,.008],[.010,.02,.010],.001,{op:-1,k:.003,rot:[0,.7,0]})]});
  else if(k%7===2)S.push({k:.004,s:[j([0,.002,0],[.0165,.0125,.0140]),j([.014,.001,.004],[.0120,.0095,.0105]),cone([-.02,-.002,0],[-.004,0,0],.0072,.0095,{k:.004}),j([-.028,0,0],[.010,.0055,.0055],-1,.003),j([.006,.017,.0],[.009,.007,.005],-1,.003)]});
  else S.push({k:.003,s:[box([0,0,0],[L*.34,L*.07,L*.18],L*.07,{k:.003,rot:[R()*.4,R()*3,R()*.3]}),j([L*.18,L*.04,0],[L*.2,L*.13,L*.17]),box([-L*.4,L*.05,L*.1],[L*.14,L*.3,L*.12],.0008,{op:-1,k:.002,rot:[0,R()*2,R()]})]});
