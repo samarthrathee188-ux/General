@@ -15,9 +15,9 @@ const turnR=track([[44.22,0],[44.34,-.05],[44.98,1.02],[45.16,1]]),turnL=track([
 const br=track([[40.4,.004],[41.3,.012],[42.7,-.002],[43.9,.010],[45.4,-.006],[46.3,.004]]);
 export async function make(env,b){const D=new THREE.Scene();D.environment=env;D.environmentIntensity=.05;D.background=new THREE.Color("#040405");const t0=performance.now();
  // the wall behind him: two great blocks with a joint a knife would not enter; the floor
- for(const[x,w,k]of[[-1.02,2.1,1],[1.10,2.1,.92]]){const m=granite("#4A4541",.42,{specularIntensity:.5,clearcoat:.12});m.color.multiplyScalar(k);mesh(D,new THREE.BoxGeometry(w-.003,1.4,.3),m,x,.7,-.98);}
+ for(const[x,w,k]of[[-1.02,2.1,1],[1.10,2.1,.92]]){const m=granite("#4A4541",.5,{specularIntensity:.45,clearcoat:0});m.color.multiplyScalar(k);mesh(D,new THREE.BoxGeometry(w-.003,1.4,.3),m,x,.7,-.98);}
  {const q=granite('#6A645C',.7);mesh(D,new THREE.BoxGeometry(.62,.21,.42),q,0,.105,-.60);} // one of the stones that they pulled out: he sits on it
- mesh(D,new THREE.BoxGeometry(4,.2,3),granite("#4A4541",.42,{specularIntensity:.4,clearcoat:.05}),0,-.1,.6);
+ mesh(D,new THREE.BoxGeometry(4,.2,3),granite("#4A4541",.5,{specularIntensity:.4,clearcoat:0}),0,-.1,.6);
  const B0=t=>{const b=br(t)*.25;return{pel:[0,.33,-.47],rot:[0,-.16,0],sp:[.16,0,0],hd:[0,.2,0],shR:[.01+b,-.01],shL:[.01+b,-.01],br:br(t),aR:[-.175,.10,.16],aL:[.175,.10,.16],kR:[-.16,1,.3],kL:[.16,1,.3],tR:[-.15,-.25,1],tL:[.15,-.25,1],wR:[...HANDS.R],wL:[...HANDS.L],eR:[-1,.10,-.25],eL:[1,.10,-.25],dR:[...HANDS.d],dL:[-HANDS.d[0],HANDS.d[1],HANDS.d[2]],bR:[0,1,.1],bL:[0,1,.1]};};
  const P0=solve(BZ,B0(43)),B=belzoni(D,P0,{hit:[floor(0)],coat:{mat:clothMat({sheen:.2})},dust:.40,trouC:"#443F38",cuff:1.05,trou:{mat:clothMat({kind:"felt",sheen:.05})},cell:.0072,head:{cell:.02,beard:{n:10},turban:{w:.150,h:.145,n:3,color:"#C6BAA2",cell:.02}},hand:{cell:.006}});B.head.visible=false;B.hR.visible=B.hL.visible=false;
  const O={dirt:"#978C7A",dirtK:.62,nail:"#CDB09A"},R=hisHand(D,POSE.rest,1,O),L=hisHand(D,POSE.rest,-1,O);

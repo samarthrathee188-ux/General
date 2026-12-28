@@ -35,12 +35,12 @@ const DBG=new URLSearchParams(location.search).get("dbg");
 export async function make(env,b){const D=new THREE.Scene();D.environment=env;D.environmentIntensity=.035;D.background=new THREE.Color("#040405");const t0=performance.now();
  passage(D,{right:.30,rr:.55});const SL=group(D);slab(SL,0);SL.position.y=G;chock(D,-.50,.06,G,3);chock(D,.50,-.02,G,8);chock(D,.485,.11,G*.55,5);
  // beyond the stone: the candle
- const c=group(D);candle(c,{h:.165,r:.0135,seed:6,fh:.044,k:3.0});const cl=new THREE.PointLight("#FFCE9A",2,9,1.5);cl.castShadow=true;cl.shadow.mapSize.set(1024,1024);cl.shadow.bias=-.0006;cl.shadow.normalBias=.004;cl.shadow.radius=4;cl.shadow.camera.near=.03;cl.shadow.camera.far=7;cl.position.set(-.012,.202,.030);c.add(cl);
+ const c=group(D);candle(c,{h:.165,r:.0135,seed:6,fh:.044,k:3.0});const cl=new THREE.PointLight("#FFCE9A",2,9,1.5);cl.castShadow=true;cl.shadow.mapSize.set(1024,1024);cl.shadow.bias=-.0006;cl.shadow.normalBias=.004;cl.shadow.radius=4;cl.shadow.camera.near=.03;cl.shadow.camera.far=7;cl.position.set(-.012,.206,.045);c.add(cl);
  const hit=[floor(0),p=>block([0,G+.6,0],[.8,.6,T/2])(p)];
  const P0=solve(BZ,poseAt(BREATH)),B=belzoni(D,P0,{hit,coat:{sheen:.35,sheenC:"#7A8296",mat:clothMat({sheen:.35})},dust:.34,head:{cell:.0030,beard:{n:4200},turban:{w:.150,h:.145,n:9,color:"#C6BAA2",dust:"#8F846F",cell:.0030}},hand:{cell:.0021,wrist:.022},loose:(x,y,z)=>.75*clamp((y-.20)/.12)*clamp((z-.45)/.3)});
  const m0=manAt(BREATH+.9),MAN=workman(D,solve(MB,m0),{hit:[floor(0)],cell:.0085,skin:"#5A3B2A",c:"#5C5444",cap:"cap",hc:.0021,foot:.0040,hcell:.005,head:0,thick:.90,girth:.88});
  // only the hand that holds the candle throws a shadow: his knees would put the light out and on again at every step
- MAN.K.forEach(k=>{if(k!=="aL")MAN[k].castShadow=false;});MAN.hR.m.castShadow=false;
+ MAN.K.forEach(k=>{MAN[k].castShadow=false;});MAN.hR.m.castShadow=false;
  // his own lamp, held behind us on the left by somebody: it shows his back, his turban and the stone
  const lamp=new THREE.PointLight("#FFD3A4",3.1,4.5,1.6);lamp.position.set(-.22,.84,2.15);lamp.castShadow=true;lamp.shadow.mapSize.set(1024,1024);lamp.shadow.bias=-.001;lamp.shadow.normalBias=.006;lamp.shadow.radius=4;lamp.shadow.autoUpdate=false;D.add(lamp);
  const bo=new THREE.PointLight("#FFC892",.10,1.2,1.4);bo.position.set(.36,.30,.60);D.add(bo);const day=new THREE.DirectionalLight("#9DB4CC",.16);day.position.set(.15,.75,3);D.add(day);

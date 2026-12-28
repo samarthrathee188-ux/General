@@ -19,15 +19,19 @@ The clips are in the scratch folder `build6/clips/` and will vanish with this ma
 
 - **`film/rows_slab.py`** holds the rows of these shots, `film/rows_giza.py` those of the other builder; `shots.py` reads every `rows_*.py`. A camera may be a list `[(camera, from), ...]` where a shot has cuts in it.
 - **`film/titles.py`**: every word on the screen for the whole film, in seconds of the film, with whose account it is, where RECONSTRUCTION is off and where the caption steps aside. `python film/titles.py` holds each word against the TO READ notes of the script. **`film/sets/type.js`** draws them; `render.js --sets` takes it instead of the studio's `type.js`, so every set of this film has it without doing anything. A set can move a title: `draw()` returns `at:{name:[x,y]}` in 1920 by 1080. The serif is Libre Caslon Text (OFL, `studio/fonts/`).
-- **`film/sets/levering.js`** (the bars, the stepped stone, grit, dust; one number for the gap), **`crew.js`** (arms and workmen), **`lift.js`** (shot 6).
+- **`crew.js`**: `arms()` (two arms that work while the man is out of the picture), `workman()` (a whole man in a cotton tunic, or bare to the waist: bare arms, legs, feet with soles), `gripBar` (fists that close round a bar and follow their own forearm), `crawl` (hands and knees, or flat on the belly), `lookAt`, `hisHand` (Belzoni's hand of the coin, with the scar). **`levering.js`**: the bars, the stones that go under, grit, dust, floating specks, the passage with our wall taken away; `gap6` and `gap70`, the one number for the slab in each scene.
+- Sets: `lift.js` (6), `slab.js` (7 and 71a), `knees.js` (8), `levers.js` (70; its CAM, LOOK, FOV are the camera of 163 and 171), `after.js` (71b, 72).
+- Scratch: `build6/g.sh <name> "<shots>" stills|clip|probe ...` draws from a copy of the sources; `l.sh` makes a sheet.
+
+**Done so far, looked at in stills and in movement, small:** 6, 7, 8, 71, 72; 70 in stills. **Not begun:** 63 to 69, 73, 1, 3; 2 and 4 want their second half and their men that move; 5 comes from the other builder.
 
 ## Next command
 
-`python scripts/06-pyramid-door/film/shots.py $VOICE $DATA 6` and then
+Go on with the shots of `rows_slab.py` that have no row yet (see "Not begun"). To look at what stands: `python scripts/06-pyramid-door/film/shots.py $VOICE $DATA 6 7 8 70 71a 71b 72` and then
 
-`node studio/scene3d/film/render.js $DATA out --stills 29.63,31.42 --rw 960 --w 960 --sets scripts/06-pyramid-door/film/sets --threeDir studio/scene3d/node_modules/three`
+`node studio/scene3d/film/render.js $DATA out --stills 25.4,31.6,45.9,400.4,417.4,419.8,424 --rw 960 --w 960 --sets scripts/06-pyramid-door/film/sets --threeDir studio/scene3d/node_modules/three`
 
-These are the two pictures that the film stands on, as they are now. Then step 3 of `film-build`: every shot of `design.md` rough, one row in `shots.py` for each. First what stands under "Still wrong".
+
 
 ## How to draw one again
 

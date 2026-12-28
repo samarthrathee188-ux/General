@@ -37,8 +37,10 @@ export function motes(D,n,c,h,o={}){const R=rng(o.seed||9),P=[],q=[];for(let i=0
 // shot 70: the same, seen from the side and slower
 export const gap70=track([[G1+.02,.20],[G1+.42,.292],[P1-.05,.290],[P1+.02,.280,"hit"],[G2+.02,.280],[G2+.42,.374],[P2-.05,.372],[P2+.02,.360,"hit"]]);
 // the passage with the wall on our side taken away: far wall, floor, roof, what lies beyond the stone. The cut edges of floor and roof are dark, so that nobody takes them for a step
-export function passageCut(D,o={}){const st=(k,x={})=>{const m=granite("#4A4541",o.r??.40,{specularIntensity:.42,clearcoat:.06,...x});m.color.multiplyScalar(k);return m;},R=rng(o.seed||5),X=-.535;
+export function passageCut(D,o={}){const st=(k,x={})=>{const m=granite("#4A4541",o.r??.48,{specularIntensity:.42,clearcoat:0,...x});m.color.multiplyScalar(k);return m;},R=rng(o.seed||5),X=-.535;
  for(const[z0,z1]of[[-5,-T/2],[T/2,6]]){let z=z0;while(z<z1-.01){const l=Math.min(z1-z,.9+R()*.9),c=z+l/2;mesh(D,new THREE.BoxGeometry(.3,1.24,l-.003).translate(X-.15-R()*.0012,.61,c),st(.95+.14*R()));mesh(D,new THREE.BoxGeometry(1.17,.24,l-.003).translate(.03,-.12-R()*.001,c),st(.80+.18*R()));mesh(D,new THREE.BoxGeometry(1.17,.24,l-.003).translate(.03,1.22+.12,c),st(.75+.1*R()));z+=l;}}
  mesh(D,new THREE.BoxGeometry(1.17,.24,T+.004).translate(.03,-.12,0),st(.8));mesh(D,new THREE.BoxGeometry(.2,3,T+.06).translate(-.84,1.2,0),st(.5));
  const ed=new THREE.MeshStandardMaterial({color:"#1B1816",roughness:1});ed.userData.kind="lime";for(const[y,h]of[[-.75,1.26],[1.22+.62,.76]]){const q=mesh(D,new THREE.BoxGeometry(.06,h,12).translate(.62,y,0),ed);q.castShadow=false;if(y>0){q.geometry.dispose();q.geometry=new THREE.BufferGeometry();for(const s of[-1,1]){const e=mesh(D,new THREE.BoxGeometry(.06,h,6).translate(.62,y,s*(3+T/2+.012)),ed);e.castShadow=false;}}}}
 export {granite,T};
+// loose stones: [x, z, height, half width, half depth, turn, seed]
+export function rocks(D,L,seed=1){const G=group(D);for(const[x,z,h,w,d,ry,sd]of L){const[g,m]=rock([lump(rng(sd),[0,0,0],h,w,d,ry)],sd+seed*7,Math.min(.0045,h*.06));m.userData.kind="granite";mesh(G,g,m,x,0,z);}return G;}

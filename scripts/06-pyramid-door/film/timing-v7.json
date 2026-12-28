@@ -1,0 +1,5625 @@
+{
+"dur": 981.942,
+"beats": [
+{
+"set": "scene1",
+"chapter": "The giant",
+"lines": [
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "Before he opened a pyramid, he used to be one.",
+"said": "Before he opened a pyramid, he used to *be* one.",
+"src_ids": [
+"T1",
+"N41"
+],
+"t0": 0.0,
+"a": 0.22,
+"b": 2.767291666666667,
+"caps": [
+[
+0.22,
+1.689,
+"Before he opened a pyramid,"
+],
+[
+1.689,
+3.007,
+"he used to be one."
+]
+],
+"t1": 3.167291666666667
+},
+{
+"rate": "1.08",
+"gap": 0.4,
+"text": "It's eighteen oh three, at a fair in London, and for sixpence, he'll carry you round the booth.",
+"said": "It's eighteen oh three, at a fair in London, and for sixpence, he'll carry you round the booth.",
+"src_ids": [
+"T1"
+],
+"t0": 3.167291666666667,
+"a": 3.167291666666667,
+"b": 8.103250000000001,
+"caps": [
+[
+3.167,
+4.516,
+"It's eighteen oh three,"
+],
+[
+4.516,
+6.497,
+"at a fair in London, and for sixpence,"
+],
+[
+6.497,
+8.343,
+"he'll carry you round the booth."
+]
+],
+"t1": 8.503250000000001
+},
+{
+"rate": "1.08",
+"gap": 0.4,
+"text": "There are two people on his shoulders, and one in his arms, and a tall skeleton of a man hanging on to his back.",
+"said": "There are two people on his shoulders, and one in his arms, and a tall skeleton of a man hanging on to his back.",
+"src_ids": [
+"T2"
+],
+"t0": 8.503250000000001,
+"a": 8.503250000000001,
+"b": 14.450708333333335,
+"caps": [
+[
+8.503,
+10.345,
+"There are two people on his shoulders,"
+],
+[
+10.345,
+12.552,
+"and one in his arms, and a tall skeleton"
+],
+[
+12.552,
+14.691,
+"of a man hanging on to his back."
+]
+],
+"t1": 14.850708333333335
+},
+{
+"gap": 0.6,
+"text": "The showman calls it a pyramid.",
+"said": "The showman calls it a *pyramid*.",
+"src_ids": [
+"T1"
+],
+"t0": 14.850708333333335,
+"a": 14.850708333333335,
+"b": 16.72925,
+"caps": [
+[
+14.851,
+16.979,
+"The showman calls it a pyramid."
+]
+],
+"t1": 17.329250000000002
+},
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "Fifteen years later, in Egypt, he finds the way into a real one.",
+"said": "Fifteen years later, in Egypt, he finds the way into a real one.",
+"src_ids": [
+"N41"
+],
+"t0": 17.329250000000002,
+"a": 17.329250000000002,
+"b": 21.157625000000003,
+"caps": [
+[
+17.329,
+19.228,
+"Fifteen years later, in Egypt,"
+],
+[
+19.228,
+21.398,
+"he finds the way into a real one."
+]
+],
+"t1": 21.557625
+},
+{
+"gap": 0.4,
+"text": "Inside, there's a slab of granite across the passage. They lever it up, until there's room for a man to crawl under.",
+"said": "Inside, there's a slab of granite across the passage. They lever it up, until there's room for a man to crawl under.",
+"src_ids": [
+"N45",
+"N47",
+"N48",
+"F8"
+],
+"t0": 21.557625,
+"a": 21.557625,
+"b": 28.34279166666667,
+"caps": [
+[
+21.558,
+23.112,
+"Inside, there's a slab"
+],
+[
+23.112,
+25.046,
+"of granite across the passage."
+],
+[
+25.046,
+25.846,
+"They lever it up,"
+],
+[
+25.846,
+28.583,
+"until there's room for a man to crawl under."
+]
+],
+"t1": 28.74279166666667
+},
+{
+"tone": "close",
+"gap": 0.6,
+"text": "There isn't room for him.",
+"said": "There isn't room for *him*.",
+"src_ids": [
+"N50",
+"A8"
+],
+"t0": 28.74279166666667,
+"a": 28.74279166666667,
+"b": 30.005625000000002,
+"caps": [
+[
+28.743,
+30.256,
+"There isn't room for him."
+]
+],
+"t1": 30.605625000000003
+},
+{
+"text": "",
+"hold": 1.5,
+"cam": "hold",
+"t0": 30.605625000000003,
+"a": 30.605625000000003,
+"b": 32.105625,
+"t1": 32.105625
+},
+{
+"tone": "close",
+"gap": 0.4,
+"text": "So somebody else goes in first, with a candle.",
+"said": "So somebody else goes in first, with a candle.",
+"src_ids": [
+"N49"
+],
+"t0": 32.105625,
+"a": 32.105625,
+"b": 34.94716666666667,
+"caps": [
+[
+32.106,
+34.094,
+"So somebody else goes in first,"
+],
+[
+34.094,
+35.187,
+"with a candle."
+]
+],
+"t1": 35.347166666666666
+},
+{
+"tone": "close",
+"gap": 0.9,
+"text": "The giant will write a book with all this in it, and that man won't get a name.",
+"said": "The giant will write a book with all this in it, and that man won't get a *name*.",
+"src_ids": [
+"N49"
+],
+"t0": 35.347166666666666,
+"a": 35.347166666666666,
+"b": 39.736583333333336,
+"caps": [
+[
+35.347,
+37.551,
+"The giant will write a book with all this"
+],
+[
+37.551,
+39.987,
+"in it, and that man won't get a name."
+]
+],
+"t1": 40.636583333333334
+},
+{
+"gap": 0.7,
+"text": "Which is strange, because that same winter, it was the giant's name that got left out.",
+"said": "Which is strange, because that same winter, it was the *giant's* name that got left out.",
+"src_ids": [
+"N1"
+],
+"t0": 40.636583333333334,
+"a": 40.636583333333334,
+"b": 45.47295833333334,
+"caps": [
+[
+40.637,
+43.251,
+"Which is strange, because that same winter,"
+],
+[
+43.251,
+45.723,
+"it was the giant's name that got left out."
+]
+],
+"t1": 46.17295833333334
+}
+],
+"t0": 0.0,
+"t1": 46.17295833333334
+},
+{
+"set": "scene2",
+"chapter": "Other people's names",
+"lines": [
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "He's in Cairo, and the newspapers have come from Europe.",
+"said": "He's in Cairo, and the newspapers have come from Europe.",
+"src_ids": [
+"N1"
+],
+"t0": 46.17295833333334,
+"a": 46.39295833333334,
+"b": 49.485125000000004,
+"caps": [
+[
+46.393,
+47.379,
+"He's in Cairo,"
+],
+[
+47.379,
+49.725,
+"and the newspapers have come from Europe."
+]
+],
+"t1": 49.885125
+},
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "Everything that he's found in Egypt is in there, he says, with somebody else's name on it.",
+"said": "Everything that he's found in Egypt is in there, he says, with somebody *else's* name on it.",
+"src_ids": [
+"N1"
+],
+"t0": 49.885125,
+"a": 49.885125,
+"b": 54.931958333333334,
+"caps": [
+[
+49.885,
+51.374,
+"Everything that he's found"
+],
+[
+51.374,
+53.193,
+"in Egypt is in there, he says,"
+],
+[
+53.193,
+55.172,
+"with somebody else's name on it."
+]
+],
+"t1": 55.33195833333333
+},
+{
+"gap": 0.7,
+"text": "As far as he can see, they don't mention him once.",
+"said": "As far as he can see, they don't mention him once.",
+"src_ids": [
+"N1"
+],
+"t0": 55.33195833333333,
+"a": 55.33195833333333,
+"b": 58.091208333333334,
+"caps": [
+[
+55.332,
+56.502,
+"As far as he can see,"
+],
+[
+56.502,
+58.341,
+"they don't mention him once."
+]
+],
+"t1": 58.79120833333334
+},
+{
+"tone": "close",
+"gap": 0.4,
+"text": "He says that he was \"a little vexed.\"",
+"said": "He says that he was \"a little vexed.\"",
+"src_ids": [
+"N2"
+],
+"t0": 58.79120833333334,
+"a": 58.79120833333334,
+"b": 61.17254166666667,
+"caps": [
+[
+58.791,
+61.413,
+"He says that he was \"a little vexed.\""
+]
+],
+"t1": 61.572541666666666
+},
+{
+"rate": "1.08",
+"gap": 0.6,
+"text": "The people who are in there, he says, had no more to do with it than \"the governor of Siberia.\"",
+"said": "The people who *are* in there, he says, had no more to do with it than \"the governor of Siberia.\"",
+"src_ids": [
+"N3"
+],
+"t0": 61.572541666666666,
+"a": 61.572541666666666,
+"b": 66.58533333333334,
+"caps": [
+[
+61.573,
+63.639,
+"The people who are in there, he says,"
+],
+[
+63.639,
+65.152,
+"had no more to do with it than"
+],
+[
+65.152,
+66.835,
+"\"the governor of Siberia.\""
+]
+],
+"t1": 67.18533333333333
+},
+{
+"gap": 0.4,
+"text": "Except that they'd sent him the money.",
+"said": "Except that they'd sent him the *money*.",
+"src_ids": [
+"N3"
+],
+"t0": 67.18533333333333,
+"a": 67.18533333333333,
+"b": 69.10395833333334,
+"caps": [
+[
+67.185,
+69.344,
+"Except that they'd sent him the money."
+]
+],
+"t1": 69.50395833333334
+},
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "He's called Giovanni Belzoni, and he digs for the British consul, Henry Salt.",
+"said": "He's called Giovanni Belzoni, and he digs for the British consul, Henry Salt.",
+"src_ids": [
+"F2"
+],
+"t0": 69.50395833333334,
+"a": 69.50395833333334,
+"b": 73.98833333333334,
+"caps": [
+[
+69.504,
+71.963,
+"He's called Giovanni Belzoni, and he digs"
+],
+[
+71.963,
+74.228,
+"for the British consul, Henry Salt."
+]
+],
+"t1": 74.38833333333335
+},
+{
+"gap": 0.4,
+"text": "What he digs up belongs to Egypt, and he thinks that it's going to the British Museum.",
+"said": "What he digs up belongs to Egypt, and he thinks that it's going to the British Museum.",
+"src_ids": [
+"N83"
+],
+"t0": 74.38833333333335,
+"a": 74.38833333333335,
+"b": 78.87870833333335,
+"caps": [
+[
+74.388,
+76.306,
+"What he digs up belongs to Egypt,"
+],
+[
+76.306,
+77.434,
+"and he thinks that it's"
+],
+[
+77.434,
+79.119,
+"going to the British Museum."
+]
+],
+"t1": 79.27870833333336
+},
+{
+"rate": "1.08",
+"gap": 0.4,
+"text": "Salt says that he's only the one who's paying, and that Belzoni's always had the credit.",
+"said": "Salt says that he's only the one who's paying, and that Belzoni's always had the credit.",
+"src_ids": [
+"S4",
+"S5"
+],
+"t0": 79.27870833333336,
+"a": 79.27870833333336,
+"b": 83.9584166666667,
+"caps": [
+[
+79.279,
+80.676,
+"Salt says that he's only"
+],
+[
+80.676,
+81.832,
+"the one who's paying,"
+],
+[
+81.832,
+84.198,
+"and that Belzoni's always had the credit."
+]
+],
+"t1": 84.3584166666667
+},
+{
+"gap": 0.7,
+"text": "Those two don't see it the same way.",
+"said": "Those two don't see it the same way.",
+"src_ids": [],
+"t0": 84.3584166666667,
+"a": 84.3584166666667,
+"b": 86.4252916666667,
+"caps": [
+[
+84.358,
+86.675,
+"Those two don't see it the same way."
+]
+],
+"t1": 87.1252916666667
+}
+],
+"t0": 46.17295833333334,
+"t1": 87.1252916666667
+},
+{
+"set": "scene3",
+"chapter": "The shade of a stone",
+"lines": [
+{
+"gap": 0.4,
+"text": "Belzoni's nearly out of money. He sits down in the shade of a stone, by the second pyramid at Giza, right next to the Great one, and looks up.",
+"said": "Belzoni's nearly out of money. He sits down in the shade of a stone, by the second pyramid at Giza, right next to the Great one, and looks up.",
+"src_ids": [
+"N4",
+"N5"
+],
+"t0": 87.1252916666667,
+"a": 87.3452916666667,
+"b": 95.75962500000003,
+"caps": [
+[
+87.345,
+89.622,
+"Belzoni's nearly out of money."
+],
+[
+89.622,
+91.872,
+"He sits down in the shade of a stone,"
+],
+[
+91.872,
+93.822,
+"by the second pyramid at Giza,"
+],
+[
+93.822,
+96.0,
+"right next to the Great one, and looks up."
+]
+],
+"t1": 96.15962500000003
+},
+{
+"gap": 0.4,
+"text": "It's one of the wonders of the world, he says, and no European can tell him if it's even hollow.",
+"said": "It's one of the wonders of the world, he says, and no European can tell him if it's even hollow.",
+"src_ids": [
+"N6"
+],
+"t0": 96.15962500000003,
+"a": 96.15962500000003,
+"b": 101.45825000000004,
+"caps": [
+[
+96.16,
+98.226,
+"It's one of the wonders of the world,"
+],
+[
+98.226,
+99.828,
+"he says, and no European can"
+],
+[
+99.828,
+101.698,
+"tell him if it's even hollow."
+]
+],
+"t1": 101.85825000000004
+},
+{
+"rate": "1.08",
+"gap": 0.4,
+"text": "The French had a whole crowd of scholars here, and they looked for a way in, and never found one.",
+"said": "The French had a whole crowd of scholars here, and they looked for a way in, and never found one.",
+"src_ids": [
+"N7"
+],
+"t0": 101.85825000000004,
+"a": 101.85825000000004,
+"b": 106.59487500000004,
+"caps": [
+[
+101.858,
+104.005,
+"The French had a whole crowd of scholars"
+],
+[
+104.005,
+105.618,
+"here, and they looked for a way in,"
+],
+[
+105.618,
+106.835,
+"and never found one."
+]
+],
+"t1": 106.99487500000005
+},
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "And now there are Europeans in Egypt with a plan. It needs twenty thousand pounds, and explosions.",
+"said": "And now there are Europeans in Egypt with a plan. It needs twenty thousand pounds, and *explosions*.",
+"src_ids": [
+"N8"
+],
+"t0": 106.99487500000005,
+"a": 106.99487500000005,
+"b": 113.08291666666672,
+"caps": [
+[
+106.995,
+108.714,
+"And now there are Europeans"
+],
+[
+108.714,
+110.177,
+"in Egypt with a plan."
+],
+[
+110.177,
+112.052,
+"It needs twenty thousand pounds,"
+],
+[
+112.052,
+113.323,
+"and explosions."
+]
+],
+"t1": 113.48291666666672
+},
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "They've got as far as quarrelling over who'd be in charge.",
+"said": "They've got as far as quarrelling over who'd be in charge.",
+"src_ids": [
+"N9"
+],
+"t0": 113.48291666666672,
+"a": 113.48291666666672,
+"b": 116.41725000000005,
+"caps": [
+[
+113.483,
+115.084,
+"They've got as far as quarrelling"
+],
+[
+115.084,
+116.657,
+"over who'd be in charge."
+]
+],
+"t1": 116.81725000000006
+},
+{
+"gap": 0.6,
+"text": "Belzoni's got less than two hundred of his own, and that's everything.",
+"said": "Belzoni's got less than two *hundred* of his own, and that's everything.",
+"src_ids": [
+"N19",
+"Q14"
+],
+"t0": 116.81725000000006,
+"a": 116.81725000000006,
+"b": 120.72087500000006,
+"caps": [
+[
+116.817,
+118.9,
+"Belzoni's got less than two hundred"
+],
+[
+118.9,
+120.971,
+"of his own, and that's everything."
+]
+],
+"t1": 121.32087500000006
+},
+{
+"gap": 0.4,
+"text": "But he's been looking at the stones that have come down off that pyramid, and he thinks there's a door behind them.",
+"said": "But he's been looking at the stones that have come down off that pyramid, and he thinks there's a *door* behind them.",
+"src_ids": [
+"N12",
+"N13"
+],
+"t0": 121.32087500000006,
+"a": 121.32087500000006,
+"b": 127.00562500000005,
+"caps": [
+[
+121.321,
+123.084,
+"But he's been looking at the stones"
+],
+[
+123.084,
+124.978,
+"that have come down off that pyramid,"
+],
+[
+124.978,
+127.246,
+"and he thinks there's a door behind them."
+]
+],
+"t1": 127.40562500000006
+}
+],
+"t0": 87.1252916666667,
+"t1": 127.40562500000006
+},
+{
+"set": "scene4",
+"chapter": "A little private business",
+"lines": [
+{
+"gap": 0.5,
+"text": "But he's supposed to be somewhere else.",
+"said": "But he's supposed to be somewhere else.",
+"src_ids": [
+"S1"
+],
+"t0": 127.40562500000006,
+"a": 127.62562500000006,
+"b": 129.59554166666672,
+"caps": [
+[
+127.626,
+129.846,
+"But he's supposed to be somewhere else."
+]
+],
+"t1": 130.09554166666672
+},
+{
+"rate": "1.06",
+"gap": 0.4,
+"text": "Salt's up the Nile, waiting for his boat, and for the tools to shift a great big coffin.",
+"said": "Salt's up the Nile, waiting for his boat, and for the tools to shift a great big coffin.",
+"src_ids": [
+"S1"
+],
+"t0": 130.09554166666672,
+"a": 130.09554166666672,
+"b": 134.94812500000006,
+"caps": [
+[
+130.096,
+131.325,
+"Salt's up the Nile,"
+],
+[
+131.325,
+133.217,
+"waiting for his boat, and for the tools"
+],
+[
+133.217,
+135.188,
+"to shift a great big coffin."
+]
+],
+"t1": 135.34812500000007
+},
+{
+"gap": 0.7,
+"text": "The boat comes back. Belzoni isn't on it.",
+"said": "The boat comes back. Belzoni isn't on it.",
+"src_ids": [
+"S1"
+],
+"t0": 135.34812500000007,
+"a": 135.34812500000007,
+"b": 137.89512500000006,
+"caps": [
+[
+135.348,
+136.648,
+"The boat comes back."
+],
+[
+136.648,
+138.145,
+"Belzoni isn't on it."
+]
+],
+"t1": 138.59512500000005
+},
+{
+"tone": "close",
+"gap": 0.4,
+"text": "There's a letter, and it says that he's been kept by \"a little private business.\"",
+"said": "There's a letter, and it says that he's been kept by \"a little private business.\"",
+"src_ids": [
+"S3"
+],
+"t0": 138.59512500000005,
+"a": 138.59512500000005,
+"b": 142.93633333333338,
+"caps": [
+[
+138.595,
+140.678,
+"There's a letter, and it says that he's"
+],
+[
+140.678,
+143.176,
+"been kept by \"a little private business.\""
+]
+],
+"t1": 143.33633333333339
+},
+{
+"tone": "close",
+"gap": 0.4,
+"text": "It doesn't say what the business is.",
+"said": "It doesn't say what the business *is*.",
+"src_ids": [
+"S3"
+],
+"t0": 143.33633333333339,
+"a": 143.33633333333339,
+"b": 145.4612083333334,
+"caps": [
+[
+143.336,
+145.701,
+"It doesn't say what the business is."
+]
+],
+"t1": 145.8612083333334
+},
+{
+"rate": "1.06",
+"gap": 0.4,
+"text": "He tells Cairo that he's off to look at a mountain, because if it gets out, somebody grander is going to be given the job.",
+"said": "He tells Cairo that he's off to look at a mountain, because if it gets out, somebody grander is going to be given the job.",
+"src_ids": [
+"N18",
+"N10"
+],
+"t0": 145.8612083333334,
+"a": 145.8612083333334,
+"b": 152.43550000000005,
+"caps": [
+[
+145.861,
+147.221,
+"He tells Cairo that he's"
+],
+[
+147.221,
+148.696,
+"off to look at a mountain,"
+],
+[
+148.696,
+150.462,
+"because if it gets out, somebody"
+],
+[
+150.462,
+152.676,
+"grander is going to be given the job."
+]
+],
+"t1": 152.83550000000005
+},
+{
+"gap": 0.4,
+"text": "And if there isn't any door, he says, he'll get \"the laughter of all the world.\"",
+"said": "And if there isn't any door, he says, he'll get \"the laughter of all the *world*.\"",
+"src_ids": [
+"N17"
+],
+"t0": 152.83550000000005,
+"a": 152.83550000000005,
+"b": 157.18225000000007,
+"caps": [
+[
+152.836,
+154.77,
+"And if there isn't any door, he says,"
+],
+[
+154.77,
+157.422,
+"he'll get \"the laughter of all the world.\""
+]
+],
+"t1": 157.58225000000007
+},
+{
+"gap": 0.4,
+"text": "He does have to ask the Pasha's deputy for permission, and the deputy's only got one worry. Is any of that land ploughed?",
+"said": "He does have to ask the Pasha's deputy for *permission*, and the deputy's only got one worry. Is any of that land ploughed?",
+"src_ids": [
+"N16"
+],
+"t0": 157.58225000000007,
+"a": 157.58225000000007,
+"b": 164.68316666666675,
+"caps": [
+[
+157.582,
+159.49,
+"He does have to ask the Pasha's"
+],
+[
+159.49,
+160.755,
+"deputy for permission,"
+],
+[
+160.755,
+162.825,
+"and the deputy's only got one worry."
+],
+[
+162.825,
+164.923,
+"Is any of that land ploughed?"
+]
+],
+"t1": 165.08316666666676
+},
+{
+"gap": 0.7,
+"text": "It isn't. So he can dig.",
+"said": "It isn't. So he can dig.",
+"src_ids": [
+"N16"
+],
+"t0": 165.08316666666676,
+"a": 165.08316666666676,
+"b": 166.4625833333334,
+"caps": [
+[
+165.083,
+165.658,
+"It isn't."
+],
+[
+165.658,
+166.713,
+"So he can dig."
+]
+],
+"t1": 167.1625833333334
+}
+],
+"t0": 127.40562500000006,
+"t1": 167.1625833333334
+},
+{
+"set": "scene5",
+"chapter": "Sixpence",
+"lines": [
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "He starts on the tenth of February, with sixty men, or eighty, if you read his other account.",
+"said": "He starts on the tenth of February, with sixty men, or eighty, if you read his other account.",
+"src_ids": [
+"Q3",
+"N20"
+],
+"t0": 167.1625833333334,
+"a": 167.3825833333334,
+"b": 172.3244583333334,
+"caps": [
+[
+167.383,
+169.079,
+"He starts on the tenth of February,"
+],
+[
+169.079,
+170.755,
+"with sixty men, or eighty,"
+],
+[
+170.755,
+172.564,
+"if you read his other account."
+]
+],
+"t1": 172.72445833333342
+},
+{
+"gap": 0.4,
+"text": "He pays each of them a piastre a day, which is sixpence.",
+"said": "He pays each of them a piastre a day, which is *sixpence*.",
+"src_ids": [
+"N21"
+],
+"t0": 172.72445833333342,
+"a": 172.72445833333342,
+"b": 176.07983333333343,
+"caps": [
+[
+172.724,
+174.845,
+"He pays each of them a piastre a day,"
+],
+[
+174.845,
+176.32,
+"which is sixpence."
+]
+],
+"t1": 176.47983333333343
+},
+{
+"tone": "close",
+"gap": 0.7,
+"text": "At the fair, that was one ride.",
+"said": "At the fair, that was one ride.",
+"src_ids": [
+"T1"
+],
+"t0": 176.47983333333343,
+"a": 176.47983333333343,
+"b": 178.3811250000001,
+"caps": [
+[
+176.48,
+178.631,
+"At the fair, that was one ride."
+]
+],
+"t1": 179.0811250000001
+},
+{
+"tone": "close",
+"gap": 0.7,
+"text": "The boys and girls who carry the earth away get threepence.",
+"said": "The boys and girls who carry the earth away get threepence.",
+"src_ids": [
+"N22"
+],
+"t0": 179.0811250000001,
+"a": 179.0811250000001,
+"b": 182.61791666666676,
+"caps": [
+[
+179.081,
+180.7,
+"The boys and girls who carry"
+],
+[
+180.7,
+182.868,
+"the earth away get threepence."
+]
+],
+"t1": 183.31791666666675
+},
+{
+"rate": "1.06",
+"gap": 0.4,
+"text": "On the north side, right in the middle, the fallen stones are looser, and that's where he thinks the door is.",
+"said": "On the north side, right in the middle, the fallen stones are looser, and that's where he thinks the door is.",
+"src_ids": [
+"N12",
+"N13"
+],
+"t0": 183.31791666666675,
+"a": 183.31791666666675,
+"b": 188.58487500000007,
+"caps": [
+[
+183.318,
+185.102,
+"On the north side, right in the middle,"
+],
+[
+185.102,
+186.804,
+"the fallen stones are looser,"
+],
+[
+186.804,
+188.825,
+"and that's where he thinks the door is."
+]
+],
+"t1": 188.98487500000007
+},
+{
+"rate": "1.06",
+"gap": 0.4,
+"text": "But even the loose ones have set like cement, and after a week, nearly every hatchet's been broken.",
+"said": "But even the loose ones have set like cement, and after a week, nearly every hatchet's been broken.",
+"src_ids": [
+"N23",
+"N24",
+"Q4"
+],
+"t0": 188.98487500000007,
+"a": 188.98487500000007,
+"b": 194.27020833333341,
+"caps": [
+[
+188.985,
+190.567,
+"But even the loose ones have set"
+],
+[
+190.567,
+192.23,
+"like cement, and after a week,"
+],
+[
+192.23,
+194.51,
+"nearly every hatchet's been broken."
+]
+],
+"t1": 194.67020833333342
+},
+{
+"tone": "urgent",
+"gap": 0.4,
+"text": "Then somebody starts shouting that he's found the entrance.",
+"said": "Then somebody starts shouting that he's found the *entrance*.",
+"src_ids": [
+"Q4"
+],
+"t0": 194.67020833333342,
+"a": 194.67020833333342,
+"b": 197.6656250000001,
+"caps": [
+[
+194.67,
+196.145,
+"Then somebody starts shouting"
+],
+[
+196.145,
+197.906,
+"that he's found the entrance."
+]
+],
+"t1": 198.0656250000001
+},
+{
+"tone": "urgent",
+"gap": 0.4,
+"text": "There's a hole. The man can get his arm into it, and then a stick, and the stick goes in for six feet.",
+"said": "There's a hole. The man can get his arm into it, and then a stick, and the stick goes in for six feet.",
+"src_ids": [
+"Q4"
+],
+"t0": 198.0656250000001,
+"a": 198.0656250000001,
+"b": 203.12870833333344,
+"caps": [
+[
+198.066,
+198.961,
+"There's a hole."
+],
+[
+198.961,
+200.761,
+"The man can get his arm into it, and then"
+],
+[
+200.761,
+203.369,
+"a stick, and the stick goes in for six feet."
+]
+],
+"t1": 203.52870833333344
+},
+{
+"gap": 0.4,
+"text": "By evening, they've got it open, and he can see what it is.",
+"said": "By evening, they've got it open, and he can see what it is.",
+"src_ids": [
+"Q5",
+"Q6"
+],
+"t0": 203.52870833333344,
+"a": 203.52870833333344,
+"b": 206.79883333333345,
+"caps": [
+[
+203.529,
+205.245,
+"By evening, they've got it open,"
+],
+[
+205.245,
+207.039,
+"and he can see what it is."
+]
+],
+"t1": 207.19883333333345
+},
+{
+"tone": "close",
+"gap": 1.0,
+"text": "It isn't a door. Somebody's broken in.",
+"said": "It isn't a door. | Somebody's broken *in*.",
+"src_ids": [
+"Q6",
+"N27"
+],
+"t0": 207.19883333333345,
+"a": 207.19883333333345,
+"b": 210.0381666666668,
+"caps": [
+[
+207.199,
+208.654,
+"It isn't a door."
+],
+[
+208.654,
+210.288,
+"Somebody's broken in."
+]
+],
+"t1": 211.0381666666668
+},
+{
+"gap": 0.4,
+"text": "It's a rough hole, hacked through the stone, by somebody who was trying to get to the middle.",
+"said": "It's a rough hole, hacked through the stone, by somebody who was trying to get to the middle.",
+"src_ids": [
+"N26",
+"N27"
+],
+"t0": 211.0381666666668,
+"a": 211.0381666666668,
+"b": 215.53708333333347,
+"caps": [
+[
+211.038,
+212.242,
+"It's a rough hole,"
+],
+[
+212.242,
+214.219,
+"hacked through the stone, by somebody"
+],
+[
+214.219,
+215.777,
+"who was trying to get to the middle."
+]
+],
+"t1": 215.93708333333348
+},
+{
+"rate": "1.08",
+"gap": 0.4,
+"text": "In Cairo, there's a news sheet that says Belzoni's opened the pyramid.",
+"said": "In Cairo, there's a news sheet that says Belzoni's opened the pyramid.",
+"src_ids": [
+"C3"
+],
+"t0": 215.93708333333348,
+"a": 215.93708333333348,
+"b": 219.93800000000013,
+"caps": [
+[
+215.937,
+217.719,
+"In Cairo, there's a news sheet"
+],
+[
+217.719,
+220.178,
+"that says Belzoni's opened the pyramid."
+]
+],
+"t1": 220.33800000000014
+},
+{
+"gap": 0.4,
+"text": "He's opened a hole.",
+"said": "He's opened a hole.",
+"src_ids": [
+"N27"
+],
+"t0": 220.33800000000014,
+"a": 220.33800000000014,
+"b": 221.54945833333346,
+"caps": [
+[
+220.338,
+221.789,
+"He's opened a hole."
+]
+],
+"t1": 221.94945833333347
+},
+{
+"gap": 0.7,
+"text": "And he did it, the sheet says, with nobody powerful behind him, and \"without companions.\"",
+"said": "And he did it, the sheet says, with nobody powerful behind him, and \"without *companions*.\"",
+"src_ids": [
+"C6",
+"Q3",
+"N20"
+],
+"t0": 221.94945833333347,
+"a": 221.94945833333347,
+"b": 227.2240416666668,
+"caps": [
+[
+221.949,
+223.645,
+"And he did it, the sheet says,"
+],
+[
+223.645,
+225.587,
+"with nobody powerful behind him,"
+],
+[
+225.587,
+227.474,
+"and \"without companions.\""
+]
+],
+"t1": 227.9240416666668
+}
+],
+"t0": 167.1625833333334,
+"t1": 227.9240416666668
+},
+{
+"set": "scene6",
+"chapter": "The hole",
+"lines": [
+{
+"gap": 0.4,
+"text": "They go in, after whoever it was, and the stones over their heads are only hanging on by their corners.",
+"said": "They go in, after whoever it was, and the stones over their heads are only hanging on by their corners.",
+"src_ids": [
+"N27",
+"N28"
+],
+"t0": 227.9240416666668,
+"a": 228.1440416666668,
+"b": 234.10000000000014,
+"caps": [
+[
+228.144,
+230.051,
+"They go in, after whoever it was,"
+],
+[
+230.051,
+231.971,
+"and the stones over their heads are"
+],
+[
+231.971,
+234.34,
+"only hanging on by their corners."
+]
+],
+"t1": 234.50000000000014
+},
+{
+"tone": "heavy",
+"gap": 0.7,
+"text": "And one of them comes down.",
+"said": "And one of them comes *down*.",
+"src_ids": [
+"N29"
+],
+"t0": 234.50000000000014,
+"a": 234.50000000000014,
+"b": 236.55383333333347,
+"caps": [
+[
+234.5,
+236.804,
+"And one of them comes down."
+]
+],
+"t1": 237.25383333333346
+},
+{
+"gap": 0.4,
+"text": "It's six feet long, and there was a man sitting right underneath it, digging.",
+"said": "It's six feet long, and there was a man sitting right underneath it, digging.",
+"src_ids": [
+"N29"
+],
+"t0": 237.25383333333346,
+"a": 237.25383333333346,
+"b": 240.9596666666668,
+"caps": [
+[
+237.254,
+239.104,
+"It's six feet long, and there was a man"
+],
+[
+239.104,
+241.2,
+"sitting right underneath it, digging."
+]
+],
+"t1": 241.3596666666668
+},
+{
+"text": "",
+"hold": 3.0,
+"cam": "hold",
+"t0": 241.3596666666668,
+"a": 241.3596666666668,
+"b": 244.3596666666668,
+"t1": 244.3596666666668
+},
+{
+"tone": "close",
+"gap": 0.4,
+"text": "It's landed on two other stones, one on each side of him, just above his head.",
+"said": "It's landed on two other stones, one on each side of him, just above his head.",
+"src_ids": [
+"N29"
+],
+"t0": 244.3596666666668,
+"a": 244.3596666666668,
+"b": 249.1185416666668,
+"caps": [
+[
+244.36,
+247.015,
+"It's landed on two other stones, one"
+],
+[
+247.015,
+249.359,
+"on each side of him, just above his head."
+]
+],
+"t1": 249.5185416666668
+},
+{
+"gap": 0.4,
+"text": "They pull him out, with a bruise on his back.",
+"said": "They pull him out, with a bruise on his back.",
+"src_ids": [
+"N29"
+],
+"t0": 249.5185416666668,
+"a": 249.5185416666668,
+"b": 251.7769166666668,
+"caps": [
+[
+249.519,
+250.413,
+"They pull him out,"
+],
+[
+250.413,
+252.017,
+"with a bruise on his back."
+]
+],
+"t1": 252.1769166666668
+},
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "Belzoni gets everybody out of there. The hole only runs in for a hundred feet, and after that the roof's come down across it.",
+"said": "Belzoni gets everybody out of there. The hole only runs in for a hundred feet, and after that the roof's come down across it.",
+"src_ids": [
+"N27",
+"N30"
+],
+"t0": 252.1769166666668,
+"a": 252.1769166666668,
+"b": 259.3854166666668,
+"caps": [
+[
+252.177,
+254.41,
+"Belzoni gets everybody out of there."
+],
+[
+254.41,
+256.892,
+"The hole only runs in for a hundred feet,"
+],
+[
+256.892,
+258.235,
+"and after that the roof's"
+],
+[
+258.235,
+259.625,
+"come down across it."
+]
+],
+"t1": 259.7854166666668
+},
+{
+"gap": 0.7,
+"text": "Did they ever get in, whoever they were? You can't tell, from here.",
+"said": "Did they ever get in, whoever they were? You can't tell, from here.",
+"src_ids": [
+"N27"
+],
+"t0": 259.7854166666668,
+"a": 259.7854166666668,
+"b": 262.97545833333345,
+"caps": [
+[
+259.785,
+261.834,
+"Did they ever get in, whoever they were?"
+],
+[
+261.834,
+263.225,
+"You can't tell, from here."
+]
+],
+"t1": 263.67545833333344
+}
+],
+"t0": 227.9240416666668,
+"t1": 263.67545833333344
+},
+{
+"set": "scene7",
+"chapter": "Hello",
+"lines": [
+{
+"rate": "1.1",
+"gap": 0.4,
+"text": "Belzoni's all ready to give it up, quietly, and that same afternoon, somebody fires a pistol.",
+"said": "Belzoni's all ready to give it up, quietly, and that same afternoon, somebody fires a *pistol*.",
+"src_ids": [
+"N31"
+],
+"t0": 263.67545833333344,
+"a": 263.89545833333347,
+"b": 269.1601666666668,
+"caps": [
+[
+263.895,
+265.718,
+"Belzoni's all ready to give it up,"
+],
+[
+265.718,
+267.758,
+"quietly, and that same afternoon,"
+],
+[
+267.758,
+269.4,
+"somebody fires a pistol."
+]
+],
+"t1": 269.56016666666676
+},
+{
+"rate": "1.1",
+"gap": 0.4,
+"text": "There are people on top of the Great Pyramid, next door. They've spotted his men, and that's how you say hello from up there.",
+"said": "There are people on top of the Great Pyramid, next door. They've spotted his men, and that's how you say hello from up there.",
+"src_ids": [
+"N31"
+],
+"t0": 269.56016666666676,
+"a": 269.56016666666676,
+"b": 275.61529166666674,
+"caps": [
+[
+269.56,
+270.693,
+"There are people on top"
+],
+[
+270.693,
+272.325,
+"of the Great Pyramid, next door."
+],
+[
+272.325,
+273.564,
+"They've spotted his men,"
+],
+[
+273.564,
+275.855,
+"and that's how you say hello from up there."
+]
+],
+"t1": 276.0152916666667
+},
+{
+"rate": "1.08",
+"gap": 0.4,
+"text": "So he gets out a pistol, and says hello back.",
+"said": "So he gets out a pistol, and says hello back.",
+"src_ids": [
+"N31"
+],
+"t0": 276.0152916666667,
+"a": 276.0152916666667,
+"b": 278.4259166666667,
+"caps": [
+[
+276.015,
+277.121,
+"So he gets out a pistol,"
+],
+[
+277.121,
+278.666,
+"and says hello back."
+]
+],
+"t1": 278.82591666666667
+},
+{
+"rate": "1.08",
+"gap": 0.7,
+"text": "Down they come, and after that, every European in Cairo knows what he's up to.",
+"said": "Down they come, and after that, every European in Cairo knows what he's up to.",
+"src_ids": [
+"N32",
+"N33"
+],
+"t0": 278.82591666666667,
+"a": 278.82591666666667,
+"b": 283.02591666666666,
+"caps": [
+[
+278.826,
+280.82,
+"Down they come, and after that, every"
+],
+[
+280.82,
+283.276,
+"European in Cairo knows what he's up to."
+]
+],
+"t1": 283.72591666666665
+}
+],
+"t0": 263.67545833333344,
+"t1": 283.72591666666665
+},
+{
+"set": "scene8",
+"chapter": "Next door",
+"lines": [
+{
+"tone": "close",
+"gap": 0.4,
+"text": "And Belzoni's been wrong, and he knows it. Those loose stones had only marked the break-in.",
+"said": "And Belzoni's been wrong, and he knows it. Those loose stones had only marked the break-in.",
+"src_ids": [
+"N34"
+],
+"t0": 283.72591666666665,
+"a": 283.9459166666667,
+"b": 289.8547916666667,
+"caps": [
+[
+283.946,
+286.846,
+"And Belzoni's been wrong, and he knows it."
+],
+[
+286.846,
+288.398,
+"Those loose stones had"
+],
+[
+288.398,
+290.095,
+"only marked the break-in."
+]
+],
+"t1": 290.2547916666667
+},
+{
+"tone": "close",
+"gap": 0.8,
+"text": "The Great Pyramid's got a door, though. So he goes and looks at where it is.",
+"said": "The Great Pyramid's got a door, though. So he goes and looks at where it is.",
+"src_ids": [
+"N35",
+"D4"
+],
+"t0": 290.2547916666667,
+"a": 290.2547916666667,
+"b": 294.67241666666666,
+"caps": [
+[
+290.255,
+292.545,
+"The Great Pyramid's got a door, though."
+],
+[
+292.545,
+294.922,
+"So he goes and looks at where it is."
+]
+],
+"t1": 295.4724166666667
+},
+{
+"tone": "close",
+"gap": 1.0,
+"text": "It isn't in the middle.",
+"said": "It isn't in the *middle*.",
+"src_ids": [
+"N35",
+"P7"
+],
+"t0": 295.4724166666667,
+"a": 295.4724166666667,
+"b": 296.85875,
+"caps": [
+[
+295.472,
+297.109,
+"It isn't in the middle."
+]
+],
+"t1": 297.85875
+},
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "It's over to the east, and he's been digging in the middle.",
+"said": "It's over to the east, and he's been digging in the middle.",
+"src_ids": [
+"N35",
+"P7",
+"N20"
+],
+"t0": 297.85875,
+"a": 297.85875,
+"b": 300.56874999999997,
+"caps": [
+[
+297.859,
+298.952,
+"It's over to the east,"
+],
+[
+298.952,
+300.809,
+"and he's been digging in the middle."
+]
+],
+"t1": 300.96874999999994
+},
+{
+"gap": 0.4,
+"text": "He looks again at his own pyramid, and about thirty feet from the first place, there are the same marks, all over again.",
+"said": "He looks again at his own pyramid, and about thirty feet from the first place, there are the same marks, all over again.",
+"src_ids": [
+"N35",
+"N36"
+],
+"t0": 300.96874999999994,
+"a": 300.96874999999994,
+"b": 307.4266666666666,
+"caps": [
+[
+300.969,
+302.856,
+"He looks again at his own pyramid,"
+],
+[
+302.856,
+305.115,
+"and about thirty feet from the first place,"
+],
+[
+305.115,
+307.667,
+"there are the same marks, all over again."
+]
+],
+"t1": 307.8266666666666
+},
+{
+"gap": 0.7,
+"text": "\"Hope returned,\" he says, \"to cherish my pyramidical brains.\"",
+"said": "\"Hope returned,\" he says, \"to cherish my pyramidical brains.\"",
+"src_ids": [
+"N36"
+],
+"t0": 307.8266666666666,
+"a": 307.8266666666666,
+"b": 311.7244999999999,
+"caps": [
+[
+307.827,
+309.488,
+"\"Hope returned,\" he says,"
+],
+[
+309.488,
+311.974,
+"\"to cherish my pyramidical brains.\""
+]
+],
+"t1": 312.4244999999999
+},
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "His men are glad to start again, but only because they're glad of the pay. There's a word going round, in a low voice, and he keeps hearing it.",
+"said": "His men are glad to start again, but only because they're glad of the pay. There's a word going round, in a low voice, and he keeps hearing it.",
+"src_ids": [
+"N38"
+],
+"t0": 312.4244999999999,
+"a": 312.4244999999999,
+"b": 320.0814999999999,
+"caps": [
+[
+312.424,
+314.059,
+"His men are glad to start again,"
+],
+[
+314.059,
+316.591,
+"but only because they're glad of the pay."
+],
+[
+316.591,
+318.024,
+"There's a word going round,"
+],
+[
+318.024,
+320.321,
+"in a low voice, and he keeps hearing it."
+]
+],
+"t1": 320.48149999999987
+},
+{
+"tone": "close",
+"gap": 0.6,
+"text": "Magnoon.",
+"said": "*Magnoon*.",
+"src_ids": [
+"N38"
+],
+"t0": 320.48149999999987,
+"a": 320.48149999999987,
+"b": 321.35066666666654,
+"caps": [
+[
+320.481,
+321.601,
+"Magnoon."
+]
+],
+"t1": 321.95066666666656
+},
+{
+"tone": "close",
+"gap": 0.9,
+"text": "It means madman.",
+"said": "It means madman.",
+"src_ids": [
+"N38"
+],
+"t0": 321.95066666666656,
+"a": 321.95066666666656,
+"b": 323.1796249999999,
+"caps": [
+[
+321.951,
+323.43,
+"It means madman."
+]
+],
+"t1": 324.07962499999985
+},
+{
+"rate": "1.06",
+"gap": 0.4,
+"text": "An Italian traveller's come out to see the pyramids, and after two days, even he's ready to go.",
+"said": "An Italian traveller's come out to see the pyramids, and after two days, even he's ready to go.",
+"src_ids": [
+"N40"
+],
+"t0": 324.07962499999985,
+"a": 324.07962499999985,
+"b": 329.2494166666665,
+"caps": [
+[
+324.08,
+326.17,
+"An Italian traveller's come out to see"
+],
+[
+326.17,
+328.028,
+"the pyramids, and after two days,"
+],
+[
+328.028,
+329.489,
+"even he's ready to go."
+]
+],
+"t1": 329.64941666666647
+},
+{
+"tone": "urgent",
+"gap": 0.4,
+"text": "That's the day that they come down on granite.",
+"said": "That's the day that they come down on *granite*.",
+"src_ids": [
+"N40"
+],
+"t0": 329.64941666666647,
+"a": 329.64941666666647,
+"b": 331.9808333333331,
+"caps": [
+[
+329.649,
+330.755,
+"That's the day that they"
+],
+[
+330.755,
+332.221,
+"come down on granite."
+]
+],
+"t1": 332.3808333333331
+},
+{
+"tone": "urgent",
+"gap": 0.4,
+"text": "It's one big block, on a slope, pointing at the middle of the pyramid. Belzoni asks the man for one more night.",
+"said": "It's one big block, on a slope, pointing at the middle of the pyramid. Belzoni asks the man for one more night.",
+"src_ids": [
+"N40"
+],
+"t0": 332.3808333333331,
+"a": 332.3808333333331,
+"b": 338.7569166666664,
+"caps": [
+[
+332.381,
+334.197,
+"It's one big block, on a slope,"
+],
+[
+334.197,
+336.465,
+"pointing at the middle of the pyramid."
+],
+[
+336.465,
+338.997,
+"Belzoni asks the man for one more night."
+]
+],
+"t1": 339.1569166666664
+},
+{
+"tone": "urgent",
+"gap": 0.4,
+"text": "The next day, there are three blocks.",
+"said": "The next day, there are three blocks.",
+"src_ids": [
+"N41"
+],
+"t0": 339.1569166666664,
+"a": 339.1569166666664,
+"b": 341.03199999999975,
+"caps": [
+[
+339.157,
+341.272,
+"The next day, there are three blocks."
+]
+],
+"t1": 341.43199999999973
+},
+{
+"tone": "urgent",
+"gap": 1.0,
+"text": "And the day after that, the second of March, at noon, there's the door.",
+"said": "And the day after that, the second of March, at noon, there's the *door*.",
+"src_ids": [
+"N41",
+"Q8"
+],
+"t0": 341.43199999999973,
+"a": 341.43199999999973,
+"b": 344.83524999999975,
+"caps": [
+[
+341.432,
+343.318,
+"And the day after that, the second of March,"
+],
+[
+343.318,
+345.085,
+"at noon, there's the door."
+]
+],
+"t1": 345.83524999999975
+},
+{
+"rate": "1.05",
+"gap": 0.7,
+"text": "It's taken him about three weeks, and no gunpowder at all.",
+"said": "It's taken him about three weeks, and no gunpowder at all.",
+"src_ids": [
+"Q3",
+"Q8",
+"N8"
+],
+"t0": 345.83524999999975,
+"a": 345.83524999999975,
+"b": 348.8038749999997,
+"caps": [
+[
+345.835,
+347.486,
+"It's taken him about three weeks,"
+],
+[
+347.486,
+349.054,
+"and no gunpowder at all."
+]
+],
+"t1": 349.5038749999997
+}
+],
+"t0": 283.72591666666665,
+"t1": 349.5038749999997
+},
+{
+"set": "scene9",
+"chapter": "Nothing beyond this",
+"lines": [
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "Behind the door, there's a passage, a hundred feet long, sloping down into the pyramid, and nearly all of it's jammed with stones.",
+"said": "Behind the door, there's a passage, a hundred feet long, sloping down into the pyramid, and nearly all of it's jammed with stones.",
+"src_ids": [
+"N42"
+],
+"t0": 349.5038749999997,
+"a": 349.72387499999974,
+"b": 357.0933333333331,
+"caps": [
+[
+349.724,
+351.735,
+"Behind the door, there's a passage,"
+],
+[
+351.735,
+353.002,
+"a hundred feet long,"
+],
+[
+353.002,
+354.66,
+"sloping down into the pyramid,"
+],
+[
+354.66,
+357.333,
+"and nearly all of it's jammed with stones."
+]
+],
+"t1": 357.49333333333306
+},
+{
+"gap": 0.4,
+"text": "It's four feet high, and he's six foot six.",
+"said": "It's four feet high, and he's six foot *six*.",
+"src_ids": [
+"N42",
+"F1",
+"T3"
+],
+"t0": 357.49333333333306,
+"a": 357.49333333333306,
+"b": 360.2328333333331,
+"caps": [
+[
+357.493,
+360.473,
+"It's four feet high, and he's six foot six."
+]
+],
+"t1": 360.63283333333305
+},
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "They drag the stones out for the rest of that day, and part of the next, and at the end of it, there's a slab.",
+"said": "They drag the stones out for the rest of that day, and part of the next, and at the end of it, there's a slab.",
+"src_ids": [
+"N43"
+],
+"t0": 360.63283333333305,
+"a": 360.63283333333305,
+"b": 365.7890416666664,
+"caps": [
+[
+360.633,
+362.475,
+"They drag the stones out for the rest"
+],
+[
+362.475,
+363.994,
+"of that day, and part of the next,"
+],
+[
+363.994,
+366.029,
+"and at the end of it, there's a slab."
+]
+],
+"t1": 366.18904166666636
+},
+{
+"tone": "close",
+"gap": 0.4,
+"text": "It \"stared me in the face,\" he says, and it told him that there was nothing beyond.",
+"said": "It \"stared me in the face,\" he says, and it told him that there was nothing beyond.",
+"src_ids": [
+"N44"
+],
+"t0": 366.18904166666636,
+"a": 366.18904166666636,
+"b": 370.94804166666637,
+"caps": [
+[
+366.189,
+368.504,
+"It \"stared me in the face,\" he says,"
+],
+[
+368.504,
+369.725,
+"and it told him that there"
+],
+[
+369.725,
+371.188,
+"was nothing beyond."
+]
+],
+"t1": 371.34804166666635
+},
+{
+"gap": 0.6,
+"text": "But it isn't all the way down. It's standing eight inches off the floor, on some small stones.",
+"said": "But it isn't all the way down. It's standing eight inches off the floor, on some small stones.",
+"src_ids": [
+"N45",
+"Q18"
+],
+"t0": 371.34804166666635,
+"a": 371.34804166666635,
+"b": 376.8148749999997,
+"caps": [
+[
+371.348,
+373.016,
+"But it isn't all the way down."
+],
+[
+373.016,
+375.324,
+"It's standing eight inches off the floor,"
+],
+[
+375.324,
+377.065,
+"on some small stones."
+]
+],
+"t1": 377.4148749999997
+},
+{
+"gap": 0.4,
+"text": "There's a small gap at the top, too. So he takes a piece of barley straw, and pushes it in, and it keeps on going, for more than three feet.",
+"said": "There's a small gap at the top, too. So he takes a piece of barley straw, and pushes it in, and it keeps on going, for more than three *feet*.",
+"src_ids": [
+"N46"
+],
+"t0": 377.4148749999997,
+"a": 377.4148749999997,
+"b": 385.23908333333304,
+"caps": [
+[
+377.415,
+379.803,
+"There's a small gap at the top, too."
+],
+[
+379.803,
+381.773,
+"So he takes a piece of barley straw,"
+],
+[
+381.773,
+383.873,
+"and pushes it in, and it keeps on going,"
+],
+[
+383.873,
+385.479,
+"for more than three feet."
+]
+],
+"t1": 385.639083333333
+},
+{
+"gap": 0.4,
+"text": "So there's a space up there, and that slab can go up.",
+"said": "So there's a space up there, and that slab can go *up*.",
+"src_ids": [
+"N46"
+],
+"t0": 385.639083333333,
+"a": 385.639083333333,
+"b": 388.69949999999966,
+"caps": [
+[
+385.639,
+387.198,
+"So there's a space up there,"
+],
+[
+387.198,
+388.939,
+"and that slab can go up."
+]
+],
+"t1": 389.09949999999964
+},
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "You'd think he'd be the man for it. On a stage in London, he used to carry eleven people.",
+"said": "You'd think he'd be the man for it. On a stage in London, he used to carry *eleven* people.",
+"src_ids": [
+"T5"
+],
+"t0": 389.09949999999964,
+"a": 389.09949999999964,
+"b": 393.7322499999996,
+"caps": [
+[
+389.099,
+391.045,
+"You'd think he'd be the man for it."
+],
+[
+391.045,
+392.108,
+"On a stage in London,"
+],
+[
+392.108,
+393.972,
+"he used to carry eleven people."
+]
+],
+"t1": 394.1322499999996
+},
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "But in here it's no use being strong, because two men side by side can't even move.",
+"said": "But in here it's no use being strong, because two men side by side can't even move.",
+"src_ids": [
+"N47"
+],
+"t0": 394.1322499999996,
+"a": 394.1322499999996,
+"b": 399.37491666666625,
+"caps": [
+[
+394.132,
+396.221,
+"But in here it's no use being strong,"
+],
+[
+396.221,
+397.613,
+"because two men side"
+],
+[
+397.613,
+399.615,
+"by side can't even move."
+]
+],
+"t1": 399.77491666666623
+},
+{
+"gap": 0.4,
+"text": "They lift it a little, and push a stone in, and lift it a little more.",
+"said": "They lift it a little, and push a stone in, and lift it a little more.",
+"src_ids": [
+"N48"
+],
+"t0": 399.77491666666623,
+"a": 399.77491666666623,
+"b": 403.2550833333329,
+"caps": [
+[
+399.775,
+401.989,
+"They lift it a little, and push a stone in,"
+],
+[
+401.989,
+403.495,
+"and lift it a little more."
+]
+],
+"t1": 403.65508333333287
+},
+{
+"gap": 0.4,
+"text": "In the end, there's room for a man.",
+"said": "In the end, there's room for a man.",
+"src_ids": [
+"N48"
+],
+"t0": 403.65508333333287,
+"a": 403.65508333333287,
+"b": 405.5707916666662,
+"caps": [
+[
+403.655,
+405.811,
+"In the end, there's room for a man."
+]
+],
+"t1": 405.9707916666662
+},
+{
+"tone": "close",
+"gap": 1.1,
+"text": "There isn't room for Belzoni.",
+"said": "There isn't room for *Belzoni*.",
+"src_ids": [
+"N50",
+"A8"
+],
+"t0": 405.9707916666662,
+"a": 405.9707916666662,
+"b": 408.0043749999995,
+"caps": [
+[
+405.971,
+408.254,
+"There isn't room for Belzoni."
+]
+],
+"t1": 409.10437499999955
+},
+{
+"tone": "close",
+"gap": 0.4,
+"text": "He says so himself. So does a man who says that he was there, and who never forgave him. \"On account of his bulk,\" is how that man puts it.",
+"said": "He says so himself. So does a man who says that he was there, and who never forgave him. \"On account of his bulk,\" is how that man puts it.",
+"src_ids": [
+"N50",
+"A8",
+"A12"
+],
+"t0": 409.10437499999955,
+"a": 409.10437499999955,
+"b": 417.9425833333329,
+"caps": [
+[
+409.104,
+410.74,
+"He says so himself."
+],
+[
+410.74,
+413.198,
+"So does a man who says that he was there,"
+],
+[
+413.198,
+414.998,
+"and who never forgave him."
+],
+[
+414.998,
+416.423,
+"\"On account of his bulk,\""
+],
+[
+416.423,
+418.183,
+"is how that man puts it."
+]
+],
+"t1": 418.34258333333287
+},
+{
+"gap": 0.5,
+"text": "So one of the workmen takes a candle, and goes under.",
+"said": "So one of the workmen takes a candle, and goes *under*.",
+"src_ids": [
+"N49"
+],
+"t0": 418.34258333333287,
+"a": 418.34258333333287,
+"b": 421.2283749999995,
+"caps": [
+[
+418.343,
+420.19,
+"So one of the workmen takes a candle,"
+],
+[
+420.19,
+421.478,
+"and goes under."
+]
+],
+"t1": 421.7283749999995
+},
+{
+"text": "",
+"hold": 5.0,
+"cam": "hold",
+"t0": 421.7283749999995,
+"a": 421.7283749999995,
+"b": 426.7283749999995,
+"t1": 426.7283749999995
+},
+{
+"tone": "close",
+"gap": 0.4,
+"text": "He comes back, and he says that it's \"very fine.\"",
+"said": "He comes back, and he says that it's \"very *fine*.\"",
+"src_ids": [
+"N49"
+],
+"t0": 426.7283749999995,
+"a": 426.7283749999995,
+"b": 429.6430416666662,
+"caps": [
+[
+426.728,
+427.535,
+"He comes back,"
+],
+[
+427.535,
+429.883,
+"and he says that it's \"very fine.\""
+]
+],
+"t1": 430.04304166666617
+},
+{
+"tone": "close",
+"gap": 1.1,
+"text": "That's all that Belzoni's book says about him.",
+"said": "That's all that Belzoni's *book* says about him.",
+"src_ids": [
+"N49"
+],
+"t0": 430.04304166666617,
+"a": 430.04304166666617,
+"b": 432.6332916666662,
+"caps": [
+[
+430.043,
+431.639,
+"That's all that Belzoni's"
+],
+[
+431.639,
+432.883,
+"book says about him."
+]
+],
+"t1": 433.7332916666662
+}
+],
+"t0": 349.5038749999997,
+"t1": 433.7332916666662
+},
+{
+"set": "scene10",
+"chapter": "Two or three paces",
+"lines": [
+{
+"gap": 0.4,
+"text": "It takes more lifting, and a couple of hours, by one account, before Belzoni can squeeze in.",
+"said": "It takes more lifting, and a couple of hours, by one account, before Belzoni can squeeze in.",
+"src_ids": [
+"N50",
+"A10"
+],
+"t0": 433.7332916666662,
+"a": 433.95329166666625,
+"b": 438.94195833333293,
+"caps": [
+[
+433.953,
+435.15,
+"It takes more lifting,"
+],
+[
+435.15,
+437.144,
+"and a couple of hours, by one account,"
+],
+[
+437.144,
+439.182,
+"before Belzoni can squeeze in."
+]
+],
+"t1": 439.3419583333329
+},
+{
+"tone": "close",
+"gap": 0.4,
+"text": "They go down a shaft on a rope. The walls are covered in crystals, and in some places, it's like \"the skin of a white lamb.\"",
+"said": "They go down a shaft on a rope. The walls are covered in crystals, and in some places, it's like \"the skin of a white lamb.\"",
+"src_ids": [
+"N51",
+"N52"
+],
+"t0": 439.3419583333329,
+"a": 439.3419583333329,
+"b": 446.36837499999956,
+"caps": [
+[
+439.342,
+441.131,
+"They go down a shaft on a rope."
+],
+[
+441.131,
+443.076,
+"The walls are covered in crystals,"
+],
+[
+443.076,
+444.1,
+"and in some places,"
+],
+[
+444.1,
+446.608,
+"it's like \"the skin of a white lamb.\""
+]
+],
+"t1": 446.76837499999954
+},
+{
+"tone": "close",
+"gap": 0.4,
+"text": "Then he's in a room. He takes two or three steps, and stands still.",
+"said": "Then he's in a room. He takes two or three steps, and stands *still*.",
+"src_ids": [
+"N53"
+],
+"t0": 446.76837499999954,
+"a": 446.76837499999954,
+"b": 450.72262499999954,
+"caps": [
+[
+446.768,
+448.207,
+"Then he's in a room."
+],
+[
+448.207,
+449.632,
+"He takes two or three steps,"
+],
+[
+449.632,
+450.963,
+"and stands still."
+]
+],
+"t1": 451.1226249999995
+},
+{
+"text": "",
+"hold": 1.5,
+"cam": "hold",
+"t0": 451.1226249999995,
+"a": 451.1226249999995,
+"b": 452.6226249999995,
+"t1": 452.6226249999995
+},
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "He knows where the king's coffin ought to be, because he's seen where it is next door.",
+"said": "He knows where the king's coffin ought to be, because he's seen where it is next door.",
+"src_ids": [
+"N54"
+],
+"t0": 452.6226249999995,
+"a": 452.6226249999995,
+"b": 456.76024999999953,
+"caps": [
+[
+452.623,
+453.926,
+"He knows where the king's"
+],
+[
+453.926,
+454.836,
+"coffin ought to be,"
+],
+[
+454.836,
+457.0,
+"because he's seen where it is next door."
+]
+],
+"t1": 457.1602499999995
+},
+{
+"gap": 1.0,
+"text": "And there's nothing there.",
+"said": "And there's *nothing* there.",
+"src_ids": [
+"N54"
+],
+"t0": 457.1602499999995,
+"a": 457.1602499999995,
+"b": 458.46420833333286,
+"caps": [
+[
+457.16,
+458.714,
+"And there's nothing there."
+]
+],
+"t1": 459.46420833333286
+},
+{
+"gap": 0.4,
+"text": "He walks up to the far end, all the same, and then he sees it. It's in the floor, sunk right up to the top.",
+"said": "He walks up to the far end, all the same, and then he sees it. It's in the *floor*, sunk right up to the top.",
+"src_ids": [
+"N55"
+],
+"t0": 459.46420833333286,
+"a": 459.46420833333286,
+"b": 465.6105416666662,
+"caps": [
+[
+459.464,
+460.932,
+"He walks up to the far end,"
+],
+[
+460.932,
+462.811,
+"all the same, and then he sees it."
+],
+[
+462.811,
+465.851,
+"It's in the floor, sunk right up to the top."
+]
+],
+"t1": 466.0105416666662
+},
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "More than sixty years later, somebody comes in here with a measuring rod. He measures the coffin, and then the passage.",
+"said": "More than sixty years later, somebody comes in here with a measuring rod. He measures the coffin, and then the passage.",
+"src_ids": [
+"P1"
+],
+"t0": 466.0105416666662,
+"a": 466.0105416666662,
+"b": 472.6569166666662,
+"caps": [
+[
+466.011,
+467.557,
+"More than sixty years later,"
+],
+[
+467.557,
+469.999,
+"somebody comes in here with a measuring rod."
+],
+[
+469.999,
+471.538,
+"He measures the coffin,"
+],
+[
+471.538,
+472.897,
+"and then the passage."
+]
+],
+"t1": 473.05691666666615
+},
+{
+"gap": 0.8,
+"text": "The coffin's too wide. It's only by an inch, if that.",
+"said": "The coffin's too *wide*. It's only by an inch, if that.",
+"src_ids": [
+"P1"
+],
+"t0": 473.05691666666615,
+"a": 473.05691666666615,
+"b": 476.6023749999995,
+"caps": [
+[
+473.057,
+474.94,
+"The coffin's too wide."
+],
+[
+474.94,
+476.852,
+"It's only by an inch, if that."
+]
+],
+"t1": 477.4023749999995
+},
+{
+"gap": 0.4,
+"text": "But it can never have come in that way, he says, and to him, that only leaves one thing.",
+"said": "But it can never have come in that way, he says, and to him, that only leaves one thing.",
+"src_ids": [
+"P1",
+"P2",
+"P10"
+],
+"t0": 477.4023749999995,
+"a": 477.4023749999995,
+"b": 482.00166666666615,
+"caps": [
+[
+477.402,
+479.19,
+"But it can never have come in that way,"
+],
+[
+479.19,
+480.427,
+"he says, and to him,"
+],
+[
+480.427,
+482.242,
+"that only leaves one thing."
+]
+],
+"t1": 482.40166666666613
+},
+{
+"gap": 0.4,
+"text": "It was here first. They put the coffin down, and built the pyramid on top of it.",
+"said": "It was here first. They put the coffin down, and built the pyramid on top of it.",
+"src_ids": [
+"P2"
+],
+"t0": 482.40166666666613,
+"a": 482.40166666666613,
+"b": 486.84616666666614,
+"caps": [
+[
+482.402,
+483.652,
+"It was here first."
+],
+[
+483.652,
+484.921,
+"They put the coffin down,"
+],
+[
+484.921,
+487.086,
+"and built the pyramid on top of it."
+]
+],
+"t1": 487.2461666666661
+},
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "And they locked it. When the lid slid shut, two pins dropped out of it, into holes in the coffin, and stuck there for good.",
+"said": "And they locked it. When the lid slid shut, two pins dropped out of it, into holes in the coffin, and stuck there for good.",
+"src_ids": [
+"P3",
+"P4"
+],
+"t0": 487.2461666666661,
+"a": 487.2461666666661,
+"b": 493.70299999999946,
+"caps": [
+[
+487.246,
+488.484,
+"And they locked it."
+],
+[
+488.484,
+490.652,
+"When the lid slid shut, two pins dropped"
+],
+[
+490.652,
+492.439,
+"out of it, into holes in the coffin,"
+],
+[
+492.439,
+493.943,
+"and stuck there for good."
+]
+],
+"t1": 494.10299999999944
+},
+{
+"tone": "close",
+"gap": 0.9,
+"text": "But the lid's half off.",
+"said": "But the lid's half *off*.",
+"src_ids": [
+"N57"
+],
+"t0": 494.10299999999944,
+"a": 494.10299999999944,
+"b": 495.6055833333328,
+"caps": [
+[
+494.103,
+495.856,
+"But the lid's half off."
+]
+],
+"t1": 496.50558333333277
+},
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "Somebody had stood in here, and worked it up and down, and up and down, until it gave.",
+"said": "Somebody had stood in here, and worked it up and down, and up and down, until it gave.",
+"src_ids": [
+"P5"
+],
+"t0": 496.50558333333277,
+"a": 496.50558333333277,
+"b": 500.9569999999994,
+"caps": [
+[
+496.506,
+497.923,
+"Somebody had stood in here,"
+],
+[
+497.923,
+499.198,
+"and worked it up and down,"
+],
+[
+499.198,
+501.197,
+"and up and down, until it gave."
+]
+],
+"t1": 501.3569999999994
+}
+],
+"t0": 433.7332916666662,
+"t1": 501.3569999999994
+},
+{
+"set": "scene11",
+"chapter": "The wall",
+"lines": [
+{
+"gap": 0.5,
+"text": "Now Belzoni goes along the walls, because he wants some writing, anything that'll explain this place.",
+"said": "Now Belzoni goes along the walls, because he wants some writing, anything that'll explain this place.",
+"src_ids": [
+"N79"
+],
+"t0": 501.3569999999994,
+"a": 501.57699999999943,
+"b": 507.39895833333276,
+"caps": [
+[
+501.577,
+503.895,
+"Now Belzoni goes along the walls,"
+],
+[
+503.895,
+505.36,
+"because he wants some writing,"
+],
+[
+505.36,
+507.649,
+"anything that'll explain this place."
+]
+],
+"t1": 507.89895833333276
+},
+{
+"gap": 0.4,
+"text": "There isn't a single sign on the coffin. There's rubbish in it, and he doesn't stop to go through that.",
+"said": "There isn't a single sign on the coffin. There's rubbish in it, and he doesn't stop to go through that.",
+"src_ids": [
+"N58",
+"N65",
+"N79"
+],
+"t0": 507.89895833333276,
+"a": 507.89895833333276,
+"b": 513.1216666666661,
+"caps": [
+[
+507.899,
+510.294,
+"There isn't a single sign on the coffin."
+],
+[
+510.294,
+511.444,
+"There's rubbish in it,"
+],
+[
+511.444,
+513.362,
+"and he doesn't stop to go through that."
+]
+],
+"t1": 513.5216666666661
+},
+{
+"tone": "close",
+"gap": 0.4,
+"text": "There are marks on the wall, in charcoal, but when he touches them, they turn to dust.",
+"said": "There are marks on the wall, in charcoal, but when he touches them, they turn to dust.",
+"src_ids": [
+"N59"
+],
+"t0": 513.5216666666661,
+"a": 513.5216666666661,
+"b": 518.2796666666661,
+"caps": [
+[
+513.522,
+515.985,
+"There are marks on the wall, in charcoal,"
+],
+[
+515.985,
+518.52,
+"but when he touches them, they turn to dust."
+]
+],
+"t1": 518.6796666666661
+},
+{
+"tone": "close",
+"gap": 0.6,
+"text": "Then, at the west end, there's something in Arabic.",
+"said": "Then, at the west end, there's something in *Arabic*.",
+"src_ids": [
+"N60"
+],
+"t0": 518.6796666666661,
+"a": 518.6796666666661,
+"b": 521.9793749999994,
+"caps": [
+[
+518.68,
+520.183,
+"Then, at the west end,"
+],
+[
+520.183,
+522.229,
+"there's something in Arabic."
+]
+],
+"t1": 522.5793749999995
+},
+{
+"text": "",
+"hold": 2.5,
+"cam": "hold",
+"t0": 522.5793749999995,
+"a": 522.5793749999995,
+"b": 525.0793749999995,
+"t1": 525.0793749999995
+},
+{
+"tone": "heavy",
+"gap": 0.9,
+"text": "It says that this pyramid has already been opened.",
+"said": "It says that this pyramid has already been *opened*.",
+"src_ids": [
+"N60",
+"V4"
+],
+"t0": 525.0793749999995,
+"a": 525.0793749999995,
+"b": 528.5496666666661,
+"caps": [
+[
+525.079,
+526.958,
+"It says that this pyramid"
+],
+[
+526.958,
+528.8,
+"has already been opened."
+]
+],
+"t1": 529.4496666666661
+},
+{
+"tone": "heavy",
+"gap": 1.0,
+"text": "A stone-cutter did it. His name was Mohammed.",
+"said": "A stone-cutter did it. | His name was Mohammed.",
+"src_ids": [
+"N60",
+"V4"
+],
+"t0": 529.4496666666661,
+"a": 529.4496666666661,
+"b": 533.5934583333327,
+"caps": [
+[
+529.45,
+531.758,
+"A stone-cutter did it."
+],
+[
+531.758,
+533.843,
+"His name was Mohammed."
+]
+],
+"t1": 534.5934583333327
+},
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "So somebody did get in, a long, long time ago, and the wall says that a man called Othman was there as well. Whether they'd cut that hole, it doesn't say.",
+"said": "So somebody did get in, a long, long time ago, and the wall says that a man called Othman was there as well. Whether they'd cut that hole, it doesn't say.",
+"src_ids": [
+"N60",
+"Q11",
+"V4",
+"V5",
+"N80",
+"N27"
+],
+"t0": 534.5934583333327,
+"a": 534.5934583333327,
+"b": 543.0933749999994,
+"caps": [
+[
+534.593,
+536.423,
+"So somebody did get in, a long,"
+],
+[
+536.423,
+538.248,
+"long time ago, and the wall says"
+],
+[
+538.248,
+540.773,
+"that a man called Othman was there as well."
+],
+[
+540.773,
+542.357,
+"Whether they'd cut that hole,"
+],
+[
+542.357,
+543.333,
+"it doesn't say."
+]
+],
+"t1": 543.4933749999993
+},
+{
+"tone": "close",
+"gap": 0.8,
+"text": "Belzoni never does say who'd put those small stones under the slab.",
+"said": "Belzoni never does say who'd put those small stones under the slab.",
+"src_ids": [
+"Q18",
+"N45"
+],
+"t0": 543.4933749999993,
+"a": 543.4933749999993,
+"b": 547.814416666666,
+"caps": [
+[
+543.493,
+545.457,
+"Belzoni never does say who'd put"
+],
+[
+545.457,
+548.064,
+"those small stones under the slab."
+]
+],
+"t1": 548.614416666666
+},
+{
+"tone": "close",
+"gap": 0.6,
+"text": "He's found the thing of his life, and there's another man's name on it.",
+"said": "He's found the thing of his life, and there's another man's name on it.",
+"src_ids": [
+"N1",
+"N60"
+],
+"t0": 548.614416666666,
+"a": 548.614416666666,
+"b": 552.238166666666,
+"caps": [
+[
+548.614,
+550.27,
+"He's found the thing of his life,"
+],
+[
+550.27,
+552.488,
+"and there's another man's name on it."
+]
+],
+"t1": 552.838166666666
+},
+{
+"tone": "close",
+"gap": 1.2,
+"text": "And this time, the other man really was here before him.",
+"said": "And this time, | the other man really *was* here before him.",
+"src_ids": [
+"N60"
+],
+"t0": 552.838166666666,
+"a": 552.838166666666,
+"b": 556.040041666666,
+"caps": [
+[
+552.838,
+553.562,
+"And this time,"
+],
+[
+553.562,
+556.29,
+"the other man really was here before him."
+]
+],
+"t1": 557.240041666666
+}
+],
+"t0": 501.3569999999994,
+"t1": 557.240041666666
+},
+{
+"set": "scene12",
+"chapter": "His own pen",
+"lines": [
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "He could've kept quiet about it. He says that some people were sorry he'd ever found it.",
+"said": "He could've kept quiet about it. He says that some people were sorry he'd ever found it.",
+"src_ids": [
+"N80"
+],
+"t0": 557.240041666666,
+"a": 557.460041666666,
+"b": 562.1239999999993,
+"caps": [
+[
+557.46,
+559.154,
+"He could've kept quiet about it."
+],
+[
+559.154,
+560.675,
+"He says that some people were"
+],
+[
+560.675,
+562.364,
+"sorry he'd ever found it."
+]
+],
+"t1": 562.5239999999993
+},
+{
+"gap": 0.4,
+"text": "But he doesn't even trust his \"own pen\" with it. He brings a man out from Cairo to copy it down, and stands there, and watches him.",
+"said": "But he doesn't even trust his \"own pen\" with it. He brings a man out from Cairo to copy it down, and stands there, and *watches* him.",
+"src_ids": [
+"N61"
+],
+"t0": 562.5239999999993,
+"a": 562.5239999999993,
+"b": 569.816291666666,
+"caps": [
+[
+562.524,
+563.639,
+"But he doesn't even trust"
+],
+[
+563.639,
+565.254,
+"his \"own pen\" with it."
+],
+[
+565.254,
+567.356,
+"He brings a man out from Cairo to copy"
+],
+[
+567.356,
+570.056,
+"it down, and stands there, and watches him."
+]
+],
+"t1": 570.2162916666659
+},
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "And the stone-cutter goes into Belzoni's very first report to London.",
+"said": "And the stone-cutter goes into Belzoni's very first report to London.",
+"src_ids": [
+"N61",
+"Q11"
+],
+"t0": 570.2162916666659,
+"a": 570.2162916666659,
+"b": 574.1480833333326,
+"caps": [
+[
+570.216,
+571.938,
+"And the stone-cutter goes into"
+],
+[
+571.938,
+574.388,
+"Belzoni's very first report to London."
+]
+],
+"t1": 574.5480833333326
+},
+{
+"gap": 0.4,
+"text": "By now, other people have told Salt what that private business was.",
+"said": "By now, other people have told Salt what that private business was.",
+"src_ids": [
+"S3"
+],
+"t0": 574.5480833333326,
+"a": 574.5480833333326,
+"b": 578.5563749999992,
+"caps": [
+[
+574.548,
+576.661,
+"By now, other people have told Salt"
+],
+[
+576.661,
+578.796,
+"what that private business was."
+]
+],
+"t1": 578.9563749999992
+},
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "Salt could easily have called the pyramid his own. But he tells London, too, that \"chance had nothing to do with the discovery.\" He gives it all to Belzoni.",
+"said": "Salt could easily have called the pyramid his own. But he tells London, too, that \"chance had nothing to do with the discovery.\" He gives it all to *Belzoni*.",
+"src_ids": [
+"Q13",
+"S3"
+],
+"t0": 578.9563749999992,
+"a": 578.9563749999992,
+"b": 588.2615416666658,
+"caps": [
+[
+578.956,
+580.367,
+"Salt could easily have"
+],
+[
+580.367,
+582.013,
+"called the pyramid his own."
+],
+[
+582.013,
+584.128,
+"But he tells London, too, that \"chance"
+],
+[
+584.128,
+586.521,
+"had nothing to do with the discovery.\""
+],
+[
+586.521,
+588.502,
+"He gives it all to Belzoni."
+]
+],
+"t1": 588.6615416666658
+},
+{
+"gap": 0.4,
+"text": "Belzoni hasn't waited for that. Back by the coffin, on another wall, there's already a line of his own.",
+"said": "Belzoni hasn't waited for that. Back by the coffin, on another wall, there's already a line of his own.",
+"src_ids": [
+"F5",
+"F9",
+"V1",
+"G3"
+],
+"t0": 588.6615416666658,
+"a": 588.6615416666658,
+"b": 594.3126249999991,
+"caps": [
+[
+588.662,
+590.374,
+"Belzoni hasn't waited for that."
+],
+[
+590.374,
+592.463,
+"Back by the coffin, on another wall,"
+],
+[
+592.463,
+594.553,
+"there's already a line of his own."
+]
+],
+"t1": 594.7126249999991
+},
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "Discovered by G. Belzoni, the second of March, eighteen eighteen.",
+"said": "Discovered by G. Belzoni, the second of March, eighteen eighteen.",
+"src_ids": [
+"F9",
+"V1",
+"G3"
+],
+"t0": 594.7126249999991,
+"a": 594.7126249999991,
+"b": 598.5841666666657,
+"caps": [
+[
+594.713,
+595.731,
+"Discovered by G."
+],
+[
+595.731,
+597.37,
+"Belzoni, the second of March,"
+],
+[
+597.37,
+598.824,
+"eighteen eighteen."
+]
+],
+"t1": 598.9841666666657
+},
+{
+"rate": "1.05",
+"gap": 0.7,
+"text": "That's the day of the door. By his own account, he didn't get into this room until the day after, at the earliest.",
+"said": "That's the day of the door. By his own account, he didn't get into this room until the day after, at the earliest.",
+"src_ids": [
+"G8"
+],
+"t0": 598.9841666666657,
+"a": 598.9841666666657,
+"b": 604.7605833333324,
+"caps": [
+[
+598.984,
+600.593,
+"That's the day of the door."
+],
+[
+600.593,
+602.477,
+"By his own account, he didn't get into this"
+],
+[
+602.477,
+605.011,
+"room until the day after, at the earliest."
+]
+],
+"t1": 605.4605833333325
+},
+{
+"tone": "close",
+"gap": 0.7,
+"text": "That's two walls, and each one names a man who opened this pyramid.",
+"said": "That's two walls, and each one names a man who opened this pyramid.",
+"src_ids": [
+"N60",
+"V1",
+"Q11"
+],
+"t0": 605.4605833333325,
+"a": 605.4605833333325,
+"b": 609.5564583333324,
+"caps": [
+[
+605.461,
+607.309,
+"That's two walls, and each one"
+],
+[
+607.309,
+609.806,
+"names a man who opened this pyramid."
+]
+],
+"t1": 610.2564583333325
+},
+{
+"tone": "close",
+"gap": 1.2,
+"text": "Only one of those names is going to stay there.",
+"said": "Only one of those names is going to *stay* there.",
+"src_ids": [
+"V1",
+"V2"
+],
+"t0": 610.2564583333325,
+"a": 610.2564583333325,
+"b": 612.9017083333325,
+"caps": [
+[
+610.256,
+611.618,
+"Only one of those names"
+],
+[
+611.618,
+613.152,
+"is going to stay there."
+]
+],
+"t1": 614.1017083333326
+}
+],
+"t0": 557.240041666666,
+"t1": 614.1017083333326
+},
+{
+"set": "scene13",
+"chapter": "The king",
+"lines": [
+{
+"rate": "1.08",
+"gap": 0.4,
+"text": "There's still no king, though, until a clerk from Cairo has a rummage in the coffin, and finds a bone.",
+"said": "There's still no king, though, until a clerk from Cairo has a rummage in the coffin, and finds a bone.",
+"src_ids": [
+"N65"
+],
+"t0": 614.1017083333326,
+"a": 614.3217083333326,
+"b": 619.6424583333326,
+"caps": [
+[
+614.322,
+615.828,
+"There's still no king, though,"
+],
+[
+615.828,
+617.908,
+"until a clerk from Cairo has a rummage"
+],
+[
+617.908,
+619.882,
+"in the coffin, and finds a bone."
+]
+],
+"t1": 620.0424583333325
+},
+{
+"rate": "1.08",
+"gap": 0.4,
+"text": "In that first report, Belzoni finds it himself, and he says that it's probably King Cephrenes, who built the place.",
+"said": "In that first report, Belzoni finds it himself, and he says that it's probably King Cephrenes, who built the place.",
+"src_ids": [
+"Q10"
+],
+"t0": 620.0424583333325,
+"a": 620.0424583333325,
+"b": 626.4082083333326,
+"caps": [
+[
+620.042,
+622.173,
+"In that first report, Belzoni finds"
+],
+[
+622.173,
+624.366,
+"it himself, and he says that it's probably"
+],
+[
+624.366,
+626.648,
+"King Cephrenes, who built the place."
+]
+],
+"t1": 626.8082083333326
+},
+{
+"rate": "1.08",
+"gap": 0.4,
+"text": "A young English officer takes seven pieces of the king home with him, for the British Museum.",
+"said": "A young English officer takes seven pieces of the king home with him, for the British Museum.",
+"src_ids": [
+"F11"
+],
+"t0": 626.8082083333326,
+"a": 626.8082083333326,
+"b": 631.9136666666659,
+"caps": [
+[
+626.808,
+629.015,
+"A young English officer takes seven"
+],
+[
+629.015,
+630.765,
+"pieces of the king home with him,"
+],
+[
+630.765,
+632.154,
+"for the British Museum."
+]
+],
+"t1": 632.3136666666659
+},
+{
+"gap": 0.6,
+"text": "But the surgeon on his ship has a look, and he isn't so sure.",
+"said": "But the surgeon on his ship has a look, and he isn't so sure.",
+"src_ids": [
+"F12"
+],
+"t0": 632.3136666666659,
+"a": 632.3136666666659,
+"b": 635.7892083333326,
+"caps": [
+[
+632.314,
+634.535,
+"But the surgeon on his ship has a look,"
+],
+[
+634.535,
+636.039,
+"and he isn't so sure."
+]
+],
+"t1": 636.3892083333326
+},
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "In London, they go to an expert, who writes down that they all have \"a very pungent salt taste.\"",
+"said": "In London, they go to an expert, who writes down that they all have \"a very pungent salt taste.\"",
+"src_ids": [
+"F13"
+],
+"t0": 636.3892083333326,
+"a": 636.3892083333326,
+"b": 641.7658749999993,
+"caps": [
+[
+636.389,
+638.247,
+"In London, they go to an expert,"
+],
+[
+638.247,
+639.691,
+"who writes down that they all"
+],
+[
+639.691,
+642.006,
+"have \"a very pungent salt taste.\""
+]
+],
+"t1": 642.1658749999992
+},
+{
+"gap": 0.7,
+"text": "You do wonder how he knew.",
+"said": "You do wonder how he knew.",
+"src_ids": [],
+"t0": 642.1658749999992,
+"a": 642.1658749999992,
+"b": 643.5097916666659,
+"caps": [
+[
+642.166,
+643.76,
+"You do wonder how he knew."
+]
+],
+"t1": 644.209791666666
+},
+{
+"gap": 0.9,
+"text": "And then he tells them who it is. It's an ox.",
+"said": "And then he tells them who it is. It's an *ox*.",
+"src_ids": [
+"F14"
+],
+"t0": 644.209791666666,
+"a": 644.209791666666,
+"b": 647.167416666666,
+"caps": [
+[
+644.21,
+646.242,
+"And then he tells them who it is."
+],
+[
+646.242,
+647.417,
+"It's an ox."
+]
+],
+"t1": 648.067416666666
+},
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "So nobody in this story can tell you where the king went, or how bits of an ox got into his coffin.",
+"said": "So nobody in this story can tell you where the king went, or how bits of an ox got into his coffin.",
+"src_ids": [
+"F14",
+"N66"
+],
+"t0": 648.067416666666,
+"a": 648.067416666666,
+"b": 653.6164999999993,
+"caps": [
+[
+648.067,
+649.61,
+"So nobody in this story can"
+],
+[
+649.61,
+651.381,
+"tell you where the king went,"
+],
+[
+651.381,
+653.856,
+"or how bits of an ox got into his coffin."
+]
+],
+"t1": 654.0164999999993
+}
+],
+"t0": 614.1017083333326,
+"t1": 654.0164999999993
+},
+{
+"set": "scene14",
+"chapter": "Two walls",
+"lines": [
+{
+"tone": "close",
+"gap": 0.4,
+"text": "That leaves the two walls. Fifteen years later, a traveller goes in, and finds names scrawled all over them.",
+"said": "That leaves the two walls. Fifteen years later, a traveller goes in, and finds names scrawled all over them.",
+"src_ids": [
+"J1",
+"J3"
+],
+"t0": 654.0164999999993,
+"a": 654.2364999999993,
+"b": 661.070791666666,
+"caps": [
+[
+654.236,
+656.215,
+"That leaves the two walls."
+],
+[
+656.215,
+658.734,
+"Fifteen years later, a traveller goes in,"
+],
+[
+658.734,
+661.311,
+"and finds names scrawled all over them."
+]
+],
+"t1": 661.470791666666
+},
+{
+"tone": "close",
+"gap": 0.4,
+"text": "Only one's of any interest, he says, and it's Belzoni's.",
+"said": "Only one's of any interest, he says, and it's *Belzoni's*.",
+"src_ids": [
+"J3"
+],
+"t0": 661.470791666666,
+"a": 661.470791666666,
+"b": 665.189041666666,
+"caps": [
+[
+661.471,
+663.107,
+"Only one's of any interest,"
+],
+[
+663.107,
+665.429,
+"he says, and it's Belzoni's."
+]
+],
+"t1": 665.5890416666659
+},
+{
+"tone": "close",
+"gap": 0.7,
+"text": "The stone-cutter's, he can't read any more.",
+"said": "The stone-cutter's, he can't read any more.",
+"src_ids": [
+"J2",
+"V3"
+],
+"t0": 665.5890416666659,
+"a": 665.5890416666659,
+"b": 667.976541666666,
+"caps": [
+[
+665.589,
+668.227,
+"The stone-cutter's, he can't read any more."
+]
+],
+"t1": 668.676541666666
+},
+{
+"tone": "close",
+"gap": 0.4,
+"text": "Four years after that, somebody surveys the room, and it isn't there.",
+"said": "Four years after that, somebody surveys the room, and it isn't *there*.",
+"src_ids": [
+"V2"
+],
+"t0": 668.676541666666,
+"a": 668.676541666666,
+"b": 672.674416666666,
+"caps": [
+[
+668.677,
+670.531,
+"Four years after that, somebody"
+],
+[
+670.531,
+672.914,
+"surveys the room, and it isn't there."
+]
+],
+"t1": 673.074416666666
+},
+{
+"tone": "close",
+"gap": 0.8,
+"text": "Neither of them says how it went.",
+"said": "Neither of them says how it went.",
+"src_ids": [
+"V2",
+"V3",
+"J2"
+],
+"t0": 673.074416666666,
+"a": 673.074416666666,
+"b": 675.191041666666,
+"caps": [
+[
+673.074,
+675.441,
+"Neither of them says how it went."
+]
+],
+"t1": 675.991041666666
+},
+{
+"rate": "1.08",
+"gap": 0.4,
+"text": "Belzoni's is still there in a photograph from two thousand and seven.",
+"said": "Belzoni's is still there in a photograph from two thousand and seven.",
+"src_ids": [
+"V1",
+"G3"
+],
+"t0": 675.991041666666,
+"a": 675.991041666666,
+"b": 679.8992499999993,
+"caps": [
+[
+675.991,
+678.311,
+"Belzoni's is still there in a photograph"
+],
+[
+678.311,
+680.139,
+"from two thousand and seven."
+]
+],
+"t1": 680.2992499999992
+},
+{
+"tone": "close",
+"gap": 0.4,
+"text": "If you want the stone-cutter's name now, you have to get it from the copy that Belzoni had made.",
+"said": "If you want the stone-cutter's name now, you have to get it from the copy that Belzoni had made.",
+"src_ids": [
+"N61",
+"V2",
+"V4"
+],
+"t0": 680.2992499999992,
+"a": 680.2992499999992,
+"b": 685.5285416666659,
+"caps": [
+[
+680.299,
+682.538,
+"If you want the stone-cutter's name now,"
+],
+[
+682.538,
+684.163,
+"you have to get it from the copy"
+],
+[
+684.163,
+685.769,
+"that Belzoni had made."
+]
+],
+"t1": 685.9285416666659
+}
+],
+"t0": 654.0164999999993,
+"t1": 685.9285416666659
+},
+{
+"set": "scene15",
+"chapter": "The page about the slab",
+"lines": [
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "So Belzoni can save a man's name.",
+"said": "So Belzoni can save a man's name.",
+"src_ids": [
+"N61"
+],
+"t0": 685.9285416666659,
+"a": 686.1485416666659,
+"b": 688.3636249999993,
+"caps": [
+[
+686.149,
+688.604,
+"So Belzoni can save a man's name."
+]
+],
+"t1": 688.7636249999993
+},
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "In his own book, the clerk who found the bone is called Pieri. The Italian who came in behind Belzoni is \"the Chevalier Frediani.\"",
+"said": "In his own book, the clerk who found the bone is called Pieri. The Italian who came in *behind* Belzoni is \"the Chevalier Frediani.\"",
+"src_ids": [
+"N65",
+"N40",
+"N76"
+],
+"t0": 688.7636249999993,
+"a": 688.7636249999993,
+"b": 696.5340833333325,
+"caps": [
+[
+688.764,
+690.354,
+"In his own book, the clerk who"
+],
+[
+690.354,
+692.492,
+"found the bone is called Pieri."
+],
+[
+692.492,
+694.192,
+"The Italian who came in behind"
+],
+[
+694.192,
+696.774,
+"Belzoni is \"the Chevalier Frediani.\""
+]
+],
+"t1": 696.9340833333325
+},
+{
+"tone": "close",
+"gap": 0.8,
+"text": "So you turn to the page about the slab, and the man who went in ahead of them both.",
+"said": "So you turn to the page about the slab, and the man who went in *ahead* of them both.",
+"src_ids": [
+"N49"
+],
+"t0": 696.9340833333325,
+"a": 696.9340833333325,
+"b": 701.1415833333325,
+"caps": [
+[
+696.934,
+699.014,
+"So you turn to the page about the slab,"
+],
+[
+699.014,
+701.392,
+"and the man who went in ahead of them both."
+]
+],
+"t1": 701.9415833333325
+},
+{
+"tone": "close",
+"gap": 0.4,
+"text": "\"An Arab,\" it says, \"then entered with a candle.\"",
+"said": "\"An *Arab*,\" |.45| it says, | \"then entered with a *candle*.\"",
+"src_ids": [
+"N49"
+],
+"t0": 701.9415833333325,
+"a": 701.9415833333325,
+"b": 705.5027083333324,
+"caps": [
+[
+701.942,
+703.955,
+"\"An Arab,\" it says,"
+],
+[
+703.955,
+705.743,
+"\"then entered with a candle.\""
+]
+],
+"t1": 705.9027083333324
+},
+{
+"text": "",
+"hold": 1.2,
+"cam": "hold",
+"t0": 705.9027083333324,
+"a": 705.9027083333324,
+"b": 707.1027083333324,
+"t1": 707.1027083333324
+},
+{
+"gap": 0.7,
+"text": "Belzoni never says why there's no name, and it might not mean anything.",
+"said": "Belzoni never says why there's no name, and it might not mean anything.",
+"src_ids": [
+"N49",
+"Q12"
+],
+"t0": 707.1027083333324,
+"a": 707.1027083333324,
+"b": 711.0434583333324,
+"caps": [
+[
+707.103,
+709.641,
+"Belzoni never says why there's no name,"
+],
+[
+709.641,
+711.293,
+"and it might not mean anything."
+]
+],
+"t1": 711.7434583333325
+}
+],
+"t0": 685.9285416666659,
+"t1": 711.7434583333325
+},
+{
+"set": "scene16",
+"chapter": "The hole in the sand",
+"lines": [
+{
+"gap": 0.6,
+"text": "But it isn't the only page like that. So before we go and ask who had that candle, turn back to an earlier page.",
+"said": "But it isn't the only page like that. So before we go and ask who had that candle, turn back to an earlier page.",
+"src_ids": [
+"N94",
+"N49"
+],
+"t0": 711.7434583333325,
+"a": 711.9634583333325,
+"b": 718.7772499999992,
+"caps": [
+[
+711.963,
+714.267,
+"But it isn't the only page like that."
+],
+[
+714.267,
+716.717,
+"So before we go and ask who had that candle,"
+],
+[
+716.717,
+719.027,
+"turn back to an earlier page."
+]
+],
+"t1": 719.3772499999992
+},
+{
+"rate": "1.06",
+"gap": 0.4,
+"text": "The summer before the pyramid, far up the Nile, Belzoni's been digging for three weeks, to get into a temple under the sand.",
+"said": "The summer before the pyramid, far up the Nile, Belzoni's been digging for three weeks, to get into a temple under the sand.",
+"src_ids": [
+"N100",
+"N89"
+],
+"t0": 719.3772499999992,
+"a": 719.3772499999992,
+"b": 725.9058333333326,
+"caps": [
+[
+719.377,
+721.033,
+"The summer before the pyramid,"
+],
+[
+721.033,
+721.928,
+"far up the Nile,"
+],
+[
+721.928,
+724.078,
+"Belzoni's been digging for three weeks,"
+],
+[
+724.078,
+726.146,
+"to get into a temple under the sand."
+]
+],
+"t1": 726.3058333333325
+},
+{
+"rate": "1.06",
+"gap": 0.4,
+"text": "He's got a soldier with him, and two captains of the Navy. And one evening, there's a hole, nearly big enough for a man.",
+"said": "He's got a soldier with him, and two captains of the Navy. And one evening, there's a hole, nearly big enough for a man.",
+"src_ids": [
+"N92",
+"K2",
+"K5"
+],
+"t0": 726.3058333333325,
+"a": 726.3058333333325,
+"b": 732.7694166666658,
+"caps": [
+[
+726.306,
+727.683,
+"He's got a soldier with him,"
+],
+[
+727.683,
+729.478,
+"and two captains of the Navy."
+],
+[
+729.478,
+731.3,
+"And one evening, there's a hole,"
+],
+[
+731.3,
+733.009,
+"nearly big enough for a man."
+]
+],
+"t1": 733.1694166666658
+},
+{
+"tone": "urgent",
+"gap": 0.4,
+"text": "Before it's light, the crew of their boat come up the sand, with swords, and \"two old rusty pistols.\"",
+"said": "Before it's light, the crew of their boat come up the sand, with swords, and \"two old rusty *pistols*.\"",
+"src_ids": [
+"K6",
+"K7"
+],
+"t0": 733.1694166666658,
+"a": 733.1694166666658,
+"b": 738.3058749999991,
+"caps": [
+[
+733.169,
+733.999,
+"Before it's light,"
+],
+[
+733.999,
+735.987,
+"the crew of their boat come up the sand,"
+],
+[
+735.987,
+738.546,
+"with swords, and \"two old rusty pistols.\""
+]
+],
+"t1": 738.7058749999991
+},
+{
+"rate": "1.08",
+"gap": 0.4,
+"text": "They say that they've had half of what they've earned.",
+"said": "They say that they've had half of what they've earned.",
+"src_ids": [
+"K6"
+],
+"t0": 738.7058749999991,
+"a": 738.7058749999991,
+"b": 741.1172499999991,
+"caps": [
+[
+738.706,
+739.775,
+"They say that they've had"
+],
+[
+739.775,
+741.357,
+"half of what they've earned."
+]
+],
+"t1": 741.5172499999991
+},
+{
+"tone": "urgent",
+"gap": 0.4,
+"text": "Now the crew are all shouting.",
+"said": "Now the crew are all *shouting*.",
+"src_ids": [
+"K7",
+"K24"
+],
+"t0": 741.5172499999991,
+"a": 741.5172499999991,
+"b": 743.227374999999,
+"caps": [
+[
+741.517,
+743.467,
+"Now the crew are all shouting."
+]
+],
+"t1": 743.627374999999
+},
+{
+"tone": "close",
+"gap": 0.4,
+"text": "And the soldier, who's \"one of the slenderest of the party,\" lies down, \"without a word said,\" and goes in.",
+"said": "And the soldier, who's \"one of the slenderest of the party,\" lies down, \"without a word said,\" and goes *in*.",
+"src_ids": [
+"E1",
+"E3"
+],
+"t0": 743.627374999999,
+"a": 743.627374999999,
+"b": 750.2107916666657,
+"caps": [
+[
+743.627,
+745.178,
+"And the soldier, who's \"one"
+],
+[
+745.178,
+748.047,
+"of the slenderest of the party,\" lies down,"
+],
+[
+748.047,
+750.451,
+"\"without a word said,\" and goes in."
+]
+],
+"t1": 750.6107916666657
+},
+{
+"text": "",
+"hold": 2.0,
+"cam": "hold",
+"t0": 750.6107916666657,
+"a": 750.6107916666657,
+"b": 752.6107916666657,
+"t1": 752.6107916666657
+},
+{
+"tone": "close",
+"gap": 0.8,
+"text": "He's got no light, and the air's like a Turkish bath. And he's the first one in there, he thinks, \"perhaps, for a thousand years.\"",
+"said": "He's got no light, and the air's like a Turkish bath. And he's the first one in there, he thinks, \"perhaps, for a thousand years.\"",
+"src_ids": [
+"E1",
+"E4",
+"E5"
+],
+"t0": 752.6107916666657,
+"a": 752.6107916666657,
+"b": 760.0777083333323,
+"caps": [
+[
+752.611,
+753.598,
+"He's got no light,"
+],
+[
+753.598,
+755.821,
+"and the air's like a Turkish bath."
+],
+[
+755.821,
+758.009,
+"And he's the first one in there, he thinks,"
+],
+[
+758.009,
+760.328,
+"\"perhaps, for a thousand years.\""
+]
+],
+"t1": 760.8777083333323
+},
+{
+"gap": 0.4,
+"text": "And this is Belzoni's page.",
+"said": "And this is Belzoni's page.",
+"src_ids": [
+"N94"
+],
+"t0": 760.8777083333323,
+"a": 760.8777083333323,
+"b": 762.8078333333323,
+"caps": [
+[
+760.878,
+763.048,
+"And this is Belzoni's page."
+]
+],
+"t1": 763.2078333333322
+},
+{
+"tone": "close",
+"gap": 0.4,
+"text": "\"We soon made the passage wider,\" he says, \"and entered.\"",
+"said": "\"We soon made the passage wider,\" he says, \"and entered.\"",
+"src_ids": [
+"N94"
+],
+"t0": 763.2078333333322,
+"a": 763.2078333333322,
+"b": 766.7591249999989,
+"caps": [
+[
+763.208,
+765.842,
+"\"We soon made the passage wider,\" he says,"
+],
+[
+765.842,
+766.999,
+"\"and entered.\""
+]
+],
+"t1": 767.1591249999989
+},
+{
+"tone": "close",
+"gap": 0.9,
+"text": "We. Nobody goes first.",
+"said": "*We*. | Nobody goes first.",
+"src_ids": [
+"N94"
+],
+"t0": 767.1591249999989,
+"a": 767.1591249999989,
+"b": 769.2701249999989,
+"caps": [
+[
+767.159,
+767.984,
+"We."
+],
+[
+767.984,
+769.52,
+"Nobody goes first."
+]
+],
+"t1": 770.1701249999988
+},
+{
+"gap": 0.6,
+"text": "He names the soldier once, weeks earlier, by the name he used in Egypt.",
+"said": "He names the soldier once, weeks earlier, by the name he used in Egypt.",
+"src_ids": [
+"N95",
+"E17"
+],
+"t0": 770.1701249999988,
+"a": 770.1701249999988,
+"b": 774.3730416666655,
+"caps": [
+[
+770.17,
+772.74,
+"He names the soldier once, weeks earlier,"
+],
+[
+772.74,
+774.623,
+"by the name he used in Egypt."
+]
+],
+"t1": 774.9730416666655
+},
+{
+"rate": "1.06",
+"gap": 0.4,
+"text": "But one of those captains writes that the soldier had \"squeezed himself through the hole.\"",
+"said": "But one of those captains writes that the soldier had \"squeezed himself through the hole.\"",
+"src_ids": [
+"K1",
+"K8"
+],
+"t0": 774.9730416666655,
+"a": 774.9730416666655,
+"b": 779.4094166666655,
+"caps": [
+[
+774.973,
+776.54,
+"But one of those captains writes"
+],
+[
+776.54,
+778.136,
+"that the soldier had \"squeezed"
+],
+[
+778.136,
+779.649,
+"himself through the hole.\""
+]
+],
+"t1": 779.8094166666655
+},
+{
+"rate": "1.06",
+"gap": 0.4,
+"text": "And years later, the soldier tells his whole life, out loud, and somebody else writes it down.",
+"said": "And years later, the soldier tells his whole life, out loud, and somebody else writes it down.",
+"src_ids": [
+"E11",
+"E12"
+],
+"t0": 779.8094166666655,
+"a": 779.8094166666655,
+"b": 785.1399166666655,
+"caps": [
+[
+779.809,
+780.837,
+"And years later,"
+],
+[
+780.837,
+783.445,
+"the soldier tells his whole life, out loud,"
+],
+[
+783.445,
+785.38,
+"and somebody else writes it down."
+]
+],
+"t1": 785.5399166666655
+},
+{
+"gap": 0.4,
+"text": "It says Giovanni Finati on the front of that book, and in there, he's first.",
+"said": "It says Giovanni *Finati* on the front of that book, and in there, he's *first*.",
+"src_ids": [
+"E18",
+"E1"
+],
+"t0": 785.5399166666655,
+"a": 785.5399166666655,
+"b": 789.9431666666654,
+"caps": [
+[
+785.54,
+787.684,
+"It says Giovanni Finati on the front"
+],
+[
+787.684,
+790.183,
+"of that book, and in there, he's first."
+]
+],
+"t1": 790.3431666666654
+},
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "But he isn't the man with the candle. When they lifted that slab, he was on his way to Palestine.",
+"said": "But he isn't the man with the candle. When they lifted that slab, he was on his way to *Palestine*.",
+"src_ids": [
+"E10"
+],
+"t0": 790.3431666666654,
+"a": 790.3431666666654,
+"b": 795.6942916666654,
+"caps": [
+[
+790.343,
+792.354,
+"But he isn't the man with the candle."
+],
+[
+792.354,
+793.813,
+"When they lifted that slab,"
+],
+[
+793.813,
+795.934,
+"he was on his way to Palestine."
+]
+],
+"t1": 796.0942916666654
+}
+],
+"t0": 711.7434583333325,
+"t1": 796.0942916666654
+},
+{
+"set": "scene17",
+"chapter": "The third man in the room",
+"lines": [
+{
+"gap": 0.7,
+"text": "So who'd know who had that candle?",
+"said": "So who'd know who had that *candle*?",
+"src_ids": [
+"A6"
+],
+"t0": 796.0942916666654,
+"a": 796.3142916666654,
+"b": 798.3217499999988,
+"caps": [
+[
+796.314,
+798.572,
+"So who'd know who had that candle?"
+]
+],
+"t1": 799.0217499999989
+},
+{
+"gap": 0.4,
+"text": "There's a man who says that he was there, and we've left him out, too.",
+"said": "There's a man who says that he was there, and we've left him out, *too*.",
+"src_ids": [
+"A4",
+"A17"
+],
+"t0": 799.0217499999989,
+"a": 799.0217499999989,
+"b": 802.5066666666655,
+"caps": [
+[
+799.022,
+801.034,
+"There's a man who says that he was there,"
+],
+[
+801.034,
+802.747,
+"and we've left him out, too."
+]
+],
+"t1": 802.9066666666655
+},
+{
+"rate": "1.06",
+"gap": 0.4,
+"text": "Go back to the day that Belzoni asked for permission. We gave you Belzoni and the deputy, because that's how Belzoni tells it.",
+"said": "Go back to the day that Belzoni asked for permission. We gave you Belzoni and the deputy, because that's how Belzoni tells it.",
+"src_ids": [
+"N16",
+"N73"
+],
+"t0": 802.9066666666655,
+"a": 802.9066666666655,
+"b": 810.0892499999989,
+"caps": [
+[
+802.907,
+804.739,
+"Go back to the day that Belzoni"
+],
+[
+804.739,
+806.177,
+"asked for permission."
+],
+[
+806.177,
+808.019,
+"We gave you Belzoni and the deputy,"
+],
+[
+808.019,
+810.329,
+"because that's how Belzoni tells it."
+]
+],
+"t1": 810.4892499999988
+},
+{
+"gap": 0.4,
+"text": "But Salt's interpreter says that it all went through him.",
+"said": "But Salt's interpreter says that it all went through *him*.",
+"src_ids": [
+"A1",
+"A17"
+],
+"t0": 810.4892499999988,
+"a": 810.4892499999988,
+"b": 813.5482916666655,
+"caps": [
+[
+810.489,
+812.051,
+"But Salt's interpreter says"
+],
+[
+812.051,
+813.788,
+"that it all went through him."
+]
+],
+"t1": 813.9482916666655
+},
+{
+"rate": "1.06",
+"gap": 0.4,
+"text": "Belzoni talks to him, and he talks to the deputy.",
+"said": "Belzoni talks to him, and he talks to the deputy.",
+"src_ids": [
+"A1"
+],
+"t0": 813.9482916666655,
+"a": 813.9482916666655,
+"b": 816.7687916666655,
+"caps": [
+[
+813.948,
+815.355,
+"Belzoni talks to him,"
+],
+[
+815.355,
+817.009,
+"and he talks to the deputy."
+]
+],
+"t1": 817.1687916666655
+},
+{
+"gap": 0.4,
+"text": "Tell him, says Belzoni, that I'm one of the consul's \"most intimate friends.\"",
+"said": "Tell him, says Belzoni, that I'm one of the consul's \"most intimate *friends*.\"",
+"src_ids": [
+"A19"
+],
+"t0": 817.1687916666655,
+"a": 817.1687916666655,
+"b": 821.6029999999988,
+"caps": [
+[
+817.169,
+819.188,
+"Tell him, says Belzoni, that I'm one"
+],
+[
+819.188,
+821.843,
+"of the consul's \"most intimate friends.\""
+]
+],
+"t1": 822.0029999999988
+},
+{
+"gap": 0.9,
+"text": "And the interpreter tells the deputy that they're the consul's \"two servants.\"",
+"said": "And the interpreter tells the deputy that they're the consul's \"two *servants*.\"",
+"src_ids": [
+"A18"
+],
+"t0": 822.0029999999988,
+"a": 822.0029999999988,
+"b": 826.3292083333321,
+"caps": [
+[
+822.003,
+823.966,
+"And the interpreter tells the deputy"
+],
+[
+823.966,
+826.579,
+"that they're the consul's \"two servants.\""
+]
+],
+"t1": 827.229208333332
+},
+{
+"gap": 0.6,
+"text": "He doesn't say if Belzoni ever found out.",
+"said": "He doesn't say if Belzoni ever found out.",
+"src_ids": [
+"A18"
+],
+"t0": 827.229208333332,
+"a": 827.229208333332,
+"b": 829.6407083333321,
+"caps": [
+[
+827.229,
+829.891,
+"He doesn't say if Belzoni ever found out."
+]
+],
+"t1": 830.2407083333321
+},
+{
+"tone": "close",
+"gap": 0.4,
+"text": "The interpreter's called Athanasi.",
+"said": "The interpreter's called *Athanasi*.",
+"src_ids": [
+"A17"
+],
+"t0": 830.2407083333321,
+"a": 830.2407083333321,
+"b": 832.7162083333321,
+"caps": [
+[
+830.241,
+832.956,
+"The interpreter's called Athanasi."
+]
+],
+"t1": 833.1162083333321
+},
+{
+"rate": "1.08",
+"gap": 0.4,
+"text": "You've heard from him already. He's the one who said \"on account of his bulk.\"",
+"said": "You've heard from him already. He's the one who said \"on account of his bulk.\"",
+"src_ids": [
+"A8"
+],
+"t0": 833.1162083333321,
+"a": 833.1162083333321,
+"b": 837.0409583333321,
+"caps": [
+[
+833.116,
+834.716,
+"You've heard from him already."
+],
+[
+834.716,
+835.696,
+"He's the one who said"
+],
+[
+835.696,
+837.281,
+"\"on account of his bulk.\""
+]
+],
+"t1": 837.4409583333321
+},
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "You won't find his name in Belzoni's book, but he's got a book of his own.",
+"said": "You won't find his name in Belzoni's book, but he's got a book of his own.",
+"src_ids": [
+"N73",
+"A17",
+"A23"
+],
+"t0": 837.4409583333321,
+"a": 837.4409583333321,
+"b": 841.3438333333321,
+"caps": [
+[
+837.441,
+839.812,
+"You won't find his name in Belzoni's book,"
+],
+[
+839.812,
+841.584,
+"but he's got a book of his own."
+]
+],
+"t1": 841.7438333333321
+},
+{
+"tone": "close",
+"gap": 0.8,
+"text": "It comes out eighteen years after the door. By then, Belzoni's long dead, of a sickness in West Africa, and he can't answer.",
+"said": "It comes out eighteen years after the door. By then, Belzoni's long dead, of a sickness in West Africa, and he can't *answer*.",
+"src_ids": [
+"A11",
+"A23",
+"M4",
+"M6"
+],
+"t0": 841.7438333333321,
+"a": 841.7438333333321,
+"b": 850.0867916666654,
+"caps": [
+[
+841.744,
+844.614,
+"It comes out eighteen years after the door."
+],
+[
+844.614,
+847.795,
+"By then, Belzoni's long dead, of a sickness"
+],
+[
+847.795,
+850.337,
+"in West Africa, and he can't answer."
+]
+],
+"t1": 850.8867916666653
+},
+{
+"tone": "urgent",
+"gap": 0.4,
+"text": "At noon, on the day of the door, Athanasi says, Belzoni was in Cairo. He'd gone off for six days.",
+"said": "At noon, on the day of the door, Athanasi says, Belzoni was in *Cairo*. He'd gone off for six days.",
+"src_ids": [
+"A5"
+],
+"t0": 850.8867916666653,
+"a": 850.8867916666653,
+"b": 857.1823333333319,
+"caps": [
+[
+850.887,
+852.849,
+"At noon, on the day of the door,"
+],
+[
+852.849,
+855.599,
+"Athanasi says, Belzoni was in Cairo."
+],
+[
+855.599,
+857.422,
+"He'd gone off for six days."
+]
+],
+"t1": 857.5823333333319
+},
+{
+"rate": "1.08",
+"gap": 0.4,
+"text": "Athanasi says that he was the second man under that slab. He took his own clothes off, and scraped through, and told Belzoni about the Arabic on the wall.",
+"said": "Athanasi says that he was the second man under that slab. He took his own clothes off, and scraped through, and told Belzoni about the Arabic on the wall.",
+"src_ids": [
+"A8",
+"A9",
+"A14"
+],
+"t0": 857.5823333333319,
+"a": 857.5823333333319,
+"b": 865.7487499999986,
+"caps": [
+[
+857.582,
+859.587,
+"Athanasi says that he was the second"
+],
+[
+859.587,
+860.914,
+"man under that slab."
+],
+[
+860.914,
+862.352,
+"He took his own clothes off,"
+],
+[
+862.352,
+863.768,
+"and scraped through, and told"
+],
+[
+863.768,
+865.989,
+"Belzoni about the Arabic on the wall."
+]
+],
+"t1": 866.1487499999986
+},
+{
+"gap": 1.0,
+"text": "Which makes Belzoni third.",
+"said": "Which makes Belzoni *third*.",
+"src_ids": [
+"A9",
+"A10"
+],
+"t0": 866.1487499999986,
+"a": 866.1487499999986,
+"b": 867.9486666666653,
+"caps": [
+[
+866.149,
+868.199,
+"Which makes Belzoni third."
+]
+],
+"t1": 868.9486666666653
+},
+{
+"tone": "close",
+"gap": 0.6,
+"text": "And Belzoni's own book does have him in Cairo, in the middle of the dig, a few days before the door.",
+"said": "And Belzoni's own book does have him in *Cairo*, in the middle of the dig, a few days before the door.",
+"src_ids": [
+"N71"
+],
+"t0": 868.9486666666653,
+"a": 868.9486666666653,
+"b": 875.0732916666653,
+"caps": [
+[
+868.949,
+871.181,
+"And Belzoni's own book does have him"
+],
+[
+871.181,
+873.527,
+"in Cairo, in the middle of the dig,"
+],
+[
+873.527,
+875.323,
+"a few days before the door."
+]
+],
+"t1": 875.6732916666654
+},
+{
+"rate": "1.06",
+"gap": 0.4,
+"text": "What Athanasi never forgave is the credit. Belzoni was only \"the servant of Mr. Salt,\" he writes, and he wants it back for Salt.",
+"said": "What Athanasi never forgave is the credit. Belzoni was only \"the servant of Mr. Salt,\" he writes, and he wants it back for Salt.",
+"src_ids": [
+"A12",
+"A22"
+],
+"t0": 875.6732916666654,
+"a": 875.6732916666654,
+"b": 883.7785416666653,
+"caps": [
+[
+875.673,
+878.727,
+"What Athanasi never forgave is the credit."
+],
+[
+878.727,
+881.664,
+"Belzoni was only \"the servant of Mr. Salt,\""
+],
+[
+881.664,
+884.019,
+"he writes, and he wants it back for Salt."
+]
+],
+"t1": 884.1785416666653
+},
+{
+"gap": 0.6,
+"text": "But Salt himself had given it to Belzoni.",
+"said": "But Salt himself had given it to *Belzoni*.",
+"src_ids": [
+"Q13",
+"S6"
+],
+"t0": 884.1785416666653,
+"a": 884.1785416666653,
+"b": 886.6270833333319,
+"caps": [
+[
+884.179,
+886.877,
+"But Salt himself had given it to Belzoni."
+]
+],
+"t1": 887.227083333332
+},
+{
+"rate": "1.06",
+"gap": 0.4,
+"text": "And then there are the clothes. Athanasi tells nearly the same story about another place, a king's tomb, the autumn before. The way in's too small, so he undresses, and goes in first, with a workman. Belzoni says that he went in there himself.",
+"said": "And then there are the clothes. Athanasi tells nearly the same story about another place, a king's tomb, the autumn before. The way in's too small, so he undresses, and goes in first, with a workman. Belzoni says that he went in there *himself*.",
+"src_ids": [
+"A21",
+"N102"
+],
+"t0": 887.227083333332,
+"a": 887.227083333332,
+"b": 901.1121249999986,
+"caps": [
+[
+887.227,
+889.232,
+"And then there are the clothes."
+],
+[
+889.232,
+891.038,
+"Athanasi tells nearly the same"
+],
+[
+891.038,
+892.375,
+"story about another place,"
+],
+[
+892.375,
+894.625,
+"a king's tomb, the autumn before."
+],
+[
+894.625,
+896.7,
+"The way in's too small, so he undresses,"
+],
+[
+896.7,
+898.65,
+"and goes in first, with a workman."
+],
+[
+898.65,
+901.352,
+"Belzoni says that he went in there himself."
+]
+],
+"t1": 901.5121249999986
+},
+{
+"gap": 0.9,
+"text": "So either Belzoni leaves out the smaller man every time, or Athanasi's got one story, and he tells it twice.",
+"said": "So either Belzoni leaves out the smaller man every time, | or Athanasi's got one story, and he tells it *twice*.",
+"src_ids": [
+"A21",
+"N102"
+],
+"t0": 901.5121249999986,
+"a": 901.5121249999986,
+"b": 908.7526249999986,
+"caps": [
+[
+901.512,
+904.242,
+"So either Belzoni leaves out the smaller man"
+],
+[
+904.242,
+907.434,
+"every time, or Athanasi's got one story,"
+],
+[
+907.434,
+909.003,
+"and he tells it twice."
+]
+],
+"t1": 909.6526249999986
+},
+{
+"tone": "close",
+"gap": 0.8,
+"text": "Where Belzoni was standing at noon, we can't settle.",
+"said": "Where Belzoni was standing at noon, | *we* can't settle.",
+"src_ids": [
+"A5",
+"N41"
+],
+"t0": 909.6526249999986,
+"a": 909.6526249999986,
+"b": 913.0559166666652,
+"caps": [
+[
+909.653,
+911.835,
+"Where Belzoni was standing at noon,"
+],
+[
+911.835,
+913.306,
+"we can't settle."
+]
+],
+"t1": 913.8559166666652
+},
+{
+"gap": 0.4,
+"text": "One man might have settled it. That Italian was ready to go, and then he stayed.",
+"said": "One man might have settled it. That Italian was ready to go, and then he *stayed*.",
+"src_ids": [
+"N40",
+"N76"
+],
+"t0": 913.8559166666652,
+"a": 913.8559166666652,
+"b": 918.4376249999985,
+"caps": [
+[
+913.856,
+915.685,
+"One man might have settled it."
+],
+[
+915.685,
+917.41,
+"That Italian was ready to go,"
+],
+[
+917.41,
+918.678,
+"and then he stayed."
+]
+],
+"t1": 918.8376249999985
+},
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "Four years later, Salt hears that he's gone mad, and \"destroyed all his papers.\"",
+"said": "Four years later, Salt hears that he's gone mad, and \"destroyed all his *papers*.\"",
+"src_ids": [
+"S13"
+],
+"t0": 918.8376249999985,
+"a": 918.8376249999985,
+"b": 923.5439166666652,
+"caps": [
+[
+918.838,
+920.893,
+"Four years later, Salt hears that he's"
+],
+[
+920.893,
+923.784,
+"gone mad, and \"destroyed all his papers.\""
+]
+],
+"t1": 923.9439166666651
+},
+{
+"tone": "close",
+"gap": 1.0,
+"text": "\"No great loss to the world,\" says Salt.",
+"said": "\"No great loss to the world,\" says Salt.",
+"src_ids": [
+"S13"
+],
+"t0": 923.9439166666651,
+"a": 923.9439166666651,
+"b": 926.4510416666651,
+"caps": [
+[
+923.944,
+926.701,
+"\"No great loss to the world,\" says Salt."
+]
+],
+"t1": 927.4510416666651
+},
+{
+"gap": 0.7,
+"text": "Which leaves Athanasi. On who had the candle, he's our only witness.",
+"said": "Which leaves Athanasi. On who had the candle, he's our only *witness*.",
+"src_ids": [
+"A6",
+"N49",
+"N73"
+],
+"t0": 927.4510416666651,
+"a": 927.4510416666651,
+"b": 931.5061666666651,
+"caps": [
+[
+927.451,
+929.059,
+"Which leaves Athanasi."
+],
+[
+929.059,
+930.222,
+"On who had the candle,"
+],
+[
+930.222,
+931.756,
+"he's our only witness."
+]
+],
+"t1": 932.2061666666651
+}
+],
+"t0": 796.0942916666654,
+"t1": 932.2061666666651
+},
+{
+"set": "scene18",
+"chapter": "The candle",
+"lines": [
+{
+"tone": "close",
+"gap": 1.0,
+"text": "So who's holding that candle?",
+"said": "So who's holding that candle?",
+"src_ids": [],
+"t0": 932.2061666666651,
+"a": 932.4261666666652,
+"b": 934.2124583333318,
+"caps": [
+[
+932.426,
+934.462,
+"So who's holding that candle?"
+]
+],
+"t1": 935.2124583333318
+},
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "The two books can't agree on who went in second. But they agree about who was first.",
+"said": "The two books can't agree on who went in second. But they agree about who was first.",
+"src_ids": [
+"N49",
+"N76",
+"A6",
+"A9"
+],
+"t0": 935.2124583333318,
+"a": 935.2124583333318,
+"b": 939.6865416666651,
+"caps": [
+[
+935.212,
+936.604,
+"The two books can't agree"
+],
+[
+936.604,
+937.821,
+"on who went in second."
+],
+[
+937.821,
+939.927,
+"But they agree about who was first."
+]
+],
+"t1": 940.0865416666651
+},
+{
+"gap": 0.4,
+"text": "It was one of the men on sixpence a day.",
+"said": "It was one of the men on *sixpence* a day.",
+"src_ids": [
+"N21",
+"N49",
+"A6"
+],
+"t0": 940.0865416666651,
+"a": 940.0865416666651,
+"b": 942.5177916666651,
+"caps": [
+[
+940.087,
+942.758,
+"It was one of the men on sixpence a day."
+]
+],
+"t1": 942.917791666665
+},
+{
+"tone": "close",
+"gap": 0.4,
+"text": "In Belzoni's book, he gets a candle, and one sentence.",
+"said": "In Belzoni's book, he gets a candle, and one sentence.",
+"src_ids": [
+"N49"
+],
+"t0": 942.917791666665,
+"a": 942.917791666665,
+"b": 946.4602499999984,
+"caps": [
+[
+942.918,
+944.22,
+"In Belzoni's book,"
+],
+[
+944.22,
+946.7,
+"he gets a candle, and one sentence."
+]
+],
+"t1": 946.8602499999984
+},
+{
+"gap": 0.6,
+"end": "up",
+"text": "In the other one, Athanasi tells you who was third, and who was second, and who was first.",
+"said": "In the other one, Athanasi tells you who was third, and who was second, and who was *first*.",
+"src_ids": [
+"A6",
+"A9"
+],
+"t0": 946.8602499999984,
+"a": 946.8602499999984,
+"b": 951.990291666665,
+"caps": [
+[
+946.86,
+947.953,
+"In the other one,"
+],
+[
+947.953,
+949.952,
+"Athanasi tells you who was third,"
+],
+[
+949.952,
+952.24,
+"and who was second, and who was first."
+]
+],
+"t1": 952.590291666665
+},
+{
+"text": "",
+"hold": 1.5,
+"cam": "hold",
+"t0": 952.590291666665,
+"a": 952.590291666665,
+"b": 954.090291666665,
+"t1": 954.090291666665
+},
+{
+"tone": "heavy",
+"gap": 0.9,
+"text": "He calls him Argian.",
+"said": "He calls him *Argian*.",
+"src_ids": [
+"A6"
+],
+"t0": 954.090291666665,
+"a": 954.090291666665,
+"b": 955.9149999999984,
+"caps": [
+[
+954.09,
+956.165,
+"He calls him Argian."
+]
+],
+"t1": 956.8149999999983
+},
+{
+"gap": 0.4,
+"text": "\"A man of gigantic height,\" he says, \"but as thin as a stock-fish.\" That's a dried fish.",
+"said": "\"A man of gigantic height,\" he says, \"but as thin as a stock-fish.\" That's a dried fish.",
+"src_ids": [
+"A6"
+],
+"t0": 956.8149999999983,
+"a": 956.8149999999983,
+"b": 962.3767499999983,
+"caps": [
+[
+956.815,
+958.96,
+"\"A man of gigantic height,\" he says,"
+],
+[
+958.96,
+961.037,
+"\"but as thin as a stock-fish.\""
+],
+[
+961.037,
+962.617,
+"That's a dried fish."
+]
+],
+"t1": 962.7767499999983
+},
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "In that book, what he talks about when he comes out is all the rooms.",
+"said": "In that book, what he talks about when he comes out is all the *rooms*.",
+"src_ids": [
+"A7"
+],
+"t0": 962.7767499999983,
+"a": 962.7767499999983,
+"b": 966.339291666665,
+"caps": [
+[
+962.777,
+964.367,
+"In that book, what he talks about"
+],
+[
+964.367,
+966.579,
+"when he comes out is all the rooms."
+]
+],
+"t1": 966.7392916666649
+},
+{
+"text": "",
+"hold": 1.5,
+"cam": "hold",
+"t0": 966.7392916666649,
+"a": 966.7392916666649,
+"b": 968.2392916666649,
+"t1": 968.2392916666649
+},
+{
+"tone": "close",
+"gap": 0.8,
+"text": "One book's got the candle, and the other one's got the name.",
+"said": "One book's got the candle, and the other one's got the name.",
+"src_ids": [
+"N49",
+"A6"
+],
+"t0": 968.2392916666649,
+"a": 968.2392916666649,
+"b": 971.4994999999983,
+"caps": [
+[
+968.239,
+969.872,
+"One book's got the candle,"
+],
+[
+969.872,
+971.749,
+"and the other one's got the name."
+]
+],
+"t1": 972.2994999999983
+},
+{
+"gap": 0.8,
+"text": "And the name, he says, is the Arabic for \"naked.\"",
+"said": "And the name, he says, is the Arabic for \"*naked*.\"",
+"src_ids": [
+"A6"
+],
+"t0": 972.2994999999983,
+"a": 972.2994999999983,
+"b": 975.2999166666649,
+"caps": [
+[
+972.299,
+973.632,
+"And the name, he says,"
+],
+[
+973.632,
+975.55,
+"is the Arabic for \"naked.\""
+]
+],
+"t1": 976.0999166666649
+},
+{
+"tone": "close",
+"end": "down",
+"gap": 0.4,
+"text": "Whether it's what his mother called him, or only what the other men did, nobody wrote down.",
+"said": "Whether it's what his mother called him, or only what the other men did, nobody | wrote *down*.",
+"src_ids": [
+"A6"
+],
+"t0": 976.0999166666649,
+"a": 976.0999166666649,
+"b": 981.5422499999981,
+"caps": [
+[
+976.1,
+978.202,
+"Whether it's what his mother called him,"
+],
+[
+978.202,
+980.135,
+"or only what the other men did,"
+],
+[
+980.135,
+981.782,
+"nobody wrote down."
+]
+],
+"t1": 981.9422499999981
+}
+],
+"t0": 932.2061666666651,
+"t1": 981.9422499999981
+}
+]
+}
