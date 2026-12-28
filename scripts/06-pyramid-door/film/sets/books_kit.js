@@ -6,7 +6,7 @@ import {cloth,candle,flame,handFrame} from "/film/folk1818.js";
 import {skinHand,pinch,POSE,blendPose} from "/film/fingers.js";
 export {candle,flame,skinHand,pinch,POSE,blendPose,cloth,ell,cone,box,half,tube,curve,field,skinOf,lin,mix,flesh};
 export const sm=(a,b,t)=>{const u=clamp((t-a)/(b-a));return u*u*(3-2*u);},eo=(a,b,t)=>1-(1-clamp((t-a)/(b-a)))**3,ei=(a,b,t)=>clamp((t-a)/(b-a))**2;
-export const place=handFrame;
+export const place=handFrame,camera=cam;
 export const lp=(a,b,k)=>a.map((v,i)=>lerp(v,b[i],k));
 export const cnv=(w,h)=>{const c=document.createElement("canvas");c.width=w;c.height=h;return[c,c.getContext("2d")];};
 export const tex=(c,o={})=>{const t=new THREE.CanvasTexture(c);if(o.lin!==1)t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=o.an||8;if(o.rep){t.wrapS=t.wrapT=o.mir?THREE.MirroredRepeatWrapping:THREE.RepeatWrapping;t.repeat.set(...o.rep);}return t;};
@@ -25,7 +25,7 @@ export function table(D,o={}){const w=o.w||2.4,h=o.h||1.6,t=woodMap(o.kind);cons
  if(o.edge){const e=mesh(D,new THREE.BoxGeometry(w,.035,.02),m,o.x||0,-.0175,(o.z||0)+h/2+.0);e.castShadow=false;}return q;}
 export function world(env,o={}){const D=new THREE.Scene();D.environment=env;D.environmentIntensity=o.env??.05;D.background=new THREE.Color(o.bg||"#040302");if(o.table!==0)table(D,o.tb||{});return D;}
 // one light, one shadow: a candle that stands out of the picture, or in it
-export function lamp(D,p,to,I,o={}){const l=new THREE.SpotLight(o.c||"#FFD3A4",I,o.d||5,o.a||1.05,o.pen??1,o.decay??1.7);l.position.set(...p);l.target.position.set(...to);if(o.shadow!==0){l.castShadow=true;l.shadow.mapSize.set(o.map||2048,o.map||2048);l.shadow.bias=o.bias??-.00025;l.shadow.normalBias=o.nb??.0012;l.shadow.radius=o.soft??5;l.shadow.camera.near=.04;l.shadow.camera.far=o.d||5;}D.add(l,l.target);l.I=I;return l;}
+export function lamp(D,p,to,I,o={}){const l=new THREE.SpotLight(o.c||"#FFD3A4",I,o.d||5,o.a||1.05,o.pen??1,o.decay??1.7);l.position.set(...p);l.target.position.set(...to);if(o.shadow!==0){l.castShadow=true;l.shadow.mapSize.set(o.map||2048,o.map||2048);l.shadow.bias=o.bias??-.0005;l.shadow.normalBias=o.nb??.0035;l.shadow.radius=o.soft??5;l.shadow.camera.near=.04;l.shadow.camera.far=o.d||5;}D.add(l,l.target);l.I=I;return l;}
 export function fill(D,sky="#5A6E8C",gr="#3A2A1C",k=.06){const h=new THREE.HemisphereLight(sky,gr,k);D.add(h);return h;}
 // ---- paper
 let FB=null;const fibre=()=>{if(FB)return FB;const N=512,[c,x]=cnv(N,N),R=rng(77);x.fillStyle="#808080";x.fillRect(0,0,N,N);for(let i=0;i<5200;i++){const X=R()*N,Y=R()*N,a=R()*6.3,l=4+R()*22,v=R()<.5?255:0;x.strokeStyle=`rgba(${v},${v},${v},${.03+.07*R()})`;x.lineWidth=.6+1.6*R();for(const dx of[-N,0,N])for(const dy of[-N,0,N]){if(X+dx<-30||X+dx>N+30||Y+dy<-30||Y+dy>N+30)continue;x.beginPath();x.moveTo(X+dx,Y+dy);x.quadraticCurveTo(X+dx+Math.cos(a)*l*.5+3,Y+dy+Math.sin(a)*l*.5,X+dx+Math.cos(a)*l,Y+dy+Math.sin(a)*l);x.stroke();}}return FB=c;};

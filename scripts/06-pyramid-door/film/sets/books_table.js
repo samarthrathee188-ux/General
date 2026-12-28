@@ -20,7 +20,7 @@ const bigBook=(D,o={})=>{const b=K.tome(D,{w:.24,h:.30,T:.018,cover:"#5A3A26",L:
 const oldLight=(D,p,to,I,o)=>K.lamp(D,p,to,I,{a:1.0,...o});
 const front=()=>K.boardTex(.244,.308,[["G. BELZONI",31,128,.05],["1820",30,186,.10]],{c:"#7A5034",seed:6,gold:"#F0CC82"});
 // "you": a bare right hand, with its forearm
-export const YOU={skin:"#B8886A",palm:"#CF9F84",crease:"#5A3222",tip:"#AE6E58",cell:.0017,wrist:.05};
+export const YOU={skin:"#C09C82",palm:"#D2AE98",crease:"#5E3A2A",tip:"#B07C66",cell:.0017,wrist:.05};
 const fore=(o={})=>[{k:.022,s:[(()=>{const c=K.cone([0,-.045,0],[0,-.34,.012],.0262,.046,{k:.02,sq:[0,0,1,.82]});c.bn="palm";return c;})()]}];
 export const bareHand=(D,p,s=1,o={})=>K.skinHand(D,p,s,{...YOU,cut:fore(),...o});
 // ------------------------------------------------------------------ 109 and 110: one picture
