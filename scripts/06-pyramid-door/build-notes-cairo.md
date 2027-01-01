@@ -34,7 +34,7 @@ Draw: `shots.py $VOICE $DATA 3`, then `render.js $DATA out --stills 9.3,10.9 --r
 | 123 | good | the hole in the sun, slippers, We |
 | 15 | good | a king's head on a sledge goes from the high bank down two beams on to a boat, eight men hold it back with ropes, BRITISH MUSEUM turns to us, the boat sinks, the ropes go slack. Held back and not pulled: so the men can stand on the land it leaves. The board is 1.2 m wide, or it cannot be read |
 | 22 | good | 20,000 pounds with a bar of 900 pixels, LESS THAN 200 with one of 9; the other hand turns the flat purse over, a thread falls. The purse is dark while it hangs |
-| 24 | good | Salt between the reeds with his watch, then the camera finds six men at a pale coffin |
+| 24 | good | Salt between the reeds with his watch, then the camera finds six men at a pale coffin with a rounded lid, half sunk in the sand. Three of the six stand behind it and are seen to the chest only |
 | 25 | good | his hat goes along four men and then up into an empty sky beside the mast |
 | 26 | good | opened, shut, words, turned over: empty, tapped on his thumb |
 | 32 | good | the big hand lays a worn coin in a cracked palm; then his own palm with the sixpence beside it. He comes in from the right, so the camera slides right, not left |
