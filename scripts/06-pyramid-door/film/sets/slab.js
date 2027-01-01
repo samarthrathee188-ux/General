@@ -10,7 +10,8 @@ import {BZ as BZ0,belzoni} from "/film/people.js";
 import {WM,workman,gripBar,lookAt,crawl,mixPose} from "/film/crew.js";
 import {gap6,motes,grit,puff,ironBar} from "/film/levering.js";
 import {AT,athanasi} from "/film/athan.js";
-import {cloth} from "/film/folk1818.js";
+import {cloth,hand,headFrame} from "/film/folk1818.js";
+import {liveHead} from "/film/live.js";
 import {ell,cone} from "/film/clay.js";
 export const gapAt=gap6;
 const BZ={...BZ0,n2h:[0,.182,.052]}; // he lifts his head as high as his neck allows
@@ -34,19 +35,29 @@ const ZS=[1.50,1.80,2.2,2.65,3.15,3.7,4.4,5.2,6.0,6.8,7.6,8.4],walk=crawl(DRAG.m
 const cand=track([[30.05,[-.12,.10,-1.95]],[30.50,[-.06,.085,-1.55]],[31.10,[.25,.03,-.72]],[31.30,[.29,.002,-.66]],[AWAY,[.29,.002,-.66]],[AWAY+.36,[.20,.045,-.95]],[AWAY+.80,[.03,.04,-1.55]],...DRAG.slice(1).map((d,i)=>[d+.40,[-.04,.040,-ZS[i+1]-.42]])]);
 const swayAt=t=>{let s=0,h=0;DRAG.forEach((d,i)=>{const u=t-d;if(u<0||u>.75)return;const k=Math.sin(PI*Math.min(1,u/.55))*Math.exp(-u*1.4);s+=(i%2?-1:1)*k;h+=k;});return[s,h];};
 const manAt=t=>{const k=io(turn(t)),p=mixPose(SIT,walk(t),k),c=cand(t),h=[c[0],c[1]+.052,c[2]];p.rot[0]=lerp(SIT.rot[0],-PI,k);if(k<1&&k>0)p.pel[1]+=.05*Math.sin(PI*k);p.eL=[lerp(1,-.8,k),lerp(-.55,.3,k),lerp(.1,.6,k)];return gripBar(MB,p,{L:[h,[0,-1,0]]},.98*MK/.95,.0135);};
+// ---- repair 1, shot 7: until the light comes we are on the other side of the stone, low and close. His head and his hand are through; the shoulders come up against the back edge of the stone and stop. He tries again, turned on the other shoulder, and it is the same
+const CUT=30.56,shove=track([[28.4,.155],[IN,.150],[IN+.24,.050],[IN+.40,.040],[STOP,0,"hit"],[STOP+.14,.002],[29.86,.052],[29.98,.054],[30.22,0,"hit"],[30.7,.002]]),twist=track([[28.4,.03],[IN,.03],[STOP,-.02,"hit"],[29.90,-.13],[30.02,-.13],[30.22,-.085],[30.7,-.080]]);
+function jam(D){const G_=group(D),B=group(G_),sq=[0,1,0,.80],K={pel:[.0,.20,1.45],che:[-.08,.235,.72],nk:[-.11,.235,.24],sR:[.19,.275,.335],sL:[-.39,.275,.35],eR:[.29,.105,.04],wR:[.165,.050,-.215],eL:[-.47,.11,.62],wL:[-.40,.05,.86]};
+ cloth(B,[{k:.02,s:[cone(K.pel,K.che,.205,.225,{k:.05,sq}),cone(K.che,K.nk,.215,.10,{k:.06,sq:[0,1,0,.85]}),cone(K.sL,K.sR,.118,.118,{k:.07}),cone(K.sR,K.eR,.112,.078,{k:.045}),cone(K.eR,K.wR,.078,.058,{k:.03}),cone(K.sL,K.eL,.110,.074,{k:.045}),cone(K.eL,K.wL,.074,.058,{k:.03})]},{k:.010,op:-1,s:[cone([.205,.056,-.15],[.13,.045,-.245],.043,.043)]}],{c:"#26344F",dark:"#05060A",dust:"#9A917F",dustK:.62,cell:.0062,folds:[{a:K.sR,b:K.eR,R:.15,n:30,amp:.012,ph:1},{a:[.27,.11,-.02],b:[.20,.07,-.16],R:.12,n:30,amp:.012,x:1,ph:3},{a:K.sL,b:K.sR,R:.17,n:26,amp:.013,ph:2},{a:K.sL,b:K.eL,R:.15,n:30,amp:.010,ph:8}]});
+ const hb=hand(B,blendPose(POSE.flat,POSE.rest,.30),1,{skin:"#C08A66",palm:"#D9A98A",scale:1.13,dirt:"#8F846F",dirtK:.40,cell:.0019,wrist:.10});handFrame(hb,[.165,.036,-.21],[-.30,-.04,-.95],[.04,1,-.05]);
+ cloth(B,[{k:.004,s:[cone([.19,.050,-.185],[.158,.043,-.228],.044,.041,{k:.01})]},{k:.003,op:-1,s:[cone([.205,.052,-.165],[.135,.040,-.25],.036,.036)]}],{c:"#C9BEA6",dark:"#3A2E22",cell:.0035});
+ const HD=liveHead(B,"belzoni",{lid:.60,tilt:.25},{talk:0,beard:{n:8200},tache:{},turban:{w:.150,h:.145,n:9,color:"#C6BAA2",dust:"#8F846F"},scale:1.10,cell:.0019,dust:"#A89C88",dustK:.30});
+ return{G:G_,pose(t){const d=shove(t),w=twist(t),e=clamp((t-28.7)/.3)*(1-.55*clamp((t-30.28)/.25))*(t>STOP&&t<29.9?.6:1),q=t>STOP&&t<29.8?.006*Math.exp(-(t-STOP)*9)*Math.sin((t-STOP)*40):0;B.position.set(-.030*(w/.13),0,d+q);B.rotation.z=w;
+  headFrame(HD,[-.10,.205,-.035+q],[.34,-.02-.10*(1-e),-.90],[-.44,.85,-.02]);HD.set({lid:lerp(.62,.34,e),yaw:.10,pitch:.10,browL:.8-.7*e,browR:.8-.7*e});}};}
 const DBG=new URLSearchParams(location.search).get("dbg");
-export async function make(env,b){const cm=b.lines[0].cam;if(cm==="empty"||cm==="waits")return empty(env,b);if(cm==="passby")return passby(env,b);if(cm==="through")return through(env,b);const D=new THREE.Scene();D.environment=env;D.environmentIntensity=.035;D.background=new THREE.Color("#040405");const t0=performance.now();
+export async function make(env,b){const cm=b.lines[0].cam;if(cm==="empty"||cm==="waits")return empty(env,b);if(cm==="passby")return passby(env,b);if(cm==="through")return through(env,b);const first_=b.t0<300;const D=new THREE.Scene();D.environment=env;D.environmentIntensity=.035;D.background=new THREE.Color("#040405");const t0=performance.now();
  passage(D,{right:.30,rr:.55});const SL=group(D);slab(SL,0);SL.position.y=G;chock(D,-.50,.06,G,3);chock(D,.50,-.02,G,8);chock(D,.485,.11,G*.55,5);
  // beyond the stone: the candle
  const c=group(D);candle(c,{h:.165,r:.0135,seed:6,fh:.044,k:3.0});const cl=new THREE.PointLight("#FFCE9A",2,9,1.5);cl.castShadow=true;cl.shadow.mapSize.set(1024,1024);cl.shadow.bias=-.0006;cl.shadow.normalBias=.004;cl.shadow.radius=4;cl.shadow.camera.near=.03;cl.shadow.camera.far=7;cl.position.set(-.012,.206,.045);c.add(cl);
  const hit=[floor(0),p=>block([0,G+.6,0],[.8,.6,T/2])(p)];
- const P0=solve(BZ,poseAt(BREATH)),B=belzoni(D,P0,{hit,coat:{sheen:.35,sheenC:"#7A8296",mat:clothMat({sheen:.35})},dust:.34,head:{cell:.0030,beard:{n:4200},turban:{w:.150,h:.145,n:9,color:"#C6BAA2",dust:"#8F846F",cell:.0030}},hand:{cell:.0021,wrist:.022},loose:(x,y,z)=>.75*clamp((y-.20)/.12)*clamp((z-.45)/.3)});
+ const P0=solve(BZ,poseAt(BREATH)),GB=group(D),B=belzoni(GB,P0,{hit,coat:{sheen:.35,sheenC:"#7A8296",mat:clothMat({sheen:.35})},dust:.34,head:{cell:.0030,beard:{n:4200},turban:{w:.150,h:.145,n:9,color:"#C6BAA2",dust:"#8F846F",cell:.0030}},hand:{cell:.0021,wrist:.022},loose:(x,y,z)=>.75*clamp((y-.20)/.12)*clamp((z-.45)/.3)});
  const m0=manAt(BREATH+.9),MAN=workman(D,solve(MB,m0),{hit:[floor(0)],cell:.0085,skin:"#5A3B2A",c:"#5C5444",cap:"cap",hc:.0021,foot:.0040,hcell:.005,head:0,thick:.90,girth:.88});
  // only the hand that holds the candle throws a shadow: his knees would put the light out and on again at every step
  MAN.K.forEach(k=>{MAN[k].castShadow=false;});MAN.hR.m.castShadow=false;
  // his own lamp, held behind us on the left by somebody: it shows his back, his turban and the stone
  const lamp=new THREE.PointLight("#FFD3A4",3.1,4.5,1.6);lamp.position.set(-.22,.84,2.15);lamp.castShadow=true;lamp.shadow.mapSize.set(1024,1024);lamp.shadow.bias=-.001;lamp.shadow.normalBias=.006;lamp.shadow.radius=4;lamp.shadow.autoUpdate=false;D.add(lamp);
  const bo=new THREE.PointLight("#FFC892",.10,1.2,1.4);bo.position.set(.36,.30,.60);D.add(bo);const day=new THREE.DirectionalLight("#9DB4CC",.16);day.position.set(.15,.75,3);D.add(day);
+ const J=first_?jam(D):null,key=new THREE.PointLight("#FFCE9A",0,4,1.5);key.position.set(.46,.20,-.74);key.castShadow=true;key.shadow.mapSize.set(1024,1024);key.shadow.bias=-.0008;key.shadow.normalBias=.005;key.shadow.radius=5;key.shadow.camera.near=.05;key.shadow.camera.far=6;D.add(key);
  const gr=grit(D,()=>G,[[STOP,150,-.30,.20]]),pf=puff(D,()=>G,[[STOP,160,-.28,.20]],{k:.010,size:24}),mo=motes(D,120,[0,.19,.1],[.5,.17,.75],{size:.0015,a:.45,v:[0,0,.02]});
  console.warn("gap built",(performance.now()-t0).toFixed(0),"ms; he has",B.cells(),"points");let still=0;if(DBG){D.environmentIntensity=.8;D.add(new THREE.HemisphereLight("#fff","#888",1.5));}
  return{scene:D,draw(s){const again=s.t>300,t=again?s.t-DT:s.t;
@@ -57,6 +68,8 @@ export async function make(env,b){const cm=b.lines[0].cam;if(cm==="empty"||cm===
   const fl=1+.05*Math.sin(9*t)+.03*Math.sin(23*t);lamp.intensity=3.1*(1+.02*Math.sin(5.3*t));lamp.shadow.needsUpdate=t<BREATH||still<2;if(t>=BREATH)still++;else still=0;
   const on_=!again&&t>30.05&&t<40.62;c.visible=on_;MAN.show(on_);const sw=swayAt(t),cp=cand(t);c.position.set(cp[0]+.02*sw[0]*io(turn(t)),cp[1],cp[2]);c.rotation.z=-.08*sw[0]*io(turn(t));if(on_){const p=manAt(t),Q=solve(MB,p);MAN.pose(Q,Q,{L:POSE.grip,R:FL});}
   bo.intensity=lerp(.42,.10,clamp((t-30.4)/.8));cl.intensity=2.0*(1+.05*Math.sin(9*t+1)+.03*Math.sin(23*t))*clamp((t-30.3)/.8)*(1-clamp((t-38.6)/1.9));
+  const fr=J&&t<CUT;GB.visible=!fr;if(J)J.G.visible=fr;key.intensity=0;day.intensity=fr?0:.16;if(fr)bo.position.set(.05,.13,-.03);else bo.position.set(.36,.30,.60);if(fr){bo.intensity=.055;J.pose(t);key.intensity=1.5*(1+.04*Math.sin(9*t)+.03*Math.sin(23*t));cl.intensity=0;c.visible=false;MAN.show(false);lamp.shadow.needsUpdate=true;
+   const f=dolly([.06,.17,-1.08],[.06,.17,-1.05],[-.05,.235,.2],[-.05,.235,.2],36,{...s,u:clamp((t-28.7)/1.9)},.001);return{focus:f-.14,ap:3,ex:1.35,grain:.03,vig:.5,bloom:.42,th:1.3,ao:.9,aoR:.08};}
   if(DBG){SL.visible=false;const f=dolly([-.35,.75,.1],[-.35,.75,.1],[.2,.25,-1.4],[.2,.25,-1.4],62,s,0);return{ex:1.2,ap:0};}
   const u=clamp((t-28.7)/12),f=dolly([.30,.50,1.76],[.30,.50,1.70],[.06,.345,0],[.06,.345,0],40,{...s,u},.002);
   return{focus:f-.25,ap:3,ex:1.6,grain:.03,vig:.45,bloom:.42,th:1.3,ao:.9,aoR:.10};}};}
