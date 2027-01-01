@@ -82,6 +82,329 @@ Everybody else at the fair, at the heap and in the sand is grown the same way fr
 
 # The giant, 0.0 to 46.2
 
+## Shot 2 | line 2 | 5.4 s | the palm, at the fair
+Set: `palm`, cam=palm (tried: `film/rough/coin-second-try.jpg`); the same camera comes back at 38, 39 and 189
+Says: "for sixpence"
+Reads: somebody lays one small silver coin, a sixpence with a king's head, in an enormous open hand, and the hand closes on it
+Hits: on "sixpence" 5.8 the silver sixpence is there, no bigger on that palm than a button; on "carry" 6.8 the fingers shut and he is hired
+Job: we must know the coin again when it comes back in Egypt
+Eye: the coin, in the middle, the brightest spot
+Size: macro, the palm is .20 m and fills two thirds of the height
+Camera: fov 24, .47 m above and .33 m in front of the palm (tried: the coin is 74 px wide of 1080 high); pushes 4 cm in, lands on "sixpence"; for the last 1.6 s it pulls 1.4 m back and up while he bends to be climbed
+Sound: a small silver tick on skin at 5.8; the crowd half as loud while the coin is there
+Light: glowing canvas from the upper left, soft and big; bounce from the wooden stage below, #8A6A48
+Air: dust, slow
+Lens: ap 10, focus on the coin; ao=.8 aoR=.02
+Still: the wrist and the arm, because the coin has to be found in half a second
+Type: LONDON, 1803 until 6.4
+
+| object | why | made of | used by | light on it | moves | words |
+|---|---|---|---|---|---|---|
+| the silver sixpence | HERO, "for sixpence" | silver, 19 mm across, 1 mm thick, metalness 1, roughness .20, with **a small bright picture of its own to mirror**: a white card above left of the camera (tried: mirroring the dark tent it turned black, and without metal it turned grey), a man's head in low relief, no letters | worn: the high spots of the head are the smoothest | canvas glow runs over it as it tips | comes from the right, **below the caption**, in a woman's fingers, touches at 5.80, tips over in .2 s and lies flat; slides 3 mm as the palm cups | metalness, clearcoat, bump mapping, contact shadows |
+| his right palm | "a very big hand"; it returns eleven times | one skin, .23 m from wrist to fingertip, #C98F6B, palm #D9A98A, roughness .5; build, subsurface scattering: done in `clay.js`, light wraps red round the shadow edge | rope-hardened pads, a white scar 14 mm long at the base of the thumb: **his mark, so that we know this hand every time** | soft from the upper left, warm red in the shadow edge | gives 5 mm under the coin; fingers close from the little one to the first, .06 s apart, 6.7 to 7.2 | subsurface scattering, bump mapping, follow-through |
+| her hand | somebody ordinary pays, and she is the ruler: half his size | one skin, .165 m, sleeve of striped cotton #8A6E78, roughness .9 | ink or fruit on one fingertip | canvas glow, from the upper left | comes in from the right at the height of his fingertips, below the caption, .5 s before the word; goes away in .6 s | depth of field, ease out |
+| the stage boards | something under the hand | pine #7A5E40, .15 m wide, roughness .8 | hobnail dents, sawdust in the joints | glow from the left, his shadow across | still, because only the coin may move | bump mapping, contact shadows |
+
+
+## Shot 4 | line 4 | 2.5 s | the fair, from the front
+Set: `fair`, cam=dark (tried: `film/rough/five-men-third-try-dark.jpg`; with the real outline over it: `five-men-third-try-with-the-real-outline.jpg`)
+Says: "calls it a pyramid"
+Reads: the audience jumps to its feet in front of the pile of men, the tent wall lights up behind them, and all of them together, men, heads and hats, are one great black pyramid
+Hits: on "pyramid" 16.0 the sun comes out behind the canvas and the crowd is on its feet: sixty people and five men become one black shape with a wide base, and there it stands
+Job: the word becomes the thing, and its outline is the outline of the real one in the next shot
+Eye: the thin man's head, x 960 y 190, then down both sides, hat by hat, like steps
+Size: wide, low, dead centre
+Camera: fov 32, .75 m high, 8 m away, looking at 1.49 m; does not move at all, so that the cut fits
+Sound: the showman's stick on a board at 14.9; benches, sixty people getting up, 15.0 to 15.8; a big laugh that starts at 16.3 and is cut off in the middle at 17.3
+Light: canvas goes from .7 to 1.0 of its colour, and the sun's disc comes up in it, in .35 s from 15.9; everything in front falls to black but for a thin edge on heads and hats
+Air: smoke lit from behind, so that the edge is soft and not cut out
+Lens: ap 1.6, focus on them; bloom .4 th 1.05
+Still: all of them hold for 1.0 s, 16.3 to 17.3, because the shape has to be read; only two hats and one foot move
+
+| object | why | made of | used by | light on it | moves | words |
+|---|---|---|---|---|---|---|
+| the pyramid of men and hats | HERO, "a pyramid" | the pile, 3.0 m high, and the crowd on its slope: point at x 960, y 190, sides 1.243 down for 1 across, as the real one is from 1,650 m; roughness .95 | the same coats as in shot 3 | sun from behind only; an edge on every hat | the shape closes from the outside inwards, 15.0 to 15.8, .05 s from head to head, and stands | silhouette, rim light, light change, forward scattering |
+| the crowd | it finishes the shape: five bodies alone are a tower | sixty heads, four rows a side; the inner ones stand (tops 1.7 m), the outer ones kneel on benches or sit; caps, top hats, bonnets, hair, ears, collars; .25 m each | they have paid sixpence too | none, black against the glow | each has a seat and a place on the slope in the code; goes up in .5 s with a small overshoot of 2 cm | procedural instancing, silhouette, anticipation, follow-through |
+| the canvas | the light that makes the joke | sailcloth #E3D3AE, seams .6 m apart, roughness 1; three soft shadows of people outside | patched, rained on | the sun itself, a soft disc 1.2 m wide behind the thin man | brightens in .35 s | light change, volumetric light, emissive bloom |
+
+**Measured on the still:** the edge of the dark shape is off the real pyramid's outline by .8 percent of the frame's width on average, 1.6 at the 90th percentile, 2.5 at worst (`film/new/tri.py`); 16 percent of the triangle is still light, mostly the two slits beside the giant's legs. The second try was off by 4.4, 9.6 and 18.1 percent.
+
+
+## Shot 7 | lines 7-9 | 11.9 s | the granite passage, the gap
+Set: `slab`, cam=gap (tried: `film/rough/gap-third-try.jpg`)
+Says: "There isn't room for him"
+Reads: a very big man lies on his front at a gap under a stone. His shoulders do not go in. Somebody with a candle is on the other side, and goes away with it
+Hits: his shoulder meets the granite on "him" 29.5 and stops dead; then the light of a candle that is not his comes up behind him, and leaves
+Job: the title, kept: too big for his own discovery, and somebody else has the light
+Eye: his shoulder on the right edge of his back at 29.5; from 30.8 the flame, right of the middle, a little low
+Size: close
+Camera: fov 40, .50 m high, 1.75 m from the slab, looking at [.06,.36,0]; pushes 6 cm in 12 s, no more (tried)
+Sound: cloth on stone, stop, one held breath from 28.7 to 30.6; nothing else until 32.1; then a second person's cloth going away under the stone, right out of hearing at 40.4
+Light: his lamp behind left, turned down to a third; from 30.6 the candle beyond the slab is the key: it comes in low through the gap and draws his ear, his jaw and his fingers
+Air: dust he has stirred floats in the slit of light, .02 m a second towards us
+Lens: ap 3, focus on the edge of the slab; ao=.9 aoR=.10; rays from the flame k .5 r .25
+Still: he does, after the stop: the biggest man in the film lies and waits
+New: 29.5 the stop; 30.6 light in the gap; 32.3 it begins to go; 34.4 half; 39.1 the plate opens and stays empty; 40.5 dark
+Type: the empty plate at 39.1 in the place of all name plates, 420 px wide, no words (a test, see tail)
+
+| object | why | made of | used by | light on it | moves | words |
+|---|---|---|---|---|---|---|
+| his shoulders and arm | HERO, "There isn't room for him" | blue-black wool coat #26344F, roughness .95, weave 1 mm, folds that run from the armpit and the elbow; the shoulder .56 m wide, the gap .36 m high | dust-grey across the back where the roof has rubbed him | black against the gap; candle edge along the sleeve and fingers | goes 9 cm in, .5 s, stops in one frame; the cloth and the turban's end run on for .2 s; one breath lifts his back 12 mm at 31.2 | weight, hit stop, follow-through, silhouette |
+| the candle beyond | "somebody else goes in first, with a candle" | beeswax #E6D3A8, 22 mm thick, roughness .5; flame core #FFE2B0, edge #FFB45E, 24 mm tall, held in a thin hand we see to the wrist | burnt down a third, wax run down one side | it is the light | comes up 30.6 to 31.4 as if carried nearer; goes away from 32.3, sways 2 cm at each knee-step, a thread at 37, gone at 40.4 | practical light, emissive bloom, light change, chiaroscuro |
+| his right hand | he reaches for it: what he cannot have | one skin, .23 m, #C98F6B, flat on the granite, roughness .5; build, subsurface scattering: in `clay.js` | the scar at the base of the thumb; nails broken by stone | candle from beyond: red light at the edges of the fingers | fingers spread 8 mm when the light starts to go, then lie down one after another | subsurface scattering, contact shadows, ambient motion |
+| the slab's lower edge | it stops him | Aswan granite #4A4744, roughness .5, no clearcoat, 3 mm flecks of pink and black (`kind` granite, not `rough`), chips 1 to 3 cm; build, bevelled edges: 4 mm | iron marks | candle from below runs along it: the brightest line in the picture after the flame | still, because it is the thing that does not give | bevelled edges, Fresnel, contact shadows |
+
+
+## Shot 63 | line 77 | 7.8 s | the granite passage, looking back at the day
+Set: `slab` cam=slope (new)
+Says: "sloping down into the pyramid"
+Reads: we go backwards down a long low stone passage; the bright door behind us shrinks to a dot; then men in the dark hand big stones from one to the next
+Hits: on "jammed" 355.7 the camera turns and there is no passage any more, only stones to the roof, with men taking them out one by one
+Job: the last daylight for four minutes, getting smaller
+Eye: the bright square; the dot; then the hands with the stone
+Size: wide
+Camera: fov 50, .6 m high, slides down backwards 14 m in 5 s; at 355.5 turns round in .5 s
+Sound: the joy of noon shuts behind us like a lid by 351; feet that slip; stone handed on, grunt by grunt
+Light: the day, a square of #EDE8DA 1.07 by 1.22 m, runs in long soft streaks down the dressed walls; later two lamps
+Air: stone dust in the light of the door
+Lens: ap 2, focus on the far door; ao=.8 aoR=.1; rays from the door k .4 r .3
+Still: the walls: nothing in them but the reflection of the door
+Type: 100 FEET along the wall at 351.7
+
+| object | why | made of | used by | light on it | moves | words |
+|---|---|---|---|---|---|---|
+| the shrinking door | HERO, "a hundred feet long" | daylight in a square, from 60 percent of the frame down to 14 px | black heads come and go in it | it is the light | shrinks all the way, slower and slower, 350 to 355 | light change, volumetric light, silhouette |
+| the dressed walls | the opposite of the break-in | Aswan granite #4A4744, roughness .5, no clearcoat, 3 mm flecks of pink and black (`kind` granite, not `rough`) on all four sides, 1.07 m wide and 1.22 m high, sloping 26 degrees, dressed by hand and dull, a soft sheen only where the lamp grazes it {P11} | no one: "as if untouched" {D1} | the door runs along them in four long streaks | the streaks slide with us, 2.8 m a second, and grow thin by 355 | Fresnel, clearcoat, roughness variation |
+| stones from hand to hand | "jammed with stones" | limestone #CDBFA0, courses about .6 m high, every block its own tone within 8 percent, roughness .95 blocks .3 to .5 m, pale, rough, wrong in here; three pairs of hands, tunics | forearms bloody at one knuckle | two lamps low, from below on their arms | one stone every 1.4 s, each hand-over .3 s with both pairs of hands on it | weight, follow-through, contact shadows |
+
+
+## Shot 64 | line 78 | 3.1 s | the passage, cut open from the side
+Set: `slab` cam=bent (new)
+Says: "It's four feet high"
+Reads: a giant walks bent double through a passage that is far too low; two upright lines measure it: 4 FEET, and beside him 6 FEET 6
+Hits: on "six" 359.1 his back scrapes along the roof: the turban is pushed forward over his eyes
+Job: the first time that the pyramid tells him his size
+Eye: his back against the roof; the short line; the long line
+Size: full
+Camera: fov 30, from the side, the near wall taken away, .7 m high, 4 m off; goes along with him .5 m a second
+Sound: cloth on granite, for the first time in this passage; his breath
+Light: his own lamp, held low in front: his shadow fills the passage behind him
+Air: dust
+Lens: ap 2, focus on him; ao=.9 aoR=.1
+Still: the two measures, because they have to be compared
+Type: 4 FEET on the wall at 357.7; 6 FEET 6 beside him at 358.9
+
+| object | why | made of | used by | light on it | moves | words |
+|---|---|---|---|---|---|---|
+| the bent giant | HERO, "he's six foot six" | blue-black wool coat #26344F, roughness .95, weave 1 mm, folds that run from the armpit and the elbow; cotton #C6BAA2, .33 m wide, nine soft rolls with creases along them, roughness .92 (tried); folded into 1.22 m; clay oil lamp, .11 m long, brown #6A4630, roughness .7, one flame 20 mm tall | the back of the coat is polished by the roof | lamp in front of him: his front bright, his back an edge | four short steps, knees bent, palm on the wall; at 359.1 the roof stops him for .2 s | weight, rim light, follow-through |
+| the roof | what he meets | Aswan granite #4A4744, roughness .5, no clearcoat, 3 mm flecks of pink and black (`kind` granite, not `rough`) on all four sides, 1.07 m wide and 1.22 m high, sloping 26 degrees, dressed by hand and dull, a soft sheen only where the lamp grazes it {P11} | a grey smear of wool on it now | his lamp's streak runs ahead of him | still, because it does not make room | Fresnel, contact shadows |
+| the two lines | 4 FEET and 6 FEET 6: we see the difference | ours, white, 3 px; 1.22 m and 1.99 m to the same scale; the long one bends at the roof | nobody, they are the film's | none, they stay flat and clear | grow from the floor, .35 s each | ease out |
+
+
+## Shot 65 | lines 79-80 | 10.8 s | the end of the passage
+Set: `slab` cam=face (new)
+Says: "there's a slab"
+Reads: the last stone is pulled away and there is a flat dark wall of granite from side to side; a lamp comes up to it and all it shows is the lamp
+Hits: on "face" 367.2 the granite fills the whole picture, and the slab gives him back his own small light: there is nowhere further to look
+Job: a dead end
+Eye: the last stone; the reflection of the lamp in the middle of the slab
+Size: medium, then close
+Camera: fov 36, .7 m high, from 3 m to .8 m in 6 s, eased; still from 367.2
+Sound: the last stone goes; a long breath out; nothing beyond: the sound has no room behind it
+Light: his lamp, coming up behind us on the left; its double in the slab
+Air: dust sinks and leaves the picture clean
+Lens: ap 5, focus on the slab's face; ao=.9 aoR=.08
+Still: the slab, because the line says "nothing beyond"
+New: 361.2 stones go; 363.9 the last one; 365.2 the slab; 367.2 it fills the frame; 370.2 his breath mists it and the mist goes
+Type: "stared me in the face" in the serif, 366.4 to 369.4
+
+| object | why | made of | used by | light on it | moves | words |
+|---|---|---|---|---|---|---|
+| the slab | HERO, "there's a slab" | Aswan granite #4A4744, roughness .5, no clearcoat, 3 mm flecks of pink and black (`kind` granite, not `rough`), front dead flat, 1.07 m of it showing between the walls | not one mark on it | a lamp and a dim big shape reflected in it | still, because it was made for that; his breath fogs a patch .2 m wide at 370.2 and it shrinks in 1 s | Fresnel, clearcoat, roughness variation, contact shadows |
+| the last stone | "They drag the stones out" | limestone #CDBFA0, courses about .6 m high, every block its own tone within 8 percent, roughness .95, .45 m | the men's hands have made it dark | lamp from the left | rolled away to the right, 363.9 to 364.8 | reveal, weight |
+| his lamp in his hand | what we go by | clay oil lamp, .11 m long, brown #6A4630, roughness .7, one flame 20 mm tall; one skin, .23 m from wrist to fingertip, #C98F6B, palm #D9A98A, roughness .5, the scar at the base of the thumb | shaking a little: two days of this | it is the light | rises .3 m on "stared", stops .4 m from the stone | practical light, light change |
+
+
+## Shot 66 | line 81 | 6.0 s | the foot of the slab
+Set: `slab` cam=stones (new; returns at 113)
+Says: "standing eight inches off the floor"
+Reads: the lamp is put on the floor and there is a dark line under the slab; a very big hand goes in under it up to the wrist; three small stones are holding the whole thing up
+Hits: on "inches" 373.9 his hand slides in under a wall that was the end of everything
+Job: hope, one hand high; and three stones that somebody put there
+Eye: the black line; the hand; the small stones, one after another
+Size: close
+Camera: fov 30, goes down with the lamp from .7 m to .12 m high by 372.4; then slides 25 cm to the right along the gap to the stones by 375.8
+Sound: the lamp's foot on granite; his nails on the underside; a cool thread of air, just heard
+Light: the lamp on the floor, left, 10 cm high: long light under the slab
+Air: dust on the floor moves towards us: air comes out from under there
+Lens: ap 9, focus on the hand, then the stones; ao=1 aoR=.04
+Still: the slab and the stones, because they have to be known again at 113
+Type: 8 INCHES in the gap at 373.9
+
+| object | why | made of | used by | light on it | moves | words |
+|---|---|---|---|---|---|---|
+| the gap | HERO, "eight inches off the floor" | black, .20 m high from wall to wall, edge of Aswan granite #4A4744, roughness .5, no clearcoat, 3 mm flecks of pink and black (`kind` granite, not `rough`) | the dust on the sill has never been stepped in | lamp from low left, a bright line along the edge | dust grains run out of it towards us, .05 m a second | contact shadows, chiaroscuro, particles |
+| his hand | one hand high, and his hand is the measure | one skin, .23 m from wrist to fingertip, #C98F6B, palm #D9A98A, roughness .5, the scar at the base of the thumb; build, subsurface scattering: in `clay.js` | the scar; granite dust | lamp from the left, a huge shadow of it goes in ahead | goes in flat to the wrist, 373.0 to 374.2, turns, feels the underside | subsurface scattering, contact shadows, weight |
+| three small stones | "on some small stones" | granite chips .20 m high, rough #6A645E, roughness .9, one leaning on the next | placed: two of them wedged with a flake, nobody drops stones like that | lamp from the left, each with a clean shadow | still, because they carry the slab | bump mapping, contact shadows, silhouette |
+
+
+## Shot 67 | lines 82-83 | 11.7 s | the straw
+Set: `slab` cam=straw, then cam=cut (new)
+Says: "takes a piece of barley straw"
+Reads: a huge finger and thumb push a thin yellow straw into a tiny gap above the slab, and it goes in and in and in, 3 FEET of it; then from the side we see an empty slot above the slab and the slab slides up into it
+Hits: on "three" 384.4 the straw is nearly all gone into the stone, and he has only a finger's breadth left to hold; on "up" 388.3 the wall is a door
+Job: the one delicate thing he does, and it opens the pyramid
+Eye: the straw where it goes in; then the slot
+Size: macro, then full
+Camera: fov 20, .30 m away, from the side, so that the straw goes across the picture; still; at 385.7 a cut to the wall opened from the side, fov 30, .9 m high
+Sound: straw on stone, a tiny dry whisper that goes on longer than it should; it touches the end with a tick; at 388.3 a deep, slow slide
+Light: the lamp held up in his left hand, warm, from below left; in the cut, the lamp shines into the slot
+Air: two or three grains
+Lens: ap 13, focus on the fingertips; ao=.8 aoR=.01
+Still: his breath, from 381 to 384.7: the whole big man is still for a straw
+New: 377.7 the gap; 380.7 the straw; 382.9 it keeps going; 384.4 3 FEET; 385.7 the cut; 388.3 up, and down again
+Type: 3 FEET beside the straw at 384.4
+
+| object | why | made of | used by | light on it | moves | words |
+|---|---|---|---|---|---|---|
+| the straw | HERO, "a piece of barley straw" | barley #D9B45A, 3 mm thick, 1.05 m, two knots, roughness .5; the yellowest thing in the film | from somebody's bed or donkey: a bit of chaff on it | lamp from below left, a shine along it | in 1 m in four pushes, 381.8 to 384.6, each .5 s; between pushes the fingers go back along it and it never bends, jumps or goes through them | contact shadows, anticipation, reveal |
+| finger and thumb | the largest hand and the lightest touch | one skin, .23 m from wrist to fingertip, #C98F6B, palm #D9A98A, roughness .5, the scar at the base of the thumb in the pinch pose, drawn in twelve frames; build, subsurface scattering: in `clay.js` | a burn, the scar at the edge of the frame | lamp from below left, light red through the fingertips | slide back 25 cm, close, push; the little finger is held away | subsurface scattering, ease out, contact shadows |
+| the slab cut open from the side | "that slab can go up" | Aswan granite #4A4744, roughness .5, no clearcoat, 3 mm flecks of pink and black (`kind` granite, not `rough`), cut faces hatched in white by us, the slot above it 1.83 m high and empty, the straw standing in it | dust of ages lies in the slot | the lamp shines up into it from the left | slides up .9 m in .6 s from 387.6, stops, comes down in .4 s by 388.9, lands without a bounce | weight, reveal, chiaroscuro |
+
+
+## Shot 68 | line 84 | 5.0 s | the stage, and back
+Set: `slab` cam=face, flash `stage` 392.0 to 393.7 (new)
+Says: "carry eleven people"
+Reads: a giant in the dark under a stage light carries an iron frame with eleven people sitting and standing on it
+Hits: on "eleven" 392.7 we count them at a glance: a tree of people, and he stands
+Job: the strongest man there is, on the word, for a second and a half
+Eye: the bright edges of eleven people, then the one under them
+Size: wide
+Camera: 389.1 to 392.0: his face near the slab, dark, looking at his own arm, medium, fov 28; then fov 34, .5 m high, from the front row, 7 m away, still
+Sound: his sleeve; then a drum roll that breaks off
+Light: a row of footlights, low, #FFDCA8, behind the front edge; the back is black
+Air: candle smoke from the footlights
+Lens: ap 1; ao=.8 aoR=.2
+Still: the eleven, because they are afraid
+
+| object | why | made of | used by | light on it | moves | words |
+|---|---|---|---|---|---|---|
+| the frame with eleven people | HERO, "eleven people" | iron bars #3A3836, 40 mm, metalness .9; five rows, eleven bodies in clothes 1.5 to 1.75 m, two of them holding hands; roughness .95 | paint rubbed off where they sit | footlights from below in front: chins, knees, soles | sways 2 cm to the left and back, 1.2 s | silhouette, weight, rim light |
+| the man under it | "he'd be the man for it" | bare arms, breeches, 1.99 m, face in the shadow of the frame, roughness .6 | leather straps dark with sweat | footlights on his calves and forearms | knees give 2 cm at 392.7 and lock | weight, chiaroscuro |
+
+
+## Shot 69 | line 85 | 5.7 s | two men in the passage
+Set: `slab` cam=wedged (new)
+Says: "two men side by side can't even move"
+Reads: two big men are stuck shoulder to shoulder in a narrow stone passage; one of them tries to lift an elbow and cannot
+Hits: on "move" 398.7 the elbow comes up three fingers high, meets the granite and the other man's ribs, and goes down again
+Job: from all the room in the world to none
+Eye: the elbow, in the middle between two backs
+Size: close
+Camera: fov 38, .7 m high, right behind them, their backs fill the frame from wall to wall; still
+Sound: cloth, cloth, a hip on granite; a mutter through closed teeth
+Light: one lamp beyond them: they block it; light only in a thin line round their shoulders
+Air: their breath in the line of light
+Lens: ap 6, focus on the elbow; ao=1 aoR=.06
+Still: the walls
+
+| object | why | made of | used by | light on it | moves | words |
+|---|---|---|---|---|---|---|
+| the elbow between two backs | HERO, "can't even move" | blue-black wool coat #26344F, roughness .95, weave 1 mm, folds that run from the armpit and the elbow on one side, a bare back #7A4A30 on the other, roughness .55; 1.07 m for 1.1 m of shoulders | sweat has made both dark | a line of lamplight over the shoulders from in front | up 5 cm from 397.9, stops at 398.6, down in .5 s; the other man's head turns away | weight, anticipation, rim light, contact shadows |
+| the walls | why | Aswan granite #4A4744, roughness .5, no clearcoat, 3 mm flecks of pink and black (`kind` granite, not `rough`) on all four sides, 1.07 m wide and 1.22 m high, sloping 26 degrees, dressed by hand and dull, a soft sheen only where the lamp grazes it {P11} | wet where they breathe on it | the streak of the lamp, broken by their bodies | still, because they have the last word; a drop of water runs 9 cm down in 2 s | Fresnel, contact shadows |
+
+
+## Shot 70 | lines 86-87 | 6.2 s | the levers
+Set: `slab` cam=levers (new; returns at 163 and 171)
+Says: "They lift it a little"
+Reads: from the side: four crouching men press two iron bars down, a stone slab goes up a hand, a small stone is pushed under; again; until there is a gap that a man could lie in
+Hits: on "stone" 401.2 and again on "more" 402.8 the slab comes down on the new stone and stays higher than it was
+Job: work: a little, a stone, a little more; and a place among them that is empty
+Eye: the ends of the levers; the small stone; the gap, now knee high
+Size: wide
+Camera: fov 36, .35 m high, from the side, 3.2 m away, the near wall taken away; still
+Sound: iron on granite; "hah" from four chests; a small stone tapped in, two taps; the same again, slower
+Light: one lamp on the floor in front of the slab: shadows of the four stand huge on the far wall
+Air: grit rains from the slab's edge at every lift, .5 s
+Lens: ap 3, focus on the slab's edge; ao=1 aoR=.08
+Still: the gap between the second man and the third, one man wide, .5 m: nobody steps into it (at 163 somebody stands there)
+
+| object | why | made of | used by | light on it | moves | words |
+|---|---|---|---|---|---|---|
+| the slab going up | HERO, "They lift it" | Aswan granite #4A4744, roughness .5, no clearcoat, 3 mm flecks of pink and black (`kind` granite, not `rough`); the gap from .20 to .36 m, from one number in the code | grit falls from its upper edge for the first time | lamp from the left, its lower edge bright | up 9 cm in .4 s at 400.0 and 402.1, down 1 cm on to the stones | weight, hit stop, contact shadows |
+| four men on two levers | "They" | Belzoni at the far left, his back the biggest; three workmen in cotton tunic #B9AE98 tied at the hips, roughness .95, washed thin, arms #7A4A30; bars of iron 1.1 m, metalness .9, roughness .45 | cloth wound round the bars where the hands go | lamp from the front, edges behind | weight on at 399.9, .35 s before the slab moves; all four breathe out when it is down | weight, anticipation, silhouette, follow-through |
+| the small stones | "push a stone in" | granite chips .1 to .16 m, roughness .9, into the grooves at the sides {N48} | knocked in with a heel of iron | lamp from the left | pushed in at 401.2 and 402.7, two taps, .15 s apart | contact shadows, weight |
+
+
+## Shot 71 | lines 88-89 | 12.3 s | the gap again, dark
+Set: `slab` cam=gap 406.0 to 409.1, then cam=levers: shot 7 and shot 70
+Says: "There isn't room for Belzoni"
+Reads: the very big man lies at the gap again and his shoulder stops against the stone; behind it is only black; the other men look at the floor, and "on account of his bulk" stands small beside them
+Hits: on "Belzoni" 406.9 the same shoulder meets the same stone, dead; he comes back out and nobody in the picture laughs or moves
+Job: the title, in full, and it hurts
+Eye: the shoulder at the stone; then his bowed back among the still men
+Size: close, then wide
+Camera: shot 7 to the pixel; at 409.1 cut to shot 70's place, still
+Sound: cloth, stop, breath held, as at 29.5; then only a lamp
+Light: gap: his lamp only, and behind the slab nothing at all; then the lamp on the floor
+Air: dust sinks
+Lens: as in shots 7 and 70
+Still: everybody, 409.5 to 417.9, except as in the table, because nobody knows where to look
+New: 406.9 the stop; 409.1 from the side; 411.0 he sits back on his heels; 415.2 the words; 417.3 the small man on the right looks at the gap, and at himself
+Type: "on account of his bulk" in the serif, small, 415.2 to 417.9; no name under it; the caption is off while it stands
+
+| object | why | made of | used by | light on it | moves | words |
+|---|---|---|---|---|---|---|
+| his shoulder at the stone | HERO, "There isn't room" | blue-black wool coat #26344F, roughness .95, weave 1 mm, folds that run from the armpit and the elbow, .56 m against .36 m | the seam of the coat has gone | his lamp from behind left; no light beyond | in 9 cm, stops at 406.9; the turban's end goes on .2 s; from 409.8 he works himself back out, 1.4 s | weight, hit stop, follow-through, silhouette |
+| the dark gap | nobody is in there yet | black, .36 m high | grit on the sill | none: that is the only difference from shot 7 | still, because there is nothing in it; one grain falls at 408.2 | chiaroscuro |
+| the three others | they do not laugh | cotton tunic #B9AE98 tied at the hips, roughness .95, washed thin, eyes down, no faces in the light, roughness .95 | tired, hands black from the iron | lamp from the floor on hands and knees | one wipes a lever with his sleeve, 412.0 to 413.5, slower and slower | ambient motion, silhouette |
+
+
+## Shot 72 | line 90 and the hold | 8.4 s | the levers, he goes under
+Set: `slab` cam=levers
+Says: "one of the workmen takes a candle"
+Reads: a thin hand reaches in past the tired men and takes the candle; two bare soles go in under the slab; then the light moves away under the stone, and the men's shadows slide along the wall as it goes
+Hits: on "candle" 419.7 the candle changes hands: Belzoni's fingers are the last to let go; on "under" 420.6 two soles go under the stone, and the light has left our side
+Job: the most important man in the film goes past, and is two feet
+Eye: the flame, all the way: from the big hand to the thin one, down, under, away
+Size: medium
+Camera: fov 28, .35 m high, shot 70's place but 1 m nearer; still, through all five seconds
+Sound: cloth on stone, going away, right through the hold; one man breathing; nothing else
+Light: the candle is now the only bright light; when it is under the slab, it shines out through the gap along the floor and up the far wall
+Air: the flame's smoke stays behind for a second, where he was
+Lens: ap 4, focus on the hand, then the gap; ao=1 aoR=.08; rays from the flame in the gap k .6 r .3
+Still: the men; their shadows are not
+
+| object | why | made of | used by | light on it | moves | words |
+|---|---|---|---|---|---|---|
+| the candle | HERO, "a candle" | beeswax #E6D3A8, 22 mm thick, roughness .5; flame core #FFE2B0, edge #FFB45E, 24 mm tall, .19 m tall, new | first drops of wax | it is the light | taken at 419.55 with both hands on it for .2 s; the flame leans back when it is carried; on the floor and in at 420.4; goes away 2.6 m in the hold with a sway at each knee-step, **and is still moving at 426.7** | practical light, light change, emissive bloom, follow-through |
+| the thin hand and the two soles | "one of the workmen": no face, no shoulder turned to us | one skin, #6A4632, .205 m, long fingers; soles #A8765A cracked at the heel, roughness .8; build, subsurface scattering: in `clay.js` | feet that have never had shoes on | flame close: red between the fingers; then soles lit from inside, dark edges | hand comes in with the palm open at 418.9, closes at 419.6; soles go in .35 s after the light, 420.6 to 421.5 | subsurface scattering, ease out, silhouette |
+| four shadows on the wall | they show that the light is moving | soft black on Aswan granite #4A4744, roughness .5, no clearcoat, 3 mm flecks of pink and black (`kind` granite, not `rough`) on all four sides, 1.07 m wide and 1.22 m high, sloping 26 degrees, dressed by hand and dull, a soft sheen only where the lamp grazes it {P11}, up to 1.2 m high | men who are left behind | the candle, lower and further with each second | slide 1.1 m along the wall from 421.7 to 426.7, longer and paler, never stopping | soft shadows, light change, ambient motion |
+| one man's ribs | he breathes: the film has not stopped | a bare back #7A4A30, 1.66 m, sweat, roughness .5 | he has been on the lever all day | an edge from the gap below | breath every 2.6 s, 14 mm; the last one is half as deep | ambient motion, rim light |
+
+
+## Shot 73 | line 91 | 3.8 s | the gap, he comes back
+Set: `slab` cam=stones, lower (new angle)
+Says: "He comes back"
+Reads: under the slab a light grows from far away, and a thin hand sets a candle down on the sill; Belzoni's big face bends down into the light to hear
+Hits: on "fine" 428.7 the giant's eyes open a little in the light of the candle that has been where he has not
+Job: he brings back two words and Belzoni writes them down, and nothing else about him
+Eye: the growing light; the flame; Belzoni's eyes
+Size: close
+Camera: fov 34, .14 m high, .9 m from the gap; still
+Sound: cloth on stone, coming nearer; a low voice without words, two syllables
+Light: from under the slab, low, growing for 1.5 s; it lights Belzoni from below
+Air: dust pushed ahead of him
+Lens: ap 7, focus on the flame; ao=1 aoR=.05
+Still: the slab
+
+| object | why | made of | used by | light on it | moves | words |
+|---|---|---|---|---|---|---|
+| the light under the slab | HERO, "He comes back" | beeswax #E6D3A8, 22 mm thick, roughness .5; flame core #FFE2B0, edge #FFB45E, 24 mm tall, a finger shorter | wax on the thin fingers | it is the light | grows from a point from 426.8, stands on the sill at 428.0, steadies in .4 s | practical light, light change, volumetric light |
+| the thin hand | it is all that we get of him | one skin #6A4632, .205 m, roughness .55; build, subsurface scattering: in `clay.js` | a graze across the knuckles that was not there before | flame from 6 cm | puts the candle down at 428.0, stays round it; one finger lifts on "fine" 428.7 | subsurface scattering, contact shadows |
+| Belzoni's eyes and beard | he has to be told | the head of shot 14, low down, turned sideways | dust, one clean line of sweat | from below: brow, nose and beard bright, forehead dark | comes into the light at 427.6; lids up 2 mm at 428.7 | light change, bounce light |
+
+
 ## Shot 75 | line 93 | 5.4 s | a candle, and then he is through
 Set: `slab` cam=stones, then cam=gap at 437.0
 Says: "before Belzoni can squeeze in"
