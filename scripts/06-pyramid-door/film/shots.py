@@ -18,7 +18,6 @@ SHOTS = {
     "5": ("fair", "giza", 17.33, 21.5576),
     "6": ("slab", "gap", 21.5576, 40.6366),
     "132": ("talk", "friends", 816.9, 822.0),
-    "133x": ("talk", "brow", 822.0, 827.23),   # a proof: the design shows 133 from further away
     "150": ("far", "far", 952.59, 957.9),
 }
 
@@ -57,6 +56,8 @@ def build(voice, names):
     beats, t = [], 0.0
     for n in sorted(names, key=lambda n: SHOTS[n][2]):
         s, cam, a, b = SHOTS[n]
+        if beats and t < a < t + .05 and beats[-1]["set"] != "none":
+            beats[-1]["t1"] = beats[-1]["lines"][-1]["t1"] = t = a   # a sliver between two rows is no black frame: the shot before it stays
         if a > t + 1e-6:
             beats.append({"set": "none", "chapter": "x", "in": "0", "t0": t, "t1": a, "lines": [dict(text="", t0=t, t1=a, a=t, b=a, caps=[], cam="x")]})
         beats.append({"set": s, "shot": n, "chapter": "x", "in": "0", "t0": a, "t1": b, "lines": cut(lines, a, b, cam)})
