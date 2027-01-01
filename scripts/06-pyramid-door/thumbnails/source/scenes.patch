@@ -1,0 +1,79 @@
+--- a/sets/ending.js
++++ b/sets/ending.js
+@@ -27,7 +27,7 @@
+  const arC=arms(D,{sR:[.46,.44,-1.20],wR:[.33,.07,-.72],eR:[1,-.2,-.2],dR:[-.4,0,.9],bR:[.9,0,.4]},{...AO,only:"R",grip:POSE.grip});
+  const arS=arms(D,{sL:[.47,.42,-.90],wL:[.34,.14,-.52],eL:[.5,-1,.2],dL:[-.9,.15,-.4],bL:[-.4,0,.9]},{...AO,only:"L",grip:blendPose(POSE.flat,POSE.rest,.55)});
+  // so near the flame skin would burn white: these two are made of darker stuff than they look
+- for(const[A,k,c]of[[arC,"R",.24],[arS,"L",.050]])for(const m of[A["h"+k].m,A["a"+k]])m.material.color.setRGB(c,c*.80,c*.62);
++ for(const[A,k,c]of[[arC,"R",.55],[arS,"L",.050]])for(const m of[A["h"+k].m,A["a"+k]])m.material.color.setRGB(c,c*.80,c*.62);
+  const cg=group(D),cd=candle(cg,{h:.155,r:.0130,seed:6,fh:.042,k:3.4,foot:0});
+  const cl=new THREE.PointLight("#FFCE9A",1.7,7,2);cl.castShadow=true;cl.shadow.mapSize.set(512,512);cl.shadow.bias=-.0008;cl.shadow.normalBias=.005;cl.shadow.radius=5;cl.shadow.camera.near=.025;cl.shadow.camera.far=7;D.add(cl);
+  const wax=new THREE.PointLight("#FFB478",.02,.34,1.5),am=new THREE.PointLight("#FFCE9A",.10,1.6,1.5);D.add(wax,am);
+@@ -56,7 +56,7 @@
+   // he: breath, eyes, lids. "One book's got the candle": he looks at it. "The other one's got the name": his eyes go up to the man whose hand it is, and come back
+   const bb=br(t);B.scale.y=1+.022*bb;headFrame(HD,[-.135,.215+.0035*bb,.13],[.44,-.02+.004*bb+.05*UP_(t),-.86],[-.52,.80,-.02]);HD.updateMatrixWorld(true);inv.copy(HD.quaternion).invert();const up_=UP_(t);e1.set(lerp(F[0],.40,up_)+.135,lerp(F[1]-.245,.52,up_),lerp(F[2],-1.0,up_)-.20).normalize().applyQuaternion(inv);
+   HD.set({lid:LID(t),yaw:clamp(Math.atan2(-e1.z,e1.x),-.55,.55),pitch:clamp(Math.asin(e1.y),-.30,.30),browL:.8+.5*io((t-973)/.5),browR:.8+.5*io((t-973)/.5)});
+-  const f=dolly([-.18,.16,-1.55],[-.18,.16,-1.545],[.02,.24,.2],[.02,.24,.2],34,s,.001);return{focus:f-.1,ap:3,ex:1.2,grain:.03,vig:.55,bloom:.42,th:1.3,ao:.9,aoR:.06};}};}
++  const f=dolly([-.16,.17,-1.55],[-.16,.17,-1.55],[.03,.25,.2],[.03,.25,.2],25.5,s,.001);return{focus:f-.1,ap:3,ex:1.5,grain:.012,vig:.3,bloom:.42,th:1.3,ao:.9,aoR:.06};}};}
+ function away(env,b){const D=new THREE.Scene();D.environment=env;D.environmentIntensity=.010;D.background=new THREE.Color("#020203");const t0=performance.now();
+  passage(D,{far:15});
+  const ST=STEPS.filter(t=>t>975.3),n=ST.length,Z=ST.map((t,i)=>-2.05-i*.93),go=walk(ST,Z,{B:LONG,y:.74,lean:1.20,x:0,w:.10}),B=LONG;
+--- a/sets/fair.js
++++ b/sets/fair.js
+@@ -31,7 +31,7 @@
+  // canvas of the tent, the sun behind it: strips with double seams, a tide line of old rain, a patch
+  const cv=document.createElement("canvas");cv.width=2048;cv.height=1170;{const x=cv.getContext("2d"),R=rng(4);x.fillStyle="#E3D3AE";x.fillRect(0,0,2048,1170);for(let i=0;i<70;i++){const X=R()*2048,Y=R()*1170,r=120+R()*380,g=x.createRadialGradient(X,Y,0,X,Y,r);const d=R()<.5;g.addColorStop(0,d?"rgba(140,110,66,.10)":"rgba(255,246,214,.12)");g.addColorStop(1,"rgba(0,0,0,0)");x.fillStyle=g;x.fillRect(0,0,2048,1170);}
+   for(let i=0;i<24;i++){const X=i*90+20;x.strokeStyle="rgba(96,72,40,.20)";x.lineWidth=2.2;for(const e of[0,9]){x.beginPath();x.moveTo(X+e,0);for(let y=0;y<=1170;y+=60)x.lineTo(X+e+3*Math.sin(y*.004+i),y);x.stroke();}x.fillStyle="rgba(120,90,50,.07)";x.fillRect(X,0,9,1170);}
+-  x.strokeStyle="rgba(120,84,40,.22)";x.lineWidth=5;x.beginPath();for(let X=0;X<=2048;X+=16)x.lineTo(X,150+20*Math.sin(X*.004)+7*Math.sin(X*.021));x.stroke();x.fillStyle="rgba(110,84,50,.20)";x.fillRect(1500,560,150,130);x.strokeStyle="rgba(70,50,26,.5)";x.setLineDash([9,7]);x.lineWidth=2;x.strokeRect(1500,560,150,130);x.setLineDash([]);
++  x.strokeStyle="rgba(120,84,40,.22)";x.lineWidth=5;x.beginPath();for(let X=0;X<=2048;X+=16)x.lineTo(X,150+20*Math.sin(X*.004)+7*Math.sin(X*.021));x.stroke();x.fillStyle="rgba(110,84,50,.20)";x.strokeStyle="rgba(70,50,26,.5)";x.setLineDash([9,7]);x.lineWidth=2;x.setLineDash([]);
+   x.filter='blur(15px)';for(const[X,h,d]of[[260,430,.30],[395,380,.22],[1690,460,.26],[1840,350,.17]]){x.fillStyle=`rgba(84,62,34,${d})`;x.beginPath();x.ellipse(X,1170-h,44,56,0,0,7);x.fill();x.beginPath();x.moveTo(X-104,1170);x.quadraticCurveTo(X-112,1170-h+92,X-26,1170-h+66);x.lineTo(X+26,1170-h+66);x.quadraticCurveTo(X+112,1170-h+92,X+104,1170);x.fill();}x.filter='none';for(let i=0;i<9000;i++){x.fillStyle=R()<.5?"rgba(90,66,36,.05)":"rgba(255,250,230,.06)";x.fillRect(R()*2048,R()*1170,1+R()*26,1);}}
+  const tx=new THREE.CanvasTexture(cv);tx.colorSpace=THREE.SRGBColorSpace;const bm=new THREE.ShaderMaterial({uniforms:{t:{value:tx},k:{value:1},s:{value:0},t0:{value:0}},vertexShader:"varying vec2 v;void main(){v=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}",fragmentShader:"uniform sampler2D t;uniform float k,s;varying vec2 v;void main(){vec3 c=texture2D(t,v).rgb;float d=length((v-vec2(.5,.47))*vec2(1.75,1.));vec3 q=c*k*mix(.80,1.,smoothstep(.9,.1,d));q+=vec3(1.,.90,.68)*c*s*(exp(-d*d*16.)*1.5+exp(-d*d*3.2)*.55);gl_FragColor=vec4(q,1.);}"});
+  const bg=new THREE.Mesh(new THREE.PlaneGeometry(14,8),bm);bg.position.set(-3,3,0);bg.rotation.y=Math.PI/2;D.add(bg);
+@@ -96,9 +96,9 @@
+  // on the word nobody in the pile has a face any more: skin goes to a tenth, cloth to a third, and the sun draws the edges
+  // the giant's own face stays in the shadow of his cap from the first frame: nobody has told us yet who he is
+  PL.updateMatrixWorld(true);PL.traverse(g=>{if(!g.H)return;const p=g.getWorldPosition(new THREE.Vector3());if(p.y<1.62||p.y>1.98)return;g.traverse(o=>{if(o.isMesh&&o.material.color)o.material.color.multiplyScalar(.20);});});
+- const dark=[];PL.traverse(o=>{if(o.isMesh&&o.material.color&&o.material!==D.getObjectByName('feathers')?.material&&!dark.some(q=>q.m===o.material))dark.push({m:o.material,c:o.material.color.clone(),k:o.material.userData.kind==='skin'||o.material.userData.plain?.08:.35});});
++ const dark=[];PL.traverse(o=>{if(o.isMesh&&o.material.color&&o.material!==D.getObjectByName('feathers')?.material&&!dark.some(q=>q.m===o.material))dark.push({m:o.material,c:o.material.color.clone(),k:o.material.userData.kind==='skin'||o.material.userData.plain?.0:.06});});
+  const FM=D.getObjectByName('feathers')?.material;let ms=0,nf=0;const ret={scene:D,draw(s){if(s.cam==="giza"){ret.scene=Z;dolly([0,1.7,1650],[0,1.7,1650],[0,68.8,0],[0,68.8,0],8,{...s,u:0},0);const C=camOf();C.near=8;C.far=9000;C.updateProjectionMatrix();return{ap:0,ex:.82,bloom:.1,grain:.03,vig:.25,ao:0};}ret.scene=D;const t=s.t,k0=clamp((t-15.88)/.36),k=k0*k0*(3-2*k0);FM?.color.set('#EFE9DC').lerp(new THREE.Color('#0E0B09'),k);const T0=performance.now();for(const c of crowd)c.go(t);ms+=performance.now()-T0;if(nf++%24===2)console.warn("crowd ms",(ms/nf).toFixed(0));
+   for(const q of dark)q.m.color.copy(q.c).multiplyScalar(lerp(1,q.k,k));
+   // five men are never quite still: they sway round the giant's boots, less than a finger's breadth at the top
+   PL.rotation.set(.0022*Math.sin(t*2.1)+.0012*Math.sin(t*5.3),0,.0016*Math.sin(t*1.7+1));key.intensity=lerp(.62,0,k);hem.intensity=lerp(.50,.02,k);D.environmentIntensity=lerp(.12,.0,k);bm.uniforms.k.value=lerp(.70,1.0,k);bm.uniforms.s.value=lerp(.0,1.0,k);rims.forEach(l=>l.intensity=lerp(.75,1.8,k));
+-  const f=dolly(CAM,CAM,[0,LOOK,0],[0,LOOK,0],FOV,s,0);return{focus:f,ap:1.6,ex:lerp(1.1,.95,k),bloom:lerp(.2,.42,k),th:1.05,grain:.035,vig:lerp(.5,.35,k),ao:.6,aoR:.12};}};return ret;}
++  const f=dolly(CAM,CAM,[0,LOOK-.02,.50],[0,LOOK-.02,.50],26,s,0);return{focus:f,ap:1.6,ex:lerp(1.6,.95,k),bloom:lerp(.2,.42,k),th:1.05,grain:.012,vig:lerp(.3,.35,k),ao:.6,aoR:.12};}};return ret;}
+--- a/sets/giza_s6.js
++++ b/sets/giza_s6.js
+@@ -57,7 +57,7 @@
+ const noon=who=>async()=>{const D=new THREE.Scene(),su=day(D,"noon",NOON),G=place(D),W0=(x,z)=>{const[X,Z]=loc(x,z);return[X,gY(X,Z)-.01,Z];};
+  // a tongue of old sand on the sill, and round the door what was pulled out
+  {const sg=new THREE.PlaneGeometry(1.5,1.5,30,30);sg.rotateX(-Math.PI/2);const P=sg.attributes.position.array;for(let i=0;i<P.length;i+=3){const x=P[i],z=P[i+2];P[i+1]=.10*Math.exp(-(((x-.05)/.36)**2)-(((z+.15)/.45)**2))+.012*noise(x*9,z*9)-.03*sst(.45,.72,Math.max(Math.abs(x),Math.abs(z)));}sg.computeVertexNormals();mesh(G,sg,earth({c:"#CBB98E",top:0,local:1,s:[.5,3,30],a:[.2,.2,.1],b:[.004,.02,0]}),0,.0,-.05);}
+- const sm=earth({c:"#FFFFFF",local:1,s:[.4,1.8,24],a:[.3,.3,.1],b:[.007,.022,0],flat:1,far:30}),heap=[],R=rng(14);for(let i=0;i<60;i++){const s=.10+R()*R()*.42,x=1.0+R()*1.1,z=.25+R()*1.0,[X,Z]=loc(x,z);heap.push({p:[X,gY(X,Z)+s*.2+R()*.12,Z],r:[R()*3,R()*6,R()*3],s,c:(k=>[.64*k,.55*k,.40*k])(.85+.3*R())});}many(D,broken(440,16,{sq:4}),sm,heap);
++ const sm=earth({c:"#FFFFFF",local:1,s:[.4,1.8,24],a:[.3,.3,.1],b:[.007,.022,0],flat:1,far:30}),heap=[],R=rng(14);for(let i=0;i<60;i++){const s=.10+R()*R()*.42,x=1.0+R()*1.1,z=.25+R()*1.0,[X,Z]=loc(x,z);heap.push({p:[X,gY(X,Z)+s*.2+R()*.12,Z],r:[R()*3,R()*6,R()*3],s,c:(k=>[.64*k,.55*k,.40*k])(.85+.3*R())});}for(let i=0;i<16;i++){const s=.42+.30*R();heap.push({p:[XC-1.1+i*.17,YC+1.78+.30*(i%3)*.6,ZC-.75-.12*(i%3)],r:[R()*3,R()*6,R()*3],s,c:(k=>[.64*k,.55*k,.40*k])(.85+.3*R())});}many(D,broken(440,16,{sq:4}),sm,heap);
+  // the last stone: out of the mouth, over the sill, to the right, on its corners
+  const ang=track([[T1-.02,0],[T1+.14,.45],[T2,3.0],[T2+.26,4.15],[T2+.44,4.50],[T2+.56,4.44],[900,4.44]]),last=many(D,broken(411,30,{sq:4.4}),sm,[{p:[0,0,0],s:.56,c:[.60,.51,.38]}]),mt=new THREE.Matrix4(),mq=new THREE.Quaternion();
+  const stone=t=>{const a=ang(t),l=a*.28,x=-.02+l*.70,z=-.02+l*.84,[X,Z]=loc(x,z),y=lerp(YC+.27,gY(X,Z)+.25,sst(.35,1.3,a))+.03*Math.abs(Math.sin(a*2));const ax=V(1.25,0,-.95).normalize();last.setMatrixAt(0,mt.compose(V(X,y,Z),mq.setFromAxisAngle(ax,a),V(1,.92,.88)));last.instanceMatrix.needsUpdate=true;return[X,y,Z];};
+@@ -86,7 +86,7 @@
+  // While they throw up their arms he goes down on one knee and lays his palm on the sill (344.8): the only one who touches it
+  let BEL=null,HM=null;const KT=344.80,SIL=(()=>{const[x,y,z]=W0(-1.02,1.10),w=V(XC-.40-x,YC+.045-y,ZC+.13-z).applyAxisAngle(V(0,1,0),-(Math.PI-.62));return[w.x,w.y,w.z];})();
+  const bp=t=>{const b=.006*Math.sin(t*1.7),lo=sst(T2-.05,T2+.30,t),g=sst(KT,KT+.80,t),r_=sst(KT+.18,KT+.92,t),gl=sst(KT+1.0,KT+1.5,t),q=lerp(1.015,.56,g);return{pel:[0,lerp(1.045,q,lo),lerp(0,.36,g)],rot:[0,lerp(.02,.16,lo)+.12*g,0],sp:[lerp(lerp(.05,.26,lo),.56,g)-.05*gl+b,.14*g,0],hd:[0,lerp(lerp(.16,.14,lo),-.34,g)+.03*gl,0],aR:[-.16,lerp(.105,.09,g)+.05*Math.sin(Math.PI*g),lerp(.07,-.18,g)],aL:[.17,.105+.03*Math.sin(Math.PI*sst(.1,.9,g)),lerp(-.09,.66,g)],tR:vec.nrm(lp([-.3,-.04,1],[0,-1,.25],g)),tL:[.3,-.04,1],kR:vec.nrm(lp([-.1,0,1],[-.15,-.5,1],g)),kL:vec.nrm(lp([.1,0,1],[.15,.4,1],g)),wR:vec.add(lp([-.35,.92,.10],SIL,r_),[0,.16*Math.sin(Math.PI*r_),0]),wL:lp([.35,.92,.08],[.22,.66,.72],g),dR:vec.nrm(lp([.05,-1,.2],[.10,-.10,1],r_)),dL:vec.nrm(lp([-.05,-1,.2],[-.25,-.45,.85],g)),bR:lp([-1,.05,.2],[0,1,.1],r_),bL:lp([1,.05,.2],[.2,.9,.35],g),eR:lp([-.8,-.3,-1],[-1,-.2,-.2],r_),eL:lp([.8,-.3,-1],[1,-.1,-.4],g),br:.008*gl+b};};
+- if(who){const[x,y,z]=W0(-1.02,1.10);HM=homeAt(D,[x,y,z]);HM.rotation.y=Math.PI-.62;BEL=giant(HM,solve(BZ,bp(KT+.30)),{cell:.0105,head:{cell:.0034},hand:{cell:.0026}});}
++ {const fl=new THREE.PointLight('#FFF1DC',7,3.2,1.6);fl.position.set(XC-1.5,YC+1.5,ZC+2.9);D.add(fl);}if(who){const[x,y,z]=W0(-1.02,1.10);HM=homeAt(D,[x,y,z]);HM.rotation.y=Math.PI-1.05;BEL=giant(HM,solve(BZ,bp(KT+.30)),{cell:.0105,head:{cell:.0034},hand:{cell:.0026}});}
+ 
+  // the empty place: a pool of light where he would have stood, and he himself as grain that comes and goes. The rest of the noon goes down
+  let GH=null,GM=[],PL=null,HL=[],SL=null;if(!who){const[x,y,z]=W0(-1.02,1.10);const H=homeAt(D,[x,y,z]);H.rotation.y=Math.PI-.62;GH={H,b:giant(H,solve(BZ,bp(T2-.6)),{cell:.0105,head:{cell:.0034},hand:{cell:.0026}})};H.traverse(m=>{if(m.isMesh){m.material=m.material.clone();m.material.transparent=true;GM.push(m);}});
+@@ -96,12 +96,12 @@
+  const du=dust(D,[...Array.from({length:22},(_,i)=>({t:T2-.25+i*.10,p:[XC+(i%5-2)*.14,YC+.10+.05*(i%3),ZC+.05],n:4,r:.16,v:[.02,.06,.75],d:1.1,life:2.6,size:[.10,.62],a:.10,w:[.03,.10]})),{t:T1+.2,p:[XC+.2,YC+.05,ZC+.25],n:18,r:.22,v:[.2,.25,.4],life:1.6,size:[.04,.35],a:.16,w:[.1,.05]}],{c:"#D8D2C4",shade:"#8A8478",from:[.2,.9]}),hz=haze3(D,{t0:341,n:12,box:[XC-4,FL,ZC+.5,XC+4,FL+2.4,ZC+4],size:1.0,a:.010,w:[.10,.02],c:"#FFF2DA",shade:"#CDBB98",from:[.2,.9]});
+  return{scene:D,draw(s){const c=s.cam,far=c==="empty"||c==="looker1"||c==="looker2",T=c==="noon98"?s.t-HIT["98 noon, for one second"]+T3:c==="empty"?s.t-HIT["137 noon again, one voice less"]+T3:far?s.t-HIT["144 noon, further off"]+T3+.8:s.t;quiet=c==="looker1"||c==="looker2";
+   stone(T);du.go(quiet?T+30:T);
+-  hz.go(T-(T>400?0:0));for(const m of M){const P=solve(m.B,m.f(T));m.W.pose(P,m.nr?solve(m.B,m.f(T-.05)):null,{R:POSE.flat,L:POSE.flat});}go(T);if(BEL)BEL.pose(solve(BZ,bp(T)),solve(BZ,bp(T-.06)),{R:blendPose(POSE.rest,POSE.flat,sst(KT+.2,KT+.7,T)),L:blendPose(POSE.rest,POSE.flat,.6*sst(KT+.2,KT+.7,T))});
++  hz.go(T-(T>400?0:0));for(const m of M){const P=solve(m.B,m.f(T));m.W.pose(P,m.nr?solve(m.B,m.f(T-.05)):null,{R:POSE.flat,L:POSE.flat});}for(const m of M)m.g.visible=![1,2,4,6,7].includes(m.i);TG.visible=false;go(T);if(BEL)BEL.pose(solve(BZ,bp(T)),solve(BZ,bp(T-.06)),{R:blendPose(POSE.rest,POSE.flat,sst(KT+.2,KT+.7,T)),L:blendPose(POSE.rest,POSE.flat,.6*sst(KT+.2,KT+.7,T))});
+   const P=solve(TB,tv(s.t,T));TR.pose(P,solve(TB,tv(s.t-.07,T-.07)));TR.hatOn(P);const hp=s.t>905?sst(HEEL-.02,HEEL+.16,s.t):0;BG.position.set(bgl[0],bgl[1]-.005,bgl[2]-.11*hp);BG.rotation.y=.12+.05*hp;
+   const a=c==="noon"?[344.4,345.8]:c==="empty"?[853.5,854.9]:null,e=a?sst(a[0],a[1],s.t):c==="noon98"?sst(344.4,345.8,T):0,E=[XC+LENS.eye[0],YC+LENS.eye[1],ZC+LENS.eye[2]],g=[XC+LENS.tgt[0],YC+LENS.tgt[1],ZC+LENS.tgt[2]],d=vec.nrm(vec.sub(g,E)),E1=vec.add(E,d,.40*e);
+-  let f,o={};if(c==="looker2"){const k=sst(913.86,918.8,s.t),E2=[XC+2.15-.10*k,YC+1.52,ZC+5.55-.12*k],G2=[XC+.62,YC+.98,ZC+1.5];f=dolly(E2,E2,G2,G2,37,{...s,u:0},0);o={focus:3.6,ap:2.5,maxBlur:4};}else{f=dolly(E1,E1,g,g,LENS.fov,{...s,u:0},0);o={focus:f-.2,ap:1.2,maxBlur:4};}lens(.1,700);
++  let f,o={};if(c==="looker2"){const k=sst(913.86,918.8,s.t),E2=[XC+2.15-.10*k,YC+1.52,ZC+5.55-.12*k],G2=[XC+.62,YC+.98,ZC+1.5];f=dolly(E2,E2,G2,G2,37,{...s,u:0},0);o={focus:3.6,ap:2.5,maxBlur:4};}else{f=dolly([XC+.75,YC+1.25,ZC+6.3],[XC+.75,YC+1.25,ZC+6.3],[XC-.14,YC+1.07,ZC+.2],[XC-.14,YC+1.07,ZC+.2],20.2,{...s,u:0},0);o={focus:f-.2,ap:1.2,maxBlur:4};}lens(.1,700);
+   if(GH){const t=s.t,dk=c==="empty"?sst(853.35,854.6,t):1,op=c==="empty"?1-sst(853.2,854.15,t):c==="looker1"?.62*(.5-.5*Math.cos(clamp((t-909.9)/2.5)*6.2832)):0;GH.b.pose(solve(BZ,bp(T2-.6)),solve(BZ,bp(T2-.6)),{R:POSE.rest,L:POSE.rest});GH.H.visible=op>.004;GM.forEach(m=>{m.material.opacity=op;m.customDepthMaterial.opacity=op;m.castShadow=op>.02;});for(const[l,i]of HL)l.intensity=i*lerp(1,.20,dk);PL.intensity=dk*9;SL.intensity=c==="looker2"?6:c==="looker1"?3.2*sst(910.4,911.2,t):0;D.environmentIntensity=lerp(1,.3,dk);for(const m of M)m.g.visible=!(c==="looker2"&&(m.i===7||m.i===6||m.i===5));}
+-  const em=scr([XC-1.02,YC+1.05,ZC+1.10]);return{...o,ex:1.06,ao:.9,aoR:.14,bloom:.35,th:1.2,vig:.48,grain:.03,sat:.88,at:{cairo:[Math.max(96,em[0]-215),Math.max(150,em[1]-40)]}};}};};
++  const em=scr([XC-1.02,YC+1.05,ZC+1.10]);return{...o,ex:1.06,ao:.9,aoR:.14,bloom:.3,th:1.2,vig:.25,grain:.012,sat:.88,at:{cairo:[Math.max(96,em[0]-215),Math.max(150,em[1]-40)]}};}};};
+ S6.noon=noon(1);S6.noon.place="noon";S6.noon98=S6.noon;S6.empty=noon(0);S6.empty.place="empty";S6.looker1=S6.looker2=S6.empty;
+ // ---- 62a. What others would have spent lies face down in the sand, and people walk over it
+ import {walker} from "/film/giza_kit.js";
