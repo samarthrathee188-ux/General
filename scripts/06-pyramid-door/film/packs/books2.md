@@ -9,3 +9,7 @@ Shots 104 to 115, 122, 124a and the others in `film/rows_books.py` are drawn. Do
 
 Design of a shot: `grep -n "^## .*112" design.md`, then `sed -n` for that part only. How to draw: `film/packs/slab2.md`, its part on commands. `crew.js` and `levering.js` are shared: do not edit them, two other builders are working.
 Done when every books shot is in the notes as seen in motion, with `Open: 0` and `Jumps: 0`, or the honest number.
+
+5. **`film/titles.py` is yours now.** Three repairs, described in `build-notes-books.md` under "Two lines of film/titles.py" and in `build-notes-cairo.md` at 118b ("two old rusty pistols" has to end at 738.70 with `cut=1`).
+6. Then the same movement check, clips and `jumps.py`, for the rows of `rows_cairo.py`; write the result into `build-notes-cairo.md` with `Jumps: N` and `Open: N`. Its builder is gone, so its sets are yours too.
+At most one or two drawing processes at once.
