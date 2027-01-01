@@ -23,7 +23,7 @@ const BIG=1.17,SHUT={...blendPose(POSE.grip,POSE.fist,.95),th:[1.16,.66,.60,.90]
 const shut=t=>{const p=blendPose(POSE.offer,POSE.offer,0),e=u=>{u=clamp(u);return u*u*(3-2*u);};
  // before that they give a little as the coin comes down, and cup it
  const cup=e((t-5.82)/.10)*.05-e((t-5.95)/.25)*.03+e((t-6.15)/.4)*.09;
- for(let i=0;i<4;i++){const u=e((t-6.66-(3-i)*.06)/.40),k=clamp(cup*(1-.12*i)+u);for(let j=0;j<3;j++)p.f[i][j]=lerp(POSE.offer.f[i][j],SHUT.f[i][j],j===0?e(k*1.02):k);p.sp[i]=lerp(p.sp[i],SHUT.sp[i],u);}
+ for(let i=0;i<4;i++){const u=e((t-6.74-(3-i)*.05)/.36),k=clamp(cup*(1-.12*i)+u);for(let j=0;j<3;j++)p.f[i][j]=lerp(POSE.offer.f[i][j],SHUT.f[i][j],j===0?e(k*1.02):k);p.sp[i]=lerp(p.sp[i],SHUT.sp[i],u);}
  const u=e((t-6.86)/.42),v=e((t-6.70)/.3)*(1-u);p.th=p.th.map((q,i)=>lerp(q,SHUT.th[i],u)+(i===1?-.10*v:0));return p;};
 export async function make(env,b){const D=new THREE.Scene();D.environment=env;D.environmentIntensity=.42;D.background=new THREE.Color("#2A1D12");const t0=performance.now();
  // boards of the stage: pine, hobnail dents, sawdust in the joints
@@ -32,7 +32,7 @@ export async function make(env,b){const D=new THREE.Scene();D.environment=env;D.
  const HG=group(D),big=skinHand(HG,POSE.offer,1,{skin:"#C2957A",palm:"#D3A78C",crease:"#5A3024",tip:"#B87058",scale:BIG,cell:.0014,wrist:.05,old:.5});big.set([-.115,0,.035],[1,.10,-.16],[.06,-1,.12]);
  // a white scar at the foot of the thumb: his mark
  {const g=big.m.geometry,p=g.attributes.position.array,c=g.attributes.color.array,A=[-.024,.030],B=[-.013,.0385];for(let i=0;i<p.length;i+=3){if(p[i+2]>-.006)continue;const ux=B[0]-A[0],uy=B[1]-A[1],L=ux*ux+uy*uy,q=clamp(((p[i]-A[0])*ux+(p[i+1]-A[1])*uy)/L),d=Math.hypot(p[i]-A[0]-ux*q,p[i+1]-A[1]-uy*q+.0012*Math.sin(q*3.1)),k=clamp(1-(d-.0005)/.0011);if(k>0){const s=[.74,.56,.46];for(let j=0;j<3;j++)c[i+j]=lerp(c[i+j],s[j],k*.75);}}g.attributes.color.needsUpdate=true;}
- cloth(HG,[{k:.01,s:[cone([-.36,-.045,.075],[-.155,-.006,.041],.064,.058,{k:.01})]},{k:.004,op:-1,s:[cone([-.25,-.02,.057],[-.12,.0,.035],.049,.050)]}],{c:"#4A2438",dark:"#12060C",cell:.0028,dustK:.08,sheen:.9,sheenC:"#A8708A",folds:[{a:[-.34,-.04,.07],b:[-.15,0,.04],R:.10,n:36,amp:.006,x:1}]});
+ cloth(HG,[{k:.01,s:[cone([-.36,-.045,.075],[-.155,-.006,.041],.064,.058,{k:.01})]},{k:.004,op:-1,s:[cone([-.25,-.02,.057],[-.12,.0,.035],.046,.047)]}],{c:"#4A2438",dark:"#12060C",cell:.0019,dustK:.08,sheen:.9,sheenC:"#A8708A",folds:[{a:[-.34,-.04,.07],b:[-.15,0,.04],R:.10,n:36,amp:.006,x:1}]});
  // where the coin lies: walk in from outside the palm until the skin is met
  const F=big.H.F,lay=(x,y)=>{let z=-.06;while(F.at(x,y,z)>.0002&&z<0)z+=.0004;return z;},cx=.002,cy=.0625,e=.007,cn=nrm([lay(cx+e,cy)-lay(cx-e,cy),lay(cx,cy+e)-lay(cx,cy-e),-2*e]),r=.0095/BIG,h=.0011/BIG;
  // the flesh gives: the under side of the coin ends up 1.3 mm under where the skin was
@@ -45,7 +45,7 @@ export async function make(env,b){const D=new THREE.Scene();D.environment=env;D.
  const Fw=V(...PN.fwd),Nn=V(...PN.n),Cc=V(...PN.at).addScaledVector(Fw,.0048);
  const her0=new THREE.Quaternion().setFromRotationMatrix(new THREE.Matrix4().makeBasis(...(()=>{const d=V(-.80,-.32,-.50).normalize(),n=V(-.30,.70,-.66);n.addScaledVector(d,-n.dot(d)).normalize();return[d.clone().cross(n),d,n];})()));
  // sleeve of striped cotton; it goes where the wrist goes
- const mix2=(a,b,k)=>a.map((v,i)=>lerp(v,b[i],k));const slv=cloth(HER,[{k:.01,s:[cone([0,-.20,-.004],[0,-.052,0],.044,.033,{k:.01})]},{k:.004,op:-1,s:[cone([0,-.10,0],[0,-.01,0],.026,.027)]}],{c:"#8A6E78",dark:"#2A1C20",cell:.0025,dustK:.05,folds:[{a:[0,-.20,0],b:[0,-.05,0],R:.07,n:36,amp:.004,x:1}],band:(x,y,z,q)=>{const k=Math.abs(((x*30)%1+1)%1)<.28?1:0;return k?mix2(q,[.62,.55,.48],.7):q;}});
+ const mix2=(a,b,k)=>a.map((v,i)=>lerp(v,b[i],k));const slv=cloth(HER,[{k:.01,s:[cone([0,-.20,-.004],[0,-.052,0],.044,.033,{k:.01})]},{k:.004,op:-1,s:[cone([0,-.10,0],[0,-.01,0],.026,.027)]}],{c:"#8A6E78",dark:"#2A1C20",cell:.0017,dustK:.05,folds:[{a:[0,-.20,0],b:[0,-.05,0],R:.07,n:36,amp:.004,x:1}]});
  const key=new THREE.SpotLight("#FFEBC8",5.5,4,.8,1,1.3);key.position.set(-.55,.95,-.55);key.castShadow=true;key.shadow.mapSize.set(2048,2048);key.shadow.radius=7;key.shadow.bias=-.0004;key.shadow.normalBias=.0015;D.add(key,key.target);const fl=new THREE.PointLight("#C89A6A",.35,2,1.4);fl.position.set(.3,-.25,.4);D.add(fl);
  // ---- the movement. touch: 5.80, with the lower edge first; let go: 5.90; flat: 6.10
  const W=(v)=>{HG.updateMatrixWorld(true);return V(...v).applyMatrix4(big.matrixWorld);},Wn=v=>V(...v).transformDirection(big.matrixWorld);
@@ -72,4 +72,4 @@ export async function make(env,b){const D=new THREE.Scene();D.environment=env;D.
   // the skin under it
   const pr=[];if(t>5.79){const k=clamp((t-5.79)/.05),n=[...cn];if(t<6.02)pr.push({c:bed.map((v,i)=>v+[r*.62,0,0][i]-cn[i]*.0011*k*(1-lean)),n,r:.0012,k:42,up:.0003});if(lean>.6)pr.push({c:rest.map((v,i)=>v-cn[i]*(h*.5+.0002-.0016*(1-a))),n,r:r*1.02,k:75,up:.0005});}
   big.to(t<5.2?before(t)||shut(t):shut(t),pr);ms+=performance.now()-T0;if(nf++%24===2)console.warn("carry ms",(ms/nf).toFixed(0));
-  const L=.013*clamp((t-5.4)/.6),f=dolly([-.01,.47-L,.33-L*.7],[-.01,.47-L,.33-L*.7],[-.012,0,-.002],[-.012,0,-.002],24,s,.001);return{focus:f-.01,ap:7,ex:1.05,vig:.5,grain:.03,bloom:.3,th:1.4,ao:.8,aoR:.018};}};}
+  const pu=clamp((t-5.55)/1.0),L=.145*pu*pu*(3-2*pu),f=dolly([-.01,.47-L,.33-L*.7],[-.01,.47-L,.33-L*.7],[-.012,0,-.002+.006*pu],[-.012,0,-.002+.006*pu],24,s,.001);return{focus:f-.01,ap:7,ex:1.05,vig:.5,grain:.03,bloom:.3,th:1.4,ao:.8,aoR:.018};}};}
