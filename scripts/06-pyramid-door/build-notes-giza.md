@@ -165,3 +165,20 @@ Five pieces from the "Must fix" of `screening.md`. Voice, times, captions and ev
 - Other shots of these files drawn again and laid beside the joined film, no difference seen: 38b, 41, 42, 43, 44b, 46, 73, 75a, 80, 85, 89b, 90, 91, 97, 106a, 142a, 142b, and the men of `gent` at 130, 279.2 and 727.
 - `jumps.py`: 44a, 66, 100, 111a none; 152/153 the cut and 3 small marks in the walk (the joined film had 4).
 - Still weak: in 66 the flame is pale against the pale stone from 375; in 100 the front shoe throws a hard black shadow on the other trouser leg; 43 shows the same back just before, still without the bruise; the last half second of 152 is almost black, as before.
+
+## Repairs after the third screening (B)
+
+Two places from the "Must fix" of `screening.md`. Voice, times, captions and every other shot are as they were. Patches: `<data>/patch4/`, 1920x1080, 24 frames a second, drawn from `dataB`.
+
+| shot | it was | it is now | patch: first frame, frames |
+|---|---|---|---|
+| 142a | two flies drawn as black specks over rock and shirt; the hem crushed into white splinters as the shirt came off | no flies; the hem rolls up as one smooth piece; from 894.625 to 896.375 (first wide frame) a nearer view: he holds the whole shirt, throws it at 895.69, it lands on the rock; then back to the wide view | `s142a.mp4`: 21294, 275 |
+| 142b | the same specks; straight stripes on the boulder and the left wall; boot soles like planks | no specks; no stripes; rounded soles and heels | `s142b.mp4`: 21569, 68 |
+| 150 | as he rose the throat filled the picture, with a dark hole in it | the camera goes back as he rises and keeps his face in the picture to the cut; the hole is closed | `s150.mp4`: 22863, 129 |
+| 150b | the wide shot | not changed, no patch | none |
+
+- **The stripes were not a texture.** They were the screen's own contact shading (`ao`) on rock seen at a flat angle: with `ao:0` in 142b they are gone, without the detail texture they stayed.
+- Files changed: `tunnel_old.js` (only `thebes`), `far.js` (150), `people.js` (two new options, `pit:0` for Argian and `sole:1` for Belzoni's boots; without them nothing changes).
+- Ten stills of other shots, old code against new, are the same file: 38b, 41, 42, 43, 44a, 44b, 46, 89b, 150b, 151.
+- `jumps.py`: 142a the cuts at 891.04, 894.62 and 896.38, and three marks (the plate coming on, the hem passing the belt, the throw); 142b none; 150 three marks, of which the labels at 954.12 and 957.79.
+- Still weak: the shirt is stiff, like clay, for the second he holds it over his head; 142a has two cuts more than the design; a seam where his bare upper arm meets the shoulder, and a dark slit in the shirt at the shoulder blade before that; the rock's grain is coarse at full size; in 150 half his face is in shade from 957.2, and his cap touches the top of the picture in the last quarter of a second.

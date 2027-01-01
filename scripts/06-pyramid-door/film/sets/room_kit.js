@@ -1,5 +1,6 @@
 // The great room of the second pyramid: x east (the west wall is x=0), z south (the south wall is z=2.5), y up. 14.1 by 5 m, walls 5.2 m, ridge 7.2 m.
 // Standing in it and looking into the south-west corner: his line on the left (south wall), the Arabic on the right (west wall).
+import {names} from "/film/room_hands.js";
 import {THREE,PI,V,clamp,lerp,noise,rng,mesh,group} from "/kit.js";
 import {ell,cone,box,half,tube,field,skinOf,lin,mix} from "/film/clay.js";
 import {candle} from "/film/folk1818.js";
@@ -78,8 +79,8 @@ export async function room(D,o={}){const K=o.k||700,G=group(D),R=rng(12),wall=(w
   wall(2*HZ,RH-HI,140,22,[0,(HI+RH)/2,0],PI/2,{cracks:.3});}
  if(o.south!==null){const X0=5.6,line=o.south==="line"||o.south==="scrawls"?await lineInk(1):null,nearL=(X,Y,r)=>{const x=X0-X,y=HI-Y;return Math.abs(x-LN.x)<LN.w/2+.05+r&&Math.abs(y-LN.y)<.13+r;};
   // seen from inside, left is east: canvas x runs from x=X0 to x=0
-  o.S=wall(X0,HI,K,31,[X0/2,HI/2,HZ],PI,{keep:nearL,off:.45,draw:(x,y,R)=>{if(o.south==="names"){const q=rng(o.seed||55);scrawls(x,q,o.n||620,[.05,.35,5.55,2.85],()=>true);return;}if(!line)return;const k=LN.w/2400,X=X0-(LN.x+LN.w/2)-119*k,Y=HI-LN.y-181*k;
-    if(o.south==="scrawls"){const q=rng(77);scrawls(x,q,o.n||330,[.05,.55,5.55,2.75],(a,b,l,h)=>!(a<X+2540*k+.05&&a+l>X+80*k-.05&&b<Y+290*k+.05&&b+h>Y+80*k-.05));}
+  o.S=wall(X0,HI,K,31,[X0/2,HI/2,HZ],PI,{keep:nearL,off:.45,draw:(x,y,R)=>{if(o.south==="names"){const q=rng(o.seed||55);names(x,q,o.n||420,900,[.05,.35,5.55,2.85],()=>true);return;}if(!line)return;const k=LN.w/2400,X=X0-(LN.x+LN.w/2)-119*k,Y=HI-LN.y-181*k;
+    if(o.south==="scrawls"){const q=rng(77);names(x,q,o.n||190,420,[.05,.55,5.55,2.75],(a,b,l,h)=>!(a<X+2540*k+.05&&a+l>X+80*k-.05&&b<Y+290*k+.05&&b+h>Y+80*k-.05),{k:.72});}
     // plaster flakes along the lower edge of the frame
     for(let i=0;i<46;i++){const u=.12+.86*R(),a=X+(119+2400*u)*k,b=Y+(262+R()*26)*k;x.fillStyle=`rgba(150,120,84,${.35+.35*R()})`;x.beginPath();x.ellipse(a,b,.012+R()*.05,.004+R()*.008,(R()-.5)*.2,0,7);x.fill();}
     x.drawImage(line,X,Y,2639*k,349*k);}});

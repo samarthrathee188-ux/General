@@ -399,6 +399,18 @@ Other shots from the same files, one still each beside the joined second cut (72
 - **The Italian's payoff is out** (script lines "One man might have settled it" to "says Salt"; the second critic wanted to leave there): frames 21930 to 22258 of the picture, and the same 329 frames (13.71 s) from 913.5 s of the sound, in the silence before the line. "Where Belzoni was standing at noon, we can't settle." now runs into "Which leaves Athanasi."
 - **Film time = timing.json time, minus 2.67 s after 715, minus 16.38 s after 927.5.**
 
+## Repairs after the third screening (A)
+Four rows from "Must fix" in `screening.md`, third cut. The patches are drawn at full size and NOT spliced by this builder: `$D/patch4/`, D = the folder of the full render. Frame numbers are those of `timing.json` (time x 24), before the two cuts of the film.
+
+| Shot | Patch | First frame, number of frames | What was wrong | What it is now | Still weak |
+|---|---|---|---|---|---|
+| 118a | `s118a.mp4` | 17597, 132 | two fists with candles beside the three sailors, with nobody on them | `sand_men.js`, `up()` only: the two men behind (boy, shy), their candles, blades and lights are out; the three in front are as they were. Two small candles of the crowd, which stood alone at the lower right edge at the end, sink out of the picture from 736.9 (the first patch had sunk only one; drawn again) | the crowd behind is only seen for the first three seconds |
+| 131 | `s131.mp4` | 19535, 78 | the deputy a purple lump without a head, a hole in his sleeve | `cairo_deputy.js`, `ear()` only: he sits on his bench as in 130, with both hands and his beads, sleeves closed; the camera is a little wider and further right. Belzoni, interpreter and deputy are all in the frame; he lifts his eyes when the interpreter turns to him | the giant's whisper is a little smaller on a phone than before |
+| 107a | `s107a.mp4` | 16049, 105 | the two surveyors had one face | `room_names.js`, `bare()`: the man on the right has his own head (`chainman`), black hair and beard, a brown hat and a dark coat | the back of his hair is rough at full size. 107b shows no man and is as it was |
+| 105, 106a | `s105.mp4`, `s106a.mp4` | 15697, 179; 15876, 99 | the names were loose letters | new `room_hands.js`: our own stroke letters write plain first names and years from 1819 to 1832, each with another slant, width, pen and shake, no two laid over each other; between them only tallies, rubbed waves and wiped places. Belzoni's line is the same tracing, in the same place | the hands are still cousins: one alphabet, bent in many ways |
+
+Other shots from the same files, one still each beside the joined third cut: 1, 4, 15, 24, 29, 38a, 40a, 48a, 78, 84, 88, 93, 97, 98b, 99, 106b, 107b, 108, 111b, 119, 120, 121, 123, 127, 130, 132, 133, 134 look the same. `tunnel_old.js` loads `room_kit.js` too; the other builder was changing it, so its shots were not compared here.
+
 ## Rules used
 
 | skill or rule | shot | what it changed |

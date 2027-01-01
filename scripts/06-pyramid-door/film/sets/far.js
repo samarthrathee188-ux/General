@@ -33,7 +33,7 @@ const hold=track([[952.95,1],[953.3,0],[953.62,0],[953.9,1]]),wall=track([[956.4
 const cl=t=>{const p=at(M,t),c=C(t),h=at(HL,t),d=nrm(h.d),n=nrm(h.n),q=.078*1.08;p.dL=d;p.bL=n;p.wL=[c[0]-d[0]*q+n[0]*.039+n[0]*h.off,c[1]+.052-d[1]*q+n[1]*.039+h.off*.4,c[2]-d[2]*q+n[2]*.039];return p;};
 const REST={pel:z([0,.27,0]),rot:[0,.34,0],sp:[.20,0,0],hd:[.1,.05,0],wR:z([-.34,.45,.42]),eR:[-.8,-.6,-.3],wL:z([.30,.45,.52]),eL:[.8,-.6,-.2],aR:z([-.13,.06,-.02]),aL:z([.13,.06,-.02]),kR:[-.28,.25,1],kL:[.28,.25,1],tR:[0,-.2,-1],tL:[0,-.2,-1],dR:[0,.3,1],bR:[-.5,1,0],dL:[-.6,0,.8],bL:[.8,0,.6]};
 export async function make(env,b){const D=new THREE.Scene();D.environment=env;D.environmentIntensity=.03;D.background=new THREE.Color("#040405");const t0=performance.now();passage(D);slab(D,.36);chock(D,-.50,.06,.36,3);chock(D,.50,-.02,.36,8);
- const P0=solve(AR,REST),A=argian(D,P0,{hit:[floor(0),p=>{if(p[1]>H-.004)p[1]=H-.004;}],loose:(x,y,zz)=>.5*clamp((.55-y)/.3)*clamp((zz-Z)/.4)});
+ const P0=solve(AR,REST),A=argian(D,P0,{pit:0, /* the pit of the throat was a black hole when he rose */hit:[floor(0),p=>{if(p[1]>H-.004)p[1]=H-.004;}],loose:(x,y,zz)=>.5*clamp((.55-y)/.3)*clamp((zz-Z)/.4)});
  const cg=group(D),cd=candle(cg,{h:.150,r:.0125,seed:9,fh:.036,k:3.2,foot:0});
  // the flame lights him: one light with shadows that looks towards him, one without for the walls round it, one that shines through the wax into his fingers
  const li=new THREE.SpotLight("#FFD2A2",1,6,1.22,.5,1.35);li.castShadow=true;li.shadow.mapSize.set(1024,1024);li.shadow.bias=-.0007;li.shadow.normalBias=.008;li.shadow.radius=5;li.shadow.camera.near=.045;D.add(li,li.target);
@@ -42,12 +42,12 @@ export async function make(env,b){const D=new THREE.Scene();D.environment=env;D.
  {const m=new THREE.Mesh(new THREE.PlaneGeometry(1.0,.34),new THREE.MeshBasicMaterial({color:new THREE.Color("#FFC98E").multiplyScalar(.020)}));m.position.set(0,.17,-.22);D.add(m);const q=new THREE.PointLight("#FFC98E",.10,1.1,1.6);q.position.set(0,.12,.30);D.add(q);}
  if(new URLSearchParams(location.search).get("lit")){D.environmentIntensity=.5;const q=new THREE.DirectionalLight("#fff",2);q.position.set(1.5,1.6,4);D.add(q);}
  console.warn("far built",(performance.now()-t0).toFixed(0),"ms; he has",A.cells(),"points");let ms=0,nf=0;
- // the camera follows the flame up from the floor and rests on his face; after that it does not move, and he leaves it
- const LK=track([[952.59,[.150,.225,1.70]],[954.02,[.150,.235,1.70]],[954.95,[-.040,.850,1.27]],[958,[-.045,.858,1.27]]]),CP=track([[952.59,[.10,.56,2.50]],[954.0,[.10,.56,2.485]],[954.95,[.07,.78,2.50]],[958,[.07,.78,2.49]]]);
+ // the camera follows the flame up from the floor and rests on his face; when he rises it gives way before him, so that his face stays in the picture and his throat never fills it
+ const LK=track([[952.59,[.150,.225,1.70]],[954.02,[.150,.235,1.70]],[954.95,[-.040,.850,1.27]],[956.85,[-.045,.857,1.27]],[957.45,[-.03,.80,1.50]],[957.98,[0,.72,1.80]]]),CP=track([[952.59,[.10,.56,2.50]],[954.0,[.10,.56,2.485]],[954.95,[.07,.78,2.50]],[956.80,[.07,.78,2.494]],[957.40,[.09,.77,3.02]],[957.98,[.12,.74,3.60]]]);
  return{scene:D,draw(s){const t=s.t,P=solve(AR,cl(t)),Pl=solve(AR,cl(t-.07));
   const T0=performance.now();A.pose(P,Pl,{L:blendPose(OPEN,FIST,hold(t)),R:blendPose(LAP,FLAT,wall(t))},{lid:LID(t),yaw:EYE.yaw(t),pitch:EYE.pitch(t),browL:.6,browR:.6});ms+=performance.now()-T0;if(nf++%24===2)console.warn("carry ms",(ms/nf).toFixed(0));
   const c=C(t),v=C(t+.04).map((q,i)=>(q-C(t-.04)[i])/.08);cg.position.set(...c);cg.rotation.set(.02,0,.045*clamp((c[1]-.05)/.3));
   // a flame that is carried leans back and burns longer
   const fl=cd.flame;fl.rotation.set(clamp(-v[2]*.45,-.6,.6)+.03*Math.sin(7*t),0,clamp(v[0]*.45,-.6,.6)+.03*Math.sin(5.3*t));fl.scale.y=1+.06*Math.sin(17*t)*Math.sin(5*t)+clamp(Math.hypot(...v)*.10,0,.22);
   const f=1+.05*Math.sin(9*t)+.03*Math.sin(23*t),y=c[1]+.172;li.position.set(c[0]-.004,y,c[2]);const h=P.J.hd;li.target.position.set(lerp(h[0],-.10,.3),lerp(h[1],y-.12,.45),h[2]-.05);am.position.set(c[0]-.02,y+.02,c[2]+.03);wax.position.set(c[0]+.006,c[1]+.105,c[2]+.018);li.intensity=1.30*f;am.intensity=.15*f;wax.intensity=.024*f;
-  const p=CP(t),l=LK(t),d=dolly(p,p,l,l,32.5,s,.002),hd=V(...P.at("hd",[0,.01,.09])),fc=hd.distanceTo(V(...p));return{focus:lerp(V(...c).distanceTo(V(...p)),t<956.9?fc:1.17,clamp((t-954.1)/.6)),ap:6,ex:1.35,vig:.5,grain:.03,bloom:.26,th:1.5,ao:.7,aoR:.05};}};}
+  const p=CP(t),l=LK(t),d=dolly(p,p,l,l,32.5,s,.002),hd=V(...P.at("hd",[0,.01,.09])),fc=hd.distanceTo(V(...p));return{focus:lerp(V(...c).distanceTo(V(...p)),fc,clamp((t-954.1)/.6)),ap:6,ex:1.35,vig:.5,grain:.03,bloom:.26,th:1.5,ao:.7,aoR:.05};}};}
