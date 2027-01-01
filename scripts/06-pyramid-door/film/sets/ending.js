@@ -37,19 +37,20 @@ function gapin(env,b){const D=new THREE.Scene();D.environment=env;D.environmentI
  const mo=motes(D,90,[.02,.19,-.35],[.5,.17,.6],{size:.0012,a:.45,v:[0,.004,.012]});
  console.warn("gapin built",(performance.now()-t0).toFixed(0),"ms");
  // ---- the candle's foot. It stands; he lifts it at 972.9 and takes it back past us, out of the picture to the left
- const S0=[.29,0,-.66],P=track([[968,S0],[LIFT,S0],[LIFT+.42,[.285,.052,-.665]],[973.95,[.283,.060,-.675]],[974.75,[.300,.075,-.735]],[975.25,[.360,.105,-.86]],[975.75,[.47,.17,-1.15]],[976.2,[.52,.22,-1.5]]]);
- const hold=track([[968,.12],[972.05,.12],[LIFT-.06,1]]),cup=track([[LIFT-.28,0],[LIFT+.36,1]]),edge=track([[LIFT+.05,-.16],[973.42,.055],[974.0,.120],[974.52,.172],[975.08,.215],[975.42,.33],[975.7,.60]]),dim=track([[974.9,1],[975.75,.20],[976.1,.10]]);
+ // repair 1: it stands alone beside his face; the other man's hand comes in for it after "the name", closes, and takes it away
+ const S0=[.165,0,-.34],near_=track([[968,.50],[LIFT,.50],[LIFT+.46,1],[977,1]]),come=track([[968,0],[LIFT-1.25,0],[LIFT-.34,1],[977,1]]),P=track([[968,S0],[LIFT,S0],[LIFT+.14,[.172,.030,-.37]],[LIFT+.50,[.285,.056,-.665]],[973.95,[.283,.060,-.675]],[974.75,[.300,.075,-.735]],[975.25,[.360,.105,-.86]],[975.75,[.47,.17,-1.15]],[976.2,[.52,.22,-1.5]]]);
+ const hold=track([[968,.0],[LIFT-.36,.0],[LIFT-.04,1]]),cup=track([[LIFT-.02,0],[LIFT+.46,1]]),edge=track([[LIFT+.05,-.16],[973.42,.055],[974.0,.120],[974.52,.172],[975.08,.215],[975.42,.33],[975.7,.60]]),dim=track([[974.9,1],[975.75,.20],[976.1,.10]]);
  const LID=track([[968,.60],[970.25,.60],[970.48,.74],[971.72,.72],[971.80,.05],[971.84,.05],[971.96,.60],[972.95,.60],[973.25,.70],[974.82,.62],[974.90,.0],[974.95,.0],[975.10,.60],[976.1,.56]]),UP_=track([[970.28,0],[970.50,1],[971.75,1],[971.98,0]]),br=t=>{const u=(t-BRE)/3.4;return u<0?0:.5-.5*Math.cos(u*2*PI);};
  const e1=V(),inv=new THREE.Quaternion(),FL=blendPose(POSE.flat,POSE.rest,.55),OPENL=blendPose(POSE.grip,POSE.rest,.45);
  return{scene:D,draw(s){const t=s.t,c=P(t),f_=1+.05*Math.sin(9*t)+.03*Math.sin(23*t),st=STEPS.findIndex((d,i)=>t>=d&&t<(STEPS[i+1]??1e9)),sw=st>=0?Math.sin(PI*clamp((t-STEPS[st])/.5))*(st%2?-1:1):0;mo(t);
   const q=[c[0]+.004*sw,c[1]+.003*Math.abs(sw),c[2]],v=P(t+.04).map((a,i)=>(a-P(t-.04)[i])/.08);cg.position.set(...q);cg.rotation.set(0,0,.02*sw);
   cd.flame.rotation.set(clamp(-v[2]*.5,-.5,.5)+.03*Math.sin(7*t),0,clamp(v[0]*.5,-.5,.5)+.03*Math.sin(5.3*t));cd.flame.scale.y=1+.06*Math.sin(17*t)*Math.sin(5*t);
-  const F=[q[0],q[1]+.185,q[2]];cl.position.set(...F);cl.intensity=1.75*f_*dim(t);wax.position.set(q[0]-.004,q[1]+.10,q[2]-.03);wax.intensity=.020*f_*Math.max(.3,dim(t));am.position.set(F[0]-.05,F[1]+.02,F[2]-.05);am.intensity=.12*f_*dim(t);lamp.intensity=.9-.45*io((t-973)/2.5);
+  const F=[q[0],q[1]+.185,q[2]];cl.position.set(...F);cl.intensity=1.75*f_*dim(t)*near_(t);wax.position.set(q[0]-.004,q[1]+.10,q[2]-.03);wax.intensity=.020*f_*Math.max(.3,dim(t));am.position.set(F[0]-.05,F[1]+.02,F[2]-.05);am.intensity=.12*f_*dim(t);lamp.intensity=.9-.45*io((t-973)/2.5);
   // the hand with the candle: lies round the foot of the wax from the start, closes, lifts
-  const h=[q[0],q[1]+.050,q[2]];arC.pose({sR:[q[0]+.15,.42,q[2]-.52],eR:[1,.05,-.1]},{R:blendPose(OPENL,POSE.grip,hold(t))},{R:[h,[0,-1,0],.0135]});
+  const cm=come(t),h=[q[0]+.50*(1-cm),q[1]+.050+.05*(1-cm)+.05*Math.sin(PI*cm),q[2]-.36*(1-cm)];arC.show(cm>.001);arC.pose({sR:[h[0]+.15+.12*(t<LIFT?1:1-clamp((t-LIFT)/.5)),.42,h[2]-.52],eR:[1,.05,-.1]},{R:blendPose(OPENL,POSE.grip,hold(t))},{R:[h,[0,-1,0],.0135]});
   // the other: from the left, between the flame and the giant
   const k=cup(t),hp=[-.135,0,.10],dx=hp[0]-F[0],dz=hp[2]-F[2],L=Math.hypot(dx,dz),ux=dx/L,uz=dz/L,d1=.085,top=F[1]+(edge(t)-F[1])*d1/L;card.position.set(F[0]+ux*d1,top,F[2]+uz*d1);card.rotation.y=Math.atan2(ux,uz);card.visible=t>LIFT;
-  const pc=[F[0]+ux*(d1+.010),Math.max(F[1]-.085,top-.045),F[2]+uz*(d1+.010)],dL=[-uz*.96,.16,ux*.96],wr=[pc[0]-dL[0]*.085,pc[1]-.016,pc[2]-dL[2]*.085],w=wr.map((a,i)=>lerp([.66,.10,-.40][i],a,k));arS.show(t>LIFT-.27&&t<976);arS.K.forEach(n=>arS[n].castShadow=false);arS.hL.m.castShadow=false;
+  const pc=[F[0]+ux*(d1+.010),Math.max(F[1]-.085,top-.045),F[2]+uz*(d1+.010)],dL=[-uz*.96,.16,ux*.96],wr=[pc[0]-dL[0]*.085,pc[1]-.016,pc[2]-dL[2]*.085],w=wr.map((a,i)=>lerp([.84,.12,-.66][i],a,k));arS.show(t>LIFT&&t<976);arS.K.forEach(n=>arS[n].castShadow=false);arS.hL.m.castShadow=false;
   arS.pose({sL:[w[0]+.16,.42,w[2]-.38],wL:w,eL:[.6,-1,.1],dL,bL:[ux,.05,uz]},{L:FL});
   mo.mat.opacity=mo.a*lerp(.10,1,clamp(dim(t)));
   // he: breath, eyes, lids. "One book's got the candle": he looks at it. "The other one's got the name": his eyes go up to the man whose hand it is, and come back
