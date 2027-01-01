@@ -5,3 +5,4 @@ How the three drawings were made (our own 3D scenes, no photograph, no outside p
 4. nice -n 10 node film/render.js <data> out --stills 16.9,343.72,972.84 --rw 1920 --w 1920 --sets <copy of sets> --threeDir studio/scene3d/node_modules/three
    16.9 = pile.jpg, 343.72 = noon.jpg, 972.84 = gap.jpg
 5. bash ../make.sh   grades them and sets the words.
+d-door (1 January 2027): shot 5 at 19.5 s, drawn with captions, plates and labels taken out of timing.json, = door.jpg; python dusk.py door.jpg door-g.jpg makes the dusk.

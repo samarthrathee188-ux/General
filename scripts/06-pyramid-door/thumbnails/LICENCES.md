@@ -8,3 +8,4 @@
 | Lettering | Anton, `studio/fonts/anton.woff2` | SIL Open Font License 1.1, `studio/fonts/ANTON-OFL.txt` | @fontsource/anton |
 
 No photograph, no museum print and no picture from another channel is in any of them.
+| `d-door.jpg`, `source/door.jpg`, `source/door-g.jpg` | Our own 3D drawing, shot 5 of the film: the second pyramid of Giza, a man walking; sky darkened by `source/dusk.py` | Ours | RECONSTRUCTION. No picture from outside |

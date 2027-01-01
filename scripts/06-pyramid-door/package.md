@@ -22,7 +22,7 @@
 - **The bet:** that a face squeezed under a stone stops a thumb that has learned to scroll past robots.
 - **What could go wrong:** Giza makes people think of the Great Pyramid; this is the second one, so the first line of the description must say so. Past Scope's question was also about who was first, and got only its usual number (lesson 12). Ours has to live from the hand, not from the word.
 - **Rows:** the door N41, Q8; the stone lifted and propped N48; "An Arab then entered with a candle" N49; he squeezed in later N50, A10; who it was, and too big to go himself A6, A8. Against us: Athanasi says that Belzoni was in Cairo when it was found (A5); the film tells this.
-- **Second title, for the test:** "He Opened This Pyramid. Who Is Holding the Candle?" (50 letters)
+- **Second title, for the test:** "He Opened a Pyramid of Giza. Who Is Holding the Candle?" (55 letters; "Giza" since 1 January: the world knows that word, "this pyramid" it does not)
 
 ### 2. Before He Opened a Pyramid, He Was One
 - **Picture:** `thumbnails/c-pile.jpg`. Men on men, black against a bright tent, and the heads of the crowd finish the shape.
@@ -34,7 +34,23 @@
 - **What could go wrong:** it may feel finished once it is understood. Small films with "strongman" in the title had 53, 12 and 4 views, so that word is not used.
 - **Rows:** the human pyramid at Bartholomew Fair, 1803 T1; the men on him T2; the real one N41. The crowd in the shape of a pyramid is our staging, as in the film.
 
-### 3. They Wanted £20,000 to Blast This Pyramid Open
+### 3. They Thought This Giza Pyramid Was Solid. He Got In
+- **Picture:** `thumbnails/d-door.jpg`. The whole pyramid, and one small man walking towards it.
+- **Words on it:** NO DOOR?
+- **Feeling:** disbelief: something that big, and no way in?
+- **The one question:** is there really no door?
+- **Answered:** asked from 0:17, the door at 5:41.
+- **The bet:** that a shape the whole world knows, with "Giza" in the title, does more than any trick (`docs/packaging-rulebook.md`, P15; lesson 47).
+- **What could go wrong:** it is a drawing, and three strangers said so of the first, louder version; it is calmer since, and nobody new has seen that one. "They thought" is as far as the sources go: travellers were not sure, so never "everybody knew".
+- **Rows:** "only one solid mass" N6; "a solid mass", 1581, V7; no underground chambers, H1; he got in N50.
+- **Three strangers, 1 January 2027,** each a page of nine with this (first version) and package 1 among real rivals: this one in the top three every time (third, second, third); package 1 once, but first. Pretend viewers: a hint, not a proof.
+
+**First up: package 1.** It is the only one in which a stranger sees a face, a danger that can be survived, and something that does not add up, all at once.
+
+## Held back
+- **The old package 3, `b-noon.jpg`, "They Wanted £20,000 to Blast This Pyramid Open", UNDER £200.** A stranger said "like a mobile game", and it looked like the shelf. Its text:
+
+#### They Wanted £20,000 to Blast This Pyramid Open
 - **Picture:** `thumbnails/b-noon.jpg`. A very tall man watches as the last stone is pulled out of a doorway.
 - **Words on it:** UNDER £200
 - **Feeling:** the pleasure of a poor man who outthinks the rich ones.
@@ -44,9 +60,7 @@
 - **What could go wrong:** the £20,000 comes at 1:46, not in the first minute. Before that there is only "finds the way into a real one" (0:17). It is the weakest promise of the three, and the picture nearest to the shelf.
 - **Rows:** "at least £20,000" and "explosions" N8; "my whole stock did not amount to two hundred pounds" N19 (what he owned, not a bill: never say that it *cost* £200); not in the middle N35, N36; the door N41, Q8.
 
-**First up: package 1.** It is the only one in which a stranger sees a face, a danger that can be survived, and something that does not add up, all at once.
 
-## Held back
 - **The ox bones in the coffin.** The best evidence on the shelf (14.6 times), but the film says nothing of them before 10:14, so a click would feel cheated in the first minute. Good for a short clip.
 - **"Napoleon".** A strong word, and no row in `sources.md`. Not used.
 - **The 1804 print of Belzoni on the stage.** London Museum has one. I have not found a free licence for it, and did not open its page, so it is not used. Wikimedia Commons refused my search (too many requests): not checked.

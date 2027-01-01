@@ -20,6 +20,8 @@ The owner's two guides (@atifdzn, "Thumbnail Maxxing", 35 checks; @taste.dsg, "T
 | P11 | **There is no good click rate.** Half of all channels and videos sit between 2 and 10 percent; new ones swing wider | YouTube's own page ([FAQ](https://support.google.com/youtube/answer/7628154)) | Compare a film with our own films, from the same traffic source |
 | P13 | **A few places should shout, not many** | C (taste.dsg says two stops against eight). Our own count on the Mariana shelf, 55 films: those that most beat their channels had a median of 3 stops, and so did the rest. No difference | `thumbcheck.py` counts them. A hint for tidying up, never a reason to choose |
 | P14 | **Start from outliers:** films that beat their *own* channel, not films with many views | B, our measurement. On 27 December 2026 a channel whose usual film gets 154 views had 155,264 with this same dive and one real 1960 photograph | `--outliers` lists them. One case is a lead, not a law |
+| P15 | **The subject decides more than the picture's tricks.** A famous subject, or a true superlative (only, first, biggest, nobody), stood in the title of 26 of 44 strong films and 11 of 44 weak ones, 12 channels | B, our own count, 1 January 2027, tagged before the numbers were opened (about 2 in 1,000 by luck; three versions were tried, so a little weaker than that). One tagger, titles only; it does not prove the cause | Put what the whole world knows into the title AND on the picture: "Giza", not "this pyramid". A superlative only with a row in `sources.md` |
+| P16 | **No picture trick told strong films from weak ones:** one clear subject 26 against 23 of 52, a question in the picture 13/17, a face 13/10, arrows 8/10, many things 12/11, a number 7/6, an unfinished action 3/4, no words 5/9 | B, our own count, 13 proven channels, 104 pictures, tagged blind. A small trick could hide in a count this small | Tricks are for making an idea readable, never the idea. Anyone who sorts them by "boosts CTR" is giving an opinion |
 | P12 | **Nobody outside YouTube has click rates for other people's videos** | [Thumbnail Bench's study](https://thumbnailbench.com/resources/youtube-thumbnail-study-2026) of 11,223 covers says so itself | Anyone who shows "+38% CTR" from other people's thumbnails is guessing. So are we, until our own test has run |
 
 ## 2. The order of work
@@ -49,6 +51,10 @@ The owner's two guides (@atifdzn, "Thumbnail Maxxing", 35 checks; @taste.dsg, "T
 - **Letters at least 14 pixels high on the 168 pixel tile.** One heavy font.
 
 - **Danger must be believable.** A window smashed to pieces seven miles down means everybody is dead, and a careful viewer stops believing. A window that has cracked and is holding is worse to look at, and it is true.
+
+**Five ways to put the question into the picture** (from the owner, 1 January 2027: @balazsballa__, and @taste.dsg "Taste Notes 02", which says of itself "Opinion, not data"). Ideas to try on a story, not proof:
+1. *Forbidden:* a warning or a closed thing we want opened. 2. *Something to touch:* one object, nothing else. 3. *About to be caught:* the danger and the person in one frame. 4. *Unfinished:* the second before it is decided. 5. *Hidden place:* an ordinary outside, a secret inside.
+Both agree with us on: one story for title and picture, readable on a phone, one to three words, a quiet background, no "shocked face", no machine look. One test for every idea: **can a stranger say the question aloud?** ("Is there really no door?")
 
 ## 4. The words
 
