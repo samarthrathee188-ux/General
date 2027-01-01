@@ -130,3 +130,4 @@ Seen in motion (384 wide, `studio/jumps.py`, strips of twelve frames): 27, 50a, 
 - 144 (and 137, the same code): Belzoni fades smoothly, his depth is written first and his colour after it; no grain. His shadow goes with him.
 - 50b: knee-length frock coats with a cut hem (`cut`, `tailr` in `giza_men.js`), wider and darker trousers; the two on the steps start lower, clear of the plate.
 - 38a: the lamp is placed from the wrist his arm really reaches, so hand and lamp stay one; before, the arm was too short for the lamp's path.
+- Seen in motion after that: 0 marks for 144 and 50b; 38a 2 (the stone that falls in, 203.9); 137 2 (arms of the crowd); 117 1 (the captain's arm); 100 1 (the arm comes up); 24 15 (reeds, water, the plate).
