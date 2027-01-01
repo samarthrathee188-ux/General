@@ -28,7 +28,7 @@ export async function make(env,b){const D=new THREE.Scene();D.environment=env;D.
  const big=men.find(q=>q.B===BZ),nails=[];if(big){big.m.head.visible=false;const nm=new THREE.MeshStandardMaterial({color:"#8C8880",roughness:.35,metalness:.9});nm.userData.plain=1;const g=new THREE.SphereGeometry(.0042,8,6).scale(1,1,.5);for(const S of["R","L"]){const q=group(D);[[-.045,0],[-.055,.016],[-.055,-.016],[-.030,.020],[-.030,-.020],[.045,.026],[.045,-.026],[.085,.030],[.085,-.030],[.125,.028],[.125,-.028],[.160,.014],[.160,-.014],[.085,0],[.125,0]].forEach(([f,s],i)=>{if(S==="R"&&i===9)return;mesh(q,g,nm,s,f,f<0?.1052:.0872).castShadow=false;});nails.push([S,q]);}}
  // the light is beyond, low: it comes to us between their feet
  const cl=new THREE.PointLight("#FFCE9A",2.2,6,1.5);cl.castShadow=true;cl.shadow.mapSize.set(1024,1024);cl.shadow.bias=-.0008;cl.shadow.normalBias=.005;cl.shadow.radius=5;cl.shadow.camera.near=.04;D.add(cl);
- const front=(x,z,i)=>{const l=new THREE.SpotLight("#FFD6A8",i,2.6,row?.19:.62,.55,1.2);l.position.set(x*1.0,.44,1.52);l.target.position.set(x,.10,z);D.add(l,l.target);return l;},fr=row?[front(-.315,.30,3.2),front(-.015,.30,2.3),front(.305,.30,3.6)]:[front(0,.30,1.15)];const amb=new THREE.DirectionalLight("#9DB4CC",.10);amb.position.set(0,.6,2);D.add(amb);
+ const front=(x,z,i)=>{const l=new THREE.SpotLight("#FFD6A8",i,2.6,row?.19:.62,.55,1.2);l.position.set(x*1.0,.44,1.52);l.target.position.set(x,.10,z);D.add(l,l.target);return l;},fr=row?[front(-.315,.30,3.2),front(-.015,.30,2.3),front(.305,.30,3.6)]:[front(0,.30,cam==="three"?4.2:1.15)];const amb=new THREE.DirectionalLight("#9DB4CC",.10);amb.position.set(0,.6,2);D.add(amb);
  const edge=new THREE.PointLight("#FFCE9A",.5,1.2,1.5);D.add(edge);
  const mo=motes(D,80,[0,.15,.35],[.5,.14,.35],{size:.0011,a:.45,v:[0,.003,.02]}),pf=row?null:puff(D,()=>.05,[[cam==="one"?T1+.05:cam==="two"?T2+.05:KICK-.05,90,-.15,.15,.30]],{k:.010,size:18});
  console.warn("soles built",(performance.now()-t0).toFixed(0),"ms");
@@ -36,6 +36,6 @@ export async function make(env,b){const D=new THREE.Scene();D.environment=env;D.
  return{scene:D,draw(s){const t=s.t,f_=1+.05*Math.sin(9*t)+.03*Math.sin(23*t);mo(t);pf?.(t);for(const q of men){const p=q.f(t);p.br=.004*Math.sin(t*2);const Q=solve(q.B,p);q.Q=Q;q.m.pose(Q,Q,{});}
   for(const[S,g]of nails){const J=big.Q.J,a=V(...J["a"+S]),d=V(...J["t"+S]).sub(a).normalize(),u=V(...J["k"+S]).sub(a).normalize(),dn=u.addScaledVector(d,-u.dot(d)).normalize().negate();g.position.copy(a);g.quaternion.setFromRotationMatrix(new THREE.Matrix4().makeBasis(d.clone().cross(dn),d,dn));}
   cl.position.set(row?-.16:.20,.17,row?-.72:-.95);cl.intensity=(row?1.5:2.2)*f_;edge.position.set(row?-.315:0,.22,row?.02:-.02);edge.intensity=(row?.25:.30)*f_;
-  if(row){fr[1].intensity=2.3*out2(t);fr[2].intensity=3.6*out(t);fr[0].intensity=3.2*(1+.25*io((t-938.4)/.7));cl.intensity*=lerp(1,.45,io((t-938.3)/.8));}
+  if(row){fr[1].intensity=2.3*out2(t);fr[2].intensity=6.0*out(t);fr[0].intensity=3.2*(1+.25*io((t-938.4)/.7));cl.intensity*=lerp(1,.45,io((t-938.3)/.8));}
   const f=row?dolly([.0,.20,1.46],[.0,.20,1.42],[.0,.135,.20],[.0,.135,.20],34,s,.0008):dolly([.0,.17,1.18],[.0,.17,1.17],[.0,.150,.20],[.0,.150,.20],32,s,.0008);
   return{focus:f-.05,ap:3,ex:1.6,grain:.03,vig:.45,bloom:.32,th:1.3,ao:1,aoR:.05,at:{n1:[96,806],n2:[196,806],n3:[296,806]}};}};}

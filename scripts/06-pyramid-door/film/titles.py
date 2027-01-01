@@ -95,7 +95,7 @@ TITLES = [
     (820.10, 822.00, S, '"most intimate friends"', dict(at="friends", x=1080, y=420, size=62, cut=1)),
     (825.20, 827.60, S, '"two servants"', dict(at="servants", x=1080, y=420, size=62)),
     (831.40, 833.12, P, "GIOVANNI D'ATHANASI", dict(cut=1)),
-    (835.60, 837.44, S, '"on account of his bulk"', dict(x=1290, y=290, size=60, align="c", cut=1)),
+    (835.60, 837.44, S, '"on account of his bulk"', dict(x=1330, y=258, size=60, align="c", cut=1)),
     (847.80, 849.60, P, "WEST AFRICA, 1823", dict(cut=1)),
     (854.50, 857.58, P, "IN CAIRO", dict(at="cairo", cut=1)),
     (859.00, 865.60, P, "2", dict(at="two", narrow=1)),

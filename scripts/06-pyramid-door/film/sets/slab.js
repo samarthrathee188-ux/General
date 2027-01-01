@@ -8,7 +8,10 @@ import {HIT,RUN} from "/film/hits.js";
 import {passage,slab,chock,granite,W,H,T} from "/film/granite.js";
 import {BZ as BZ0,belzoni} from "/film/people.js";
 import {WM,workman,gripBar,lookAt,crawl,mixPose} from "/film/crew.js";
-import {gap6,motes,grit,puff} from "/film/levering.js";
+import {gap6,motes,grit,puff,ironBar} from "/film/levering.js";
+import {AT,athanasi} from "/film/athan.js";
+import {cloth} from "/film/folk1818.js";
+import {ell,cone} from "/film/clay.js";
 export const gapAt=gap6;
 const BZ={...BZ0,n2h:[0,.182,.052]}; // he lifts his head as high as his neck allows
 const PI=Math.PI,IN=HIT["7 his shoulder goes in"],STOP=HIT["7 his shoulder stops dead"],BREATH=HIT["7 he breathes"],AWAY=HIT["8 the other man goes away"],DRAG=RUN["8 his drags, the light sways at each"];
@@ -32,7 +35,7 @@ const cand=track([[30.05,[-.12,.10,-1.95]],[30.50,[-.06,.085,-1.55]],[31.10,[.25
 const swayAt=t=>{let s=0,h=0;DRAG.forEach((d,i)=>{const u=t-d;if(u<0||u>.75)return;const k=Math.sin(PI*Math.min(1,u/.55))*Math.exp(-u*1.4);s+=(i%2?-1:1)*k;h+=k;});return[s,h];};
 const manAt=t=>{const k=io(turn(t)),p=mixPose(SIT,walk(t),k),c=cand(t),h=[c[0],c[1]+.052,c[2]];p.rot[0]=lerp(SIT.rot[0],-PI,k);if(k<1&&k>0)p.pel[1]+=.05*Math.sin(PI*k);p.eL=[lerp(1,-.8,k),lerp(-.55,.3,k),lerp(.1,.6,k)];return gripBar(MB,p,{L:[h,[0,-1,0]]},.98*MK/.95,.0135);};
 const DBG=new URLSearchParams(location.search).get("dbg");
-export async function make(env,b){const D=new THREE.Scene();D.environment=env;D.environmentIntensity=.035;D.background=new THREE.Color("#040405");const t0=performance.now();
+export async function make(env,b){const cm=b.lines[0].cam;if(cm==="empty"||cm==="waits")return empty(env,b);if(cm==="passby")return passby(env,b);const D=new THREE.Scene();D.environment=env;D.environmentIntensity=.035;D.background=new THREE.Color("#040405");const t0=performance.now();
  passage(D,{right:.30,rr:.55});const SL=group(D);slab(SL,0);SL.position.y=G;chock(D,-.50,.06,G,3);chock(D,.50,-.02,G,8);chock(D,.485,.11,G*.55,5);
  // beyond the stone: the candle
  const c=group(D);candle(c,{h:.165,r:.0135,seed:6,fh:.044,k:3.0});const cl=new THREE.PointLight("#FFCE9A",2,9,1.5);cl.castShadow=true;cl.shadow.mapSize.set(1024,1024);cl.shadow.bias=-.0006;cl.shadow.normalBias=.004;cl.shadow.radius=4;cl.shadow.camera.near=.03;cl.shadow.camera.far=7;cl.position.set(-.012,.206,.045);c.add(cl);
@@ -57,3 +60,38 @@ export async function make(env,b){const D=new THREE.Scene();D.environment=env;D.
   if(DBG){SL.visible=false;const f=dolly([-.35,.75,.1],[-.35,.75,.1],[.2,.25,-1.4],[.2,.25,-1.4],62,s,0);return{ex:1.2,ap:0};}
   const u=clamp((t-28.7)/12),f=dolly([.30,.50,1.76],[.30,.50,1.70],[.06,.345,0],[.06,.345,0],40,{...s,u},.002);
   return{focus:f-.25,ap:3,ex:1.6,grain:.03,vig:.45,bloom:.42,th:1.3,ao:.9,aoR:.10};}};}
+
+// ---- shots 128 and 147: the picture of the first minute with nobody in front of it. The light stands on the far side, and waits
+function stage_(env){const D=new THREE.Scene();D.environment=env;D.environmentIntensity=.035;D.background=new THREE.Color("#040405");passage(D,{right:.30,rr:.55});const SL=group(D);slab(SL,0);SL.position.y=G;chock(D,-.50,.06,G,3);chock(D,.50,-.02,G,8);chock(D,.485,.11,G*.55,5);return D;}
+const candleAt=(D,o)=>{const c=group(D),cd=candle(c,{r:.0135,seed:6,fh:.044,k:3.0,...o}),cl=new THREE.PointLight("#FFCE9A",2,9,1.5);cl.castShadow=true;cl.shadow.mapSize.set(1024,1024);cl.shadow.bias=-.0006;cl.shadow.normalBias=.004;cl.shadow.radius=4;cl.shadow.camera.near=.03;cl.shadow.camera.far=7;cl.position.set(-.012,o.h+.041,.045);c.add(cl);c.cl=cl;c.fl=cd.flame;return c;};
+function empty(env,b){const t0=performance.now(),D=stage_(env),last=b.lines[0].cam==="waits",H_=last?.070:.165,c=candleAt(D,{h:H_}),T0=b.t0;
+ const MAN=workman(D,solve(MB,manAt(BREATH+.9)),{hit:[floor(0)],cell:.0085,skin:"#5A3B2A",c:"#5C5444",hc:.0019,foot:.0040,head:0,thick:.90,girth:.88});MAN.K.forEach(k=>{MAN[k].castShadow=false;});MAN.hR.m.castShadow=false;
+ const bo=new THREE.PointLight("#FFC892",.24,1.2,1.4);bo.position.set(.36,.30,.60);D.add(bo);const day=new THREE.DirectionalLight("#9DB4CC",.17);day.position.set(.15,.75,3);D.add(day);const gr=grit(D,()=>G,last?[[933.0,2,.05,.12]]:[[797.2,3,-.05,.20]]),mo=motes(D,90,[0,.19,.1],[.5,.17,.75],{size:.0013,a:.40,v:[0,0,.02]});
+ // 797.9: it is moved a hand's breadth to the right, as if it had heard. 934.4: it is lifted, and held there
+ const mv=last?track([[930,[0,0,0]],[HIT["147 cloth on stone, once"],[0,0,0]],[HIT["147 cloth on stone, once"]+.32,[-.008,.026,.01]],[940,[-.010,.026,.01]]]):track([[796,[0,0,0]],[797.84,[0,0,0]],[798.24,[.036,.0,.012]],[800,[.036,0,.012]]]);console.warn("empty built",(performance.now()-t0).toFixed(0),"ms");
+ return{scene:D,draw(s){const t=s.t,q=mv(t),v=mv(t+.04).map((a,i)=>(a-mv(t-.04)[i])/.08),at_=[.29+q[0],.002+q[1],-.66+q[2]],p={...SIT};p.wL=[...SIT.wL];p.br=.005*Math.sin(t*2.2);const h=[at_[0],at_[1]+(last?.030:.052),at_[2]];p.eL=[1,-.55,.1];const P=solve(MB,gripBar(MB,p,{L:[h,[0,-1,0]]},.98*MK/.95,.0135));MAN.pose(P,P,{L:POSE.grip,R:FL});gr(t);mo(t);c.position.set(...at_);
+  c.fl.rotation.z=clamp(v[0]*2.5,-.5,.5)+(last?.05*Math.sin(t*6.1)*Math.sin(t*2.3):.02*Math.sin(t*5));c.fl.scale.y=1+.06*Math.sin(17*t)*Math.sin(5*t)+(last?.05*Math.sin(11*t):0);c.cl.intensity=(last?1.75:2.0)*(1+(last?.07:.05)*Math.sin(9*t+1)+.03*Math.sin(23*t));
+  const f=dolly([.30,.50,1.70],[.30,.50,last?1.62:1.66],[.06,.345,0],[.06,.345,0],40,s,.002);return{focus:f-.25,ap:3,ex:1.6,grain:.03,vig:.45,bloom:.42,th:1.3,ao:.9,aoR:.10};}};}
+// ---- shot 138: he is stuck, and past him along the floor comes the small one, out of his shirt, and under the stone, which takes some skin and lets him through
+function passby(env,b){const t0=performance.now(),D=stage_(env),SHIRT=HIT["138 his shirt on the lever"],SK_=HIT["138 the stone takes skin"],IN_=HIT["138 he is through"];
+ const c=candleAt(D,{h:.13});const hit=[floor(0),p=>block([0,G+.6,0],[.8,.6,T/2])(p)];
+ const B=belzoni(D,solve(BZ,poseAt(BREATH)),{hit,coat:{sheen:.35,sheenC:"#7A8296",mat:clothMat({sheen:.35})},dust:.34,head:{cell:.0032,beard:{n:3600},turban:{w:.150,h:.145,n:9,color:"#C6BAA2",dust:"#8F846F",cell:.0030}},hand:{cell:.0021,wrist:.022}});
+ const lamp=new THREE.PointLight("#FFD3A4",3.1,4.5,1.6);lamp.position.set(-.22,.84,2.15);lamp.castShadow=true;lamp.shadow.mapSize.set(1024,1024);lamp.shadow.bias=-.001;lamp.shadow.normalBias=.006;lamp.shadow.radius=4;D.add(lamp);const bo=new THREE.PointLight("#FFC892",.35,1.4,1.4);bo.position.set(.40,.55,1.25);D.add(bo);const day=new THREE.DirectionalLight("#9DB4CC",.16);day.position.set(.15,.75,3);D.add(day);
+ // he comes in under our chin: hips, step by step; sticks when the stone has his back; and then two long pulls
+ const go_=crawl([[860.24,2.02],[860.60,1.66],[860.96,1.34],[861.32,1.05],[861.70,.79],[862.06,.60],[862.62,.42],[862.90,.12],[863.12,-.26],[863.34,-.70],[863.62,-1.05],[863.95,-1.30]],{x:t=>.325,low:1,k:AT.k,dur:.30,from:2.40,legs:.085,hands:.10});
+ const arch=track([[861.95,0],[862.30,1],[862.56,1],[862.80,0]]),shake=t=>t>862.28&&t<862.60?.006*Math.sin((t-862.28)*55):0;
+ const pa=t=>{const p=go_(t),a=arch(t);p.pel=[p.pel[0]+shake(t),p.pel[1]+.035*a,p.pel[2]];p.sp=[p.sp[0]-.16*a,p.sp[1],0];p.hd=[-.95*io((t-861.2)/.5),p.hd[1]+.15,0];return p;};
+ const A=athanasi(D,solve(AT,pa(861.6)),{hit,cell:.0080,hc:.0024,foot:.0032,hcell:.0028});
+ // the long bar leans in the corner; his shirt flies on to it and swings
+ const BL=ironBar(D,1.05);BL.position.set(.495,.0,.56);BL.quaternion.setFromUnitVectors(V(0,1,0),V(.018,1,-.12).normalize());const SC={c:"#D8D2C4",dark:"#8A7E68",dustK:.12},HK=[.485,.80,.475];
+ const loose=group(D);cloth(loose,[{k:.05,s:[ell([0,.02,0],[.15,.13,.08],{k:.05}),cone([-.10,.08,0],[-.27,-.04,.04],.052,.044,{k:.05}),cone([.10,.08,0],[.28,.02,-.04],.052,.044,{k:.05}),ell([.03,-.12,.02],[.12,.10,.06],{k:.06})]}],{...SC,cell:.0075,folds:[{a:[-.1,.15,0],b:[.05,-.2,0],R:.25,n:20,amp:.018},{a:[-.16,.05,0],b:[.16,0,0],R:.25,n:18,amp:.014,ph:5}]});
+ const hung=group(D,...HK);hung.scale.setScalar(.86);cloth(hung,[{k:.03,s:[ell([0,.0,0],[.05,.035,.06],{k:.03}),cone([0,.0,.0],[-.01,-.16,.035],.045,.085,{k:.05,sq:[.25,0,.97,.42]}),cone([-.01,-.16,.035],[.0,-.36,.045],.085,.105,{k:.05,sq:[.25,0,.97,.34]}),cone([-.05,-.04,.03],[-.115,-.27,.055],.036,.034,{k:.03}),cone([.045,-.04,.02],[.075,-.25,.05],.034,.032,{k:.03})]}],{...SC,cell:.0065,folds:[{a:[0,.0,.02],b:[-.02,-.38,.05],R:.20,n:26,amp:.014},{a:[-.05,-.05,.03],b:[-.12,-.28,.06],R:.08,n:34,amp:.007}]});
+ const fly=track([[861.02,[.60,.18,1.62]],[861.28,[.50,.74,.96]],[SHIRT,HK]]),turn_=track([[861.02,0],[SHIRT,1]]);const gr=grit(D,()=>G,[[SK_,60,.20,.45],[IN_,20,.2,.45]]),pf=puff(D,()=>G,[[SK_,60,.20,.45]],{k:.010,size:22}),mo=motes(D,120,[0,.19,.1],[.5,.17,.75],{size:.0015,a:.45,v:[0,0,.02]});
+ // the light beyond belongs to the first man: he is further in, and holds it up while the second comes through
+ const cp=track([[857.5,[.20,.06,-1.55]],[860.8,[.20,.06,-1.55]],[862.0,[.10,.10,-1.45]],[863.2,[.02,.12,-1.75]],[866.2,[-.06,.12,-2.15]]]);console.warn("passby built",(performance.now()-t0).toFixed(0),"ms");
+ const lk=track([[860.5,0],[861.3,1],[863.2,1],[864.2,.6]]);
+ return{scene:D,draw(s){const t=s.t,p=poseAt(31.5),b_=.5+.5*Math.sin(t*2.0),q=lk(t);p.br=lerp(-.002,.010,b_)*(t>862.2&&t<863.3?.2:1);p.hd=lookAt(BZ,p,[.72+.12*q,-.26-.10*q,-.64+.10*q],[.10,.90,-.40]);const P=solve(BZ,p);B.pose(P,P,{R:RE,L:FL});
+  const on=t>860.0&&t<864.3;A.show(on);if(on){const Q=solve(AT,pa(t));A.pose(Q,Q,{L:FL,R:FL},{lid:t>862.3&&t<862.75?.06:.6});A.graze(io((t-SK_)/.18));}
+  const f1=t<SHIRT,w=t-SHIRT,sw=f1?0:.42*Math.exp(-w*1.7)*Math.sin(w*2*PI/.5+.2)+.02*Math.sin(t*1.7);loose.visible=f1&&t>861.02;hung.visible=!f1;if(loose.visible){const u=turn_(t);loose.position.set(...fly(t));loose.rotation.set(1.4*u,-.8*u,2.2*(1-u));loose.scale.setScalar(lerp(1,.9,u));}hung.rotation.set(sw*.5,-.35,sw);
+  const k=cp(t),f_=1+.05*Math.sin(9*t+1)+.03*Math.sin(23*t);c.position.set(...k);c.cl.intensity=2.2*f_*lerp(1,.75,io((t-863.4)/2));lamp.intensity=3.1*(1+.02*Math.sin(5.3*t));lamp.shadow.autoUpdate=on||loose.visible||w<2;gr(t);pf(t);mo(t);
+  const f=dolly([.30,.53,2.02],[.30,.53,2.00],[.07,.345,0],[.07,.345,0],40,s,.0015);return{focus:f-.45,ap:3,ex:1.6,grain:.03,vig:.45,bloom:.40,th:1.3,ao:.9,aoR:.10,at:{two:[1010,330]}};}};}
