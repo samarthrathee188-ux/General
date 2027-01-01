@@ -56,7 +56,7 @@ TITLES = [
     (373.90, 377.20, L, "8 INCHES", dict(at="eight", x=1300, y=500, size=58)),
     (384.40, 385.64, L, "3 FEET", dict(at="three", x=960, y=420, size=66, align="c", cut=1)),
     (415.20, 417.95, S, '"on account of his bulk"', dict(x=960, y=220, size=60, align="c")),
-    (444.90, 446.60, S, '"the skin of a white lamb"', dict(x=960, y=330, size=70, align="c")),
+    (444.90, 446.60, S, '"the skin of a white lamb"', dict(x=640, y=300, size=70, align="c")),
     (466.90, 470.60, P, "FLINDERS PETRIE, 1880 TO 1882"),
     (475.70, 477.40, L, "LESS THAN 1 INCH", dict(at="inch", x=960, y=300, size=60, align="c", cut=1)),
     (527.70, 534.59, P, "OPENED", dict(at="wall", y=430, cut=1)),
