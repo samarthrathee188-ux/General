@@ -82,7 +82,7 @@ export function pyramid(D,o={}){const B=o.B||B2,H=o.H||H2,top=o.top||H,G=group(D
       const it={p:place(m,y+h/2,L-d-de/2+.1),q:q.clone().multiply(new THREE.Quaternion().setFromEuler(new THREE.Euler((R()-.5)*.05,(R()-.5)*.07,(R()-.5)*.025))),s:[w+(o.joint??.02)*(R()-1.4),h*(R()<.2?.86+.12*R():1),de],c:[base.r*k,base.g*k*(1-.02*big),base.b*k*(1-.06*big+.03*R())]};(o.near?.(f,m,y)?hero[Math.floor(R()*3)]:bl).push(it);}}
     u+=w;}
    y+=h;j++;}}
- const st=o.mat||limestone(),im=[];im.push(many(G,o.geo||worn(5,{c:[-.5,-.42,.42,.5],edge:.10,amp:.02,cuts:3}),st,bl),many(G,new THREE.BoxGeometry(1,1,1),o.capMat||limestone({s:[1.6,14,40],a:[.14,.20,.22],b:[.02,.10,0],tint:"#A58A62",tk:.45,sk:0}),cs));hero.forEach((L,i)=>im.push(many(G,worn(20+i,{edge:.07,amp:.035,cuts:6}),st,L)));
+ const st=o.mat||limestone(),im=[];im.push(many(G,o.geo||worn(5,{c:[-.5,-.42,.42,.5],edge:.10,amp:.02,cuts:3}),st,bl),many(G,new THREE.BoxGeometry(1,1,1),o.capMat||limestone({s:[1.6,14,40],a:[.14,.20,.22],b:[.02,.10,0],tint:"#A58A62",tk:.45,sk:0}),cs));hero.forEach((L,i)=>im.push(many(G,worn(20+i,o.wear||{edge:.07,amp:.035,cuts:6}),st,L)));
  // what is behind the outer blocks: dark, so that a joint is a joint
  const co=new THREE.Mesh(new THREE.CylinderGeometry(Math.max(.01,(B/2*(1-top/H)-4)*Math.SQRT2),(B/2-4)*Math.SQRT2,top-.2,4,1),new THREE.MeshStandardMaterial({color:"#7C6E56",roughness:1}));co.material.userData.plain=1;co.rotation.y=Math.PI/4;co.position.y=(top-.2)/2;co.castShadow=co.receiveShadow=true;G.add(co);G.count=bl.length+cs.length+hero.reduce((a,b)=>a+b.length,0);G.im=im;return G;}
 // ---- the ground as somebody at `at` sees it: rows further and further apart, so that a pebble field and a horizon cost the same
