@@ -95,7 +95,7 @@ function three(env,S){const R0=room(env,{sw:S==="133"?.035:0}),D=R0.D,G29=S==="2
   const bp=k?askP(t,{up:1,hd:n.bh(t)}):askP(t,{dn:G29?dn(t):1}),bq=k?askP(t-.07,{up:1,hd:n.bh(t-.07)}):askP(t-.07,{dn:G29?dn(t-.07):1});B.pose(solve(BZ,bp),solve(BZ,bq),{R:clasp,L:clasp},k?{lid:n.bl(t),smile:n.bs(t),yaw:.05,pitch:-.05,browL:.8,browR:.8}:{lid:.52,yaw:.12,pitch:-.10,browL:1.2,browR:1.2});
   DP.pose(k?depP(t,{hd:n.dh(t)}):G29?depP(t,{hd:dh(t)}):depP(t,{hd:[.0,.10+.02*Math.sin(t*.9),0]}),k?{lid:n.dl(t)}:{lid:G29?dl(t):.40,pitch:-.05},run,t,stop);
   if(I){I.show(wide);if(wide){const p=smallAt(t),m=k?say2(t):{};I.pose(p,k?{...m,jaw:m.jaw*.75,lid:n.lid(t),yaw:n.yaw(t),browL:n.bL(t),browR:.2,smile:n.sm(t)}:{lid:a.lid(t),yaw:a.yaw(t),browL:a.bL(t),browR:.4,smile:a.sm(t)});}}
-  FD?.(t);const f=K.aim([.02,1.20,4.2],[.02,1.20,0],wide?37.4:34,t,.0005);const q=k?K.px([SMALL.x+.13,1.47,SMALL.z]):[1080,420];
+  FD?.(t);const u3=io((t-826.25)/.75),f=k?K.aim(lp([.14,1.50,1.62],[-.14,1.62,2.12],u3),lp([.32,1.47,0],[-.38,1.70,0],u3),37.4,t,.0005):K.aim([.02,1.20,4.2],[.02,1.20,0],wide?37.4:34,t,.0005);const q=k?K.px([SMALL.x+.13,1.47,SMALL.z]):[1080,420];
   return{focus:f-.05,ap:2.6,ao:.9,aoR:.10,ex:1.05,vig:.55,bloom:.25,th:1.3,grain:.035,at:{servants:[q[0]+24,q[1]+6]}};}};}
 // ---------------------------------------------------------------- 131: the giant bends to the small man's ear; the small man turns and passes it on
 function ear(env){const R0=room(env,{lx:-.02,lz:.10,ly:2.02,I:4.4,front:9,sw:0}),D=R0.D,T1=HIT["131 the deep voice"],T2=HIT["131 the light voice"];R0.fr.position.set(.35,2.0,3.2);R0.fr.target.position.set(0,1.45,0);

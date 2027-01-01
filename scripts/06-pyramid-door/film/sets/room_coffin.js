@@ -37,10 +37,10 @@ async function feel(D){const T0=HIT["84 fingers along the plaster"],T1=HIT["84 t
   // Repair 1: ahead of his fingers stands a row of strokes that looks like a line of writing. It is one crack (nothing was written here, N58), and it goes off down the wall
   {const r2=rng(11),ln=[],P=[];let x=1.600,k=0;
    // a crack that wanders like handwriting for forty centimetres, with two gaps, and then goes off as what it is
-   while(x>1.150){const w=(1.6-x)/.45,am=.019*(1-.55*w)*(.55+.9*r2())*(k%7===3?1.7:1),up=k%2?1:-1;P.push([x+(r2()-.5)*.012,.842+up*am+(r2()-.5)*.006+.010*Math.sin(k*.7)]);P.push([x-.004,.842+up*am*.25+(r2()-.5)*.006]);x-=.0105+.009*r2();k++;if(k===9||k===18){ln.push(P.splice(0));x-=.016;}}
+   while(x>1.150){const w=(1.6-x)/.45,am=.0085*(1-.35*w)*(.3+1.3*r2())*([2,8,13,21].includes(k)?3.4:1),up=k%2?1:-1;P.push([x+(r2()-.5)*.012,.842+up*am+(r2()-.5)*.006+.010*Math.sin(k*.7)]);P.push([x-.004,.842+up*am*.25+(r2()-.5)*.006]);x-=.005+.017*r2()*r2()+(k%4===1?.006:0);k++;if(k===9||k===18){ln.push(P.splice(0));x-=.016;}}
    ln.push(P);let a=2.9;while(P.at(-1)[0]>.45){const[p,r]=P.at(-1);a+=(r2()-.5)*.9;a=lerp(a,2.75,.25);P.push([p+Math.cos(a)*.022,r+Math.sin(a)*.022]);}
    ln.push([[1.335,.868],[1.33,.90],[1.345,.935],[1.335,.99],[1.36,1.05],[1.35,1.14],[1.37,1.3]],[[1.17,.835],[1.178,.79],[1.16,.74],[1.175,.66],[1.16,.55],[1.17,.40],[1.15,.1]]);
-   const g2=(g,c,w,d)=>{g.strokeStyle=c;g.lineWidth=w;g.lineJoin=g.lineCap="round";for(const L of ln){g.beginPath();L.forEach((p,i)=>i?g.lineTo(p[0]+d,p[1]+d*.5):g.moveTo(p[0]+d,p[1]+d*.5));g.stroke();}};g2(q,"rgba(248,238,216,.45)",.003,.002);g2(q,"rgba(40,28,18,.9)",.0026,0);g2(y,"rgba(0,0,0,1)",.0045,0);}
+   const g2=(g,c,w,d)=>{g.strokeStyle=c;g.lineWidth=w;g.lineJoin=g.lineCap="round";for(const L of ln){g.beginPath();L.forEach((p,i)=>{const n=L[i+1];i?n?g.quadraticCurveTo(p[0]+d,p[1]+d*.5,(p[0]+n[0])/2+d,(p[1]+n[1])/2+d*.5):g.lineTo(p[0]+d,p[1]+d*.5):g.moveTo(p[0]+d,p[1]+d*.5);});g.stroke();}};g2(q,"rgba(248,238,216,.45)",.003,.002);g2(q,"rgba(40,28,18,.9)",.0026,0);g2(y,"rgba(0,0,0,1)",.0045,0);}
 
   // a wasp's nest of mud
   for(const[X,Y]of[[2.62,1.12],[2.66,1.09],[2.60,1.075]]){q.fillStyle="#8A7050";q.beginPath();q.ellipse(X,Y,.034,.022,.4,0,7);q.fill();q.fillStyle="#3A2A1C";q.beginPath();q.ellipse(X-.010,Y+.002,.008,.007,0,0,7);q.fill();y.fillStyle="rgba(255,255,255,.9)";y.beginPath();y.ellipse(X,Y,.034,.022,.4,0,7);y.fill();}}});
