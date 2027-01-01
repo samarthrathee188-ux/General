@@ -123,3 +123,5 @@ The cold reader misread these. Each has three new stills that I opened; all of t
 | 115 | an open book with sand on it | leaves run back three and four at a time (extra silent ones between the nine that sound), then the sand |
 | 141 | dark slips of paper | Athanasi's own sheet, "the servant of Mr. Salt"; then the sheet of shot 96 ("chance had nothing to do with the discovery") comes down on it in a pale hand at 884.9. Plate BELZONI instead of a second quotation over the handwriting |
 | 149 | a flame too small to matter | flame twice as large, it lights both pages; a slight push in |
+
+Seen in motion, as above: 149 0 marks, 110 1 (the book enters the picture), 115 27 (leaves that turn fast), 141b 6 (the sheet comes down in a fifth of a second).

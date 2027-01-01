@@ -123,3 +123,5 @@ The cold reader misread these. Each has three new stills that I opened; all of t
 | 137 | the same crowd for the fourth time | Belzoni stands there and dissolves (853.2 to 854.15); a pool of light on the empty place, IN CAIRO |
 | 144 | people cheering | a quiet, dim crowd looks at the door; Belzoni half appears and goes; the man in the straw hat is large and lit |
 | 27 | a small donkey covered Belzoni; robes like chessmen | three backs, Belzoni points away; the donkey comes in large in front at 149.4 with a rolled tent and hatchets and stops; robes show slippers |
+
+Seen in motion (384 wide, `studio/jumps.py`, strips of twelve frames): 27, 50a, 50b and 144 have 0 marks; 37 two planned cuts, 144 one. What is left is meant: 38a 3 (the stone that falls out), 18 2 (the knock), 5 1 (the plate), 62a 22 (feet and shadows pass close to the lens), 62b 11 (the two red strokes), 137 7 (arms in the air). `framecheck.py`, LOOK left standing: 38a (a hole in the evening: dark on dark is the shot), 5 (sky over sand), 62b (bare paper round two drawings).

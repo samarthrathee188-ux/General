@@ -55,3 +55,5 @@ The cold reader misread these. Each has three new stills that I opened; all of t
 | 100 | one leg ended in a stump, the other folded the wrong way | only the legs: hips on the rim, knees bend the right way, two shins up, two brown shoes; he kicks |
 | 142a | a lump of plaster | a thin linen shirt that ripples as it flies and lies on the rock |
 | 142b | framed like shot 7 | camera low from the left and close; the body squeezes into the hole |
+
+Seen in motion, as above: 100 0 marks, 142a 2 of 11 of 255 (the plate), 142b 0. `framecheck.py`: 142a and 142b ok.

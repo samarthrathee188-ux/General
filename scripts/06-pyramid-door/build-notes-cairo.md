@@ -91,3 +91,5 @@ The cold reader misread these. Each has three new stills that I opened; all of t
 | 121 | looked like candle light | no glow: cold dim light, he feels the sand with his hands; the quotation is under him, not over his face |
 | 123 | the slippers were too small | two slippers, large and lit, beside the empty hole |
 | 127 | the sea became a dark slab, no Palestine | slab gone; the plate stays to the cut and gets a second line at 794.75, ON HIS WAY TO PALESTINE |
+
+Seen in motion, as above: 0 marks for 25, 29, 95, 117, 118a, 123, 133. Meant: 24 14 (one of 100 when a plate leaves, the others 5 to 12 of 255 on water and reeds), 116 12 (the plate; sand), 121 1 (his hand pats the sand), 127 11 (the plate; thin ropes at 384). Repaired because of the strips: the running grains in 117 glittered like gold, and threads of shirt hung under the captain's arm. `framecheck.py`, LOOK left standing: 24-c, 116 (pale sand in haze), 95 (the dark room round two faces), 117 (the light goes, as the words say), 118, 121 (night, and a man without a light).
