@@ -73,3 +73,21 @@ Open: 0
 2. `cone()` has round ends: a short one with a large radius is a ball. A belt is a `tube` in a ring.
 3. Facing -z a man's right is +x. Swapped, his legs cross when he lies down.
 4. His face in front of light canvas: painted dark he looks like another man. He looks away instead.
+
+## Second repairs, 1 January 2027 (`film/packs/repairs2.md`)
+
+The cold reader misread these. Each has three new stills that I opened; all of them on one sheet: `film/rough/repairs-2.jpg`.
+
+| shot | it was | it is now |
+|---|---|---|
+| 24 | things being carried off | Salt close, with a gold watch on a chain, a slack mooring rope, an empty river; then six men push and the coffin does not move |
+| 25 | four identical dolls | four different men in two pairs with a gap between them; they look into the gap, Salt looks up |
+| 29 | a bowl of grass with a cow | tipped land with furrows, ox, plough, ploughman; it comes at 163.50, not 163.86 |
+| 95 | a dark man sneaking in | a visitor with a face, lit, who talks and points back at the pyramid in the moonlit doorway |
+| 133 | the same wide room for the third time | close on the interpreter telling the deputy; at 826.25 the camera swings to the giant, who nods, pleased. "two servants" now ends at 826.55 |
+| 117 | four backs, no hole | seen from the front and higher: black hole, a soldier on the left, one captain on the right measures it with both hands, then holds the same width to his shoulders. Two captains are spoken, one is shown |
+| 118a | balloon legs, candles in one blurred hand | taller men further apart, each candle on his own outer side; the camera closes to the hips |
+| 116 | nothing but a slope | a carved doorway to be seen from the first frame, men out of its way, plate under it; the sand slides and covers it |
+| 121 | looked like candle light | no glow: cold dim light, he feels the sand with his hands; the quotation is under him, not over his face |
+| 123 | the slippers were too small | two slippers, large and lit, beside the empty hole |
+| 127 | the sea became a dark slab, no Palestine | slab gone; the plate stays to the cut and gets a second line at 794.75, ON HIS WAY TO PALESTINE |

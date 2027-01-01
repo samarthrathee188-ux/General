@@ -105,3 +105,21 @@ On 1 January, 384 wide, three drawings at once: .6 to 1.4 s a frame. `framecheck
 
 Jumps: 0
 Open: 0
+
+## Second repairs, 1 January 2027 (`film/packs/repairs2.md`)
+
+The cold reader misread these. Each has three new stills that I opened; all of them on one sheet: `film/rough/repairs-2.jpg`.
+
+| shot | it was | it is now |
+|---|---|---|
+| 38a | read as a cave-in; his shoulder filled half the picture | a laid wall with a ragged hacked hole, pick scars, a heap of thrown-out stones; he stands further right. No broken tool: `sources.md` has none |
+| 18 | a man feeling a wall | his ear is on the stone by 97.25, one knock at 100.76 (the sound has one), he listens |
+| 37 | stick not seen, head without a face | a thick pale stick as long as the man runs in until only his fist is outside; he is in profile |
+| 5 | the walking man could not be found | a large man in indigo walks in from the right to the foot of the pyramid |
+| 50a | men without heads in a hole | people come over the brow, down loose stone; one slips at 279.55 and loses his hat; six more behind |
+| 50b | sacks with parasols | legs in trousers, no parasols, no donkey; the stepped corner of the pyramid with two men climbing down, Cairo behind |
+| 62a | the figure was mirrored | 20,000 pounds the right way round, a full keg beside it, a foot treads on the sheet |
+| 62b | an old engraving with rings nobody understood | two ink drawings: a keg, struck out in red at 348.48, and the door in three blocks, ringed at 348.9. The print of 1819 is no longer in this shot |
+| 137 | the same crowd for the fourth time | Belzoni stands there and dissolves (853.2 to 854.15); a pool of light on the empty place, IN CAIRO |
+| 144 | people cheering | a quiet, dim crowd looks at the door; Belzoni half appears and goes; the man in the straw hat is large and lit |
+| 27 | a small donkey covered Belzoni; robes like chessmen | three backs, Belzoni points away; the donkey comes in large in front at 149.4 with a rolled tent and hatchets and stops; robes show slippers |

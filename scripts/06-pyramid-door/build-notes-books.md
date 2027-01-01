@@ -112,3 +112,14 @@ Open: 0
 | `film-build` B9 (not a third try) | every corner | the patch behind the captions was given up for a shade that grows out of the corner |
 | lesson 2 | 122, 149 | the page is no card: sand runs, the light moves, the words go over into gold |
 | lesson 3 | 21, 102a | the whole arm moves, not a hand |
+
+## Second repairs, 1 January 2027 (`film/packs/repairs2.md`)
+
+The cold reader misread these. Each has three new stills that I opened; all of them on one sheet: `film/rough/repairs-2.jpg`.
+
+| shot | it was | it is now |
+|---|---|---|
+| 110 | a book being checked | the thin sheet with the lit Arabic name beside a fat shut book, G. BELZONI 1820. It no longer opens here; 111 opens with the cut |
+| 115 | an open book with sand on it | leaves run back three and four at a time (extra silent ones between the nine that sound), then the sand |
+| 141 | dark slips of paper | Athanasi's own sheet, "the servant of Mr. Salt"; then the sheet of shot 96 ("chance had nothing to do with the discovery") comes down on it in a pale hand at 884.9. Plate BELZONI instead of a second quotation over the handwriting |
+| 149 | a flame too small to matter | flame twice as large, it lights both pages; a slight push in |

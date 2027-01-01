@@ -4,7 +4,7 @@ import {THREE,PI,V,clamp,lerp,noise,rng,mesh,group,cam,sm,flick,aim,px,AR,LN,COF
 import {track,solve} from "/film/rig.js";
 import {HIT,RUN} from "/film/hits.js";
 import {arms,gripBar,lookAt} from "/film/crew.js";
-import {POSE,candle} from "/film/folk1818.js";
+import {POSE,candle,hairCap} from "/film/folk1818.js";
 import {lin,mix} from "/film/clay.js";
 import {motes} from "/film/levering.js";
 import {world,stand} from "/film/room_wall.js";
@@ -49,9 +49,9 @@ async function gone(D){await room(D,{west:"gone",south:null,far:0,k:800,roof:0})
 async function bare(D){await room(D,{west:"bare",south:null,far:0,k:620,roof:0});const N=17,c=chain(D,N,.2),a=spot(D,"#F2F1E6",5.2,1.0,{shadow:1,decay:1.0}).at([2.3,2.0,2.3],[0,1.5,.6]),b_=spot(D,"#F2F1E6",4.4,1.0,{decay:1.0}).at([2.4,1.75,-1.7],[0,1.5,.9]);const T=HIT["107 the chain is tight"],mo=motes(D,120,[1.5,1.6,.7],[1,.9,1.4],{size:.0032,a:.5,c:"#FFFFFF",v:[.01,-.01,.04]});
  // Repair 1: an open chain on a bare wall was read as a necklace. Two men hold its ends and pull, and a rod marked in feet stands between them
  const sag=track([[668.6,.52],[669.2,.50],[670.4,.34],[671.2,.17],[T,.010,"hit"],[674,.010]]),out=track([[668.6,0],[669.3,.01],[670.4,.05],[671.2,.10],[T,.155,"hit"],[674,.15]]),ZE=e=>.73+e*(.72+out.now),XC=.20,YC=1.50;out.now=0;
- const MEN=[[1,PI+.30,{shirt:"#D9D2C2",trou:"#5A5348",braces:1}],[-1,-.30,{shirt:"#8E9AA0",trou:"#3E3A36",braces:1}]].map(([e,yaw,o])=>{const pose=t=>{out.now=out(t);const z=ZE(e),p=stand(XC+.34,.73+e*1.18,yaw,{br:.005*Math.sin(t*1.8+e),bend:-.02-.35*out.now,lean:0});p.pel[2]+=e*.35*out.now;gripBar(GB,p,{R:[[XC,YC+.006,z+(e<0?0:e*.16)],[0,0,e]],L:[[XC,YC+.006,z+(e<0?e*.16:0)],[0,0,-e]]},.98,.014);p.hd=lookAt(GB,p,[-.25,-.10,-e]);return p;};const G=gent(D,solve(GB,pose(671)),{...o,face:"salt",headO:{cell:.0034},pR:POSE.grip,pL:POSE.grip});return t=>{const P=solve(GB,pose(t));G.pose(P,{R:POSE.grip,L:POSE.grip});};});
+ const MEN=[[1,PI+.30,{shirt:"#D9D2C2",trou:"#5A5348",braces:1}],[-1,-.30,{shirt:"#8E9AA0",trou:"#3E3A36",braces:1}]].map(([e,yaw,o])=>{const pose=t=>{out.now=out(t);const z=ZE(e),p=stand(XC+.34,.73+e*1.18,yaw,{br:.005*Math.sin(t*1.8+e),bend:-.02-.35*out.now,lean:0});p.pel[2]+=e*.35*out.now;gripBar(GB,p,{R:[[XC,YC+.006,z+(e<0?0:e*.16)],[0,0,e]],L:[[XC,YC+.006,z+(e<0?e*.16:0)],[0,0,-e]]},.98,.014);p.hd=lookAt(GB,p,[-.25,-.10,-e]);return p;};const G=gent(D,solve(GB,pose(671)),{...o,face:"salt",hair:0,headO:{cell:.0030,hairline:{front:.098}},pR:POSE.grip,pL:POSE.grip});hairCap(G.hd,{L:.030,front:.098,top:.075,fwd:1,n:8000});return t=>{const P=solve(GB,pose(t));G.pose(P,{R:POSE.grip,L:POSE.grip});};});
  {const rod=group(D,.10,0,.02),F=.3048,w=["#E9E4D4","#24211E"].map(c=>{const m=new THREE.MeshStandardMaterial({color:c,roughness:.7});m.userData.kind="wood";return m;});for(let i=0;i<6;i++)mesh(rod,new THREE.BoxGeometry(.020,F,.052),w[i%2],0,F*(i+.5),0);rod.rotation.z=.045;}
- return{scene:D,draw(s){const t=s.t,u=t-T;for(const m of MEN)m(t);const g=Math.max(.006,sag(t)),ring=u>0?.030*Math.exp(-u*5.5)*Math.sin(u*70):0,sw=(1-sm(T-.3,T,t))*.05*Math.sin(t*4.4);c.go(v=>{const q=(v-.5)*2,y=YC-g*(1-q*q)+ring*Math.cos(q*PI*.5)+(u>0?.5*ring*Math.sin(q*PI*2):0);return[XC+.4*sw*(1-q*q)+.02*g*Math.sin(v*40),y,lerp(ZE(-1)-.20,ZE(1)+.20,v)];});mo(t);
+ return{scene:D,draw(s){const t=s.t,u=t-T;for(const m of MEN)m(t);const g=Math.max(.006,sag(t)),ring=u>0?.030*Math.exp(-u*5.5)*Math.sin(u*70):0,sw=(1-sm(T-.3,T,t))*.05*Math.sin(t*4.4);c.go(v=>{const z_=lerp(ZE(-1)-.17,ZE(1)+.17,v),q=clamp((z_-.73)/(.72+out.now),-1,1),y=YC-g*(1-q*q)+ring*Math.cos(q*PI*.5)+(u>0?.5*ring*Math.sin(q*PI*2):0);return[XC+.4*sw*(1-q*q)+.02*g*Math.sin(v*40),y,z_];});mo(t);
   const d=aim(WEST.p,WEST.l,WEST.fov,t);return{focus:d,ap:1,ao:.7,aoR:.05,ex:1.25,grain:.03,vig:.5,bloom:.3,th:1.4};}};}
 // ---- the photograph. POSE_: where the photographer stood, worked out from the four corners of the frame (his lens: 38.1 degrees high)
 const K=LN.w/2.4,PH={p:[LN.x-1.8725*K,LN.y-.2208*K,2.5-1.3189*K],yaw:.7874,pitch:.1704,roll:-.0109,fov:2*Math.atan(250/724.36)*180/PI};

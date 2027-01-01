@@ -45,3 +45,13 @@ Small clips of a shot: `shots.py $VOICE $DATA 88`, copy `belzoni-2007.jpg` to `$
 - `jumps.py` on small clips of every shot. What it still names is meant: plates that open (88), the fold and the seal of 94 (.4 s each, as the sound sheet wants; drawn with an open shutter), the block and its dust (42), the flash of the photograph (108), the shirt leaving his hands (142), eyes and a blink (91), flies, the rod and the thumb of 80.
 - Weakest: 41 (only one of the three men can be made out) and 93 (the page is half hidden by the copyist).
 - Not measured: full size stills held against `framecheck.py`, and nobody but me has looked at them.
+
+## Second repairs, 1 January 2027 (`film/packs/repairs2.md`)
+
+The cold reader misread these. Each has three new stills that I opened; all of them on one sheet: `film/rough/repairs-2.jpg`.
+
+| shot | it was | it is now |
+|---|---|---|
+| 100 | one leg ended in a stump, the other folded the wrong way | only the legs: hips on the rim, knees bend the right way, two shins up, two brown shoes; he kicks |
+| 142a | a lump of plaster | a thin linen shirt that ripples as it flies and lies on the rock |
+| 142b | framed like shot 7 | camera low from the left and close; the body squeezes into the hole |
