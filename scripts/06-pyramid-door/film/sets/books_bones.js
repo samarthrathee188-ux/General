@@ -3,6 +3,7 @@ import {THREE,PI,clamp,lerp,V,rng,noise,mesh,group} from "/kit.js";
 import {track} from "/film/rig.js";
 import {HIT} from "/film/hits.js";
 import * as K from "/film/books_kit.js";
+import {script} from "/film/books_script.js";
 import {bareHand} from "/film/books_table.js";
 const {sm,eo,ei,lp,aim,orbit,px,flick}=K;
 const DAY="#EAF0F2";
@@ -81,7 +82,7 @@ async function expert(env,b){const after=b.shot==="103b",D=K.world(env,{env:.30,
  // seven pieces, each on its number
  const nm=(n)=>{const[c,x]=K.paperTex(260,190,{seed:n,c:"#EDE6D4",fox:1,edge:.1});x.fillStyle="#2A2018";x.font=K.SERIF(54);x.fillText(n+".",20,62);return K.tex(c);};const B=[];const row=[[1,-.250,.0],[2,-.168,.0],[3,-.098,.0],[4,-.036,.0],[5,.024,.0],[6,.080,.0],[0,.168,.0]];row.forEach(([k,x,z],i)=>{const w=i===6?.110:.062;K.sheet(D,nm(i+1),w,.070,{x,z:-.088+z,ry:.02*Math.sin(i*3),curl:.0008,glow:.1});const q=K.bone(D,k,{wet:after?1:0,rough:after?.34:.7,coat:after?.75:.05});q.rotation.y=.25*Math.sin(i*2.1)+(i===6?.1:0);q.position.set(x+.004,.0014-q.lo,-.082+z);B.push(q);});
  // his page, his pen
- const PG=K.sheet(D,(()=>{const[c]=K.paperTex(1400,1000,{seed:12,c:"#EDE6D4",fox:3,edge:.12});return K.tex(c);})(),.27,.19,{x:-.075,z:.085,ry:.03,curl:.002,glow:.1}),pc=PG.mat.map.image,px_=pc.getContext("2d"),p0=K.cnv(1400,1000)[0];p0.getContext("2d").drawImage(pc,0,0);const PS=1400/.27,T0=HIT["103 the expert writes"],sc=K.strokes([...K.scrawl({x:.022,y:.026,w:.225,n:4,lh:.0165,z:.0042,pw:.0008,t0:0,t1:1,seed:5}).map(q=>({...q,a:0,b:0})),...K.scrawl({x:.022,y:.026+4*.0165,w:.225,n:2,lh:.0165,z:.0046,pw:.0009,t0:T0,t1:641.40,seed:9})]);
+ const PG=K.sheet(D,(()=>{const[c]=K.paperTex(1400,1000,{seed:12,c:"#EDE6D4",fox:3,edge:.12});return K.tex(c);})(),.27,.19,{x:-.075,z:.085,ry:.03,curl:.002,glow:.1}),pc=PG.mat.map.image,px_=pc.getContext("2d"),p0=K.cnv(1400,1000)[0];p0.getContext("2d").drawImage(pc,0,0);const PS=1400/.27,T0=HIT["103 the expert writes"],sc=K.strokes(script(K.cr,[{s:"N. B. All the specimens have",x:.022,y:.048,t0:T0,t1:639.84},{s:"a very pungent salt taste.",x:.022,y:.077,t0:640.0,t1:641.40}],{z:.0087,pw:.0011}));
  const W=K.writer(D,"steel",{sleeve:{c:"#1E1E22",r:.036,l:.30,linen:"#ECE8DE"},skin:{skin:"#D2A78C",palm:"#D4AA90"}}),pn=K.pen(D,"steel");pn.rotation.set(0,0,-PI/2);pn.position.set(.075,.006,.125);const pg=group(D);
  // the glass
  const GX=.235,GZ=.070,GG=group(D,GX,0,GZ),gm=new THREE.MeshPhysicalMaterial({color:"#FFFFFF",roughness:.02,metalness:0,transparent:true,opacity:.16,side:THREE.DoubleSide,envMapIntensity:4,clearcoat:1,clearcoatRoughness:.02,depthWrite:false});gm.userData.plain=1;const h=.112;const gb=mesh(GG,new THREE.LatheGeometry([[0,.001],[.0300,.001],[.0315,.004],[.0365,h],[.0350,h],[.0302,.011],[0,.010]].map(q=>new THREE.Vector2(...q)),56),gm);gb.castShadow=false;const rmt=new THREE.MeshStandardMaterial({color:"#E8F2F6",roughness:.05,emissive:"#9FB4C0",emissiveIntensity:.22,envMapIntensity:4});rmt.userData.plain=1;const rim=mesh(GG,new THREE.TorusGeometry(.0358,.0011,8,64),rmt,0,h,0);rim.rotation.x=PI/2;rim.castShadow=false;const ft=mesh(GG,new THREE.TorusGeometry(.0300,.0018,8,64),rim.material,0,.003,0);ft.rotation.x=PI/2;ft.castShadow=false;
