@@ -1,6 +1,6 @@
 # Build notes, the books: every shot on paper
 
-Script: e194e3e6b5fd. 28 December 2026. 29 shots, 203 seconds, in 39 rows of `film/rows_books.py`: 20, 21, 39, 45, 74, 81, 82, 101 to 104, 109 to 115, 122, 124 to 126, 136, 140, 141, 143, 145, 146, 149, and the page in 40 (221.95 to 226.0), which `rows_giza.py` leaves to this set.
+Script: e194e3e6b5fd. 28 December 2026, second sitting 1 January 2027 (pack `film/packs/books2.md`). 29 shots, 203 seconds, in 39 rows of `film/rows_books.py`: 20, 21, 39, 45, 74, 81, 82, 101 to 104, 109 to 115, 122, 124 to 126, 136, 140, 141, 143, 145, 146, 149, and the page in 40 (221.95 to 226.0), which `rows_giza.py` leaves to this set.
 
 **Every shot has one good version, stills of all of them are in `stills/`, seen at full size. Nothing is rendered for the film.**
 
@@ -10,9 +10,29 @@ None for these shots before `film-critic` has read the stills. To look again at 
 
 `python scripts/06-pyramid-door/film/shots.py $VOICE $DATA 81 104a` and then `node studio/scene3d/film/render.js $DATA out --stills 484.05,647.4 --sets scripts/06-pyramid-door/film/sets --threeDir studio/scene3d/node_modules/three`
 
-**Two lines of `film/titles.py` have to change (it belongs to another builder, so I left it):**
-1. *An Arab then entered with a candle* runs from 701.94 to 709.00 without a stop, so it lies over the bright newspaper of the hold (705.90 to 707.10) and cannot be read there; the design wants no words on it. Split the line: end it at 705.90 with `cut=1`, and let it come back at 707.10 with `hold=1`, `words` all 0, `keep=2, keepat=0`.
-2. WEST AFRICA, 1823 stays until 849.60; the board under the tree is gone at 848.97, and the plate then stands for .6 s on the table. End it at 848.97.
+## Second sitting, 1 January 2027
+
+**What can be read on a page is real now.** The words come from `pages.md` and `sources.md`, letter for letter; everything else on those pages is out of focus, because the repository does not have it.
+
+| shot | page | what can be read |
+|---|---|---|
+| 112 to 114, 149 | Belzoni, *Narrative*, p. 417 | the five lines at the foot, "the levers, it was raised high enough" to "the entrance large enough", VOL. I., E E |
+| 115 | the same, p. 416 and 417 | on 416 "of stone, which stared me in the face, and / said ne plus ultra, putting an end to all my" (N44), on 417 as above; the leaves that turn past are soft |
+| 122 | the same, p. 328 (N94) | "would not do. We soon made the passage / wider, and entered the finest and most exten- / sive excavation in Nubia" |
+| 124a | the same, p. 316 (N95) | "Irby and Mangles, Mr. Beechey, and myself ; / two servants, and Mahomed, a soldier sent to / us by Mr. Salt." |
+| 126c | Finati, p. 205 | down to "Unlike all the other grottoes in Egypt"; the lines below are soft |
+| 103 | Clift's note | "N. B. All the specimens have / a very pungent salt taste." (F13) |
+| 9 to 13, 113b | the newspapers | nothing: the print is soft. We do not have a real newspaper of that winter |
+
+**Not known:** at what height of the page the lines of 122 and 124a stand. We have the sentences, not a picture of those pages. Nobody can read that off the film, and it is not claimed.
+
+**The gold sentence and the page (122, 124a, 149):** the page is whole. The words on the paper fade while the same words come up in gold, and come back after them. If the score moves, the times `hk` in `books_table.js` move with it (122: 762.95; 124a: 770.45 to 774.70; 149: 944.35 to 947.25).
+
+**`film/titles.py` and `film/sets/type.js`, for the whole film:**
+- "An Arab then entered with a candle" stops at 705.90 for the newspaper and comes back at 707.10; WEST AFRICA, 1823 ends at 848.97; "two old rusty pistols" ends at 738.70.
+- RECONSTRUCTION and AS ... TELLS IT: a soft shade that grows out of the corner, in every shot, bolder small letters and a tight shadow. On drawings and on the snow of 12b the letters are dark instead. My first try, a dark patch behind the words, looked like a cloud of smoke in a pale sky.
+- 56 "my pyramidical brains": 60 px, further left. 57: "magnoon" and "madman" are dark ink on the empty sky at the left, no hatchet reaches them, and one turns into the other in the same place. 28: above the heads, on a soft ground. 11 "a little vexed" and 140 "at Cairo": a soft ground. New option `ground=` (0 to 1).
+- Left: the plates 1 MARCH and IN CAIRO are wider than their words.
 
 ## The files
 
@@ -50,8 +70,45 @@ None for these shots before `film-critic` has read the stills. To look again at 
 | 146 | `books` alone | new | The flame stands at (1159, 586) of 1,920 by 1,080, where the flame of the gap stands at 33.0 | nothing |
 | 149 | `books` join | new | Rings of shadow round the flame; a gap between the books | No shadow from that flame; the books touch on 951.12 |
 
+| 41 | `tunnel`, `rows_room.py` | repaired | Only the first man could be seen | A rim of light on the second man |
+| 93 | `room`, `rows_room.py` | repaired | The page was seen from the edge | The camera stands higher, one sees lines being written |
+| 142 | `tunnel`, `rows_room.py` | repaired | The same picture, 1.36 s a frame instead of 1.68 | No blur pass: nothing in it was out of focus |
+
+Changed in the second sitting, besides the table of pages: 20, 21 (the cuff no longer pops out of the sleeve), 102a (the hand lies on the cloth, not in it), 103 (Clift's real line), 126c.
+
+## Seen in motion
+
+Clips 384 wide of all 45 rows, each through `studio/jumps.py`; every block it marked was looked at as a pair of frames, every row as twelve frames. What is left is meant:
+
+| row | marks | what they are |
+|---|---|---|
+| 20, 104a, 141a | 12, 18, 4 | a hand that writes fast, and its shadow |
+| 102a, 102b, 110, 111, 103 | 8, 1, 14, 2, 4 | hands, cloth, string, the book that lands |
+| 112, 115 | 20, 33 | leaves turned quickly |
+| 21 | 1 | the chair falls |
+| 126b, 126c | 2, 3 | the camera drops on the I |
+| 136a, 140, 141b, 143, 145b, 146 | 3, 7, 1, 3, 2, 3 | books pushed, slips, papers in the wind, the book that shuts |
+| 39, 40b, 45, 81, 82, 101, 124a, 125 | 1, 2, 3, 3, 2, 2, 1, 1 | lines of drawing, titles and plates that come |
+| 41, 74, 93, 103a to 104b, 109, 113a to 114, 122, 124b, 126a, 136b, 136c, 142a, 142b, 145a, 149 | 0 to 3 | nothing |
+
+Jumps: 0
+Open: 0
+
 ## Measured
 
-- **Seconds a frame**, inside 1,600, out 1,920, one drawing at a time, with the other builders' drawings beside it: see the table below.
-- `--probe` over all rows: 64 marks. All are planned: the sheets that come out of the bag (145), the chair (115.58), string and bow under his hands (630.1, 630.4), the leaves inside the book that opens (687.42), the soft page over the sharp one (789.13), the knock (871.29), the nib that breaks (883.46), the flame (951.38).
-- LOOK
+- Seconds a frame at film size (1,600 inside, 1,920 out): 142 1.36 (was 1.68). The other books rows: not measured again at film size.
+- `--probe` over all rows (first sitting): 64 marks, all planned: the sheets that come out of the bag (145), the chair (115.58), string and bow (630.1, 630.4), the leaves inside the book that opens (687.42), the soft page over the sharp one (789.13), the knock (871.29), the nib that breaks (883.46), the flame (951.38).
+
+## Rules used
+
+| skill or rule | shot | what it changed |
+|---|---|---|
+| `film-build` | all | small still first, then the clip, then the full size; notes and a commit after each set |
+| `animation-principles` | 21, 102a | the sleeve leads and the cuff follows; the hand stops where the cloth is |
+| `object-reasoning` | 112, 115 | a leaf keeps its length when it turns; he lets go of it where it is |
+| `director` (what does one read?) | 122, 124a, 149 | the eye goes to one sentence: gold on a page that is soft around it |
+| `film-build` B5, B6 (words and facts first) | 103, 112 to 115, 122, 124a, 126c | the words of `pages.md`; where we have none, out of focus |
+| `film-build` B3 (spend where the eye is) | 142 | no blur pass over a picture that is sharp everywhere: a fifth cheaper |
+| `film-build` B9 (not a third try) | every corner | the patch behind the captions was given up for a shade that grows out of the corner |
+| lesson 2 | 122, 149 | the page is no card: sand runs, the light moves, the words go over into gold |
+| lesson 3 | 21, 102a | the whole arm moves, not a hand |

@@ -96,6 +96,8 @@ On 1 January, 384 wide, three drawings at once: .6 to 1.4 s a frame. `framecheck
 
 ### Wishes for `titles.py` (not ours)
 
+1, 2 and 4 are done (1 January 2027, see `build-notes-books.md`); 3 is left.
+
 1. 56 "my pyramidical brains": x about 1040, or size 58.
 2. 28 "the laughter of all the world": give it an `at`.
 3. Plates 1 MARCH and IN CAIRO are wider than their words.
