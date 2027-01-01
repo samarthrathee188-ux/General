@@ -103,7 +103,7 @@ TITLES = [
     (866.10, 868.95, P, "1", dict(at="n1", narrow=1, cut=1)),
     (866.90, 868.95, P, "2", dict(at="n2", narrow=1, cut=1)),
     (867.60, 868.95, P, "3", dict(at="n3", narrow=1, cut=1)),
-    (871.30, 875.20, S, '"at Cairo"', dict(at="atcairo", x=960, y=420, size=68, align="c")),
+    (871.30, 875.20, S, '"at Cairo"', dict(at="atcairo", x=960, y=420, size=68, align="c", ground=.5)),
     (879.80, 885.20, S, '"the servant of Mr. Salt"', dict(at="servant", x=960, y=420, size=64, align="c", cut=1)),
     (885.20, 887.23, S, '"chance had nothing to do with the discovery"', dict(at="servant", x=960, y=420, size=64, align="c", sub="BELZONI", subat=885.8, cut=1)),
     (887.40, 894.40, P, "A KING'S TOMB, 1817"),
