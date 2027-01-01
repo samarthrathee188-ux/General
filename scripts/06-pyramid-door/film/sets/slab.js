@@ -80,7 +80,7 @@ function passby(env,b){const t0=performance.now(),D=stage_(env),SHIRT=HIT["138 h
  // he comes in under our chin: hips, step by step; sticks when the stone has his back; and then two long pulls
  const go_=crawl([[860.24,2.02],[860.60,1.66],[860.96,1.34],[861.32,1.05],[861.70,.79],[862.06,.60],[862.62,.42],[862.90,.12],[863.12,-.26],[863.34,-.70],[863.62,-1.05],[863.95,-1.45],[864.4,-1.85],[864.9,-2.3]],{x:t=>.325,low:1,k:AT.k,dur:.30,from:2.40,legs:.085,hands:.10});
  const arch=track([[861.95,0],[862.30,1],[862.56,1],[862.80,0]]),shake=t=>t>862.28&&t<862.60?.006*Math.sin((t-862.28)*55):0;
- const pa=t=>{const p=go_(t),a=arch(t);p.pel=[p.pel[0]+shake(t),p.pel[1]+.035*a,p.pel[2]];p.sp=[p.sp[0]-.16*a,p.sp[1],0];p.hd=[-.95*io((t-861.2)/.5),p.hd[1]+.15,0];return p;};
+ const pa=t=>{const p=go_(t),a=arch(t);p.pel=[p.pel[0]+shake(t),p.pel[1]+.035*a,p.pel[2]];p.sp=[p.sp[0]-.16*a,p.sp[1],0];p.hd=[-.95*io((t-861.2)/.5),p.hd[1]+.15,0];p.eL=[-.22,.05,1];p.eR=[.22,.05,1];return p;};
  const A=athanasi(D,solve(AT,pa(861.6)),{hit,cell:.0080,hc:.0024,foot:.0032,hcell:.0028});
  // the long bar leans in the corner; his shirt flies on to it and swings
  const BL=ironBar(D,1.05);BL.position.set(.495,.0,.56);BL.quaternion.setFromUnitVectors(V(0,1,0),V(.018,1,-.12).normalize());const SC={c:"#D8D2C4",dark:"#8A7E68",dustK:.12},HK=[.485,.80,.475];
