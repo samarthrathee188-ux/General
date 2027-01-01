@@ -46,13 +46,43 @@ After these: 75, 76, 90, 128, 129, 135, 138, 139, 147, 150 to 153. 90 is 66 agai
 **Seconds a frame** at 640 wide, two drawings at once: 6 .56, 7 .78, 8 .68, 72 1.47 (four bodies, two lights with shadows). At film size nothing of this run has been measured.
 Sheets: `film/rough/shots-06-07-08.jpg`, `shots-65-66-67.jpg`, `shots-70-to-73.jpg`; three stills of each in `stills/` (not in git). Points 1, 7 and 9 of "Still wrong" below are older than this table.
 
-## The third run: the granite passage and the slab, all shots (1 January 2027)
+## The third run: the granite passage and the slab, every shot (1 January 2027)
 
-Every row of `film/rows_slab.py` is drawn and was looked at in movement (clips 480 wide, `studio/jumps.py`). New sets: `ending.js` (152, 153), `tells.js` (150 from 957.98, 151), `fairback.js` (151, the fair again: `fair3.js` with another clock), `slope.js` (63, 64, 69), `strong.js` (68), `soles.js` (139, 147), `crystal.js` (76), `athan.js` (Athanasi without his shirt), `walkers.js` (men who walk bent double; a foot that stands stays where it stands). In `slab.js` the cameras empty (128), waits (147), passby (138), through (75); in `levers.js` five (129), turn (135); in `foot.js` burn (75) and the second time of stones (90).
+**This table goes before the one of the second run.** Every row of `film/rows_slab.py` is drawn, and was looked at by its maker in movement (clips 480 wide, `studio/jumps.py`). Nobody else has seen them. Nothing was drawn as a whole film. Three stills of each in `stills/`; sheets `film/rough/slab-1.jpg`, `slab-2.jpg`, `slab-3-the-end.jpg`. Nothing in `studio/scene3d/film/` was changed.
+New sets: `ending.js` (152, 153), `tells.js` (150 from 957.98, 151), `fairback.js` (end of 151: `fair3.js` with another clock; if `fair3.js` changes, look at it again), `slope.js` (63, 64, 69), `strong.js` (68), `soles.js` (139, 147), `crystal.js` (76), `athan.js` (Athanasi without his shirt), `walkers.js` (men who walk bent double). New cameras: `slab.js` empty 128, waits 147, passby 138, through 75; `levers.js` five 129, turn 135; `foot.js` burn 75, and 90.
+
+| shot | what `jumps.py` names, and why it stays | what is still weak |
+|---|---|---|
+| 2 | her hand and his fist at the edge of the picture, fast | the camera does not pull back at the end: he weighs the fist and takes it away |
+| 4 | 15.29, small | nothing that I know of; the giant's face is dark from the first frame |
+| 7 | none | |
+| 63 | 350.3 to 350.9 his shadow as he steps into the door; 355.4 to 355.7 the camera turns round (planned) | the slope is felt, not seen |
+| 64 | the two white measures as they grow | |
+| 65 | 364.6 to 364.9 the workman passes close to the lens with the last stone (planned) | |
+| 66 | 373.71, his hand turns | |
+| 67 | the hand between pushes; the straw as it comes in | the hand goes back along the straw very fast, .2 s |
+| 68 | 391.9, his shadow on the wall | |
+| 69, 70, 128, 90, 135, 147, 150 from 958 | none | 69: of the other man's face nothing is seen |
+| 71 | 415.21, the quotation comes | he and the small man are close together at 409.2 |
+| 72 | 420.04, Belzoni's open hand in the light | |
+| 73 | 427.67, his head comes in | his collar hides half the beard |
+| 75 | 436.04 two hours in half a second; 438.1 to 439.1 his body before the candle | |
+| 76 | the cut | |
+| 129 | 801.21, the man is there (planned) | |
+| 138 | 861.33, the shirt flies | the scrape on his back is hardly seen |
+| 139 | the three cuts; 868.29, the light when his boot goes | |
+| 151 | the shadow of his arm | his face is dark when the arm passes before the candle |
+| 152 | 972.92, the other hand comes between flame and giant | |
+| 153 | the edge of his own shadow on the right wall | |
+
+**Changed against the design.** 68: no stage, because the eleven people stay in the passage; he looks at his own arm, puts both hands under the edge, strains through the drum roll, and at 392.72, when it breaks off, nothing has moved. 75: no dissolve but the two hours themselves in half a second. 76: the rope hangs from a bar over the shaft, and we see him go down it. 150: after his head has left the picture (957.98) he is seen from the side, folded under the roof; then the fish to the end of the line, without .4 s of his face again. 151: our wall is away, so that his arms have room; he sends one arm up and not back. 152: it is the hand that shields the flame that takes the light from Belzoni's face, chin first, eyes last; on "the other one's got the name" his eyes go up to the man. 135: the quotation stands further right, or it covers the face.
+
+**Seconds a frame** at film size (1,600 inside, 1,920 out), one drawing of ours while two other builders drew too, load 6 on 4 cores, so too high: 72 3.7, 151 2.8, 76 2.1, 69 2.1, 153 1.3. At 480 wide, same load: .25 (153) to 1.35 (138), most between .45 and .9.
+**For the full render:** the same sets are built again for each shot (up to 35 s for 72, 151, 129); `fairback` builds the whole fair for 1.5 s of film.
 
 ## Next command
 
-`python scripts/06-pyramid-door/film/shots.py $VOICE $DATA 7 65 66 70 71a 71b 73` and then clips of 640 wide of each (`render.js $DATA out.mp4 --from 28.7083 --to 40.625 --rw 640 --w 640 --sets scripts/06-pyramid-door/film/sets --threeDir studio/scene3d/node_modules/three`), `python studio/jumps.py out.mp4 28.7083`. Then shots 1 and 3, then 63, 64, 69, 68, 67.
+`python studio/silent.py scripts/06-pyramid-door/stills/ <folder>`, and a stranger reads them, when the other two builders have all their stills too. The slab needs no drawing before that.
 
 ## How to draw one again
 
