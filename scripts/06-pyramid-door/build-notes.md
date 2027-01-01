@@ -382,6 +382,23 @@ Other shots from the same files, one still each beside the joined film: 22, 32, 
 - **One sentence is out of the finished film**, though `script.md` still has it: "So before we go and ask who had that candle, turn back to an earlier page." The first critic found it postponed the answer. `score.py ... --mute 714.1 719.3` keeps every measurement and silences those words; shot 115 was drawn again without their caption; then 80 frames of turning pages (17144 to 17223) became 16, and the same 64 frames (715.0 to 717.667 s) came out of the master with a quarter-second crossfade. **Every time after 11:55 is 2.67 s earlier than in `timing.json`.** The captions file is shifted the same way.
 - **Checked:** 23,502 frames, 979.25 s, -14.1 LUFS, peak -0.6 dB. `jumps.py` on the seven changed parts: what it marks inside the new shots is axe blows, turning pages, name plates and the stones sliding in.
 
+## Repairs after the second screening (A)
+Four shots from "Must fix" in `screening.md`, second cut. The patches are drawn at full size and NOT spliced yet: `$D/patch3/`, D = the folder of the full render.
+
+| Shot | Patch | First frame, number of frames | What was wrong | What it is now | Still weak |
+|---|---|---|---|---|---|
+| 37 | `s37.mp4` | 4754, 131 | the forearm folded back from a stump of an elbow; the rock cut his cap into a wedge with two white threads | `giza_s2.js`, shot `ARM` only: the arm is straight and already in the hole at the first frame, and goes in to the shoulder on "get his arm into it"; he stands beside his arm, head and cap whole and clear of the rock; the camera of the middle part is more frontal. The stick part is as it was | the hole itself is hidden behind the sleeve, and from 199.6 the end of the sleeve meets the rock with a ragged edge; the two light seams are still in the rock, now beside his head |
+| 69 | `s69.mp4` | 9460, 135 | Belzoni's near arm a loose piece between them, his empty fist jumped to his chest | `slope.js`, `wedged()` only: both men's arms hang straight and whole from the shoulder, pinned between the other man and the wall; they shove together at 395.35, the bare one at 397.05, Belzoni's outer shoulder turns up into the granite at 398.55 (the sound that is there); everything comes back | the movements are small, a few centimetres, on purpose; Belzoni's sleeve and coat are the same dark blue, so his near arm shows only by its edge |
+| 71b | `s71b.mp4` | 9819, 222 (the last one is 10040; the old patch of 72 also began with it, showing the OLD pose of 71: take all 222 from here) | nine seconds with almost no movement | `after.js`, cam `still` only: from 413.55 he goes down on his hands, head and shoulder in under the edge, sticks on "bulk" (415.90), strains, backs out at 416.75 and is up in the body pose of 72 by 418.15; the two behind lean in and start as he sticks, the man at the gap leans aside | we do not see his face; no sound belongs to his sticking; in 72 he has a candle in his left hand that 71b does not show him take |
+| 26 | `s26.mp4` | 3327, 174 | a big left fist without a sleeve held nothing | `river.js`, `letter()` only: the left hand opens and shuts the letter, leaves the picture by 141 and does not come back | the picture is quieter between 141 and 143.5; on its way out (140.5 to 141) the left hand shows no sleeve, the cuff is under the edge; while the letter turns (143.5 to 143.8) two fingertips of the right hand show apart from it, as before |
+
+Other shots from the same files, one still each beside the joined second cut (72 two and one): 15, 24, 25, 33, 35, 36, 63, 64, 72, 127 look the same. Shot 34 was not compared. `jumps.py` on the four: the two planned cuts in 37; in 69 the tremor of the shoving, one or two pixels; in 71b the title coming on and one faint mark; in 26 the folding letter, as in the second cut.
+
+## The third cut: what changed (1 January 2027)
+- **Redrawn:** 26, 37, 44a, 66, 69, 71b, 100, 111a, 152, 153.
+- **The Italian's payoff is out** (script lines "One man might have settled it" to "says Salt"; the second critic wanted to leave there): frames 21930 to 22258 of the picture, and the same 329 frames (13.71 s) from 913.5 s of the sound, in the silence before the line. "Where Belzoni was standing at noon, we can't settle." now runs into "Which leaves Athanasi."
+- **Film time = timing.json time, minus 2.67 s after 715, minus 16.38 s after 927.5.**
+
 ## Rules used
 
 | skill or rule | shot | what it changed |

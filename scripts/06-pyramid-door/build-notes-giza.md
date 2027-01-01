@@ -148,3 +148,20 @@ Four shots from `screening.md`. Voice, captions and every other shot are as they
 - Files changed: `tunnel_old.js` (43, 44a, 44b, 142a), `giza_s2.js` (only `S2.blade`), `room_coffin.js` (a late start for the clerk), `room_second.js` (new). Ten other shots of these files drawn again and laid beside the joined film, no difference seen: 33, 36, 38b, 41, 42, 46, 85, 89b, 100, 142b.
 - Still weak: the heap in 35 is on screen only 0.6 s, because the sounds of the break and the fall are fixed; the hem in 142a is stiff around 893.8 to 895.6; the bruise of 44b does not show on the same back in 44a; 43 and 44a are dark.
 - Sound: nothing new. The footsteps of 111b are silent, and the mix still has the two old sounds of 111, at 691.66 and 695.12.
+
+## Repairs after the second screening (B)
+
+Five pieces from the "Must fix" of `screening.md`. Voice, times, captions and every other shot are as they were. Patches: `<data>/patch3/`, 1920x1080, 24 frames a second, drawn from `dataB`. Frames are those whose time n/24 lies inside the beat.
+
+| shot | it was | it is now | patch: first frame, frames |
+|---|---|---|---|
+| 44a | a flame in the air beyond an arm; no bruise | the clay lamp, spout and ear seen, on an open palm that comes in from the right; the bruise of 44b is on his back and comes up with the lamp's light | `s44a.mp4`: 5865, 124 |
+| 66 | a flame on a "thumb tip": it was the lamp's spout, cut off by the frame | a hand holds the lamp by its ear, sets it down at 371.85 and goes; from then on the whole lamp stands on the floor inside the picture. The camera looks a little further right from 372.4. The hand under the slab turned over in one frame; it now takes ten | `s66.mp4`: 8913, 145 |
+| 152, 153 | a second, overlit hand with ragged edges; the walk opened on one huge leg | 152: one hand, lit by a small light of its own, no second hand. 153: he starts 2 m further on, whole, and ends where he ended before | `s152.mp4`: 23238, 329 (the cut is at its frame 189) |
+| 100 | ribbed tubes for legs, among lit candles | blue trousers with a cut hem, stockings, one knee bend each, shoes up, kicking; the candles stand on the floor more than a metre beyond him | `s100.mp4`: 14739, 143 |
+| 111a | the same man | the same code | `s111a.mp4`: 16531, 89 |
+
+- Files changed: `tunnel_old.js` (only `under`), `foot.js` (only 66), `ending.js`, `room_coffin.js` (only `clerk`), `room_men.js` (`gent` has a new option `smooth`; without it nothing changes).
+- Other shots of these files drawn again and laid beside the joined film, no difference seen: 38b, 41, 42, 43, 44b, 46, 73, 75a, 80, 85, 89b, 90, 91, 97, 106a, 142a, 142b, and the men of `gent` at 130, 279.2 and 727.
+- `jumps.py`: 44a, 66, 100, 111a none; 152/153 the cut and 3 small marks in the walk (the joined film had 4).
+- Still weak: in 66 the flame is pale against the pale stone from 375; in 100 the front shoe throws a hard black shadow on the other trouser leg; 43 shows the same back just before, still without the bruise; the last half second of 152 is almost black, as before.
