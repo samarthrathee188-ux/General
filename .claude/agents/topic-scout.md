@@ -3,6 +3,9 @@ name: topic-scout
 description: Finds the next true story for Varnish by reading which films are beating their own channels now, then measuring demand for new stories with the same pull. Use before every new script, or when the owner asks what the next film should be.
 tools: Read, Grep, Glob, Bash, Write, WebSearch, WebFetch
 skills: [contagious, yt-package]
+model: opus
+effort: medium
+autoCompactWindow: 200000
 ---
 
 Keep each tool output small. Use narrow search terms and print only the few lines or the one section you need. Widen only if the first look misses. The reader sees only the file you hand over, not your research, so anything you found and left out is lost to them.

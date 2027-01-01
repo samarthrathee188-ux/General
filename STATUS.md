@@ -2,7 +2,9 @@
 
 Update this file whenever something important changes, and push. Newest state only; history is in git.
 
-**Updated:** 27 December 2026
+**Updated:** 1 January 2027
+
+**Every helper now has its own model, effort and memory limit (1 January 2027),** tested where it mattered: `docs/helper-settings.md`. Two helpers at once, three at most, and a new chat for each film.
 
 **Film two, the Mariana Trench, is live** (`Pd-xqSzNDd8`, "Mariana Trench: What the First Two Men Saw at the Bottom", second cut, 12:06; the owner said so on 27 December 2026). **It is finished. Its faults are lessons, not repairs**
 (`research/lessons.json`): nobody changes it, the depth counter included. Still to come: what its viewers did (`channel-analyst`, once there are 100 of them).

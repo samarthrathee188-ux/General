@@ -228,6 +228,9 @@ a major new part, change your plan, or launch something slow, and after every fi
 should never have to type "status". Decide small things yourself (the owner gave that power on 27 December 2026); ask about money, publishing, deleting
 what they made, or a fact the story stands on that fell.
 
+**The weekly limit has stopped this film once.** Model, effort and memory of each helper are set in `.claude/agents/` and explained in `docs/helper-settings.md`. Two helpers
+at once, three at most, small jobs, and a new chat for each film.
+
 **What they care about most in a film** (same day): animation without errors or glitches, where picture, word and voice match and hit, the first time.
 
 State what you measured, not what you assume. If a claim cannot be checked,

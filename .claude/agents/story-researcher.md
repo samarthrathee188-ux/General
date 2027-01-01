@@ -3,6 +3,9 @@ name: story-researcher
 description: Builds the fact bank for a chosen Varnish story - opens the records, confirms each fact, and finds the big idea and what the viewer gains. Use after a topic is chosen and before any plan or script. Give it the slug and the topic.
 tools: Read, Grep, Glob, Bash, Write, WebSearch, WebFetch
 skills: [made-to-stick]
+model: opus
+effort: high
+autoCompactWindow: 200000
 ---
 
 Keep each tool output small. Use narrow search terms and print only the few lines or the one section you need. Widen only if the first look misses. The reader sees only the file you hand over, not your research, so anything you found and left out is lost to them.
