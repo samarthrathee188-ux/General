@@ -40,7 +40,7 @@ async function own(D){await room(D,{west:null,south:"line",far:0,k:700});const C
 // 98b: the same line, near on the date; the candle of 97 stands low on the left and its light sinks at 604.1
 async function day(D){await room(D,{west:null,south:"line",far:0,k:1300,roof:0});const X=.985,Y=1.655,sp=spot(D,"#FFDDB6",0,.50,{shadow:1,decay:1.1}),c=new THREE.PointLight("#FFCE9A",.14,6,1.4);c.position.set(X+.9,Y-.5,1.5);D.add(c);
  const go=track([[600,1],[604.1,1],[604.9,.42],[606,.36]]),mo=motes(D,40,[X,Y,1.7],[.8,.5,.5],{size:.0016,a:.30});
- return{scene:D,draw(s){const t=s.t,q=go(t);sp.intensity=3.6*lerp(.75,1,q)*flick(t,2);{const o=1-go(t),w=.012*noise(t*2.1,3);sp.angle=.62;sp.at([X+.80+.16*o,Y-.50-.20*o+w,1.98+w],[X+.02+.30*o,Y+.02-.22*o,2.5]);}c.intensity=.14*q;mo(t);const d=aim([X+.02,1.62,.62],[X,Y-.015,2.5],20,t,.0006);return{focus:d,ap:1.2,ao:.7,aoR:.04,ex:1.45,grain:.03,vig:.5,bloom:.35,th:1.3};}};}
+ return{scene:D,draw(s){const t=s.t,q=go(t);sp.intensity=5.0*lerp(.12,1,q)*flick(t,2);{const o=1-go(t),w=.012*noise(t*2.1,3);sp.angle=.43-.05*o;sp.at([X+.95+.10*o,Y-.50-.16*o+w,1.28+w],[X+.05+.38*o,Y+.01-.30*o,2.5]);}c.intensity=.10*lerp(.5,1,q);mo(t);const d=aim([X+.02,1.62,.62],[X,Y-.015,2.5],20,t,.0006);return{focus:d,ap:1.2,ao:.7,aoR:.04,ex:1.45,grain:.03,vig:.5,bloom:.35,th:1.3};}};}
 // the traveller of 1833: his lamp goes ahead of the camera
 async function many(D){await room(D,{west:null,south:"names",far:0,k:640,roof:0});const G=group(D),{A,a0}=lampArm(D),st=RUN["105 another man's shoes, every step"];const H=new THREE.Group();G.add(H);A.pose(a0,{R:POSE.grip},{R:[[0,.02,0],[0,0,1],.010]});const lamp=tinLamp(G);
  const ar=group(G);for(const k of["sl","cf"])ar.add(A[k]);ar.add(A.hR);ar.traverse(o=>o.castShadow=false);
