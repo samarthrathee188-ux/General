@@ -19,3 +19,9 @@ Draw: `shots.py $VOICE $DATA 3`, then `render.js $DATA out --stills 9.3,10.9 --r
 | 95 | good | a man with a hat talks at the door, Salt looks round, then back at the letter and turns it over with a finger |
 | 96a | good | the pen waits, a drop falls, it writes. The nib is small |
 | 96b | good | he pushes the lamp away from himself to the middle of the table, before the empty chair of the giant; BELZONI above the flame. New: the design has one camera that tilts |
+| 29 | good | the giant bent under the lamp, the deputy with his beads; on "ploughed" a small field with an ox grows out of the air between the two men (an island of earth, not a window of light: it is more easily seen). Returns in 130 and 133 from the same camera |
+| 130 | good | the same, then a tenth wider, and the small man stands in the gap in the light. Nobody puts a cup down in the picture |
+| 131 | good | the giant bends to his ear, the small man turns and murmurs on. His face sculpted again (`FACE.athan` in `cairo_deputy.js`): rounder, no hard cheekbones; he convinces at this size |
+| 132 | good | as the proof in `talk.js`, now in the deputy's room, the turban touches the lamp, the other two soft at the edges. Use this row and no longer `talk` |
+| 133 | good | full figures; his eyebrow cannot be seen at phone size, the words "two servants" tell it. Belzoni nods |
+| 134 | good | his face close, a name plate |
