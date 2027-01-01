@@ -39,7 +39,7 @@ function gapin(env,b){const D=new THREE.Scene();D.environment=env;D.environmentI
  // ---- the candle's foot. It stands; he lifts it at 972.9 and takes it back past us, out of the picture to the left
  const S0=[.29,0,-.66],P=track([[968,S0],[LIFT,S0],[LIFT+.42,[.285,.052,-.665]],[973.95,[.283,.060,-.675]],[974.75,[.300,.075,-.735]],[975.25,[.360,.105,-.86]],[975.75,[.47,.17,-1.15]],[976.2,[.52,.22,-1.5]]]);
  const hold=track([[968,.12],[972.05,.12],[LIFT-.06,1]]),cup=track([[LIFT-.28,0],[LIFT+.36,1]]),edge=track([[LIFT+.05,-.16],[973.42,.055],[974.0,.120],[974.52,.172],[975.08,.215],[975.42,.33],[975.7,.60]]),dim=track([[974.9,1],[975.75,.20],[976.1,.10]]);
- const LID=track([[968,.60],[972.95,.60],[973.25,.70],[974.82,.62],[974.90,.0],[974.95,.0],[975.10,.60],[976.1,.56]]),br=t=>{const u=(t-BRE)/3.4;return u<0?0:Math.sin(u*2*PI)*.5+.5;};
+ const LID=track([[968,.60],[972.95,.60],[973.25,.70],[974.82,.62],[974.90,.0],[974.95,.0],[975.10,.60],[976.1,.56]]),br=t=>{const u=(t-BRE)/3.4;return u<0?0:.5-.5*Math.cos(u*2*PI);};
  const e1=V(),inv=new THREE.Quaternion(),FL=blendPose(POSE.flat,POSE.rest,.55),OPENL=blendPose(POSE.grip,POSE.rest,.45);
  return{scene:D,draw(s){const t=s.t,c=P(t),f_=1+.05*Math.sin(9*t)+.03*Math.sin(23*t),st=STEPS.findIndex((d,i)=>t>=d&&t<(STEPS[i+1]??1e9)),sw=st>=0?Math.sin(PI*clamp((t-STEPS[st])/.5))*(st%2?-1:1):0;mo(t);
   const q=[c[0]+.004*sw,c[1]+.003*Math.abs(sw),c[2]],v=P(t+.04).map((a,i)=>(a-P(t-.04)[i])/.08);cg.position.set(...q);cg.rotation.set(0,0,.02*sw);

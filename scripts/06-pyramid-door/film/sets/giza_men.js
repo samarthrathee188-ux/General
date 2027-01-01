@@ -110,3 +110,5 @@ export {BZ};
 export const plant=(y,x,z,dir=[0,1],h=.10,up=0)=>{const a=y(x,z),b=y(x+dir[0]*.2,z+dir[1]*.2),s=clamp((b-a)/.2,-1,1);return{a:[x,a+h+up,z],t:[dir[0],s*.95,dir[1]]};};
 // Belzoni from far away: his coat, his turban, his size
 export const BZFAR={legc:"#6E6656",lm:1.35,c:"#1C2740",cap:"#DDD2BA",skin:"#A87450",wrap:1,hem:.80,sl:1.25,hs:1.12,beltc:"#4E3226",w:1.12};
+
+export {HEAD,LEG,ARM,HATS,CAP,WRAP,TUNIC,BELT,FIST,dirOf};

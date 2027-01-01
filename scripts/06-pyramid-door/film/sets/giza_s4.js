@@ -65,7 +65,7 @@ S4.marks=async()=>{const D=new THREE.Scene();day(D,"morning",{dir:[-.80,.46,.36]
  const SL=HIT["55 the same stones run, over here"],G=hollow(D,{deep:4.6,cell:.016,site:{at:-4,half:22,cell:.16,skip:(x,z,s)=>Math.abs(x)<2.9&&z>WZ-.6&&s>.22||(Math.exp(-(((x-DOOR)/2.2)**4))>.35&&s>.20&&z>107.5)}});wallAbove(D,{at:-4,w:70,y1:48,y0:3});
  land(D,{at:[-3,127],y:(x,z)=>plainY(x,z)-(x>-25.6&&x<17.6&&z<126.9&&z>98.4?.25:0)-(z<112?1:0),near:.3,far:500,mat:FLOOR()});
  const pale=(x0,w,n,seed)=>{const R=rng(seed),L=[[],[],[],[]];for(let i=0;i<n;i++){const x=x0+(x0?(R()+R()-1)*w*1.25:(R()*2-1)*w),h=crest(x),z=lerp(x0?108.2:106.5,faceZ(h)+h/TAL+1.2,Math.pow(R(),.8));if(!x0&&(Math.abs(x)<2.3&&z>WZ-.9||Math.abs(x)>w*(.72+.28*R())))continue;const s=.06+R()*R()*.26,k=.95+.35*R();L[i&3].push({p:[x,G.top(x,z)+s*.14,z],r:[R()*3,R()*6,R()*3],s,c:[.80*k,.73*k,.58*k]});}L.forEach((q,i)=>many(D,broken(210+seed*4+i,12+i),earth({c:"#FFFFFF",local:1,s:[.5,2,20],a:[.22,.2,.1],b:[.005,.016,0],sk:.1,flat:1,far:40}),q));};
- pale(DOOR,2.0,2100,1);pale(0,5.0,2600,2);
+ pale(DOOR,2.0,2100,1);pale(0,5.0,6400,2);
  // clean sand that the wind has laid between them
  const R=rng(9),fl=[];for(let i=0;i<30;i++){const x=DOOR+(R()-.5)*1.7,z=115.2+(R()-.5)*1.5,s=i<7?.20+R()*.14:.05+R()*.10;fl.push({t:SL+i*.022+R()*.08,p:[x,G.top(x,z)+s*.34,z],v:[(R()-.5)*.25,.05,.5+R()*.5],s,floor:(a,b)=>G.top(a,b),b:.12,f:.985,roll:.990,max:1.9,spin:3,c:[.88,.80,.64]});}
  const ch=flying(D,fl),du=dust(D,[{t:SL,p:[DOOR,G.top(DOOR,115.2)+.1,115.3],n:34,r:.55,v:[.1,.45,.8],life:2.2,size:[.08,.75],a:.20,w:[.25,.1],over:.3}],{c:"#F1E6CE",from:[-.9,.5]});
