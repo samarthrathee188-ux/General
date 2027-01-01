@@ -1,7 +1,7 @@
 # Build notes: He Found the Pyramid's Door. He Couldn't Fit
 
 Script: e194e3e6b5fd
-Film: a2550c363b7f (third cut, 16:05.5, joined 1 January 2027, 20:30 UTC; the second was 9d5a099fcc16, 16:19, the first e512ba3f0f48, 16:22)
+Film: 1fe8919c8342 (fourth cut, 15:57.0, 22,968 frames, -14.1 LUFS, peak -0.8 dB; 205 frames cut at frame 21089 of timing.json, the sentences about the servant and the credit; before it: a2550c363b7f)
 
 **Where this stands (1 January 2027).** All 153 shots are drawn at 1,920 x 1,080 and joined with the sound. Next: the first cold screening.
 
