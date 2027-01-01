@@ -25,11 +25,11 @@ function four(env){const D=new THREE.Scene();D.environment=env;D.environmentInte
   const ps=t=>{const k=at(T,t),p=kneel(x,z,yw,g(x,z),{up:.30,b:.34,hd:k.hd,br:.007*Math.sin(t*1.9+x)}),f=[Math.sin(yw),0,Math.cos(yw)],l=[Math.cos(yw),0,-Math.sin(yw)],w=k.w,m1=clamp(k.m)*(1-clamp(k.m-1)),m2=clamp(k.m-1);const bR=p.at(-.16,.42,.36),bL=p.at(.17,.40,.36);
    // wipes his forehead with the back of the wrist; or: as wide as this hole; as wide as my shoulders
    p.wR=lp(lp(lp(bR,p.at(-.10,.83,.22),w),[-.20,.47,.20],m1),p.at(-.245,.66,.16),m2);p.wL=lp(lp(bL,[.21,.47,.26],m1),p.at(.245,.66,.16),m2);
-   p.dR=lp(lp(lp([f[0],-.5,f[2]],[l[0],.25,l[2]],w),[-.25,-1,.25],m1),[f[0]*.3,1,f[2]*.3],m2);p.dL=lp(lp([f[0],-.5,f[2]],[.05,-1,.25],m1),[f[0]*.3,1,f[2]*.3],m2);p.bR=lp(lp(lp([-l[0]*.3,1,-l[2]*.3],[-f[0],.3,-f[2]],w),[-1,.1,0],m1),[-l[0],0,-l[2]],m2);p.eR=lp([-l[0],-.6,-l[2]],[-.9,-.25,.75],Math.max(m1,1-w)*(1-m2));p.bL=lp(lp([l[0]*.3,1,l[2]*.3],[1,.1,0],m1),[l[0],0,l[2]],m2);return p;};
+   p.dR=lp(lp(lp([f[0],-.5,f[2]],[l[0],.25,l[2]],w),[-.25,-1,.25],m1),[f[0]*.3,1,f[2]*.3],m2);p.dL=lp(lp([f[0],-.5,f[2]],[.05,-1,.25],m1),[f[0]*.3,1,f[2]*.3],m2);p.bR=lp(lp(lp([-l[0]*.3,1,-l[2]*.3],[-f[0],.3,-f[2]],w),[-1,.1,0],m1),[-l[0],0,-l[2]],m2);p.eR=lp(lp([-l[0],-.6,-l[2]],[-.9,-.25,.75],Math.max(m1,1-w)*(1-m2)),[-l[0]*.35,-1,-l[2]*.35],m2);p.eL=lp(p.eL||[l[0],-.6,l[2]],[l[0]*.35,-1,l[2]*.35],m2);p.bL=lp(lp([l[0]*.3,1,l[2]*.3],[1,.1,0],m1),[l[0],0,l[2]],m2);return p;};
   const H=gent(D,solve(CB,ps(727)),{B:CB,face:f,shirt:"#D8D2C4",trou:meas?"#C9C0A8":"#3A4250",fwd:0,hands:1,pR:blendPose(POSE.flat,POSE.rest,.4),skin:"#C08A6C",headO:{scale:.98,stubble:.5}});navy(H.hd);return{H,ps};};
- const B2=capt("cpB",.64,.44,-1.05,728.62,1);
+ const B2=capt("cpB",.64,.44,-1.05,999,1),A2=capt("cpA",1.22,.98,-1.25,999,0);
  const hands=blendPose(POSE.flat,POSE.rest,.45),mo=motes(D,70,[0,.45,.35],[.4,.35,.4],{c:"#E2D0A4",size:.0035,a:.5,v:[.02,.10,.05]});
- return{scene:D,draw(s){const t=s.t,f_=fall(t);S.go(t);gr(t,open(t)>.1?1:.25);sk.intensity=1.15*f_;su.intensity=2.6*f_**1.6;D.environmentIntensity=.14*f_;M.pose(solve(FB,sp(t)),{R:blendPose(POSE.grip,POSE.rest,.3)});for(const q of[B2])q.H.pose(solve(CB,q.ps(t)),{R:hands,L:hands});mo(t);const u=io((t-729.2)/3);
+ return{scene:D,draw(s){const t=s.t,f_=fall(t);S.go(t);gr(t,open(t)>.1?1:.25);sk.intensity=1.15*f_;su.intensity=2.6*f_**1.6;D.environmentIntensity=.14*f_;M.pose(solve(FB,sp(t)),{R:blendPose(POSE.grip,POSE.rest,.3)});for(const q of[B2,A2])q.H.pose(solve(CB,q.ps(t)),{R:hands,L:hands});mo(t);const u=io((t-729.2)/3);
   const f=K.aim([lerp(-.34,-.20,u),lerp(1.85,1.82,u),lerp(3.15,2.95,u)],[lerp(-.10,.00,u),lerp(.58,.57,u),.12],38,t,.0008);return{focus:f-.1,ap:2.6,ao:.9,aoR:.08,ex:1.15,vig:.55,bloom:.15,grain:.04,sat:.95};}};}
 // ---------------------------------------------------------------- 120: and nobody sees it but us
 const EYE=[[.10,1.06,3.75],[0,.55,0],33];
