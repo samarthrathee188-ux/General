@@ -9,3 +9,4 @@
 
 No photograph, no museum print and no picture from another channel is in any of them.
 | `d-door.jpg`, `source/door.jpg`, `source/door-g.jpg` | Our own 3D drawing, shot 5 of the film: the second pyramid of Giza, a man walking; sky darkened by `source/dusk.py` | Ours | RECONSTRUCTION. No picture from outside |
+| `e-real.jpg`, `source/real-g.jpg`, `source/teynard-1851.jpg` | Félix Teynard, "Djîzeh (Nécropole de Memphis), Pyramide de Chéphren", photograph, 1851 in the catalogue. Library of Congress, https://www.loc.gov/item/2001695255/ | "No known restrictions on publication" (the Library's words, read 1 January 2027) | A real photograph: cropped, toned, sky and edges darkened. Nothing drawn in or taken out |

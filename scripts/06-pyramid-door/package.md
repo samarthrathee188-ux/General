@@ -35,15 +35,15 @@
 - **Rows:** the human pyramid at Bartholomew Fair, 1803 T1; the men on him T2; the real one N41. The crowd in the shape of a pyramid is our staging, as in the film.
 
 ### 3. They Thought This Giza Pyramid Was Solid. He Got In
-- **Picture:** `thumbnails/d-door.jpg`. The whole pyramid, and one small man walking towards it.
+- **Picture:** `thumbnails/e-real.jpg`. The real pyramid, photographed by Félix Teynard (1851 in the Library of Congress catalogue). The light falls on a small dark opening at its foot. We do not know that it is Belzoni's way in, so nothing may say so. Our own drawing, `d-door.jpg`, with one small man walking, is the spare.
 - **Words on it:** NO DOOR?
 - **Feeling:** disbelief: something that big, and no way in?
 - **The one question:** is there really no door?
 - **Answered:** asked from 0:17, the door at 5:41.
 - **The bet:** that a shape the whole world knows, with "Giza" in the title, does more than any trick (`docs/packaging-rulebook.md`, P15; lesson 47).
-- **What could go wrong:** it is a drawing, and three strangers said so of the first, louder version; it is calmer since, and nobody new has seen that one. "They thought" is as far as the sources go: travellers were not sure, so never "everybody knew".
+- **What could go wrong:** "They thought" is as far as the sources go: travellers were not sure, so never "everybody knew". It is dark, and half the shelf is as dark.
 - **Rows:** "only one solid mass" N6; "a solid mass", 1581, V7; no underground chambers, H1; he got in N50.
-- **Three strangers, 1 January 2027,** each a page of nine with this (first version) and package 1 among real rivals: this one in the top three every time (third, second, third); package 1 once, but first. Pretend viewers: a hint, not a proof.
+- **Five strangers, 1 January 2027,** each a page of nine with this and package 1 among real rivals: "NO DOOR?" in the top three five times of five (second or third), package 1 twice of five, both times first. Three saw the drawn version and all three called it computer-made; two saw the photograph and neither did. Pretend viewers: a hint, not a proof. **So: start with package 1 or 3, and let YouTube's own test run the two against each other.**
 
 **First up: package 1.** It is the only one in which a stranger sees a face, a danger that can be survived, and something that does not add up, all at once.
 
