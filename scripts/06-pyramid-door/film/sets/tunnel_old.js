@@ -10,6 +10,7 @@ import {POSE,blendPose,cloth,headOf,feltCap,hairCap,candle} from "/film/folk1818
 import {oilLamp} from "/film/granite.js";
 import {dust,flying} from "/film/giza_air.js";
 import {motes} from "/film/levering.js";
+const eo=(a,b,t)=>1-(1-clamp((t-a)/(b-a)))**3;
 import {world,stand,REST} from "/film/room_wall.js";
 import {spot} from "/film/room_names.js";
 const FLAT=blendPose(POSE.flat,POSE.rest,.35),io=u=>{u=clamp(u);return u*u*(3-2*u);};
@@ -125,7 +126,7 @@ async function thebes(D,S){D.background=new THREE.Color("#E9D9B4");const two=S==
  const wz=[896.7,897.1,897.5,WK-.10,898.3,898.6,898.9],wc=crawl(wz.map((q,i)=>[q,1.92-.33*(i+1)]),{x:t=>lerp(-.30,0,sm(897.0,897.9,t)),low:t=>sm(897.4,898.1,t)*.9,dur:.36,from:1.95,first:1,k:WM(1.70).k,carry:"R"}),WB=WM(1.70),W=workman(D,solve(WB,wc(897.4)),{hit:[floor(0)],cell:.0095,skin:"#5E3F2E",c:"#B9AE98",hcell:.0045}),cw=candle(D,{h:.13,r:.011,fh:.03,k:1.6}),w0=t=>{return tuck(wc(t));};
  const come=track([[887,0],[895.55,0],[896.75,1]]);
  return{scene:D,draw(s){const t=s.t;B.pose(solve(BZ,lean(t)),null,{R:FLAT,L:REST});const p=aP(t),P=solve(AT,p);A.back.visible=t>=SH-.40;A.pose(P,null,{R:t<896?POSE.grip:FLAT,L:t<896?POSE.grip:FLAT});wear(hd,P);neck.pose(P);
-  const off=t>=SH-.42;const pull=io((t-(SH-.42))/.42);shirt.visible=t<SH+.02;if(shirt.visible){shirt.pose(P);{const q=1-.42*pull,g=1+.10*Math.sin(PI*pull);shirt.scale.set(g,q,g);shirt.position.set(-.42*(1-g),1.42*(1-q)+.05*pull,.80*(1-g));}}
-  loose.visible=t>=SH+.02&&t<TB;if(loose.visible){const q=sh(t),k=(t-TA)/(TB-TA);loose.position.set(...q);loose.rotation.set(1.2*k,.6*k,2.4*k);}hung.visible=t>=TB;const v=t-TB;hung.rotation.set(v>0?.16*Math.exp(-v*2.4)*Math.sin(v*8):0,.5,0);
+  const off=t>=SH-.42;const pull=io((t-(SH-.42))/.42);shirt.visible=t<SH+.02;if(shirt.visible){shirt.pose(P);{const q=1-.42*pull,g=1+.10*Math.sin(PI*pull);const e=sm(SH-.16,SH+.02,t);shirt.scale.set(g,q*(1-.38*e),g*(1+.10*e));shirt.position.set(-.42*(1-g),1.42*(1-q*(1-.38*e))+.05*pull+.10*e,.80*(1-g*(1+.10*e)));}}
+  loose.visible=t>=SH+.02&&t<TB+.10;if(loose.visible){const q=sh(t),k=clamp((t-TA)/(TB-TA)),l=clamp((t-TB)/.10);loose.position.set(q[0],q[1]-.06*l,q[2]);loose.rotation.set(1.2*k,.6*k,2.4*k);loose.scale.set(1-.15*l,1-.75*l,1-.15*l);}hung.visible=t>=TB-.02;const v=t-TB;{const l=eo(TB-.02,TB+.24,t);hung.scale.set(.75+.25*l,.22+.78*l,.7+.3*l);}hung.rotation.set(v>0?.16*Math.exp(-v*2.4)*Math.sin(v*8):0,.5,0);
   const wv=t>895.5;W.show(wv);cw.visible=wv&&t<898.2;if(wv){const q=w0(t),k=come(t);q.pel[2]+=(1-k)*1.9;for(const n of["aR","aL","wR","wL"])q[n][2]+=(1-k)*1.9;const c=[q.wR[0]+.02,q.wR[1]+.06,q.wR[2]];W.pose(solve(WB,q),null,{R:POSE.grip,L:FLAT});cw.position.set(c[0],c[1]-.02,c[2]-.10);}
   mo(t);flies(t);bits(t);return{focus:view(t)-.4,...G0};}};}
