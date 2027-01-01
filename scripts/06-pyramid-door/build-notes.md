@@ -1,7 +1,7 @@
 # Build notes: He Found the Pyramid's Door. He Couldn't Fit
 
 Script: e194e3e6b5fd
-Film: 9d5a099fcc16 (second cut, 16:19.3, joined 1 January 2027, 19:22 UTC; the first cut was e512ba3f0f48, 16:22)
+Film: a2550c363b7f (third cut, 16:05.5, joined 1 January 2027, 20:30 UTC; the second was 9d5a099fcc16, 16:19, the first e512ba3f0f48, 16:22)
 
 **Where this stands (1 January 2027).** All 153 shots are drawn at 1,920 x 1,080 and joined with the sound. Next: the first cold screening.
 
