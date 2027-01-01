@@ -41,3 +41,15 @@ Draw: `shots.py $VOICE $DATA 3`, then `render.js $DATA out --stills 9.3,10.9 --r
 | 118b | good | two coins and two round marks in the sand on a palm, a finger counts them. **For titles.py (not mine):** "two old rusty pistols" runs to 739.40, .7 s over this cut; it should end at 738.70 with `cut=1` |
 | 127 | good | Finati at the rail, a slack sail, the low coast; the sea goes dark like granite at the end |
 | 148 | good | the worn coin falls into a long thin palm, the sixpence on top of it, the hand shuts |
+
+## The files
+- `fair3.js`: 1 and 3. `fairman` (coat, breeches, stockings, shoes on bones), `giant`, `feathers` (they bend under a rope), `crowd`, `sail` (cloth with the sun and walkers behind it).
+- `cairo_kit.js`: `hisArm` (`tip()` gives the wrist for which a finger lies on a point), `latticeSun` (a light that carries a picture of a lattice), `purse`, `lattice`, `wall`, `motes`. `cairo_day.js` 9 to 13 (`sheet`: the newspaper as a skin; the page with its nine statues and the white foot; 113b in `rows_books.py` may use it), `cairo_face.js` 14, `cairo_snow.js` 12b, `cairo_night.js` 16, 95, 96 (`salt`, `brassLamp`, `smallLetter`), `cairo_deputy.js` 29, 130 to 134 (`dragoman`, `deputy`, the room), `cairo_palm.js` 22, 32, 118b, 148 (`seat`: where a coin lies on a palm).
+- `sand.js` sends a shot on: `sand_wide.js` 116, `sand_hole.js` 117, 120, 123, `sand_men.js` 118a, 119, 121. `sand_kit.js`: `dune` (height as a function of place and time), `pit`, `doorway`, `soldier` (Finati), `kneel`, `candles`.
+- `river.js`: 15, 24 to 26, 127. `river_kit.js`: `water`, `boat`, `rope`, `palms`, `reeds`, `colossus`, `card`, `hat`.
+
+## Traps
+1. Shading in the corners (`ao`) draws dark bands over a slope more than twenty metres away: 116 has `ao:0`.
+2. `cone()` has round ends: a short one with a large radius is a ball. A belt is a `tube` in a ring.
+3. Facing -z a man's right is +x. Swapped, his legs cross when he lies down.
+4. His face in front of light canvas: painted dark he looks like another man. He looks away instead.
