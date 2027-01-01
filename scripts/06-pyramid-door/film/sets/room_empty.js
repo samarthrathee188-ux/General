@@ -50,10 +50,12 @@ async function sunk(D){await room(D,{...K0,west:null,pulled:0});const C=coffin(D
  const B=belzoni(D,solve(BZ,pose(462.9)),{cell:.0095,head:{cell:.0034,beard:{n:3600}}}),c=bundle(D,4,{I:1.8,decay:1.25,d:14,map:1024});const amb=new THREE.PointLight("#FFD9B0",.10,16,.9);amb.position.set(8,2.5,1);D.add(amb);
  // the line of light: brighter grains along three sides
  const gl=new THREE.PointLight("#FFD0A0",0,2.2,1.3);D.add(gl);const gx=track([[463.2,[X1-.02,.30,-1.7]],[463.75,[X1-.05,.26,-.4]],[464.2,[X1-.4,.24,.55]],[464.7,[COF.x-.35,.24,.62]],[466,[COF.x-.4,.26,.3]]]);
- // the clean track of his palm
+ // on "floor" its four sides light up one after another
+ const rim=[[X1+.16,-.55,463.15,463.42],[COF.x+.1,COF.z-COF.l/2-.12,463.35,463.75],[COF.x-COF.w/2-.14,-.75,463.6,464.05],[COF.x,COF.z+COF.l/2+.14,463.9,464.4]].map(([x,z,a,b_])=>{const q=new THREE.PointLight("#FFC9A0",0,1.5,1.2);q.position.set(x,.34,z);D.add(q);return[q,a,b_];});
  const mo=motes(D,70,[5.2,.5,-.3],[1.8,.45,1],{size:.0018,a:.4,v:[-.02,-.004,.01]});
  return{scene:D,draw(s){const t=s.t,p=pose(t),P=solve(BZ,p),w=c0(t,p);B.pose(P,P,{L:POSE.grip,R:t>463.6?blendPose(REST,FLAT,palm(t)):REST});c.position.set(w[0],w[1]-.075,w[2]);c.go(t,1);gl.position.set(...gx(t));gl.intensity=.55*sm(463.15,463.5,t)*flick(t,2);mo(t);
-  const d=aim([COF.x-COF.w/2-.62,.185,.98],[X1+.75,lerp(.98,.50,sm(462.3,463.6,t)),-.36],lerp(47,40,sm(462.3,463.8,t)),t);return{focus:d-.55,ap:4,ao:.9,aoR:.06,ex:1.5,grain:.03,vig:.55,bloom:.42,th:1.25};}};}
+  // repair 1: we rise with the light while he sinks, and look down into it: a box, and not a strip of red floor
+  const up=sm(462.35,463.75,t),d=aim([COF.x-COF.w/2-lerp(.62,.95,up),lerp(.185,1.62,up),lerp(.98,1.42,up)],[lerp(X1+.75,COF.x+.42,up),lerp(.98,.02,up),lerp(-.36,-.46,up)],lerp(47,45,up),t);rim.forEach(([q,a,b_],i)=>{q.intensity=1.15*sm(a,b_,t)*flick(t,i+3);});return{focus:d-.55*(1-up),ap:4,ao:.9,aoR:.06,ex:1.5,grain:.03,vig:.55,bloom:.42,th:1.25};}};}
 // ---- 80
 const IN=.0254,CW=42*IN,DW=41.3*IN,DX=6.45,DH=1.22;
 async function wide(D){await room(D,{...K0,north:0,pulled:0});const C=coffin(D);rubbish(C,{y:-.40,n:30,bone:0});const RD=HIT["80 the rod along the coffin"],R2=HIT["80 the rod across the door"],GO=HIT["80 the outline goes"],TO=HIT["80 it touches: too wide"];

@@ -49,7 +49,7 @@ function gapin(env,b){const D=new THREE.Scene();D.environment=env;D.environmentI
   // the hand with the candle: lies round the foot of the wax from the start, closes, lifts
   const cm=come(t),h=[q[0]+.50*(1-cm),q[1]+.050+.05*(1-cm)+.05*Math.sin(PI*cm),q[2]-.36*(1-cm)];arC.show(cm>.001);arC.pose({sR:[h[0]+.15+.12*(t<LIFT?1:1-clamp((t-LIFT)/.5)),.42,h[2]-.52],eR:[1,.05,-.1]},{R:blendPose(OPENL,POSE.grip,hold(t))},{R:[h,[0,-1,0],.0135]});
   // the other: from the left, between the flame and the giant
-  const k=cup(t),hp=[-.135,0,.10],dx=hp[0]-F[0],dz=hp[2]-F[2],L=Math.hypot(dx,dz),ux=dx/L,uz=dz/L,d1=.085,top=F[1]+(edge(t)-F[1])*d1/L;card.position.set(F[0]+ux*d1,top,F[2]+uz*d1);card.rotation.y=Math.atan2(ux,uz);card.visible=t>LIFT;
+  const k=cup(t),hp=[-.135,0,.10],dx=hp[0]-F[0],dz=hp[2]-F[2],L=Math.hypot(dx,dz),ux=dx/L,uz=dz/L,d1=.085,top=F[1]+(edge(t)-F[1])*d1/L;card.position.set(F[0]+ux*d1,top-.24*(1-io(k/.7)),F[2]+uz*d1);card.rotation.y=Math.atan2(ux,uz);card.visible=t>LIFT;
   const pc=[F[0]+ux*(d1+.010),Math.max(F[1]-.085,top-.045),F[2]+uz*(d1+.010)],dL=[-uz*.96,.16,ux*.96],wr=[pc[0]-dL[0]*.085,pc[1]-.016,pc[2]-dL[2]*.085],w=wr.map((a,i)=>lerp([.84,.12,-.66][i],a,k));arS.show(t>LIFT&&t<976);arS.K.forEach(n=>arS[n].castShadow=false);arS.hL.m.castShadow=false;
   arS.pose({sL:[w[0]+.16,.42,w[2]-.38],wL:w,eL:[.6,-1,.1],dL,bL:[ux,.05,uz]},{L:FL});
   mo.mat.opacity=mo.a*lerp(.10,1,clamp(dim(t)));
