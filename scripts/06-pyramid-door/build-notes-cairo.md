@@ -84,7 +84,7 @@ The cold reader misread these. Each has three new stills that I opened; all of t
 | 25 | four identical dolls | four different men in two pairs with a gap between them; they look into the gap, Salt looks up |
 | 29 | a bowl of grass with a cow | tipped land with furrows, ox, plough, ploughman; it comes at 163.50, not 163.86 |
 | 95 | a dark man sneaking in | a visitor with a face, lit, who talks and points back at the pyramid in the moonlit doorway |
-| 133 | the same wide room for the third time | close on the interpreter telling the deputy; at 826.25 the camera swings to the giant, who nods, pleased; the lamp itself is hidden here, its glass stood under the source plate. "two servants" now ends at 826.55 |
+| 133 | the same wide room for the third time | close on the interpreter telling the deputy; at 826.25 the camera swings to the giant, who nods, pleased; the lamp itself is hidden here, its glass stood under the source plate. "two servants" stays to 827.40, over the empty wall |
 | 117 | four backs, no hole | seen from the front and higher: black hole, a soldier on the left, one captain on the right measures it with both hands, then holds the same width to his shoulders. Two captains are spoken, one is shown |
 | 118a | balloon legs, candles in one blurred hand | taller men further apart, each candle on his own outer side; the camera closes to the hips |
 | 116 | nothing but a slope | a carved doorway to be seen from the first frame, men out of its way, plate under it; the sand slides and covers it |
