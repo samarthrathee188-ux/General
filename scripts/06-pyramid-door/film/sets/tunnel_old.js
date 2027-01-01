@@ -40,7 +40,7 @@ async function hang(D){bore(D,.72,1.36,-6,3.2,{seed:2,high:z=>.34*Math.exp(-(((z
  const lp=oilLamp(D,0,0,0,{fh:.030,fk:2.2});const l=point(D,2.2,{decay:1.2});l.shadow.mapSize.set(2048,2048);l.shadow.normalBias=.022;const am=point(D,.42,{shadow:0,decay:.8});am.position.set(.2,.9,2.4);const am2=point(D,.55,{shadow:0,decay:1.0}),rm=point(D,1.3,{shadow:0,decay:1.6});const gr=thread(D,[.50,1.20,.80],HIT["41 grit begins to run"],240),mo=motes(D,36,[0,.6,.3],[.6,.5,1.4],{size:.0017,a:.4,v:[0,.004,.01]}),
   du=dust(D,Z.map(([t,z],i)=>({t:t+.1,p:[.1*(i%2?1:-1),.05,z+.3],n:3,r:.12,v:[0,.12,.05],life:3,size:[.12,.5],a:.045,g:0,w:[.01,.05],d:2})),{c:"#D9B888",shade:"#4A3826",k:.5,from:[0,-.8]});
  const tilt=track([[228,0],[231.35,0],[232.35,1],[235,1]]),bz=track([[227.9,1.72],[231.9,2.30],[235,2.34]]);
- return{scene:D,draw(s){const t=s.t,p=pa(t);A.pose(solve(M,p),null,{R:POSE.grip,L:FLAT});const q=b_(t);B2.pose(solve(M,q),null,{R:FLAT,L:FLAT});const r=c_(t);C.pose(solve(BZ,r),null,{R:FLAT,L:FLAT});const w=lampAt(t),sw=.05*Math.sin(t*6.9);lp.position.set(w[0],w[1],w[2]);lp.rotation.set(0,-PI/2,sw);lp.flame.scale.set(1,1+.1*Math.sin(t*17),1);l.position.set(w[0]+.03*Math.sin(t*6.9),w[1]+.12,w[2]+.10);l.intensity=2.2*flick(t);am2.position.set(.35,1.0,w[2]-1.1);rm.position.set(q.pel[0]-.16,.86,q.pel[2]+.30);rm.intensity=1.3*flick(t+3);gr(t);du.go(t);mo(t);
+ return{scene:D,draw(s){const t=s.t,p=pa(t);A.pose(solve(M,p),null,{R:POSE.grip,L:FLAT});const q=b_(t);B2.pose(solve(M,q),null,{R:FLAT,L:FLAT});const r=c_(t);C.pose(solve(BZ,r),null,{R:FLAT,L:FLAT});const w=lampAt(t),sw=.05*Math.sin(t*6.9);lp.position.set(w[0],w[1],w[2]);lp.rotation.set(0,-PI/2,sw);lp.flame.scale.set(1,1+.1*Math.sin(t*17),1);l.position.set(w[0]+.03*Math.sin(t*6.9),w[1]+.12,w[2]+.10);l.intensity=2.2*flick(t);am2.position.set(.35,1.0,w[2]-1.1);rm.position.set(q.pel[0]+.10,.92,q.pel[2]+.22);rm.intensity=1.25*flick(t+3);gr(t);du.go(t);mo(t);
   B.position.y=1.40-.005*sm(233.28,233.34,t);const k=tilt(t),z=bz(t),d=aim([.06,.62,z],[lerp(.0,.30,k),lerp(.52,.62+.40,k),z-1.7],lerp(42,42,k),t,.002);return{focus:lerp(1.9,1.5,k),ap:3,ao:.9,aoR:.12,ex:1.6,grain:.035,vig:.5,bloom:.42,th:1.2};}};}
 // ---- 42. Where he sits: a higher place, two stones beside him, the block over his head
 const LET=HIT["42 the block lets go"],LAND=HIT["42 the block lands"],BY=.90,BH=.21,FALL=4.905*(LAND-LET)**2;
@@ -109,7 +109,7 @@ async function thebes(D,S){D.background=new THREE.Color("#E9D9B4");const two=S==
  // two flies
  const fy=[0,1].map(()=>{const q=mesh(D,new THREE.SphereGeometry(.006,8,6),new THREE.MeshBasicMaterial({color:"#1A1612"}));q.castShadow=false;return q;});
  const bits=thread(D,[.05,.50,.06],two?HIT["142 or was it Belzoni"]+.9:897.0,two?900.6:897.35,{n:120,seed:8});
- const view=t=>aim([.12,1.12,4.20],[.22,.97,.1],36,t,.0008),G0={ap:1.5,ao:.9,aoR:.10,ex:1.0,grain:.025,vig:.35,bloom:.25,th:1.6};
+ const view=t=>aim([.12,1.12,4.20],[.22,.97,.1],36,t,.0008),G0={ap:0,ao:.9,aoR:.10,ex:1.0,grain:.025,vig:.35,bloom:.25,th:1.6};
  const flies=t=>fy.forEach((q,i)=>q.position.set(.5*Math.sin(t*1.7+i*3)+.3*Math.sin(t*4.1+i),1.05+.25*Math.sin(t*2.3+i*2)+.05*Math.sin(t*9),1.4+.4*Math.cos(t*1.9+i*2)));
  if(two)return{scene:D,draw(s){const t=s.t;B.pose(solve(BZ,bP(t)),null,{R:FLAT,L:FLAT});mo(t);flies(t);bits(t);return{focus:view(t)-.4,...G0};}};
  // the small man: kneels before the hole, arms up, the shirt goes over his head and is thrown; then in
