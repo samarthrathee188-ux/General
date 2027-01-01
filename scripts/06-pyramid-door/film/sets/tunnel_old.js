@@ -110,7 +110,7 @@ async function thebes(D,S){D.background=new THREE.Color("#E9D9B4");const two=S==
  // two flies
  const fy=[0,1].map(()=>{const q=mesh(D,new THREE.SphereGeometry(.006,8,6),new THREE.MeshBasicMaterial({color:"#1A1612"}));q.castShadow=false;return q;});
  const bits=thread(D,[.05,.50,.06],two?HIT["142 or was it Belzoni"]+.9:897.0,two?900.6:897.35,{n:120,seed:8});
- const view=t=>aim([.12,1.12,4.20],[.22,.97,.1],36,t,.0008),G0={ink:1,ap:0,ao:.9,aoR:.10,ex:1.0,grain:.025,vig:.35,bloom:.25,th:1.6};
+ const view=t=>aim([.12,1.12,4.20],[.22,.97,.1],36,t,.0008),G0={ap:0,ao:.9,aoR:.10,ex:1.0,grain:.025,vig:.35,bloom:.25,th:1.6};
  const flies=t=>fy.forEach((q,i)=>q.position.set(.5*Math.sin(t*1.7+i*3)+.3*Math.sin(t*4.1+i),1.05+.25*Math.sin(t*2.3+i*2)+.05*Math.sin(t*9),1.4+.4*Math.cos(t*1.9+i*2)));
  if(two)return{scene:D,draw(s){const t=s.t;B.pose(solve(BZ,bP(t)),null,{R:FLAT,L:FLAT});mo(t);flies(t);bits(t);return{focus:view(t)-.4,...G0};}};
  // the small man: kneels before the hole, arms up, the shirt goes over his head and is thrown; then in
