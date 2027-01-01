@@ -83,14 +83,14 @@ TITLES = [
     (719.80, 723.80, P, "ABU SIMBEL, FAR UP THE NILE. SUMMER 1817"),
     (737.00, 738.70, S, '"two old rusty pistols"', dict(x=960, y=250, size=66, align="c", cut=1)),
     (739.60, 741.52, P, "2 PIASTRES A DAY", dict(sub="WE EARNED 4", subat=740.7, cut=1)),
-    (758.10, 760.60, S, '"perhaps, for a thousand years"', dict(x=960, y=300, size=68, align="c")),
+    (758.10, 760.60, S, '"perhaps, for a thousand years"', dict(x=960, y=790, size=68, align="c")),
     (763.20, 767.16, S, "We soon made the passage wider, and entered", dict(at="wesoon", x=960, y=470, size=60, align="c", words=[763.21, 763.5, 763.8, 764.1, 764.3, 764.7, 765.4, 765.6], cut=1)),
     (767.20, 770.17, S, "We", dict(x=960, y=360, size=220, align="c", cut=1)),
     (770.70, 774.60, S, "Mahomed, a soldier sent to us by Mr. Salt", dict(at="mahomed", x=960, y=470, size=60, align="c")),
     (777.60, 779.81, S, '"squeezed himself through the hole"', dict(at="squeezed", x=960, y=420, size=64, align="c", sub="A NAVY CAPTAIN'S LETTER, 1817", cut=1)),
     (779.90, 783.40, P, "LONDON"),
     (786.50, 789.00, P, "GIOVANNI FINATI", dict(cut=1)),
-    (791.00, 794.60, P, "MARCH 1818"),
+    (791.00, 796.09, P, "MARCH 1818", dict(sub="ON HIS WAY TO PALESTINE", subat=794.75, cut=1)),
     (802.91, 806.60, P, "PERMISSION TO DIG"),
     (811.40, 813.95, P, "THE CONSUL'S INTERPRETER", dict(cut=1)),
     (820.10, 822.00, S, '"most intimate friends"', dict(x=1232, y=400, size=54, cut=1, ground=.55)),
@@ -118,8 +118,8 @@ TITLES = [
 
 # whose account it is, under RECONSTRUCTION (production-prompt.md, 8)
 ACCOUNT = [
-    (127.41, 145.86, "AS SALT TELLS IT"), (145.86, 215.94, "AS BELZONI TELLS IT"), (227.92, 348.50, "AS BELZONI TELLS IT"), (349.50, 392.00, "AS BELZONI TELLS IT"),
-    (393.70, 415.20, "AS BELZONI TELLS IT"), (418.34, 466.01, "AS BELZONI TELLS IT"), (494.10, 574.55, "AS BELZONI TELLS IT"), (574.55, 588.66, "AS SALT TELLS IT"),
+    (127.41, 145.86, "AS SALT TELLS IT"), (145.86, 215.94, "AS BELZONI TELLS IT"), (227.92, 348.50, "AS BELZONI TELLS IT"), (349.50, 389.10, "AS BELZONI TELLS IT"),
+    (393.22, 415.20, "AS BELZONI TELLS IT"), (418.34, 466.01, "AS BELZONI TELLS IT"), (494.10, 574.55, "AS BELZONI TELLS IT"), (574.55, 588.66, "AS SALT TELLS IT"),
     (614.10, 626.81, "AS BELZONI TELLS IT"), (802.91, 810.49, "AS BELZONI TELLS IT"), (810.49, 830.24, "AS THE INTERPRETER TELLS IT"), (831.40, 837.44, "AS ATHANASI TELLS IT"),
     (850.89, 868.95, "AS ATHANASI TELLS IT"), (887.23, 901.51, "AS ATHANASI TELLS IT"), (954.10, 966.74, "AS ATHANASI TELLS IT"),
 ]
