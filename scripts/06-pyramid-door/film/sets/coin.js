@@ -50,15 +50,18 @@ export async function make(env,b){const D=new THREE.Scene();D.environment=env;D.
  // ---- the movement. touch: 5.80, with the lower edge first; let go: 5.90; flat: 6.10
  const W=(v)=>{HG.updateMatrixWorld(true);return V(...v).applyMatrix4(big.matrixWorld);},Wn=v=>V(...v).transformDirection(big.matrixWorld);
  const reach=track([[5.28,0],[5.80,1,"hit"],[5.93,1],[6.62,2]]),open=track([[5.86,0],[6.02,1]]),dip=track([[5.78,0],[5.87,1],[6.22,0]]);
+ // before the coin: the big hand turns up and opens, and asks for it with two fingers; she comes from the right. After it: he weighs the fist, twice, and takes it away with him
+ const come=track([[4.20,1],[5.30,0]]),opn=track([[3.10,.72],[3.28,.72],[3.92,0]]),beck=track([[4.06,0],[4.26,1],[4.48,.0],[4.66,.8],[4.92,0]]),bob=track([[7.42,0],[7.58,1],[7.72,-.35],[7.88,.8],[8.02,-.2],[8.12,0]]),off=track([[8.06,0],[8.62,1]]);
+ const before=t=>{const o=opn(t),q=beck(t);if(o<=0&&q<=0)return null;const p=blendPose(POSE.offer,SHUT,o);for(let i=0;i<4;i++)for(let j=0;j<3;j++)p.f[i][j]+=q*[.34,.42,.20][j]*(i<2?1:.45);return p;};
  const qC=new THREE.Quaternion(),q0=new THREE.Quaternion(),up=V(0,1,0);console.warn("coin built",(performance.now()-t0).toFixed(0)+" ms; pinch",PN.cost.toFixed(3),"points",big.m.userData.cells,her.m.userData.cells);let ms=0,nf=0;
- return{scene:D,draw(s){const t=s.t<6.4?s.t-DT:s.t<6.6?s.t-DT*(6.6-s.t)/.2:s.t,T0=performance.now();HG.position.y=-.0032*dip(t)-.0008*Math.sin(t*1.7);HG.rotation.z=.0015*Math.sin(t*1.3);HG.updateMatrixWorld(true);
+ return{scene:D,draw(s){const t=s.t<6.4?s.t-DT:s.t<6.6?s.t-DT*(6.6-s.t)/.2:s.t,T0=performance.now();HG.position.y=-.0032*dip(t)-.0008*Math.sin(t*1.7);{const o=opn(t),b_=bob(t),f_=off(t);HG.rotation.z=.0015*Math.sin(t*1.3)+.05*b_;HG.position.y+=.016*b_+.20*f_*f_;HG.position.x=-.05*o-.16*f_*f_;HG.position.z=.05*f_;HG.rotation.x=-.9*o*o+.25*f_;}HG.updateMatrixWorld(true);
   // the coin at rest in the palm: slides 3 mm towards the hollow while the hand cups
   const sl=clamp((t-6.12)/.35),se=sl*sl*(3-2*sl),nW=Wn(cn),rest=bed.map((v,i)=>v+cn[i]*h/2+[.0012,-.0026,0][i]*se),pW=W(rest);
   // her hand as it stands when the coin's edge meets the skin: the edge is 1 mm in, the coin leans 68 degrees
   const u=reach(t),nH=Nn.clone().applyQuaternion(her0),fH=Fw.clone().applyQuaternion(her0),edge=W(bed.map((v,i)=>v+[r*.62,0,0][i])).addScaledVector(nW,-.0006),cT=edge.clone().addScaledVector(fH,-.0095),wT=cT.clone().sub(Cc.clone().multiplyScalar(.86).applyQuaternion(her0));
-  const w=wT.clone();if(u<1)w.add(V(.125,.030,.070).multiplyScalar(1-u)).add(V(0,.012*Math.sin(Math.PI*u),0));else if(u>1){const k=u-1;w.add(V(.255,.035,.130).multiplyScalar(k*k*(3-2*k)*.5+k*.5)).add(V(0,.010*Math.sin(Math.PI*k),0));}
+  const w=wT.clone();{const c_=come(t);if(c_>0)w.add(V(.30,.045,.115).multiplyScalar(c_)).add(V(0,.006*Math.sin(t*5),0));}if(u<1)w.add(V(.125,.030,.070).multiplyScalar(1-u)).add(V(0,.012*Math.sin(Math.PI*u),0));else if(u>1){const k=u-1;w.add(V(.255,.035,.130).multiplyScalar(k*k*(3-2*k)*.5+k*.5)).add(V(0,.010*Math.sin(Math.PI*k),0));}
   HER.position.copy(w);HER.quaternion.copy(her0);
-  HER.visible=t<6.75;if(HER.visible)her.to(mixP(open(t)));
+  HER.visible=t<6.75&&t>4.20;if(HER.visible)her.to(mixP(open(t)));
   // the coin: in her fingers, then on its edge for a moment, then over and flat, one small rattle, still
   const lean=clamp((t-5.90)/.19),a=lean*lean,wob=t>6.09?.10*Math.exp(-(t-6.09)*16)*Math.cos((t-6.09)*70):0;q0.setFromUnitVectors(up,nH.dot(nW)<0?nH.clone().negate():nH);qC.setFromUnitVectors(up,nW);
   if(t<5.90){const c=Cc.clone().multiplyScalar(.86).applyQuaternion(her0).add(w);co.position.copy(c);co.quaternion.copy(q0);}
@@ -68,5 +71,5 @@ export async function make(env,b){const D=new THREE.Scene();D.environment=env;D.
   co.rotateY(1.9);
   // the skin under it
   const pr=[];if(t>5.79){const k=clamp((t-5.79)/.05),n=[...cn];if(t<6.02)pr.push({c:bed.map((v,i)=>v+[r*.62,0,0][i]-cn[i]*.0011*k*(1-lean)),n,r:.0012,k:42,up:.0003});if(lean>.6)pr.push({c:rest.map((v,i)=>v-cn[i]*(h*.5+.0002-.0016*(1-a))),n,r:r*1.02,k:75,up:.0005});}
-  big.to(shut(t),pr);ms+=performance.now()-T0;if(nf++%24===2)console.warn("carry ms",(ms/nf).toFixed(0));
+  big.to(t<5.2?before(t)||shut(t):shut(t),pr);ms+=performance.now()-T0;if(nf++%24===2)console.warn("carry ms",(ms/nf).toFixed(0));
   const L=.013*clamp((t-5.4)/.6),f=dolly([-.01,.47-L,.33-L*.7],[-.01,.47-L,.33-L*.7],[-.012,0,-.002],[-.012,0,-.002],24,s,.001);return{focus:f-.01,ap:7,ex:1.05,vig:.5,grain:.03,bloom:.3,th:1.4,ao:.8,aoR:.018};}};}

@@ -25,3 +25,10 @@ Draw: `shots.py $VOICE $DATA 3`, then `render.js $DATA out --stills 9.3,10.9 --r
 | 132 | good | as the proof in `talk.js`, now in the deputy's room, the turban touches the lamp, the other two soft at the edges. Use this row and no longer `talk` |
 | 133 | good | full figures; his eyebrow cannot be seen at phone size, the words "two servants" tell it. Belzoni nods |
 | 134 | good | his face close, a name plate |
+| 116 | good | people dig at the corner of a door at the foot of a slope 40 m high; on "sand" a sheet of it comes down and the door is gone. Seen from 17 m and not from 60, or nobody would see them. The rock at the sides is a plain dark shape. The plate covers some of the men |
+| 117 | good | soldier, two captains, giant round the hole; it opens on "hole"; a captain measures it, then his own shoulders (this is hard to see); the giant leans over it |
+| 118a | good | five men with candles over the edge of the sand, a sword, two pistols with string and without a lock. Dark clothes: lit only from the side |
+| 119 | good | six faces, each his own (`FACE.boy` and so on in `sand_men.js`), all mouths open on "shouting". The ring of candles behind them cannot be seen. 10 s a frame because the shutter is open |
+| 120 | good | he kneels, looks round, lies down, three waves, the heels are gone, the sand fills his tracks; shadows of men with blades on the wall |
+| 121 | good | a man crawls with the light behind him, his hand hangs over the edge |
+| 123 | good | the hole in the sun, slippers, We |

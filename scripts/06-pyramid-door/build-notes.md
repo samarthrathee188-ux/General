@@ -46,6 +46,10 @@ After these: 75, 76, 90, 128, 129, 135, 138, 139, 147, 150 to 153. 90 is 66 agai
 **Seconds a frame** at 640 wide, two drawings at once: 6 .56, 7 .78, 8 .68, 72 1.47 (four bodies, two lights with shadows). At film size nothing of this run has been measured.
 Sheets: `film/rough/shots-06-07-08.jpg`, `shots-65-66-67.jpg`, `shots-70-to-73.jpg`; three stills of each in `stills/` (not in git). Points 1, 7 and 9 of "Still wrong" below are older than this table.
 
+## The third run: the granite passage and the slab, all shots (1 January 2027)
+
+Every row of `film/rows_slab.py` is drawn and was looked at in movement (clips 480 wide, `studio/jumps.py`). New sets: `ending.js` (152, 153), `tells.js` (150 from 957.98, 151), `fairback.js` (151, the fair again: `fair3.js` with another clock), `slope.js` (63, 64, 69), `strong.js` (68), `soles.js` (139, 147), `crystal.js` (76), `athan.js` (Athanasi without his shirt), `walkers.js` (men who walk bent double; a foot that stands stays where it stands). In `slab.js` the cameras empty (128), waits (147), passby (138), through (75); in `levers.js` five (129), turn (135); in `foot.js` burn (75) and the second time of stones (90).
+
 ## Next command
 
 `python scripts/06-pyramid-door/film/shots.py $VOICE $DATA 7 65 66 70 71a 71b 73` and then clips of 640 wide of each (`render.js $DATA out.mp4 --from 28.7083 --to 40.625 --rw 640 --w 640 --sets scripts/06-pyramid-door/film/sets --threeDir studio/scene3d/node_modules/three`), `python studio/jumps.py out.mp4 28.7083`. Then shots 1 and 3, then 63, 64, 69, 68, 67.
