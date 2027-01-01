@@ -1,0 +1,10 @@
+<!doctype html><meta charset=utf8><style>
+@font-face{font-family:A;src:url(file:///home/user/General/studio/fonts/anton.woff2)}@font-face{font-family:B;src:url(file:///home/user/General/studio/fonts/archivo-black.woff2)}
+*{margin:0;box-sizing:border-box}body{width:1280px;height:720px;overflow:hidden;background:#000;position:relative}
+#p{position:absolute;inset:0;background-size:cover;background-position:center}#s{position:absolute;inset:0}
+.t{position:absolute;font-family:A;line-height:.92;letter-spacing:.005em;white-space:pre;text-transform:uppercase;paint-order:stroke fill;filter:drop-shadow(0 6px 16px rgba(0,0,0,.75))}
+</style><div id=p></div><div id=s></div><script>
+const J=JSON.parse(decodeURIComponent(location.hash.slice(1)));p.style.backgroundImage=`url("${J.src}")`;if(J.shade)s.style.background=J.shade;
+for(const t of J.text){const d=document.createElement('div');d.className='t';d.textContent=t.say;Object.assign(d.style,{left:t.x+'px',top:t.y+'px',fontSize:t.size+'px',color:t.color||'#fff',fontFamily:t.font||'A',transform:t.turn?`rotate(${t.turn}deg)`:'',webkitTextStroke:t.edge?`${t.edge}px #000`:''});document.body.append(d);}
+document.fonts.ready.then(async()=>{await Promise.all([document.fonts.load('80px A'),document.fonts.load('80px B')]);const im=new Image;im.src=J.src;await im.decode();window.BOX=[...document.querySelectorAll('.t')].map(e=>{const r=e.getBoundingClientRect();return[r.x,r.y,r.width,r.height]});document.body.dataset.ok=1;});
+</script>
