@@ -11,7 +11,7 @@ const F={W:.52,H:.70,x0:.128,cw:.1235,gap:.017,lh:.0062,yT:.545};
 const QX=F.x0-.075,QY=F.yT-.090,QW=.300,QH=.170;
 function folio(ox,oy,w,h,PX,o={}){const S=PX/w,[c,x]=K.paperTex(PX,Math.round(h*S),{seed:o.seed||21,c:"#EFE8D8",fox:o.fox??10,edge:0});const m=v=>v*S,X=v=>(v-ox)*S,Y=v=>(v-oy)*S;x.fillStyle="#201913";const hit={};
  for(let i=0;i<9;i++){const R=rng(i+3),a=R()*PX,b=R()*h*S,r=(8+R()*26)*PX/2600;const g=x.createRadialGradient(a,b,0,a,b,r);g.addColorStop(0,"rgba(255,254,248,.75)");g.addColorStop(.8,"rgba(255,254,248,.5)");g.addColorStop(1,"rgba(255,254,248,0)");x.fillStyle=g;x.fillRect(a-r,b-r,2*r,2*r);}
- const other=(X0,y0,n,seed)=>K.soft(x,c.width,c.height,m(.00042),y=>K.type(y,{X:X(X0),Y:Y(y0),W:m(F.cw),n,lh:m(F.lh),z:m(.0037),seed,ind:1,ink:"#2A211A"}),.80);
+ const other=(X0,y0,n,seed)=>K.soft(x,c.width,c.height,m(.00068),y=>K.type(y,{X:X(X0),Y:Y(y0),W:m(F.cw),n,lh:m(F.lh),z:m(.0037),seed,ind:1,ink:"#2A211A"}),.80);
  const x1=F.x0+F.cw+F.gap;other(F.x0,.150,26,5);other(x1,.150,24,6);const yB=F.yT-2*F.lh;other(F.x0,.392,Math.floor((yB-F.lh*.5-.392)/F.lh)+1,7);other(x1,.392,29,8);other(F.x0,F.yT+2*F.lh,2,9);
  x.fillStyle="#201913";const xm=x1-F.gap/2;for(const[a,b]of[[.145,.322],[.386,.566]]){x.fillRect(X(xm)-m(.0011),Y(a),m(.0008),m(b-a));x.fillRect(X(xm)+m(.0007),Y(a),m(.00025),m(b-a));}
  const cen=(s,y,z,tr,bl=1)=>{x.font=K.SERIF(m(z));x.letterSpacing=m(z*tr)+"px";x.textAlign="center";x.fillText(s,X(xm)+m(z*tr)/2,Y(y));x.letterSpacing="0px";x.textAlign="left";};K.soft(x,c.width,c.height,m(.0003),q=>{},1);cen("NOTES DIVERSES.",.125,.0056,.12);cen("EXTRAIT",.345,.0092,.42);cen("DU COURRIER DU MONT MOKATAM.",.360,.0050,.06);
