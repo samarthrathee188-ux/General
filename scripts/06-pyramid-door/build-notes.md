@@ -1,7 +1,7 @@
 # Build notes: He Found the Pyramid's Door. He Couldn't Fit
 
 Script: e194e3e6b5fd
-Film: e512ba3f0f48 (first cut, 16:22, joined 1 January 2027)
+Film: 9d5a099fcc16 (second cut, 16:19.3, joined 1 January 2027, 19:22 UTC; the first cut was e512ba3f0f48, 16:22)
 
 **Where this stands (1 January 2027).** All 153 shots are drawn at 1,920 x 1,080 and joined with the sound. Next: the first cold screening.
 
@@ -376,6 +376,11 @@ Three shots from "Must fix" in `screening.md`. The patches are drawn at full siz
 | 118b | `s118b.mp4` | 17729, 68 | plaster crust, coins sunk in, two ghost coins | `cairo_palm.js`, `owed()` only: the sand is gone, two coins lie on bare skin with a shadow, two faint round marks where the others should be; the counting hand leaves the picture at 741.3 | the round marks are faint on a phone; the counting finger tells it, not the marks |
 
 Other shots from the same files, one still each beside the joined film: 22, 32, 66, 71, 73, 113, 148 look the same. Rounding the end of a beat (`round(s*24)`) would have left one old frame of 72 and of 118b in the film: take the numbers above.
+
+## The second cut: what changed (1 January 2027)
+- **Redrawn:** 35, 43, 44a, 44b, 72, 75a, 111 (now 111a and 111b), 118b, 142a. Tables: (A) above, (B) in `build-notes-giza.md`.
+- **One sentence is out of the finished film**, though `script.md` still has it: "So before we go and ask who had that candle, turn back to an earlier page." The first critic found it postponed the answer. `score.py ... --mute 714.1 719.3` keeps every measurement and silences those words; shot 115 was drawn again without their caption; then 80 frames of turning pages (17144 to 17223) became 16, and the same 64 frames (715.0 to 717.667 s) came out of the master with a quarter-second crossfade. **Every time after 11:55 is 2.67 s earlier than in `timing.json`.** The captions file is shifted the same way.
+- **Checked:** 23,502 frames, 979.25 s, -14.1 LUFS, peak -0.6 dB. `jumps.py` on the seven changed parts: what it marks inside the new shots is axe blows, turning pages, name plates and the stones sliding in.
 
 ## Rules used
 
