@@ -80,6 +80,48 @@ New sets: `ending.js` (152, 153), `tells.js` (150 from 957.98, 151), `fairback.j
 **Seconds a frame** at film size (1,600 inside, 1,920 out), one drawing of ours while two other builders drew too, load 6 on 4 cores, so too high: 72 3.7, 151 2.8, 76 2.1, 69 2.1, 153 1.3. At 480 wide, same load: .25 (153) to 1.35 (138), most between .45 and .9.
 **For the full render:** the same sets are built again for each shot (up to 35 s for 72, 151, 129); `fairback` builds the whole fair for 1.5 s of film.
 
+## Repairs 1: what the blind reader read wrongly (1 January 2027)
+
+The list is `film/packs/repairs1.md`. All 22 shots were drawn again and looked at by their maker in stills, and in movement where something moves (clips 384 wide, `studio/jumps.py`). No stranger has seen them since. Sheet: `film/rough/repairs-1.jpg`; new stills in `stills/` under the old names. Words, times and `hits.json` are untouched. **For these shots this table goes before every older one.**
+
+| shot | set | what it was | what it is now | `jumps.py`, and why it stays |
+|---|---|---|---|---|
+| 1 | `fair3` | a black figure with no face; "a circus act waits" | light on his face, a chair that is too small, the heads in front only as high as his boots, feathers bent on the canvas | none |
+| 2 | `coin` | a sliver of coin on its edge, a torn cuff | the coin lies flat, head up, while the camera comes near; then the fingers close. Both cuffs have a whole edge | 11: her hand going in and out of the picture, his fingers, the fist leaving; all movement |
+| 7 | `slab` | "he waits outside and looks in" | first from the front and close: face, shoulder and hand in the gap, and it stops; cut at 30.56 to the old picture | 1 planned |
+| 43 | `tunnel_old` | a doorway coming out of dust | the slab lies crooked and low on broken stones, pick and sandal half under it in the light | 2 small after the cut (244.75, 244.79), the light coming up |
+| 44a | `tunnel_old` | the same doorway | the same crooked slab over the man; 44b got nothing but that slab | with 43 |
+| 46 | `tunnel_old` | a black patch | a real hole between the stones, strokes of a pick on them; the lamp goes in, shows more stones, and comes out with the dark | 2 small, the lamp entering |
+| 67 | `face` | the straw was a stick beside a hand | a straw with ribs and joints between thumb and finger, and it goes up into an empty slot | 45 in 381.0 to 384.7, 1 cut: the three strokes of his hand in and out, blurred by the shutter |
+| 68 | `strong` with `stage11` | a man under a slab, and words about eleven people | the stage first: the eleven people on the iron frame, he rises in the drum roll; when it breaks off (393.22) the slab, and nothing moves | 1 small, 1 cut |
+| 69 | `slope` | two backs, no faces | seen from the front, both walls in the picture; his elbow comes up, hits the wall, and dust falls | 1 small |
+| 79 | `room_empty` | "he is looking for something on the floor" | the camera rises and looks down into it: an open red box sunk in the floor, its rim lit | none |
+| 80 | `room_empty` | "it only just fits" | the white outline of the coffin is pushed at the door and overlaps the stone on both sides in red; then the thumb on the red inch | 3 planned, 1 cut |
+| 84 | `room_coffin` | a hand on a wall | in front of his fingers stands what looks like a line of handwriting; it is a crack, and it runs off down the wall. Nothing was written there (N58), so there are no letters | none |
+| 89b | `tunnel_old` | the same black patch | cold light on the hole and the strokes of the pick | none |
+| 91 | `room_coffin` | his face, looking at nothing | the two Arabic lines are on the wall beside him, and his eyes open at "name" | 3 small, his lids and head |
+| 92 | `room_copy` | the writing went dark and nobody knew why | Belzoni stands there with the candles and puts his own hand in front of the flame, then takes it away; the copyist sits and writes | 2, the hand in front of the flame |
+| 107a | `room_names` | a chain that hung by itself | two men pull it tight, and a rod with black and white feet leans between them | 3 small, sleeve at the edge |
+| 129 | `levers` | "they lift the stone and prop it" | the heave stands still at 801.30, the others go dark and Athanasi has the light | 1 planned |
+| 139, 147b | `soles` | the bare feet were read as fists | real soles: round heel, arch, ball, short toes | none |
+| 147a | `slab` | | the feet only | |
+| 148 | `cairo_palm` | a bright spot that looked like a second coin | the wax on the thumb and the pale spots at the fingers are gone; only two coins shine | none |
+| 151 | `tells` | two listeners and no story | he draws the three rooms on the wall in chalk, and the doors light up at "all the rooms" | 13 small, his arm and the lines |
+| 152 | `ending` | "somebody passes a candle" | the candle stands by his face, a hand takes it away, and his face goes black | none |
+
+**Changed against the design, for the producer.** 7 has a cut. 68 has the stage again, which an earlier run had left out: a stranger said "a man lifts a stone" and the eleven people were lost. It comes from Grimaldi's memoirs (`sources.md`, T5), so `titles.py` no longer says AS BELZONI TELLS IT over it (that label now ends at 389.10 and comes back at 393.22). 69 is seen from the front. 84 shows no carved signs. 89b shows strokes of a pick and not Othman's name: no source says his name was cut there. 92: Belzoni is in the picture. 107a: the two men have no names, and the label stays as it was. 151: no listeners; the chalk lines are ours.
+**For the render.** 68 builds a stage with fifteen people besides the slab. `fair3.js` only got the word `export` before `giant`; `stage11.js` uses him, so look at 68 when `fair3.js` changes.
+**Still weak.** 2: for four frames (6.9 to 7.05) the skin between the closing fingers stands up in folds. 107a: the two men are plain and say nothing. 84: one has to know that it is a crack; it runs away in the last second only. 89b: dark and short. The stills of 147 and 139 show that the boots still look like planks with nails.
+
+| skill or rule | shot | what it changed |
+|---|---|---|
+| film-build, B9 (a second failure wants another method) | 139, 147 | the soles are made as soles, no longer as a hand-like block |
+| object-reasoning, the visible chain | 107a, 67 | whatever is held has somebody who holds it |
+| animation-principles, one thing at a time | 2, 129 | the coin lies still before the fingers move; the heave stands still before the light picks one man |
+| director, one reading for each picture | 68, 92 | the cause is in the picture, not only what follows from it |
+| lesson 29 | 2, 67, 92 | judged from clips, not from stills alone |
+
+
 ## Next command
 
 `python studio/silent.py scripts/06-pyramid-door/stills/ <folder>`, and a stranger reads them, when the other two builders have all their stills too. The slab needs no drawing before that.
