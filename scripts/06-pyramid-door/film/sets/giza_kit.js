@@ -53,3 +53,7 @@ export function walker(B,T,path,o={}){const k=B.k,n=T.length,L=o.L||.72*k,S=o.s|
 export function blendP(p,q,k,keys){if(k<=0)return p;const r={...p};for(const n of keys||Object.keys(q)){if(q[n]===undefined)continue;const a=p[n],b=q[n];r[n]=a===undefined?b:Array.isArray(a)?a.map((v,i)=>lerp(v,b[i],k)):lerp(a,b,k);}return r;}
 // where a straight line from `a` along `d` first meets one of these things: for a hand that has to lie on a stone. things: meshes or groups
 export function touch(things,a,d,far=6){const r=new THREE.Raycaster(new THREE.Vector3(...a),new THREE.Vector3(...d).normalize(),0,far);for(const q of[].concat(things)){q.updateMatrixWorld(true);}const h=r.intersectObjects([].concat(things),true)[0];return h?{p:[h.point.x,h.point.y,h.point.z],d:h.distance}:null;}
+// A skin that is found hundreds of metres from the middle of the world tears: its points are not exact enough. So a man is found in a group of his own, near its middle,
+// and a pose that was thought out in the world is moved into that group. G: a group that is moved but not turned
+export const homeAt=(D,p)=>group(D,...p);
+export function into(G,p){const o=[G.position.x,G.position.y,G.position.z],r={...p};for(const k of["pel","wR","wL","aR","aL"])if(r[k])r[k]=r[k].map((v,i)=>v-o[i]);return r;}

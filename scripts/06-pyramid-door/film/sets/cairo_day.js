@@ -81,7 +81,7 @@ function search(D){const E=desk(D,0),TW=HIT["10 the finger stops in the white"],
  KX.push([TW,WHITE[0]-.008,"hit"],[57.66,WHITE[0]-.008],[58.22,N[0][0]-.046],[58.34,N[0][0]-.046],[58.9,N[0][0]+.012]);KZ.push([TW,WHITE[1],"hit"],[57.66,WHITE[1]],[58.22,N[0][1]+.0035],[58.9,N[0][1]+.0035]);KL.push([56.84,.008],[TW,0,"hit"],[57.66,0],[57.94,.050],[58.22,0],[58.9,0]);
  const fx=track(KX),fz=track(KZ),fl=track(KL),pr=track([[53.95,0],[54.20,1],[54.34,1],[54.6,.1],[56.9,0],[TW+.08,.55],[57.6,.4],[57.7,0]]);
  // the eye: smoother than the finger, and still when it stops
- const cam=t=>{let X=0,Z=0,W=0;for(let i=-7;i<=7;i++){const u=t+i*.055,w=Math.exp(-((i/4)**2));X+=w*fx(Math.min(u,t>56.6?Math.max(t,57.66):u));Z+=w*fz(Math.min(u,t>56.6?Math.max(t,57.66):u));W+=w;}return[X/W,Z/W];};
+ const cam=t=>{let X=0,Z=0,W=0;for(let i=-7;i<=7;i++){const u=t+i*.055,w=Math.exp(-((i/4)**2));X+=w*fx(u);Z+=w*fz(u);W+=w;}return[X/W,Z/W];};
  return{scene:D,draw(s){const t=s.t,x=fx(t),z=fz(t);E.put(x,z,fl(t),pr(t),{y:.05*Math.sin(t*1.9)});
   // the squares of sun creep over the page; one comes to rest in the white
   const c=cam(t);const k=io((t-56.9)/.7);E.sun.tex.offset.set(.010*(t-50)-.0*k,.004*(t-50));E.P.mat.lit(.34*k*(t<57.7?1:1-io((t-57.7)/.4)),(WHITE[0]+PW/2)/PW,1-(.345)/PH,.105,.155,.04,.05);E.mo(t);

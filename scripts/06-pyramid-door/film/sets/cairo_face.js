@@ -5,7 +5,7 @@ import {tracks,at,solve} from "/film/rig.js";
 import {BZ,belzoni} from "/film/people.js";
 import {sheet} from "/film/cairo_day.js";
 export async function make(env,b){const D=new THREE.Scene(),t0=performance.now();D.environment=env;D.environmentIntensity=.16;D.background=new THREE.Color("#2A2218");
- const w=wall(D,6,4,[0,1.6,-1.75],0,"#B9AC92");const LT=lattice(D,1.05,1.35,{s:.062,k:.62,sky:"#F0E6CC"});LT.position.set(-.86,1.66,-1.68);K.fill(D,"#D4D6D8","#9A7C58",1.0);
+ const w=wall(D,6,4,[0,1.6,-1.75],0,"#B9AC92");const LT=lattice(D,1.05,1.35,{s:.062,k:.62,sky:"#F0E6CC"});LT.position.set(-.86,1.66,-1.66);K.fill(D,"#D4D6D8","#9A7C58",1.0);
  // ---- he sits and reads; the lids come up when the paper has gone
  const M=tracks({dn:[[69.45,0],[69.58,0],[70.55,.43],[70.9,.44],[75,.445]],hd:[[69.4,[0,.16,0]],[69.9,[0,.12,0]],[70.45,[0,-.02,0]],[72.66,[.02,-.01,0]],[73.35,[.30,.02,.02]],[74.5,[.33,.03,.02]]],lid:[[69.4,.20],[69.75,.20],[70.2,.68],[71.36,.62],[71.43,.02],[71.47,.02],[71.60,.62],[72.5,.60],[73.0,.50],[75,.46]],yaw:[[69.4,0],[72.56,0],[72.70,.34],[73.3,.16],[75,.18]],pitch:[[69.4,-.28],[70.0,-.22],[70.26,.05],[75,.04]],br:[[69.4,.2],[70.3,1.4],[71.0,.6],[72.6,.4],[73.2,1.0],[75,.9]],brR:[[69.4,.2],[70.3,.9],[71.0,.3],[72.7,.1],[73.2,-.4],[75,-.4]],br_:[[69.4,0],[70.7,.010],[72,0],[73.4,.008],[75,.0]]});
  const YC=1.43,ps=t=>{const k=at(M,t),y=YC-k.dn;return{pel:[0,.70,-.02],rot:[0,.02,0],sp:[.06,0,0],hd:k.hd,br:k.br_,shR:[.004,.02],shL:[.004,.02],wR:[-.345,y-.125,.385],wL:[.345,y-.14,.385],eR:[-1,-.55,-.2],eL:[1,-.55,-.2],dR:[.60,.80,.04],dL:[-.60,.80,.04],bR:[-.05,.05,1],bL:[.05,.05,1]};};

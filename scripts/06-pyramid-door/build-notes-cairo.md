@@ -13,3 +13,9 @@ Draw: `shots.py $VOICE $DATA 3`, then `render.js $DATA out --stills 9.3,10.9 --r
 | 11 | good | the hand from the left shuts on the page, wrinkles run out from it. The crease through the whole page is weak in the sun squares |
 | 12a | good | three taps on three names, then the hand waves them away |
 | 13 | good | a linen bag falls on a name, tag with a pound sign turns up |
+| 12b | good | a man in furs writes at a desk in the snow, a third of the picture high with his hat. He is seen from the side, not from behind, or nobody would see that he writes; no breath of steam |
+| 14 | good | the paper sinks, turban, eyes, beard; his eyes go to the right on "Salt". The camera is 1.6 m away instead of 1.9. First face of the film in the light |
+| 16 | good | purse down, lamp across, Salt dark, Belzoni lit and looking away. Table .7 m instead of .85 for the lamp, as far as Salt's arm reaches |
+| 95 | good | a man with a hat talks at the door, Salt looks round, then back at the letter and turns it over with a finger |
+| 96a | good | the pen waits, a drop falls, it writes. The nib is small |
+| 96b | good | he pushes the lamp away from himself to the middle of the table, before the empty chair of the giant; BELZONI above the flame. New: the design has one camera that tilts |
