@@ -65,7 +65,12 @@ look b-noon.jpg  blur 0.18  crushed 0.01  clipped 0.00  text_area 0.10  letter 1
 - **Titles** (`title.py`): 80 for package 1, 94 for package 2, 98 for package 3; 84 for the second title of package 1. The tool takes points off for a title without a number. The date is on the picture, so I left it.
 
 ## What strangers said
-**Not asked yet.** I cannot start viewers, and I do not answer for them. Four pages of nine films, ours among rivals, are ready for the main session; each can be made again with `thumbcheck.py --feed`. Ask each viewer, who has read nothing: which one do you tap, and why? Then, of ours: what is happening here, and what do you want to know?
+Asked on 1 January 2027: one fresh reader (a model playing an evening viewer, not a person; real people are still better), four feed pages among real rivals.
+- Candle picture with "He Opened This Pyramid. Who Is Holding the Candle?": tapped first on its page. "Picture and title fit each other."
+- Candle picture with "Another Man Went In First": second on its page, after the robot and the hidden door. "The hand seems to come from nowhere", "his face is murky on a phone".
+- "They Wanted £20,000 to Blast This Pyramid Open": tapped first on its page for the title; the picture "looks like a mobile game", UNDER £200 makes no sense beside it.
+- "Before He Opened a Pyramid, He Was One": "a pile of rubbish bags"; would scroll past.
+**So:** the candle question goes first; the face wants more light.
 
 What is known from before: of five strangers who saw the stills, all five understood the man under the stone with the candle. And one viewer of the bare leads said that "He Couldn't Fit" reads like a joke about a fat man, so that half of the title is gone.
 
