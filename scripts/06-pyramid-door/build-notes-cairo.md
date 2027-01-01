@@ -17,7 +17,7 @@ Draw: `shots.py $VOICE $DATA 3`, then `render.js $DATA out --stills 9.3,10.9 --r
 | 14 | good | the paper sinks, turban, eyes, beard; his eyes go to the right on "Salt". The camera is 1.6 m away instead of 1.9. First face of the film in the light |
 | 16 | good | purse down, lamp across, Salt dark, Belzoni lit and looking away. Table .7 m instead of .85 for the lamp, as far as Salt's arm reaches |
 | 95 | good | a man with a hat talks at the door, Salt looks round, then back at the letter and turns it over with a finger |
-| 96a | good | the pen waits, a drop falls, it writes. The nib is small |
+| 96a | good | the pen waits, a drop falls, it writes the real words of Q13, in a round hand that can be read. The nib is small |
 | 96b | good | he pushes the lamp away from himself to the middle of the table, before the empty chair of the giant; BELZONI above the flame. New: the design has one camera that tilts |
 | 29 | good | the giant bent under the lamp, the deputy with his beads; on "ploughed" a small field with an ox grows out of the air between the two men (an island of earth, not a window of light: it is more easily seen). Returns in 130 and 133 from the same camera |
 | 130 | good | the same, then a tenth wider, and the small man stands in the gap in the light. Nobody puts a cup down in the picture |
@@ -38,9 +38,29 @@ Draw: `shots.py $VOICE $DATA 3`, then `render.js $DATA out --stills 9.3,10.9 --r
 | 25 | good | his hat goes along four men and then up into an empty sky beside the mast |
 | 26 | good | opened, shut, words, turned over: empty, tapped on his thumb |
 | 32 | good | the big hand lays a worn coin in a cracked palm; then his own palm with the sixpence beside it. He comes in from the right, so the camera slides right, not left |
-| 118b | good | two coins and two round marks in the sand on a palm, a finger counts them. **For titles.py (not mine):** "two old rusty pistols" runs to 739.40, .7 s over this cut; it should end at 738.70 with `cut=1` |
-| 127 | good | Finati at the rail, a slack sail, the low coast; the sea goes dark like granite at the end |
+| 118b | good | two coins and two round marks in the sand on a palm, a finger counts them. Its title now ends at 738.70, on the cut |
+| 127 | good | Finati at the rail, a slack sail, the low coast. At the end a cloud takes the sun (1 January 2027). Before, the sea alone turned black in a second under a white sky, which looked like a fault; the design wanted it to become the granite of 128 |
 | 148 | good | the worn coin falls into a long thin palm, the sixpence on top of it, the hand shuts |
+
+## Seen in motion, 1 January 2027 (by the builder of the books)
+
+Clips 384 wide of all 35 rows, each through `studio/jumps.py`; every block it marked was looked at as a pair of frames, every row as twelve frames.
+
+| row | marks | what they are |
+|---|---|---|
+| 96a | 12 | the pen hand |
+| 26 | 28 | the letter opened, shut, turned and tapped |
+| 9, 10, 11, 12a, 13, 22, 32, 118b | 2 to 7 | fast hands, a falling purse, plates |
+| 116, 119, 121 | 7, 3, 1 | the sheet of sand, a fist and a candle, the lamp |
+| 127 | 12 | the plate; thin ropes and the stripes of his shirt at 384 wide. Drawn as the film will be (1,600 inside) from 791.6 to 793.2: 0 marks, .95 s a frame |
+| 130 | 4 and a cut | the planned change of camera at 811.10 |
+| 3, 14, 15, 16, 132, 134 | 1 or 2 | nothing one sees |
+| 1, 12b, 24, 25, 29, 95, 96b, 117, 118a, 120, 123, 131, 133, 148 | 0 | |
+
+Changed: the print of the newspapers in 9 to 13 is soft, for we have no real paper of that winter and nonsense must not be readable; 96a; 127; the titles of 11, 132 ("most intimate friends" touched his shoulder) and 133 ("two servants" touched the cap).
+
+Jumps: 0
+Open: 0
 
 ## The files
 - `fair3.js`: 1 and 3. `fairman` (coat, breeches, stockings, shoes on bones), `giant`, `feathers` (they bend under a rope), `crowd`, `sail` (cloth with the sun and walkers behind it).

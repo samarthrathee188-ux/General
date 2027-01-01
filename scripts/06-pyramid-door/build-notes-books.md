@@ -31,7 +31,7 @@ None for these shots before `film-critic` has read the stills. To look again at 
 **`film/titles.py` and `film/sets/type.js`, for the whole film:**
 - "An Arab then entered with a candle" stops at 705.90 for the newspaper and comes back at 707.10; WEST AFRICA, 1823 ends at 848.97; "two old rusty pistols" ends at 738.70.
 - RECONSTRUCTION and AS ... TELLS IT: a soft shade that grows out of the corner, in every shot, bolder small letters and a tight shadow. On drawings and on the snow of 12b the letters are dark instead. My first try, a dark patch behind the words, looked like a cloud of smoke in a pale sky.
-- 56 "my pyramidical brains": 60 px, further left. 57: "magnoon" and "madman" are dark ink on the empty sky at the left, no hatchet reaches them, and one turns into the other in the same place. 28: above the heads, on a soft ground. 11 "a little vexed" and 140 "at Cairo": a soft ground. New option `ground=` (0 to 1).
+- 56 "my pyramidical brains": 60 px, further left. 57: "magnoon" and "madman" are dark ink on the empty sky at the left, no hatchet reaches them, and one turns into the other in the same place. 28: above the heads, on a soft ground. 11 "a little vexed" and 140 "at Cairo": a soft ground. 132 and 133: moved off the shoulder and the cap. New option `ground=` (0 to 1).
 - Left: the plates 1 MARCH and IN CAIRO are wider than their words.
 
 ## The files

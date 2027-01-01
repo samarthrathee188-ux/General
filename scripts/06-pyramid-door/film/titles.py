@@ -93,7 +93,7 @@ TITLES = [
     (791.00, 794.60, P, "MARCH 1818"),
     (802.91, 806.60, P, "PERMISSION TO DIG"),
     (811.40, 813.95, P, "THE CONSUL'S INTERPRETER", dict(cut=1)),
-    (820.10, 822.00, S, '"most intimate friends"', dict(x=1226, y=400, size=60, cut=1, ground=.55)),
+    (820.10, 822.00, S, '"most intimate friends"', dict(x=1232, y=400, size=54, cut=1, ground=.55)),
     (825.20, 827.60, S, '"two servants"', dict(x=1120, y=345, size=62, ground=.55)),
     (831.40, 833.12, P, "GIOVANNI D'ATHANASI", dict(cut=1)),
     (835.60, 837.44, S, '"on account of his bulk"', dict(x=1330, y=258, size=60, align="c", cut=1)),
