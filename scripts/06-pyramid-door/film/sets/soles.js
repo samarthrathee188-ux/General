@@ -35,7 +35,7 @@ export async function make(env,b){const D=new THREE.Scene();D.environment=env;D.
  const out=track([[938.25,1],[938.95,.02]]),out2=track([[938.45,1],[939.1,.02]]);
  return{scene:D,draw(s){const t=s.t,f_=1+.05*Math.sin(9*t)+.03*Math.sin(23*t);mo(t);pf?.(t);for(const q of men){const p=q.f(t);p.br=.004*Math.sin(t*2);const Q=solve(q.B,p);q.Q=Q;q.m.pose(Q,Q,{});}
   for(const[S,g]of nails){const J=big.Q.J,a=V(...J["a"+S]),d=V(...J["t"+S]).sub(a).normalize(),u=V(...J["k"+S]).sub(a).normalize(),dn=u.addScaledVector(d,-u.dot(d)).normalize().negate();g.position.copy(a);g.quaternion.setFromRotationMatrix(new THREE.Matrix4().makeBasis(d.clone().cross(dn),d,dn));}
-  cl.position.set(row?-.16:.20,.17,row?-.72:-.95);cl.intensity=(row?1.5:2.2)*f_;edge.position.set(row?-.315:0,.22,row?.02:-.02);edge.intensity=(row?.25:.30)*f_;
+  cl.position.set(row?-.16:.455,row?.17:.115,row?-.72:-1.25);cl.intensity=(row?1.5:2.2)*f_;edge.position.set(row?-.315:0,.22,row?.02:-.02);edge.intensity=(row?.25:.30)*f_;
   if(row){fr[1].intensity=2.3*out2(t);fr[2].intensity=6.0*out(t);fr[0].intensity=3.2*(1+.25*io((t-938.4)/.7));cl.intensity*=lerp(1,.45,io((t-938.3)/.8));}
   const f=row?dolly([.0,.20,1.46],[.0,.20,1.42],[.0,.135,.20],[.0,.135,.20],34,s,.0008):dolly([.0,.17,1.18],[.0,.17,1.17],[.0,.150,.20],[.0,.150,.20],32,s,.0008);
   return{focus:f-.05,ap:3,ex:1.6,grain:.03,vig:.45,bloom:.32,th:1.3,ao:1,aoR:.05,at:{n1:[96,806],n2:[196,806],n3:[296,806]}};}};}

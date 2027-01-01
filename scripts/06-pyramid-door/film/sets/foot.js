@@ -10,11 +10,11 @@ import {BZ,belzoni} from "/film/people.js";
 import {arms,hisHand,WM,gripBar,lookAt,fistAt} from "/film/crew.js";
 import {cone} from "/film/clay.js";
 import {liveHead} from "/film/live.js";
-import {rocks,motes} from "/film/levering.js";
+import {rocks,motes,ironBar,grit} from "/film/levering.js";
 const PI=Math.PI,G=.20,io=u=>{u=clamp(u);return u*u*(3-2*u);};
 const DOWN=HIT["66 the lamp goes down"],UNDER=HIT["66 his hand goes under"],NAIL=HIT["66 his nails on the underside"],COME=HIT["73 he comes back"],SET=HIT["73 the candle is set down"];
 const lp=(a,b,k)=>a.map((v,i)=>lerp(v,b[i],k));
-export async function make(env,b){const D=new THREE.Scene();D.environment=env;D.environmentIntensity=.04;D.background=new THREE.Color("#030303");const t0=performance.now(),back=b.lines[0].cam==="back",g=back?.36:G;
+export async function make(env,b){const D=new THREE.Scene();D.environment=env;D.environmentIntensity=.04;D.background=new THREE.Color("#030303");const t0=performance.now(),burn=b.lines[0].cam==="burn",back=burn||b.lines[0].cam==="back",g=back?.36:G;
  passage(D,{right:.42,rr:.55,left:.55});const SL=group(D);slab(SL,0);SL.position.y=g;
  const mo=motes(D,back?70:110,[.05,.16,.35],[.45,.15,.30],{size:.0011,a:.5,v:[0,.004,.05]});
  if(!back){
@@ -39,6 +39,7 @@ export async function make(env,b){const D=new THREE.Scene();D.environment=env;D.
    const k=io((t-371.35)/1.1),m=io((t-374.3)/1.6),f=dolly([lerp(.0,.10,k)+.16*m,lerp(.62,.150,k),lerp(1.16,.86,k)],[lerp(.0,.10,k)+.16*m,lerp(.62,.150,k),lerp(1.16,.86,k)],[.05+.19*m,lerp(.16,.115,k),0],[.05+.19*m,lerp(.16,.115,k),0],[32,32],{...s,u:0},.001);
    v.set(lerp(.10,.20,m),.215,.19).project(CAM_);
    return{focus:f-lerp(.35,.17,k)-.03*m,ap:4,ex:1.75,grain:.03,vig:.42,bloom:.32,th:1.3,ao:1,aoR:.04,at:{eight:[(v.x*.5+.5)*1920-60,(.5-v.y*.5)*1080-34,1]}};}};}
+ if(burn)return burning(env,b,D,SL,mo);
  // ---- 73
  const cd=group(D);candle(cd,{h:.150,r:.0118,seed:11,fh:.040,k:2.6});const cl=new THREE.PointLight("#FFCE9A",1.5,5,1.7);cl.castShadow=true;cl.shadow.mapSize.set(1024,1024);cl.shadow.bias=-.0006;cl.shadow.normalBias=.003;cl.shadow.radius=4;cl.shadow.camera.near=.03;D.add(cl);
  const th=arms(D,{sR:[-.10,.10,-.62],wR:[.05,.06,.0],eR:[-.6,-.1,-.2],dR:[0,0,1],bR:[0,1,0]},{only:"R",roll:0,ua:.345,fa:.318,t:.86,skin:"#6A4632",cell:.0040,hs:.98,grip:POSE.grip,hand:{thin:.86,cell:.0014,wrist:.018,palm:"#8E6A54",veins:1}});
@@ -54,3 +55,16 @@ export async function make(env,b){const D=new THREE.Scene();D.environment=env;D.
   // he comes down sideways from above, on the near side, until the flame lights him from below
   const pos=[lerp(-.42,-.255,e),lerp(.60,.225,e)-nod,lerp(.62,.44,e)],look=V(c[0]+.02-pos[0],.10-pos[1]+.03,-.10-pos[2]).normalize(),u=V(lerp(-.2,-.72,e),1,.10),x=look.clone(),y=u.addScaledVector(x,-u.dot(x)).normalize();HD.position.set(...pos);HD.quaternion.setFromRotationMatrix(new THREE.Matrix4().makeBasis(x,y,x.clone().cross(y)));HD.set({lid:wide,yaw:.05,pitch:-.04,browL:1.5*(wide-.5)*4,browR:1.5*(wide-.5)*4});
   const f=dolly([.36,.15,1.00],[.36,.15,.985],[-.03,.155,.12],[-.03,.155,.12],35,s,.001);return{focus:f-.02,ap:4,ex:1.6,grain:.03,vig:.45,bloom:.38,th:1.3,ao:1,aoR:.05};}};}
+
+// ---- 433.73: the same candle on the same sill. Two hours go by in half a second: it burns down by half, the stone goes up a hand, two more stones stand under it
+function burning(env,b,D,SL,mo){const MELT=HIT["75 two hours of levers"],ME=MELT+.52,gapT=track([[433,.36],[MELT,.36],[MELT+.09,.405],[MELT+.15,.392,"hit"],[MELT+.27,.445],[MELT+.33,.430,"hit"],[MELT+.45,.485],[ME,.470,"hit"],[438,.470]]),mlt=track([[433,0],[MELT,0],[ME+.05,1]]);
+ const cd=group(D,.11,0,.03);candle(cd,{h:.150,r:.0118,seed:11,fh:.040,k:2.6});const wax=cd.children[0].wax,fl=cd.children[0].flame,G0=cd.children[0];
+ // the wax that ran: a pool on the sill that was not there, and runs down what is left
+ const pm=new THREE.MeshPhysicalMaterial({color:"#C9B386",roughness:.42,clearcoat:.3,clearcoatRoughness:.3,emissive:"#C8743A",emissiveIntensity:.05});pm.userData.plain=1;const R=rng(5),pool=group(D,.11,0,.03);for(let i=0;i<9;i++){const a=R()*6.28,r=.012+R()*.016;mesh(pool,new THREE.SphereGeometry(1,20,12).scale(.014+R()*.012,.0045+R()*.003,.012+R()*.010),pm,Math.cos(a)*r,.002,Math.sin(a)*r+.006);}mesh(pool,new THREE.SphereGeometry(1,20,12).scale(.007,.004,.030),pm,-.012,.001,.040);
+ rocks(D,[[.455,.10,.36,.055,.07,.2,3],[-.46,.04,.36,.055,.07,-.3,8]],1);const N1=rocks(D,[[0,0,.470,.060,.062,.5,15]],2),N2=rocks(D,[[0,0,.470,.056,.060,-.2,18]],3),in1=track([[MELT+.10,0],[MELT+.33,1,"hit"]]),in2=track([[MELT+.25,0],[ME,1,"hit"]]);
+ const b1=ironBar(D,1.2),b2=ironBar(D,1.2),pr=t=>Math.abs(Math.sin(clamp((t-MELT)/.52)*PI*3))*(t>MELT&&t<ME?1:0);const bar=(q,x,z0,t,ph)=>{const g=gapT(t),k=pr(t+ph),a=V(x,g-.020,.15),e=V(x+.10,g+.36-.30*k,1.25);q.position.copy(a).addScaledVector(e.clone().sub(a).normalize(),-.06);q.quaternion.setFromUnitVectors(V(0,1,0),e.sub(a).normalize());};
+ const cl=new THREE.PointLight("#FFCE9A",1.6,5,1.6);cl.castShadow=true;cl.shadow.mapSize.set(1024,1024);cl.shadow.bias=-.0006;cl.shadow.normalBias=.003;cl.shadow.radius=4;cl.shadow.camera.near=.03;D.add(cl);const lp_=new THREE.PointLight("#FFD3A4",.30,3,1.5);lp_.position.set(-.3,.8,1.6);D.add(lp_);const cool=new THREE.DirectionalLight("#9DB4CC",.18);cool.position.set(-.8,1.1,1.4);D.add(cool);const gr=grit(D,()=>.44,[[MELT+.05,90,-.45,.45],[MELT+.25,90,-.45,.45],[ME-.06,90,-.45,.45]]);
+ console.warn("burn built");
+ return{scene:D,draw(s){const t=s.t,m=mlt(t),q=t>MELT&&t<ME?1:0,f_=1+(.05+.10*q)*Math.sin((9+50*q)*t)+(.03+.08*q)*Math.sin((23+40*q)*t);mo(t);gr(t);SL.position.y=gapT(t);wax.scale.y=lerp(1,.50,m);fl.position.y=(.150*lerp(1,.50,m)+.004);fl.scale.set(1,(1+.06*Math.sin(17*t)*Math.sin(5*t))*(1+.35*q*Math.sin(t*61)),1);fl.rotation.z=.05*Math.sin(t*5.1)+.25*q*Math.sin(t*47);pool.visible=m>.02;pool.scale.set(lerp(.5,1,m),lerp(.2,1,m),lerp(.5,1,m));G0.children.forEach(o=>{if(o!==wax&&o!==fl)o.position.y=.150*lerp(1,.5,m)+.003;});
+  cl.position.set(.106,.150*lerp(1,.5,m)+.035,.045);cl.intensity=1.6*f_;const u=in1(t),v=in2(t);N1.position.set(lerp(.62,.335,u),0,lerp(.62,.06,u));N1.visible=t>MELT+.09;N2.position.set(lerp(-.64,-.345,v),0,lerp(.60,.02,v));N2.visible=t>MELT+.24;bar(b1,.24,.15,t,0);bar(b2,-.24,.15,t,.06);
+  const e=io((t-433.7)/1.7),f=dolly([.30,.17,1.10],[.28,.17,lerp(1.10,1.02,e)],[-.01,.185,.10],[-.01,.185,.10],36,{...s,u:1},.001);return{focus:f-.02,ap:3,ex:1.6,grain:.03,vig:.45,bloom:.38,th:1.3,ao:1,aoR:.06};}};}
