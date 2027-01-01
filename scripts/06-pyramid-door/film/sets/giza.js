@@ -4,8 +4,9 @@ import {cam} from "/film/cams.js";
 import {S1} from "/film/giza_s1.js";
 import {S2} from "/film/giza_s2.js";
 import {S3} from "/film/giza_s3.js";
+import {S4} from "/film/giza_s4.js";
 import {ST} from "/film/giza_test.js";
-const ALL={...S1,...S2,...S3,...ST};
+const ALL={...S1,...S2,...S3,...S4,...ST};
 const kept=new Map();                 // shots that share one place keep it: 37a, b and c are one place
 // --look "eye=x,y,z,tx,ty,tz,fov": look at a shot from somewhere else, to see whether a foot stands on the ground
 const eye=new URLSearchParams(location.search).get("eye")?.split(",").map(Number);
