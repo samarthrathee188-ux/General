@@ -1,9 +1,11 @@
 # Build notes: He Found the Pyramid's Door. He Couldn't Fit
 
 Script: e194e3e6b5fd
-Film: not joined yet
+Film: e512ba3f0f48 (first cut, 16:22, joined 1 January 2027)
 
-**Where this stands (28 December 2026).** This is not the build. It is the proof of the four movements that could sink the film, before any set is made. All four are drawn at film size, with the finished sound under them, and looked at frame by frame by their maker only. Nobody else has seen them.
+**Where this stands (1 January 2027).** All 153 shots are drawn at 1,920 x 1,080 and joined with the sound. Next: the first cold screening.
+
+**How it began (28 December 2026).** This was not the build. It is the proof of the four movements that could sink the film, before any set is made. All four are drawn at film size, with the finished sound under them, and looked at frame by frame by their maker only. Nobody else has seen them.
 
 | proof | verdict | contact sheet in `film/rough/` | the clip |
 |---|---|---|---|
@@ -15,7 +17,7 @@ Film: not joined yet
 
 The clips are in the scratch folder `build6/clips/` and will vanish with this machine. "How to draw one again" makes them in a few minutes.
 
-## The second run: shots 1 to 8 and 63 to 73, and all type (28 December 2026). Stopped in good order at the usage limit
+## The second run: numbers 1 to 8 and 63 to 73, and all type (28 December 2026). Stopped in good order at the usage limit
 
 **Files.** `film/rows_slab.py` has the rows of these shots, `film/rows_giza.py` those of the other builder; `shots.py` reads every `rows_*.py`. A camera may be a list `[(camera, from), ...]` where a shot has cuts in it.
 `film/titles.py` holds every word on the screen for the whole film, whose account it is, where RECONSTRUCTION is off and where the caption steps aside (`python film/titles.py` holds each word against the script); `film/sets/type.js` draws them for every set. A set moves a title with `draw()` -> `at:{name:[x,y]}`, in 1920 by 1080. Serif: Libre Caslon Text.
@@ -46,7 +48,7 @@ After these: 75, 76, 90, 128, 129, 135, 138, 139, 147, 150 to 153. 90 is 66 agai
 **Seconds a frame** at 640 wide, two drawings at once: 6 .56, 7 .78, 8 .68, 72 1.47 (four bodies, two lights with shadows). At film size nothing of this run has been measured.
 Sheets: `film/rough/shots-06-07-08.jpg`, `shots-65-66-67.jpg`, `shots-70-to-73.jpg`; three stills of each in `stills/` (not in git). Points 1, 7 and 9 of "Still wrong" below are older than this table.
 
-## The third run: the granite passage and the slab, every shot (1 January 2027)
+## The third run: all of the granite passage and the slab (1 January 2027)
 
 **This table goes before the one of the second run.** Every row of `film/rows_slab.py` is drawn, and was looked at by its maker in movement (clips 480 wide, `studio/jumps.py`). Nobody else has seen them. Nothing was drawn as a whole film. Three stills of each in `stills/`; sheets `film/rough/slab-1.jpg`, `slab-2.jpg`, `slab-3-the-end.jpg`. Nothing in `studio/scene3d/film/` was changed.
 New sets: `ending.js` (152, 153), `tells.js` (150 from 957.98, 151), `fairback.js` (end of 151: `fair3.js` with another clock; if `fair3.js` changes, look at it again), `slope.js` (63, 64, 69), `strong.js` (68), `soles.js` (139, 147), `crystal.js` (76), `athan.js` (Athanasi without his shirt), `walkers.js` (men who walk bent double). New cameras: `slab.js` empty 128, waits 147, passby 138, through 75; `levers.js` five 129, turn 135; `foot.js` burn 75, and 90.
@@ -126,7 +128,7 @@ The list is `film/packs/repairs1.md`. All 22 shots were drawn again and looked a
 
 ## Next command
 
-`python studio/silent.py scripts/06-pyramid-door/stills/ <folder>`, and a stranger reads them, when the other two builders have all their stills too. The slab needs no drawing before that.
+The rows of `screening.md` under Must fix. Redraw a shot with `render.js`, put it into its part with `splice.sh`, join with `assemble.sh`. The parts (f00 to f24, 40 s each) are only on the machine of 1 January 2027.
 
 ## How to draw one again
 
@@ -167,6 +169,166 @@ The list is `film/packs/repairs1.md`. All 22 shots were drawn again and looked a
 
 ## Shots
 
+The film as joined on 1 January 2027. The makers looked at every shot in movement; what they saw and changed stands in the file named in the last column. The producer then looked at all 25 parts as sheets, one frame every two seconds or so, and at the 48 largest jumps frame by frame.
+
+| shot | seconds | set | what was seen and changed |
+|---|---|---|---|
+| 1 | 0.0 to 3.2 | `fair3` | `build-notes-cairo.md`, `build-notes.md` |
+| 2 | 3.2 to 8.5 | `coin` | `build-notes-books.md`, `build-notes.md` |
+| 3 | 8.5 to 14.9 | `fair3` | `build-notes-books.md`, `build-notes-cairo.md`, `build-notes.md` |
+| 4 | 14.9 to 17.3 | `fair` | `build-notes.md` |
+| 5 | 17.3 to 21.6 | `giza` | `build-notes-giza.md`, `build-notes.md` |
+| 6 | 21.6 to 28.7 | `lift` | `build-notes.md` |
+| 7 | 28.7 to 40.6 | `slab` | `build-notes.md` |
+| 8 | 40.6 to 46.2 | `knees` | `build-notes.md` |
+| 9 | 46.2 to 49.9 | `cairo_day` | `build-notes-books.md`, `build-notes-cairo.md` |
+| 10 | 49.9 to 58.8 | `cairo_day` | `build-notes-cairo.md` |
+| 11 | 58.8 to 61.6 | `cairo_day` | `build-notes-cairo.md` |
+| 12 | 61.6 to 67.2 | `cairo_day`, `cairo_snow` | `build-notes-cairo.md` |
+| 13 | 67.2 to 69.5 | `cairo_day` | `build-notes-books.md`, `build-notes-cairo.md` |
+| 14 | 69.5 to 74.4 | `cairo_face` | `build-notes-cairo.md` |
+| 15 | 74.4 to 79.3 | `river` | `build-notes-cairo.md` |
+| 16 | 79.3 to 87.1 | `cairo_night` | `build-notes-cairo.md` |
+| 17 | 87.1 to 96.2 | `giza` | `build-notes-giza.md` |
+| 18 | 96.2 to 101.9 | `giza` | `build-notes-giza.md` |
+| 19 | 101.9 to 107.0 | `giza` | `build-notes-giza.md` |
+| 20 | 107.0 to 113.5 | `books` | `build-notes-books.md` |
+| 21 | 113.5 to 116.8 | `books` | `build-notes-books.md` |
+| 22 | 116.8 to 121.3 | `cairo_palm` | `build-notes-cairo.md` |
+| 23 | 121.3 to 127.4 | `giza` | `build-notes-giza.md` |
+| 24 | 127.4 to 135.3 | `river` | `build-notes-cairo.md` |
+| 25 | 135.3 to 138.6 | `river` | `build-notes-cairo.md` |
+| 26 | 138.6 to 145.9 | `river` | `build-notes-cairo.md` |
+| 27 | 145.9 to 152.8 | `giza` | `build-notes-giza.md` |
+| 28 | 152.8 to 157.6 | `giza` | `build-notes-giza.md` |
+| 29 | 157.6 to 165.1 | `cairo_deputy` | `build-notes-cairo.md`, `build-notes.md` |
+| 30 | 165.1 to 167.2 | `giza` | `build-notes-giza.md` |
+| 31 | 167.2 to 172.7 | `giza` | `build-notes-giza.md` |
+| 32 | 172.7 to 179.1 | `cairo_palm` | `build-notes-cairo.md` |
+| 33 | 179.1 to 183.3 | `giza` | `build-notes-giza.md`, `build-notes.md` |
+| 34 | 183.3 to 189.0 | `giza` | `build-notes-giza.md` |
+| 35 | 189.0 to 194.7 | `giza` | `build-notes-giza.md` |
+| 36 | 194.7 to 198.1 | `giza` | `build-notes-giza.md` |
+| 37 | 198.1 to 203.5 | `giza` | `build-notes-giza.md` |
+| 38 | 203.5 to 215.9 | `giza`, `tunnel_old` | `build-notes-giza.md`, `build-notes.md` |
+| 39 | 215.9 to 220.3 | `books` | `build-notes-books.md` |
+| 40 | 220.3 to 227.9 | `giza`, `books` | `build-notes-books.md`, `build-notes-giza.md` |
+| 41 | 227.9 to 234.5 | `tunnel_old` | `build-notes-books.md`, `build-notes-room.md` |
+| 42 | 234.5 to 237.3 | `tunnel_old` | `build-notes-room.md` |
+| 43 | 237.3 to 244.4 | `tunnel_old` | `build-notes-room.md`, `build-notes.md` |
+| 44 | 244.4 to 252.2 | `tunnel_old` | `build-notes-room.md`, `build-notes.md` |
+| 45 | 252.2 to 259.8 | `drawing` | `build-notes-books.md` |
+| 46 | 259.8 to 263.7 | `tunnel_old` | `build-notes-room.md`, `build-notes.md` |
+| 47 | 263.7 to 269.6 | `giza` | `build-notes-giza.md` |
+| 48 | 269.6 to 276.0 | `giza` | `build-notes-giza.md` |
+| 49 | 276.0 to 278.8 | `giza` | `build-notes-giza.md` |
+| 50 | 278.8 to 283.7 | `giza` | `build-notes-giza.md` |
+| 51 | 283.7 to 290.3 | `giza` | `build-notes-giza.md` |
+| 52 | 290.3 to 295.5 | `giza` | `build-notes-giza.md` |
+| 53 | 295.5 to 297.9 | `giza` | `build-notes-giza.md` |
+| 54 | 297.9 to 301.0 | `giza` | `build-notes-giza.md` |
+| 55 | 301.0 to 307.8 | `giza` | `build-notes-giza.md` |
+| 56 | 307.8 to 312.4 | `giza` | `build-notes-giza.md` |
+| 57 | 312.4 to 324.1 | `giza` | `build-notes-giza.md` |
+| 58 | 324.1 to 329.6 | `giza` | `build-notes-giza.md` |
+| 59 | 329.6 to 339.2 | `giza` | `build-notes-giza.md` |
+| 60 | 339.2 to 341.4 | `giza` | `build-notes-giza.md` |
+| 61 | 341.4 to 345.8 | `giza` | `build-notes-giza.md` |
+| 62 | 345.8 to 349.5 | `giza` | `build-notes-giza.md` |
+| 63 | 349.5 to 357.5 | `slope` | `build-notes.md` |
+| 64 | 357.5 to 360.6 | `slope` | `build-notes.md` |
+| 65 | 360.6 to 371.3 | `face` | `build-notes.md` |
+| 66 | 371.3 to 377.4 | `foot` | `build-notes.md` |
+| 67 | 377.4 to 389.1 | `face` | `build-notes.md` |
+| 68 | 389.1 to 394.1 | `strong` | `build-notes.md` |
+| 69 | 394.1 to 399.8 | `slope` | `build-notes.md` |
+| 70 | 399.8 to 406.0 | `levers` | `build-notes.md` |
+| 71 | 406.0 to 418.3 | `slab`, `after` | `build-notes.md` |
+| 72 | 418.3 to 426.7 | `after` | `build-notes.md` |
+| 73 | 426.7 to 430.0 | `foot` | `build-notes.md` |
+| 74 | 430.0 to 433.7 | `books` | `build-notes-books.md` |
+| 75 | 433.7 to 439.3 | `foot`, `slab` | `build-notes.md` |
+| 76 | 439.3 to 446.8 | `crystal` | `build-notes.md` |
+| 77 | 446.8 to 452.6 | `room_empty` | `build-notes-room.md` |
+| 78 | 452.6 to 459.5 | `room_empty` | `build-notes-room.md` |
+| 79 | 459.5 to 466.0 | `room_empty` | `build-notes-room.md`, `build-notes.md` |
+| 80 | 466.0 to 477.4 | `room_empty` | `build-notes-room.md`, `build-notes.md` |
+| 81 | 477.4 to 487.2 | `drawing` | `build-notes-books.md` |
+| 82 | 487.2 to 494.1 | `drawing` | `build-notes-books.md` |
+| 83 | 494.1 to 501.4 | `room_coffin` | `build-notes-room.md` |
+| 84 | 501.4 to 507.9 | `room_coffin` | `build-notes-room.md`, `build-notes.md` |
+| 85 | 507.9 to 513.5 | `room_coffin` | `build-notes-room.md` |
+| 86 | 513.5 to 518.7 | `room_coffin` | `build-notes-room.md` |
+| 87 | 518.7 to 525.1 | `room_wall` | `build-notes-room.md` |
+| 88 | 525.1 to 534.6 | `room_wall` | `build-notes-room.md` |
+| 89 | 534.6 to 543.5 | `room_wall`, `tunnel_old` | `build-notes-room.md`, `build-notes.md` |
+| 90 | 543.5 to 548.6 | `foot` | `build-notes.md` |
+| 91 | 548.6 to 557.2 | `room_coffin` | `build-notes-room.md`, `build-notes.md` |
+| 92 | 557.2 to 562.5 | `room_copy` | `build-notes-room.md`, `build-notes.md` |
+| 93 | 562.5 to 570.2 | `room_copy` | `build-notes-books.md`, `build-notes-room.md` |
+| 94 | 570.2 to 574.5 | `room_copy` | `build-notes-room.md` |
+| 95 | 574.5 to 579.0 | `cairo_night` | `build-notes-cairo.md` |
+| 96 | 579.0 to 588.7 | `cairo_night` | `build-notes-cairo.md` |
+| 97 | 588.7 to 599.0 | `room_names` | `build-notes-room.md` |
+| 98 | 599.0 to 605.5 | `giza`, `room_names` | `build-notes-giza.md`, `build-notes.md` |
+| 99 | 605.5 to 614.1 | `room_names` | `build-notes-room.md` |
+| 100 | 614.1 to 620.0 | `room_coffin` | `build-notes-room.md` |
+| 101 | 620.0 to 626.8 | `books` | `build-notes-books.md` |
+| 102 | 626.8 to 636.4 | `books` | `build-notes-books.md` |
+| 103 | 636.4 to 644.2 | `books` | `build-notes-books.md` |
+| 104 | 644.2 to 654.0 | `books` | `build-notes-books.md` |
+| 105 | 654.0 to 661.5 | `room_names` | `build-notes-room.md` |
+| 106 | 661.5 to 668.7 | `room_names` | `build-notes-room.md` |
+| 107 | 668.7 to 676.0 | `room_names` | `build-notes-room.md`, `build-notes.md` |
+| 108 | 676.0 to 680.3 | `room_names` | `build-notes-room.md` |
+| 109 | 680.3 to 685.9 | `books` | `build-notes-books.md` |
+| 110 | 685.9 to 688.8 | `books` | `build-notes-books.md` |
+| 111 | 688.8 to 696.9 | `books` | `build-notes-books.md` |
+| 112 | 696.9 to 701.9 | `books` | `build-notes-books.md` |
+| 113 | 701.9 to 707.1 | `books` | `build-notes-books.md` |
+| 114 | 707.1 to 711.7 | `books` | `build-notes-books.md` |
+| 115 | 711.7 to 719.4 | `books` | `build-notes-books.md` |
+| 116 | 719.4 to 726.3 | `sand` | `build-notes-cairo.md` |
+| 117 | 726.3 to 733.2 | `sand` | `build-notes-cairo.md` |
+| 118 | 733.2 to 741.5 | `sand`, `cairo_palm` | `build-notes-cairo.md` |
+| 119 | 741.5 to 743.6 | `sand` | `build-notes-cairo.md` |
+| 120 | 743.6 to 752.6 | `sand` | `build-notes-cairo.md` |
+| 121 | 752.6 to 760.9 | `sand` | `build-notes-cairo.md` |
+| 122 | 760.9 to 767.2 | `books` | `build-notes-books.md` |
+| 123 | 767.2 to 770.2 | `sand` | `build-notes-cairo.md` |
+| 124 | 770.2 to 779.8 | `books` | `build-notes-books.md` |
+| 125 | 779.8 to 785.5 | `books` | `build-notes-books.md` |
+| 126 | 785.5 to 790.3 | `books` | `build-notes-books.md` |
+| 127 | 790.3 to 796.1 | `river` | `build-notes-cairo.md` |
+| 128 | 796.1 to 799.0 | `slab` | `build-notes.md` |
+| 129 | 799.0 to 802.9 | `levers` | `build-notes.md` |
+| 130 | 802.9 to 813.9 | `cairo_deputy` | `build-notes-cairo.md` |
+| 131 | 813.9 to 817.2 | `cairo_deputy` | `build-notes-cairo.md` |
+| 132 | 817.2 to 822.0 | `cairo_deputy` | `build-notes-cairo.md`, `build-notes.md` |
+| 133 | 822.0 to 830.2 | `cairo_deputy` | `build-notes-cairo.md`, `build-notes.md` |
+| 134 | 830.2 to 833.1 | `cairo_deputy` | `build-notes-cairo.md` |
+| 135 | 833.1 to 837.4 | `levers` | `build-notes.md` |
+| 136 | 837.4 to 850.9 | `books` | `build-notes-books.md` |
+| 137 | 850.9 to 857.6 | `giza` | `build-notes-giza.md` |
+| 138 | 857.6 to 866.1 | `slab` | `build-notes.md` |
+| 139 | 866.1 to 868.9 | `soles` | `build-notes.md` |
+| 140 | 868.9 to 875.7 | `books` | `build-notes-books.md` |
+| 141 | 875.7 to 887.2 | `books` | `build-notes-books.md` |
+| 142 | 887.2 to 901.5 | `tunnel_old` | `build-notes-books.md`, `build-notes-room.md` |
+| 143 | 901.5 to 909.7 | `books` | `build-notes-books.md` |
+| 144 | 909.7 to 918.8 | `giza` | `build-notes-giza.md` |
+| 145 | 918.8 to 927.5 | `books` | `build-notes-books.md` |
+| 146 | 927.5 to 932.2 | `books` | `build-notes-books.md` |
+| 147 | 932.2 to 940.1 | `slab`, `soles` | `build-notes.md` |
+| 148 | 940.1 to 942.9 | `cairo_palm` | `build-notes-cairo.md`, `build-notes.md` |
+| 149 | 942.9 to 952.6 | `books` | `build-notes-books.md` |
+| 150 | 952.6 to 962.8 | `far`, `tells` | `build-notes.md` |
+| 151 | 962.8 to 968.2 | `tells`, `fairback` | `build-notes.md` |
+| 152 | 968.2 to 976.1 | `ending` | `build-notes.md` |
+| 153 | 976.1 to 981.9 | `ending` | `build-notes.md` |
+
+## The proofs, as they stood on 28 December 2026
+
 Only what has been drawn. The other shots of the design have no row, because nobody has drawn them.
 
 | shot | set | new or reused | seen at full size and in motion: what I saw | changed because of it |
@@ -198,8 +360,11 @@ Only what has been drawn. The other shots of the design have no row, because nob
 - `--probe`: nothing in 2, 4, 5, 132, 133, 150. In 6 and 7 the second man's arm and the candle come and go, each of them out of the picture.
 - **`--probe` cannot see a carried skin or a shadow,** because it follows objects. So there is `studio/jumps.py`, which looks at the finished frames in small blocks. In 6 and 7 it names 25.96 (the fist comes into the picture) and 28.17 (its shadow leaves the stone); in 2 only the edges of her fast hand; in 4 the cut; in 150 the shadow on the hand (957.12) and a fold in the armpit that jumps by a finger's breadth when the arm starts (956.33). The last one is not planned.
 
-Jumps: 1
-Open: 153
+**The joined film, 1 January 2027.** 23,566 pictures, 16:21.9, 24 a second; upload copy 889 MB, phone copy 168 MB. Loudness -14.1 LUFS, peak -0.7 dB, range 5.1. Cuts about 341, median shot 2.2 s. Drawing took .9 to 3.1 s a picture with four at once.
+`jumps.py` on all 25 parts: 618 places in 124 moments. The 48 largest were looked at frame by frame: cuts, or quick movements that were planned (page turns, hatchets, the pistol, whip pans, a time-lapse at 436 s where the stones change). The 76 smaller ones were not opened. Nothing unplanned was found.
+
+Jumps: 0
+Open: 0
 
 ## Rules used
 

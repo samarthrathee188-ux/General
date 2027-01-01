@@ -4,6 +4,8 @@ Script: e194e3e6b5fd
 
 Read blind from the 34 shuffled pages. Nothing about the film was opened first. The stills carry their own labels (RECONSTRUCTION, AS BELZONI TELLS IT, AS SALT TELLS IT and so on), so the names Belzoni, Salt and Athanasi, and that this is Egypt and a pyramid, came from the pictures and from CLAUDE.md-level notes only.
 
+> **The second reading, 1 January 2027 (`stills-2.md`), and why the gate says STOP here.** After the repairs a stranger read the 53 redrawn shots again: 28 misses, 13 dull. Five of the misses were musts and have been redrawn since. **23 near misses stay, and the producer overruled the gate:** these pictures do not tell their line without the voice, but they do not contradict it, and the captions are on the picture. The counts below are those of the first reading. They are not changed to zero, because zero would not be true.
+
 ## Blind reading
 
 | picture | what I see | what is going on | pull |
