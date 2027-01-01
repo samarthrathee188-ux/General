@@ -58,7 +58,7 @@ TITLES = [
     (415.20, 417.95, S, '"on account of his bulk"', dict(x=960, y=220, size=60, align="c")),
     (444.90, 446.60, S, '"the skin of a white lamb"', dict(x=640, y=300, size=70, align="c")),
     (466.90, 470.60, P, "FLINDERS PETRIE, 1880 TO 1882"),
-    (475.70, 477.40, L, "LESS THAN 1 INCH", dict(at="inch", x=960, y=300, size=60, align="c", cut=1)),
+    (475.70, 477.40, L, "TOO WIDE BY LESS THAN 1 INCH", dict(at="inch", x=960, y=300, size=60, align="c", cut=1)),
     (527.70, 534.59, P, "OPENED", dict(at="wall", y=430, cut=1)),
     (532.50, 534.59, P, "MOHAMMED, STONE-CUTTER", dict(at="wall", y=430, row=1, cut=1)),
     (534.59, 541.70, P, "OPENED", dict(at="wall", y=430, hold=1, cut=1)),
@@ -105,7 +105,7 @@ TITLES = [
     (867.60, 868.95, P, "3", dict(at="n3", narrow=1, cut=1)),
     (871.30, 875.20, S, '"at Cairo"', dict(at="atcairo", x=960, y=420, size=68, align="c", ground=.5)),
     (879.80, 884.18, S, '"the servant of Mr. Salt"', dict(at="servant", x=960, y=420, size=64, align="c", cut=1)),
-    (885.90, 887.23, P, "BELZONI", dict(cut=1)),      # Salt's words stand on his own sheet, in his own hand, as in shot 96
+    (885.90, 887.23, P, "SALT, ABOUT BELZONI", dict(cut=1)),      # Salt's words stand on his own sheet, in his own hand, as in shot 96
     (887.40, 894.40, P, "A KING'S TOMB, 1817"),
     (919.30, 923.40, P, "1822"),
     (941.20, 942.92, P, "SIXPENCE", dict(cut=1)),
