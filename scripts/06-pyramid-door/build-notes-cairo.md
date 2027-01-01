@@ -85,7 +85,7 @@ The cold reader misread these. Each has three new stills that I opened; all of t
 | 29 | a bowl of grass with a cow | tipped land with furrows, ox, plough, ploughman; it comes at 163.50, not 163.86 |
 | 95 | a dark man sneaking in | a visitor with a face, lit, who talks and points back at the pyramid in the moonlit doorway |
 | 133 | the same wide room for the third time | close on the interpreter telling the deputy; at 826.25 the camera swings to the giant, who nods, pleased; the lamp itself is hidden here, its glass stood under the source plate. "two servants" stays to 827.40, over the empty wall |
-| 117 | four backs, no hole | seen from the front and higher: black hole, a soldier on the left, one captain on the right measures it with both hands, then holds the same width to his shoulders. Two captains are spoken, one is shown |
+| 117 | four backs, no hole | seen from the front and higher: black hole, a soldier on the left, one captain on the right measures it with both hands, then holds the same width to his shoulders. The second captain kneels beside him, half out of the frame (after the third blind reading) |
 | 118a | balloon legs, candles in one blurred hand | taller men further apart, each candle on his own outer side; the camera closes to the hips |
 | 116 | nothing but a slope | a carved doorway to be seen from the first frame, men out of its way, plate under it; the sand slides and covers it |
 | 121 | looked like candle light | no glow: cold dim light, he feels the sand with his hands; the quotation is under him, not over his face |
@@ -93,3 +93,7 @@ The cold reader misread these. Each has three new stills that I opened; all of t
 | 127 | the sea became a dark slab, no Palestine | slab gone; the plate stays to the cut and gets a second line at 794.75, ON HIS WAY TO PALESTINE |
 
 Seen in motion, as above: 0 marks for 25, 29, 95, 117, 118a, 123, 133. Meant: 24 14 (one of 100 when a plate leaves, the others 5 to 12 of 255 on water and reeds), 116 12 (the plate; sand), 121 1 (his hand pats the sand), 127 11 (the plate; thin ropes at 384). Repaired because of the strips: the running grains in 117 glittered like gold, and threads of shirt hung under the captain's arm. `framecheck.py`, LOOK left standing: 24-c, 116 (pale sand in haze), 95 (the dark room round two faces), 117 (the light goes, as the words say), 118, 121 (night, and a man without a light).
+
+### After the third blind reading
+- 117: the second blue cap kneels at the right edge; the first captain no longer wipes his forehead (the arm was seen end on, like a stump), and his elbows hang down in the shoulder gesture so that both forearms show.
+- 24: the sun stands a little behind the bank (`[-.92,.56,-.16]`): the coffin in darker stone shows its dark side and a hard shadow lies under it and the six. Two thin gaps in its lid that let sun through are shut.

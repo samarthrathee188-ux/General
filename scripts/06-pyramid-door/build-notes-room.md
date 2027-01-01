@@ -57,3 +57,6 @@ The cold reader misread these. Each has three new stills that I opened; all of t
 | 142b | framed like shot 7 | camera low from the left and close; the body squeezes into the hole |
 
 Seen in motion, as above: 100 0 marks, 142a 2 of 11 of 255 (the plate), 142b 0. `framecheck.py`: 142a and 142b ok.
+
+### After the third blind reading
+- 100: bone 1.4 times as large, paler, with a little light of its own; the sleeve is purple like his coat and reaches half way down the forearm (`long` in `crew.js`).

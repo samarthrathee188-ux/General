@@ -125,3 +125,8 @@ The cold reader misread these. Each has three new stills that I opened; all of t
 | 27 | a small donkey covered Belzoni; robes like chessmen | three backs, Belzoni points away; the donkey comes in large in front at 149.4 with a rolled tent and hatchets and stops; robes show slippers |
 
 Seen in motion (384 wide, `studio/jumps.py`, strips of twelve frames): 27, 50a, 50b and 144 have 0 marks; 37 two planned cuts, 144 one. What is left is meant: 38a 3 (the stone that falls out), 18 2 (the knock), 5 1 (the plate), 62a 22 (feet and shadows pass close to the lens), 62b 11 (the two red strokes), 137 7 (arms in the air). `framecheck.py`, LOOK left standing: 38a (a hole in the evening: dark on dark is the shot), 5 (sky over sand), 62b (bare paper round two drawings).
+
+### After the third blind reading
+- 144 (and 137, the same code): Belzoni fades smoothly, his depth is written first and his colour after it; no grain. His shadow goes with him.
+- 50b: knee-length frock coats with a cut hem (`cut`, `tailr` in `giza_men.js`), wider and darker trousers; the two on the steps start lower, clear of the plate.
+- 38a: the lamp is placed from the wrist his arm really reaches, so hand and lamp stay one; before, the arm was too short for the lamp's path.
