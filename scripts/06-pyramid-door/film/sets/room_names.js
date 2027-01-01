@@ -1,12 +1,13 @@
 // The two walls and their names. 97: his own line; 99: the corner, one candle, two names; 105: a wall of scribbles; 106: only his can be read; 107: the chain across a bare wall, the corner with one name; 108: the photograph of 2007.
+import {gent,GB} from "/film/room_men.js";
 import {THREE,PI,V,clamp,lerp,noise,rng,mesh,group,cam,sm,flick,aim,px,AR,LN,COF,room,coffin,lid,rubbish,bundle,chain,image,cnv} from "/film/room_kit.js";
-import {track} from "/film/rig.js";
+import {track,solve} from "/film/rig.js";
 import {HIT,RUN} from "/film/hits.js";
-import {arms} from "/film/crew.js";
+import {arms,gripBar,lookAt} from "/film/crew.js";
 import {POSE,candle} from "/film/folk1818.js";
 import {lin,mix} from "/film/clay.js";
 import {motes} from "/film/levering.js";
-import {world} from "/film/room_wall.js";
+import {world,stand} from "/film/room_wall.js";
 export const spot=(D,c,I,a=.8,o={})=>{const l=new THREE.SpotLight(c,I,o.d||12,a,o.pen??1,o.decay??1.2);if(o.shadow){l.castShadow=true;l.shadow.mapSize.set(1024,1024);l.shadow.bias=-.001;l.shadow.normalBias=.008;l.shadow.radius=5;l.shadow.camera.near=.05;}D.add(l,l.target);l.at=(p,q)=>{l.position.set(...p);l.target.position.set(...q);return l;};return l;};
 const NAME={p:[LN.x,1.62,-.62],l:[LN.x,1.64,2.5],fov:34};   // cam wallname
 const WEST={p:[3.05,1.70,.73],l:[0,1.72,.73],fov:34};       // cam arabic, as in shot 87
@@ -45,9 +46,12 @@ async function only(D){await room(D,{west:null,south:"scrawls",far:0,k:700,roof:
  return{scene:D,draw(s){const t=s.t,x=X(t),j=.012*Math.sin(t*12.6)+.008*Math.sin(t*7.7);sp.angle=W(t);sp.at([1.0,1.45,.2],[x+j,1.64+j*.6,2.5]);sp.intensity=8.6;f2.at([1.3,1.5,-.2],[x,1.6,2.5]);f2.intensity=.55;const d=aim(NAME.p,NAME.l,NAME.fov,t);return{focus:d,ap:1,ao:.6,aoR:.03,ex:1.4,grain:.03,vig:.55,bloom:.35,th:1.3};}};}
 async function gone(D){await room(D,{west:"gone",south:null,far:0,k:800,roof:0});const sp=spot(D,"#F4E6B8",0,.6,{decay:1.1}),T=HIT["106 the lamp is tilted"],Z=track([[665.5,-.6],[666.3,.5],[667.0,1.6],[667.7,.95],[669,1.0]]),Y=track([[665.5,1.5],[T+.1,1.62],[667.1,1.46],[667.7,1.55],[669,1.55]]),W=track([[665.5,.50],[667.1,.44],[668.2,.36],[669,.36]]),near=track([[665.5,0],[668.6,1]]);
  return{scene:D,draw(s){const t=s.t,k=near(t);sp.angle=W(t);sp.at([lerp(1.9,1.25,k),1.35,-.35],[0,Y(t),Z(t)]);sp.intensity=lerp(6.2,5.2,k);const z=lerp(.73,.92,k),d=aim([3.05-.42*k,1.70-.06*k,z],[0,1.70-.10*k,z],34,t);return{focus:d,ap:1,ao:.6,aoR:.03,ex:1.4,grain:.03,vig:.55,bloom:.35,th:1.3};}};}
-async function bare(D){await room(D,{west:"bare",south:null,far:0,k:620,roof:0});const N=30,c=chain(D,N,.2),a=spot(D,"#F2F1E6",5.2,1.0,{shadow:1,decay:1.0}).at([2.3,2.0,2.3],[0,1.5,.6]),b_=spot(D,"#F2F1E6",4.4,1.0,{decay:1.0}).at([2.4,1.75,-1.7],[0,1.5,.9]);const T=HIT["107 the chain is tight"],mo=motes(D,120,[1.5,1.6,.7],[1,.9,1.4],{size:.0032,a:.5,c:"#FFFFFF",v:[.01,-.01,.04]});
- const sag=track([[668.6,1.35],[669.2,1.30],[670.4,.80],[671.2,.36],[T,.012,"hit"],[674,.012]]);
- return{scene:D,draw(s){const t=s.t,u=t-T,g=Math.max(.006,sag(t)),ring=u>0?.030*Math.exp(-u*5.5)*Math.sin(u*70):0,sw=(1-sm(T-.3,T,t))*.05*Math.sin(t*4.4);c.go(v=>{const q=(v-.5)*2,y=1.56+.012*v-g*(1-q*q)+ring*Math.cos(q*PI*.5)+(u>0?.5*ring*Math.sin(q*PI*2):0);return[.105+sw*(1-q*q)+.02*g*Math.sin(v*40),y,.73+(v-.5)*3.9];});mo(t);
+async function bare(D){await room(D,{west:"bare",south:null,far:0,k:620,roof:0});const N=17,c=chain(D,N,.2),a=spot(D,"#F2F1E6",5.2,1.0,{shadow:1,decay:1.0}).at([2.3,2.0,2.3],[0,1.5,.6]),b_=spot(D,"#F2F1E6",4.4,1.0,{decay:1.0}).at([2.4,1.75,-1.7],[0,1.5,.9]);const T=HIT["107 the chain is tight"],mo=motes(D,120,[1.5,1.6,.7],[1,.9,1.4],{size:.0032,a:.5,c:"#FFFFFF",v:[.01,-.01,.04]});
+ // Repair 1: an open chain on a bare wall was read as a necklace. Two men hold its ends and pull, and a rod marked in feet stands between them
+ const sag=track([[668.6,.52],[669.2,.50],[670.4,.34],[671.2,.17],[T,.010,"hit"],[674,.010]]),out=track([[668.6,0],[669.3,.01],[670.4,.05],[671.2,.10],[T,.155,"hit"],[674,.15]]),ZE=e=>.73+e*(.86+out.now),XC=.20,YC=1.50;out.now=0;
+ const MEN=[[1,PI+.30,{shirt:"#D9D2C2",trou:"#5A5348",braces:1}],[-1,-.30,{shirt:"#8E9AA0",trou:"#3E3A36",braces:1}]].map(([e,yaw,o])=>{const pose=t=>{out.now=out(t);const z=ZE(e),p=stand(XC+.34,1.0*(.73+e*1.46),yaw,{br:.005*Math.sin(t*1.8+e),bend:-.02-.35*out.now,lean:0});p.pel[2]+=e*.35*out.now;gripBar(GB,p,{R:[[XC,YC+.006,z+(e<0?0:e*.16)],[0,0,e]],L:[[XC,YC+.006,z+(e<0?e*.16:0)],[0,0,-e]]},.98,.014);p.hd=lookAt(GB,p,[-.25,-.10,-e]);return p;};const G=gent(D,solve(GB,pose(671)),{...o,face:"salt",headO:{cell:.0034},pR:POSE.grip,pL:POSE.grip});return t=>{const P=solve(GB,pose(t));G.pose(P,{R:POSE.grip,L:POSE.grip});};});
+ {const rod=group(D,.10,0,.02),F=.3048,w=["#E9E4D4","#24211E"].map(c=>{const m=new THREE.MeshStandardMaterial({color:c,roughness:.7});m.userData.kind="wood";return m;});for(let i=0;i<6;i++)mesh(rod,new THREE.BoxGeometry(.020,F,.052),w[i%2],0,F*(i+.5),0);rod.rotation.z=.045;}
+ return{scene:D,draw(s){const t=s.t,u=t-T;for(const m of MEN)m(t);const g=Math.max(.006,sag(t)),ring=u>0?.030*Math.exp(-u*5.5)*Math.sin(u*70):0,sw=(1-sm(T-.3,T,t))*.05*Math.sin(t*4.4);c.go(v=>{const q=(v-.5)*2,y=YC-g*(1-q*q)+ring*Math.cos(q*PI*.5)+(u>0?.5*ring*Math.sin(q*PI*2):0);return[XC+.4*sw*(1-q*q)+.02*g*Math.sin(v*40),y,lerp(ZE(-1)-.20,ZE(1)+.20,v)];});mo(t);
   const d=aim(WEST.p,WEST.l,WEST.fov,t);return{focus:d,ap:1,ao:.7,aoR:.05,ex:1.25,grain:.03,vig:.5,bloom:.3,th:1.4};}};}
 // ---- the photograph. POSE_: where the photographer stood, worked out from the four corners of the frame (his lens: 38.1 degrees high)
 const K=LN.w/2.4,PH={p:[LN.x-1.8725*K,LN.y-.2208*K,2.5-1.3189*K],yaw:.7874,pitch:.1704,roll:-.0109,fov:2*Math.atan(250/724.36)*180/PI};
