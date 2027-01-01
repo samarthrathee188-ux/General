@@ -39,15 +39,18 @@ async function copyist(D,seat,yaw,o={}){const c=Math.cos(yaw),s=Math.sin(yaw),W=
  return{PC,toW,n,right,u,inkAt:(k,v)=>[IW/2-IW*v,Y0+IH/2-IH*(k?.72:.26),.004],show:v=>all.forEach(q=>q.visible=v),pose(st){const p=base(st),P=solve(CB,p);X.pose(P,P);wear(hd,P);hR.set(P.J.wR,p.dR,p.bR);hL.set(P.J.wL,p.dL,p.bL);L1(st.line?.[0]??1);L2(st.line?.[1]??.35);
   // the pen goes with the hand that really is there
   const w=V(...P.J.wR).add(off);pen.position.copy(w).addScaledVector(e,-.052);pen.quaternion.setFromUnitVectors(V(0,1,0),e);return P;}};}
-// ---- 92
-async function dark(D){await room(D,{west:"arabic",south:null,far:0,k:640,roof:0});const CP=await copyist(D,[1.18,.60,-.02],-PI/2+.62),T1=HIT["92 two steps away"],T2=HIT["92 two steps back"];
- const c=bundle(D,4,{I:1.3}),A=arms(D,{sL:[1.75,1.52,-.95],wL:[1.1,1.4,-.3],eL:[.4,-1,.2],dL:[-1,0,.4],bL:[0,1,0]},{only:"L",wool:1}),sp=spot(D,"#FFDDB6",0,.85),am=new THREE.HemisphereLight("#FFD9B0","#806040",0);D.add(am);
- const H=track([[557,[.92,1.44,-.28]],[T1,[.92,1.44,-.28]],[T1+.95,[1.35,1.30,-2.3]],[T2+.25,[1.5,1.30,-2.3]],[T2+.95,[1.15,1.42,-.52]],[563,[1.15,1.42,-.52]]]),L=track([[557,1],[T1,1],[T1+.90,0],[T2+.28,0],[T2+.92,1],[563,1]]);
+// ---- 92. Repair 1: it read as a candle going out by itself. Now he stands there and looks at it, and on "quiet" he puts his own hand in front of the flame; the writing is gone. He takes it away again, and a man with a pen sits under it
+async function dark(D){await room(D,{west:"arabic",south:null,far:0,k:640,roof:0});const CP=await copyist(D,[1.02,.60,.14],-PI/2+.62),T1=HIT["92 two steps away"],T2=HIT["92 two steps back"];
+ const FLM=[.90,1.50,1.50],c=bundle(D,4,{I:1.5,map:2048}),sp=spot(D,"#FFDDB6",0,.85),am=new THREE.HemisphereLight("#FFD9B0","#806040",0);D.add(am);c.position.set(FLM[0],FLM[1]-.205,FLM[2]);
+ const cov=track([[557,0],[T1-.10,0],[T1+.34,1,"hit"],[T2-.05,1],[T2+.42,0],[563,0]]),L=track([[557,1],[T1+.08,1],[T1+.36,0],[T2+.02,0],[T2+.42,1],[563,1]]);
+ const pose=t=>{const k=cov(t),p=stand(1.14,2.02,-2.72,{br:.006*Math.sin(t*1.7),bend:.10});gripBar(BZ,p,{R:[[FLM[0],FLM[1]-.155,FLM[2]],[0,-1,0]]},1.13,.020);const a=[.62,1.16,1.72],b=[FLM[0]-.070,FLM[1]-.085,FLM[2]-.075];p.wL=a.map((v,i)=>lerp(v,b[i],k));p.dL=[lerp(-.3,.10,k),lerp(-.2,1,k),lerp(-.9,.02,k)];p.bL=[lerp(-.6,-.74,k),lerp(.8,.05,k),lerp(-.1,-.66,k)];p.eL=[-.6,-1,.35];p.hd=lookAt(BZ,p,[-1,-.14,-1.02]);return p;};
+ const B=belzoni(D,solve(BZ,pose(557.5)),{cell:.0100,head:{cell:.0030},hand:{cell:.0026,wrist:.022},loose:null}),UPH=blendPose(POSE.flat,POSE.rest,.22);
+ const fa=new THREE.PointLight("#FFCE9A",.8,1.3,1.2);fa.position.set(1.12,1.60,1.44);D.add(fa);
  const dip=561.3,pen=track([[557,CP.inkAt(1,.36)],[dip-.35,CP.inkAt(1,.36)],[dip-.05,[.190,.135,.045]],[dip+.05,[.190,.135,.030]],[dip+.18,[.190,.135,.045]],[dip+.55,CP.inkAt(1,.37)],[562.3,CP.inkAt(1,.41)]]);
  const mo=motes(D,60,[1.2,1.5,.6],[1,.6,1.2],{size:.003,a:.3});D.traverse(o=>{if(o.isPoints)mo.o=o.material;});
- return{scene:D,draw(s){const t=s.t,h=H(t),k=L(t);CP.show(t>T1+1.1);CP.pose({t,pen:pen(t),line:[1,lerp(.36,.41,sm(dip+.55,562.4,t))],look:[0,1.5,.6],lk:1-sm(dip-.75,dip-.30,t)});
-  const a={sL:[h[0]+.52,h[1]+.10,h[2]-.42],wL:h,eL:[.3,-1,-.3],dL:[-1,0,.4],bL:[0,1,0]};A.pose(a,{L:POSE.grip},{L:[[h[0],h[1]+.01,h[2]],[0,-1,0],.020]});c.position.set(h[0],h[1]-.075,h[2]);c.go(t,lerp(.05,1,k));c.visible=k>.02;
-  sp.at([h[0]+.35,h[1]+.12,h[2]],[0,1.55,lerp(-1.3,1.0,k)]);sp.intensity=6.2*k*flick(t,1);am.intensity=.012;mo.o.opacity=.3*k;mo(t);const d=aim([3.05,1.62,.73],[0,1.28,.73],34,t);return{focus:d-.6,ap:2,ao:.6,aoR:.04,ex:1.45,grain:.03,vig:.5,bloom:.4,th:1.3};}};}
+ return{scene:D,draw(s){const t=s.t,k=L(t);CP.show(t>T1+.9);CP.pose({t,pen:pen(t),line:[1,lerp(.36,.41,sm(dip+.55,562.4,t))],look:[0,1.5,.6],lk:1-sm(dip-.75,dip-.30,t)});
+  const P=solve(BZ,pose(t));B.pose(P,P,{R:POSE.grip,L:UPH});c.go(t,lerp(.34,1,k));fa.intensity=lerp(1.0,.8,k)*flick(t,2);
+  sp.at([FLM[0]+.25,FLM[1]+.05,FLM[2]-.10],[0,1.5,.85]);sp.intensity=5.2*k*flick(t,1);am.intensity=.012;mo.o.opacity=.3*lerp(.3,1,k);mo(t);const d=aim([3.05,1.62,1.12],[0,1.30,1.12],39,t);return{focus:d-.9,ap:2,ao:.6,aoR:.04,ex:1.45,grain:.03,vig:.5,bloom:.4,th:1.3};}};}
 // ---- 93
 async function watched(D){await room(D,{west:"arabic",south:null,k:560,roof:0,far:0});const T=HIT["93 it does it again"],ST=568.8,CP=await copyist(D,[1.05,.34,.42],-PI/2,{cell:.0075,hcell:.0028,lw:[-.215,-.115,.045]});
  const pt=track([[568.86,0],[569.26,1],[569.95,1],[570.25,.75]]),down=track([[562.5,0],[568.15,0],[568.6,1],[571,1]]),POINT={f:[[.04,.07,.04],[1.30,1.45,.80],[1.36,1.45,.80],[1.40,1.45,.80]],th:[.75,.55,.45,.6],sp:[0,0,.02,.04]};
