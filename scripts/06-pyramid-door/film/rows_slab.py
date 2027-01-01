@@ -1,5 +1,7 @@
 """The fair, the coin, the granite passage and the slab: shots 1 to 8 and 63 to 73. shot -> (set, camera or [(camera, from), ...], from, to)"""
 ROWS = {
+    "2": ("coin", "palm", 3.1673, 8.5033),
+    "4": ("fair", "pile", 14.8507, 17.3293),
     "6": ("lift", [("way", 21.5576), ("lift", 24.75)], 21.5576, 28.70),
     "7": ("slab", "gap", 28.70, 40.6366),
     "63": ("slope", "slope", 349.5039, 357.4933),
@@ -14,7 +16,7 @@ ROWS = {
     "76b": ("crystal", "wall", 441.34, 446.7682),
     "67a": ("face", "straw", 377.4072, 385.64),
     "67b": ("face", "cut", 385.64, 389.0972),
-    "68": ("face", "look", 389.0972, 394.1272),
+    "68": ("strong", "lifts", 389.0972, 394.1272),
     "70": ("levers", "levers", 399.7672, 405.9672),
     "71a": ("slab", "gap", 405.9672, 409.0972),
     "71b": ("after", "still", 409.0972, 418.3372),
