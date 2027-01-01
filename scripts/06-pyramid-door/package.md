@@ -18,7 +18,7 @@
 - **Words on it:** GIZA, 1818
 - **Feeling:** the sting of it: his door, somebody else's light.
 - **The one question:** whose hand is that?
-- **Answered:** set up at 0:28 to 0:40, in the first minute. The man goes in at 6:58, Belzoni after him at 7:14, and his name comes at about 15:55.
+- **Answered:** set up at 0:28 to 0:40, in the first minute. The man goes in at 6:58, Belzoni after him at 7:14, and his name comes at about 15:30.
 - **The bet:** that a face squeezed under a stone stops a thumb that has learned to scroll past robots.
 - **What could go wrong:** Giza makes people think of the Great Pyramid; this is the second one, so the first line of the description must say so. Past Scope's question was also about who was first, and got only its usual number (lesson 12). Ours has to live from the hand, not from the word.
 - **Rows:** the door N41, Q8; the stone lifted and propped N48; "An Arab then entered with a candle" N49; he squeezed in later N50, A10; who it was, and too big to go himself A6, A8. Against us: Athanasi says that Belzoni was in Cairo when it was found (A5); the film tells this.
