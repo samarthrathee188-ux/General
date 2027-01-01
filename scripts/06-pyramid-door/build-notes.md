@@ -106,6 +106,8 @@ The list is `film/packs/repairs1.md`. All 22 shots were drawn again and looked a
 | 139, 147b | `soles` | the bare feet were read as fists | real soles: round heel, arch, ball, short toes | none |
 | 147a | `slab` | | the feet only | |
 | 148 | `cairo_palm` | a bright spot that looked like a second coin | the wax on the thumb and the pale spots at the fingers are gone; only two coins shine | none |
+| 38b | `tunnel_old` | nothing: the second half of 38 was never drawn | after the lamp through a way broken between blocks: pick marks run inward, rubble, grit from 213.4, and black beyond the last stones | none; the cut at 211.6 is planned |
+| 98b | `room_names` | nothing: the second half of 98 was never drawn | his line of 97, near on "2. Mar. 1818." in the middle of the frame; the candle's light sinks away to the lower left from 604.1. 98a shows no written date, so the date stands where its black door stood | none; the cut at 600.3 is planned |
 | 151 | `tells` | two listeners and no story | he draws the three rooms on the wall in chalk, and the doors light up at "all the rooms" | 13 small, his arm and the lines |
 | 152 | `ending` | "somebody passes a candle" | the candle stands by his face, a hand takes it away, and his face goes black | none |
 
