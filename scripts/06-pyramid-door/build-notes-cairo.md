@@ -32,3 +32,12 @@ Draw: `shots.py $VOICE $DATA 3`, then `render.js $DATA out --stills 9.3,10.9 --r
 | 120 | good | he kneels, looks round, lies down, three waves, the heels are gone, the sand fills his tracks; shadows of men with blades on the wall |
 | 121 | good | a man crawls with the light behind him, his hand hangs over the edge |
 | 123 | good | the hole in the sun, slippers, We |
+| 15 | good | a king's head on a sledge goes from the high bank down two beams on to a boat, eight men hold it back with ropes, BRITISH MUSEUM turns to us, the boat sinks, the ropes go slack. Held back and not pulled: so the men can stand on the land it leaves. The board is 1.2 m wide, or it cannot be read |
+| 22 | good | 20,000 pounds with a bar of 900 pixels, LESS THAN 200 with one of 9; the other hand turns the flat purse over, a thread falls. The purse is dark while it hangs |
+| 24 | good | Salt between the reeds with his watch, then the camera finds six men at a pale coffin |
+| 25 | good | his hat goes along four men and then up into an empty sky beside the mast |
+| 26 | good | opened, shut, words, turned over: empty, tapped on his thumb |
+| 32 | good | the big hand lays a worn coin in a cracked palm; then his own palm with the sixpence beside it. He comes in from the right, so the camera slides right, not left |
+| 118b | good | two coins and two round marks in the sand on a palm, a finger counts them. **For titles.py (not mine):** "two old rusty pistols" runs to 739.40, .7 s over this cut; it should end at 738.70 with `cut=1` |
+| 127 | good | Finati at the rail, a slack sail, the low coast; the sea goes dark like granite at the end |
+| 148 | good | the worn coin falls into a long thin palm, the sixpence on top of it, the hand shuts |
