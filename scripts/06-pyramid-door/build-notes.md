@@ -366,6 +366,17 @@ Only what has been drawn. The other shots of the design have no row, because nob
 Jumps: 0
 Open: 0
 
+## Repairs after the first screening (A)
+Three shots from "Must fix" in `screening.md`. The patches are drawn at full size and NOT spliced yet: `$D/patch/`, D = the folder of the full render.
+
+| Shot | Patch | First frame, number of frames | What was wrong | What it is now | Still weak |
+|---|---|---|---|---|---|
+| 72 | `s72.mp4` | 10040, 202 (10040 is the last frame of 71, drawn again the same) | the fist a glowing stump, the other hand on the wrist, the candle jumped | `after.js`: a longer candle held low in his left hand, flame well above both hands, a soft light from our side; the thin hand closes on the wax above his (419.14 to 419.36), both hold it (to 419.70), his fingers open, his hand goes back, the candle goes on with the thin hand | the join of the thin hand and its forearm shows as a faint edge; both hold it for a third of a second only, the words leave no more |
+| 75a | `s75a.mp4` | 10410, 78 | the stones went black, with glowing slits and holes | `foot.js`, `burning()` only: one solid stone each side; in the time-lapse two flat ones of the same kind slide in on top of it, one at each heave | the two on the right are half under the label; the chipped edge of the slab has its old dark ovals |
+| 118b | `s118b.mp4` | 17729, 68 | plaster crust, coins sunk in, two ghost coins | `cairo_palm.js`, `owed()` only: the sand is gone, two coins lie on bare skin with a shadow, two faint round marks where the others should be; the counting hand leaves the picture at 741.3 | the round marks are faint on a phone; the counting finger tells it, not the marks |
+
+Other shots from the same files, one still each beside the joined film: 22, 32, 66, 71, 73, 113, 148 look the same. Rounding the end of a beat (`round(s*24)`) would have left one old frame of 72 and of 118b in the film: take the numbers above.
+
 ## Rules used
 
 | skill or rule | shot | what it changed |

@@ -74,8 +74,8 @@ TITLES = [
     (656.40, 660.40, P, "MARCH 1833"),
     (668.80, 672.20, P, "1837"),
     (678.40, 680.30, P, "PHOTOGRAPH, 2007", dict(cut=1)),
-    (691.50, 694.90, S, "PIERI", dict(at="pieri", x=960, y=420, size=96, align="c")),
-    (695.10, 696.93, S, "THE CHEVALIER FREDIANI", dict(at="frediani", x=960, y=420, size=84, align="c", cut=1)),
+    (691.10, 692.49, P, "PIERI", dict(cut=1)),
+    (694.90, 696.93, P, "CHEVALIER FREDIANI", dict(cut=1)),
     (701.94, 705.90, S, "An Arab then entered with a candle", dict(x=960, y=560, size=74, align="c", hold=1, words=[702.1, 702.1, 703.8, 704.1, 704.5, 704.8, 704.8], cut=1)),
     (707.10, 709.00, S, "An Arab then entered with a candle", dict(x=960, y=560, size=74, align="c", hold=1, words=[0, 0, 0, 0, 0, 0, 0], keep=2, keepat=0, cut=1)),
     (709.00, 711.74, S, "An Arab then entered with a candle", dict(x=960, y=560, size=74, align="c", hold=1, words=[0, 0, 0, 0, 0, 0, 0], keep=2, keepat=0, cut=1)),
@@ -120,7 +120,7 @@ TITLES = [
 ACCOUNT = [
     (127.41, 145.86, "AS SALT TELLS IT"), (145.86, 215.94, "AS BELZONI TELLS IT"), (227.92, 348.50, "AS BELZONI TELLS IT"), (349.50, 389.10, "AS BELZONI TELLS IT"),
     (393.22, 415.20, "AS BELZONI TELLS IT"), (418.34, 466.01, "AS BELZONI TELLS IT"), (494.10, 574.55, "AS BELZONI TELLS IT"), (574.55, 588.66, "AS SALT TELLS IT"),
-    (614.10, 626.81, "AS BELZONI TELLS IT"), (802.91, 810.49, "AS BELZONI TELLS IT"), (810.49, 830.24, "AS THE INTERPRETER TELLS IT"), (831.40, 837.44, "AS ATHANASI TELLS IT"),
+    (614.10, 626.81, "AS BELZONI TELLS IT"), (688.76, 696.93, "AS BELZONI TELLS IT"), (802.91, 810.49, "AS BELZONI TELLS IT"), (810.49, 830.24, "AS THE INTERPRETER TELLS IT"), (831.40, 837.44, "AS ATHANASI TELLS IT"),
     (850.89, 868.95, "AS ATHANASI TELLS IT"), (887.23, 898.70, "AS ATHANASI TELLS IT"), (898.70, 901.51, "AS BELZONI TELLS IT"), (954.10, 966.74, "AS ATHANASI TELLS IT"),
 ]
 # no RECONSTRUCTION: real things and pages, and nobody in the picture

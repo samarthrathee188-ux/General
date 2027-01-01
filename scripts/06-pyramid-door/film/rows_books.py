@@ -17,7 +17,9 @@ ROWS = {
     "104b": ("books", "above", 648.0674, 654.0165),
     "109": ("books", "copysheet", 680.2989, 685.9289),
     "110": ("books", "copysheet", 685.9289, 688.7639),
-    "111": ("books", "names", 688.7639, 696.9339),
+    # first screening: names in print said nothing. Now the people themselves, from sets that were there
+    "111a": ("room_coffin", "rummage", 688.7639, 692.49),
+    "111b": ("room_second", "second", 692.49, 696.9339),
     "112": ("books", "turn", 696.9339, 701.9419),
     "113a": ("books", "sentence", 701.9419, 705.9032),
     "113b": ("books", "column", 705.9032, 707.1032),

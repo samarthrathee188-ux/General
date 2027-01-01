@@ -363,4 +363,6 @@ print(f"{near} of {sum(len(l['words']) for l in WD)} words made the sounds step 
 rows = lambda d, key: ",\n".join(f"{json.dumps(k, ensure_ascii=False)}: {json.dumps(v)}" for k, v in sorted(d.items(), key=key))
 (HERE / "hits.json").write_text('{"contacts": {\n' + rows(HITS, lambda z: z[1]) + '\n},\n"runs": {\n' + rows(RUNS, lambda z: z[1][0]) + '\n}}\n', encoding="utf-8"); print(len(HITS), "contacts and", len(RUNS), "runs in film/hits.json")
 if "--bed" in sys.argv: np.save(sys.argv[sys.argv.index("--bed") + 1], sum((bus.mean(1) * full(bus))[::3] for bus in (M.fx, M.amb, M.mus)).astype(np.float32))
+if "--mute" in sys.argv:                                        # --mute 714.1 719.3: a sentence that was cut after the first screening; measured as before, not heard
+    i = sys.argv.index("--mute"); i, j = (int(float(q) * sr) for q in sys.argv[i + 1:i + 3]); k = int(.03 * sr); vo[i:i + k] *= np.linspace(1, 0, k); vo[i + k:j] = 0; sf.write(M.voice, vo, sr, subtype="FLOAT")
 M.finish(str(OUT), hold=1.6)

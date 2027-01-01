@@ -131,3 +131,19 @@ Seen in motion (384 wide, `studio/jumps.py`, strips of twelve frames): 27, 50a, 
 - 50b: knee-length frock coats with a cut hem (`cut`, `tailr` in `giza_men.js`), wider and darker trousers; the two on the steps start lower, clear of the plate.
 - 38a: the lamp is placed from the wrist his arm really reaches, so hand and lamp stay one; before, the arm was too short for the lamp's path.
 - Seen in motion after that: 0 marks for 144 and 50b; 38a 2 (the stone that falls in, 203.9); 137 2 (arms of the crowd); 117 1 (the captain's arm); 100 1 (the arm comes up); 24 15 (reeds, water, the plate).
+
+## Repairs after the first screening (B)
+
+Four shots from `screening.md`. Voice, captions and every other shot are as they were. Patches: `<data>/patch/`, 1920x1080, 24 frames a second.
+
+| shot | it was | it is now | patch: first frame, frames |
+|---|---|---|---|
+| 43, 44a, 44b | an empty gap for five seconds; nobody was seen to be pulled out | his bare back is in the gap as the dust thins, moving; the lamp comes; two hands close round his upper arms and draw him towards us in two heaves, the bruise on his back | `s43.mp4`: 5694, 359 |
+| 142a | two lumpy backs, frozen for seven seconds | he loosens the neck, takes the hem, pulls in three tugs, over the head, throws it at 895.7; Belzoni, crouched, takes the width of the hole between his hands, stands up and lays it against his own shoulders. Cut to a wider view at 891.04 | `s142a.mp4`: 21293, 276 |
+| 35 | blank stone and a knee; the hatchet unseen until 191.4 | both hands and the hatchet from the first frame, short chops on the five blows the sound has; the blade breaks at 193.64, the heap from 194.06. No red sash in this shot: so near, it read as a wound | `s35.mp4`: 4536, 137 |
+| 111a, 111b | print | 111a: the clerk in the coffin (the code of 100, 71.35 s later), the bone, PIERI; cut at 692.49; 111b: the Italian walks in from behind us with hat and bag, CHEVALIER FREDIANI, Belzoni ahead looks round | `s111.mp4`: 16530, 197 |
+
+- **Rows changed**: 111 is now 111a (`room_coffin`) and 111b (`room_second`, a new set made of old pieces: `room_kit.js`, `people.js`, the traveller and the bag of `giza_s5.js`), in `film/rows_books.py` and `film/titles.py`. The drawing data with these rows is a copy, `dataB`; `data2` was not touched. Any later drawing of 688.76 to 696.93 needs `dataB`.
+- **One frame more than round() gives.** The picture changes at the first whole frame after a beat's start, so frame round(end*24) can still belong to the old shot: seen in the joined film at 4672, 6052 and 16726. A patch that stops at round(end*24) leaves one frame of the old picture there. These three go one frame further.
+- Files changed: `tunnel_old.js` (43, 44a, 44b, 142a), `giza_s2.js` (only `S2.blade`), `room_coffin.js` (a late start for the clerk), `room_second.js` (new). Ten other shots of these files drawn again and laid beside the joined film, no difference seen: 33, 36, 38b, 41, 42, 46, 85, 89b, 100, 142b.
+- Sound: nothing new. The footsteps of 111b are silent, and the mix still has the two old sounds of 111, at 691.66 and 695.12.
