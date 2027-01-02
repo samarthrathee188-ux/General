@@ -416,6 +416,30 @@ A weak source: good for finding, not for a fact the film stands on.
 | W7 | Pithecusae | A cup from a grave there, about 730 BC, carries some of the oldest lines in the Greek alphabet |
 | W8 | Ugarit | The city held some 7,000 to 8,000 people (citing Garr 1987) |
 
+## V. Opened by the producer on 2 January 2027, after the sites were allowed
+
+**Archaeology:** Roger Atwood, "The Ugarit Archives", *Archaeology*, July/August 2021, https://archaeology.org/issues/july-august-2021/features/ugarit-bronze-age-archive/ . **Cave:** Finne and others, *PLOS ONE* 12(12), 2017, https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0189447 . **Cyprus:** Kaniewski and others, *PLOS ONE* 8(8), 2013, https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0071004 . **Tin reply:** Berger and others, *Frontiers in Earth Science* 11, 4 August 2023, https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2023.1211478/full . All four pages opened.
+
+| Id | Where | What it says |
+|---|---|---|
+| V1 | Archaeology | **A second letter, not the one of A1.** Found among the 650 tablets in the house of Urtenu, a merchant. Invaders have come and set up on the shore at Ra'su, "barely five miles from Ugarit". Ammurapi, the king, writes to the viceroy at Carchemish: "Send me forces and chariots and may my lord save me from the forces of this enemy!" |
+| V2 | Archaeology | Of that letter: "likely one of the archive's last and **probably never sent**". So the words "probably never sent" are true of V1, and not of the famous letter A1 to A4 |
+| V3 | Archaeology | Ammurapi to the pharaoh: "In the land of Ugarit there is a severe hunger. May my Lord save it, and may the king give grain to save my life... and to save the citizens of the land of Ugarit" |
+| V4 | Archaeology | A Hittite official: "If there is any goodness in your heart, then send even the remainders of the [grain] staples I requested and thus save me" |
+| V5 | Archaeology | People arriving by sea passed a monumental gatehouse. The temple of Baal stood 150 feet over the city and "may have also been used as a lighthouse" |
+| V6 | Archaeology | Streets and alleys "some barely three feet wide", blocks of several storeys, neighbours sharing oil presses and weaving gear |
+| V7 | Archaeology | Scribes training in Babylonian "would doodle the new alphabet in the margins" (Robert Hawley). Nearly half of the texts are in the city's own script, all of its last century |
+| V8 | Archaeology | Yoram Cohen: the archive "shows how the enemy came from the sea and destroyed the city at one go" |
+| V9 | Archaeology | Around 1210 BC the king of Ugarit asked the pharaoh for sculptors; Merneptah answered, as soon as they finish their duty to the gods of Egypt |
+| V10 | Archaeology | French translations of 130 of Urtenu's tablets came out in 2016; perhaps a hundred more wait in storerooms in Syria |
+| V11 | Cave | Stalagmite from Mavri Trypa, a cave near Pylos, 24 dates: "generally wetter conditions at the time when the Palace of Nestor at Pylos was destroyed". A short dry spell came two to eight decades before; the long drying came after |
+| V12 | Cave | That later drying "probably reduced crop yields and helped to erode the basis" for building the palace world up again |
+| V13 | Cyprus | The crisis "coincided with the onset of a ca. 300-year drought event 3200 years ago", from pollen in Cyprus and coastal Syria. Its one radiocarbon date for the raid is from Tell Tweini, in the kingdom of Ugarit |
+| V14 | Tin reply | The 2022 study's arguments (J1, J2) "do not support their far-reaching conclusions". Part of the ship's tin looks like ingots found in Israel and Britain: "South-west England is considered a very likely source region"; others could come from Afghanistan "and perhaps somewhere else" |
+| V15 | Tin reply | Nobody has yet pinned down where the tin of the Bronze Age came from: "a lively discussion has continued for more than three decades" |
+
+**What this changes.** The letter of the opening can be V1. The tin is not settled: one team says Turkey and Central Asia, another England. Z6 is now read. Hole 1 in facts.md is closed: V1 is a voice from close to the end, though "one of the last" is the scholars' judgement and not a date on the tablet.
+
 ## The owner's opening, line by line
 
 FALSE lines need a new sentence; the last column offers what the pages do carry. OPEN means no page read so far settles it.

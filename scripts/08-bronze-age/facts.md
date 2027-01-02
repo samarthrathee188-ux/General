@@ -18,6 +18,10 @@ This is our reading, not the sources' verdict. The letters are undated (A4, A25)
 
 | id | the fact in plain words | surprise | what it lets us see | use |
 |---|---|---|---|---|
+| V1, V2 | There is a last letter after all, another one: the enemy is ashore five miles away, and the king begs for chariots. "Probably never sent" | 5 | a tablet left on a merchant's shelf | value |
+| V14 | Some of the tin in the great wreck may have come from England | 5 | a Cornish hillside | turn |
+| V11 | Cave stone near Pylos: it was wetter, not drier, when that palace burned | 5 | water dripping in the dark | turn |
+| V3 | The king of Ugarit to the pharaoh: give grain "to save my life" | 4 | a king asking for bread | value |
 | A3 | The letter that "never left the oven" was not in the oven. Squatters built the oven after the fall; the tablets had probably dropped from upstairs in a basket | 5 | a basket, a collapsing floor | turn |
 | D1 | 153 cities are called destroyed around 1200 BC. Somebody checked each one: 94 were not | 5 | a map whose fires go out | turn |
 | L7 | The fire that ended the Greek palaces baked their clay lists. That fire is why we can read them | 5 | soft clay turning hard in flames | turn |
@@ -135,13 +139,13 @@ Named in the bank and left out unless wanted: Ibnadushu, who was taken by the pe
 
 ## Do not say
 
-- That the letter was unsent, in an oven, from the last days, or baked by the city's fire. A3, A4
+- That the famous letter (A1) was unsent, in an oven, from the last days, or baked by the city's fire (A3, A4). The letter that was "probably never sent" is another, V1.
 - That enemy ships were "on the horizon". Towns had burned. B1
 - That nobody lived there again. B6, A40
 - That it all fell in 1177, in one lifetime, or that only Egypt survived. A32, A44, A36
 - "Dozens of ports burned". D2, A42
 - That Hattusa fell to an army. D6
-- That tin came mainly from Afghanistan, or that it ran out. J1, D7
+- Where the tin came from, as settled: two teams disagree (J1, J2, V14). That it ran out (D7).
 - "The Sea Peoples destroyed civilisation", or that they called themselves that. A68, A69
 - A 200-year drought as settled; low Nile floods (no page read). A60 to A62
 - Grain at ten times the price as the rule: it was four; one entry nears thirteen. I3, I4
