@@ -63,9 +63,9 @@ And he says that Myers had already been down in the box once, the day before, ju
 Down there, he was all right. But as soon as he came out, his knees shook, and he felt *sick*. {N3}
 [turn - | he had felt it the day before]
 [tone=close] In the morning, he was well again. So he went to work. {N3}
-[gap=.7] The doctor's book has him well that morning, too. But it says that he'd never been down before, and we can't tell you which of them is right. {S64 S65 N3}
-And that hour in the yard is only in the doctor's book, and not in the newspaper. {S65 N9}
-[gap=.5] But if you feel well, doesn't that count for something? {S65 N3}
+[gap=.7] The doctor tells it differently. In his book, it's Myers's first time down, and we can't tell you which of them is right. {S64 S65 N3}
+And only the doctor has that hour in the yard. The newspaper hardly leaves room for it. {S65 N9}
+[gap=.5] But they both have him well that morning. So if you feel well, doesn't that count for something? {S65 N3}
 [open well | does feeling well mean that you are safe?]
 [rate=1.05] A few weeks later, there's another new man, this one from England, and he's told to do one shift, and no more than that on his first day. {S60}
 [rate=1.05] But he does his one shift, and he feels perfectly well, so that afternoon, he goes down *again*. {S60}
@@ -135,6 +135,7 @@ And when you stop squeezing, it turns back into gas. {R6}
 [close leaving]
 [gap=.7] You've seen it happen, if you've ever opened a bottle of *soda*.
 If he's right, that explains the knee. When Rourke goes down, the squeeze is back on, and it holds the gas in. And when he comes up, it lets *go*. {R6 S53 H6}
+[gap=.8] But a soda fizzes as soon as you open it. So what about that *hour*? {S65}
 [close knee]
 [tone=close] Roebling's careful about it. He says that his own bad night fits that idea, "to some *extent*." {R7}
 
@@ -161,14 +162,14 @@ He does see the value of the work in Paris. {S39}
 [tone=close gap=.9] But if it's meant to explain a box like this, he writes, then the man in Paris "is in *error*." {S39}
 
 == The bottle
-[gap=.5] But the doctor hasn't only argued about it. He's tried it, with that small bottle of his, before those papers from Paris were even out. {S41 S75 S81 P5}
+[gap=.5] But the doctor hasn't only argued about it. He'd already tried it, with that small bottle of his. {S41 S75 S81 P5}
 [turn + | he has tested it himself, with his own hands]
-> Two dates on one line, small: BOX FULL OF CONCRETE, JULY 1872. THE PARIS PAPERS, FROM AUGUST 1872. Under them, smaller: OUR READING OF THE DATES.
+> Two dates on one line, small: BOX FULL OF CONCRETE, JULY 1872. THE PARIS PAPERS, FROM AUGUST 1872. Under them, smaller: OUR READING OF THE DATES. All of it large enough for a phone.
 [gap=0.6] A dog has been down there for seven hours, breathing that air. The doctor goes down, and he puts some of its *blood* in the bottle. {S41 S81 S84}
 > The dog is never shown. The bottle, his hands, the lamp.
 Then he fills it up with olive oil, right to the top, and jams in a cork, with one little tube through it. {S41 S75 S84}
 [rate=1.05] So there isn't any air in there. If gas comes out of that blood, it has to push some oil out through the *tube*. {S41 S75 S76}
-[tone=close] And out it goes, through the iron room, with the tap open. {S41 S75}
+[tone=close] And out goes the bottle, through the iron room, with the tap open. {S41 S75}
 [tone=close gap=.6] Out comes the oil. It isn't much, only a few *drops*. {S75}
 > Close on the tip of the tube. Oil creeps out and hangs. The bottle stays full: what moves is the oil at the tip, never a level going down inside. On the screen, in his own measure: 5 MINIMS.
 [gap=.9] It isn't warmth that's pushing it, he says. It's about as warm outside as it was below. {S82}
@@ -200,7 +201,7 @@ A scientist puts a frog under pressure, behind glass, and shines a light through
 [close doing]
 [hold 1.5]
 [gap=0.7] He turns the pressure up again, and they shrink, and they're *gone*. {H6 H13}
-[gap=.6] And if you've been waiting for the name, that's the *bends*. {H3}
+[gap=.6] That's the *bends*. {H3}
 [gap=.6] So the French saying was never only a joke. The air gets into you down there, and it only hurts you on the way out. {P2 H12 H13}
 [gap=0.6] And it can take an hour, the scientist writes, or more, before there are enough bubbles, in the wrong place, to stop you. {H10}
 [tone=close gap=.9] Until then, you could be standing in a yard, with a cup of coffee. {H10 S19}
@@ -226,7 +227,7 @@ And you let the air out again, only this time, if you need to, you take *hours*.
 [gap=.7] But in his book it says, "My plan *would* be as follows," and it never mentions anybody using it. {S52}
 [rate=1.05] In the end, it's another engineer who puts one in, at a tunnel under another river, and it *works*. {H5}
 > Name on screen: E. W. MOIR, HUDSON TUNNEL.
-[tone=close gap=.9] Whether it would have saved John Myers, nobody can tell you. The scientist with the frog tried it on pigs that were badly hit, and if he was more than a few minutes late, he couldn't cure them. {H11}
+[tone=close gap=.9] Whether it would have saved John Myers, nobody can tell you. The scientist with the frog tried it on pigs that were dangerously ill, and if he was more than a few minutes late, he couldn't cure them. {H11}
 [turn - | there may be no time for it]
 And the illness wasn't finished with Roebling when he went back to work. {B2 B9}
 [tone=heavy gap=1.2] The book about his family says that he was in pain, | every *day*, | for the rest of his life. {B9}

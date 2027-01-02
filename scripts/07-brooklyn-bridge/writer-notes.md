@@ -155,6 +155,22 @@ Put in by the producer, in the checker's own words (`factcheck.md`, draft b0a12a
 | The doctor gives his reason for one of the other rules, and it isn't gas. | One of the other rules fits something that the doctor says in his book, and it isn't about gas. |
 | The doctor never did explain that hour. | The doctor never did explain Myers's hour. |
 
+## The judge's touch-up, second version
+
+Put in by the producer, in the judge's own words (`review.md`, draft db1d425d77e3): the seven lines, and the bottle named at 171.
+
+| before | after |
+|---|---|
+| And when he comes up, it lets *go*. {R6 S53 H6} | [gap=.8] But a soda fizzes as soon as you open it. So what about that *hour*? {S65} |
+| The doctor's book has him well that morning, too. But it says that he'd never been down before, and we can't tell you which of them is right. | The doctor tells it differently. In his book, it's Myers's first time down, and we can't tell you which of them is right. |
+| And that hour in the yard is only in the doctor's book, and not in the newspaper. | And only the doctor has that hour in the yard. The newspaper hardly leaves room for it. |
+| [gap=.5] But if you feel well, doesn't that count for something? | [gap=.5] But they both have him well that morning. So if you feel well, doesn't that count for something? |
+| And if you've been waiting for the name, that's the *bends*. | That's the *bends*. |
+| He's tried it, with that small bottle of his, before those papers from Paris were even out. | He'd already tried it, with that small bottle of his. |
+| OUR READING OF THE DATES. | OUR READING OF THE DATES. All of it large enough for a phone. |
+| pigs that were badly hit | pigs that were dangerously ill |
+| And out it goes, through the iron room, with the tap open. | And out goes the bottle, through the iron room, with the tap open. |
+
 ## Rules used
 
 | skill or rule | where | what it changed |
