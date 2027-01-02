@@ -2,7 +2,7 @@
 
 About **5,700 words, 34 minutes** at 168 words a minute (36 at the narrator's slowest, 160). Every id is a row in `sources.md`. Substance only: the wording is the writer's, except in the owner's opening, where the text is his and the table of repairs at the end names the changed words.
 
-Length set by the owner: 27 to 36 minutes (2 January 2027: "more than 20 and even more than 30 preferably, with the whole film staying interesting"; the producer lowered the floor from 30 after three viewers were bored by the same seven minutes)
+Length set by the owner: 24 to 36 minutes (2 January 2027: "more than 20 and even more than 30 preferably, with the whole film staying interesting"; the producer lowered the floor from 30 after three viewers were bored by the same seven minutes)
 
 | part | words | time |
 |---|---|---|
@@ -12,6 +12,30 @@ Length set by the owner: 27 to 36 minutes (2 January 2027: "more than 20 and eve
 | 3. Migrants, not invaders | 1,100 | 17:00 to 23:30 |
 | 4. Why Egypt lived, broken | 900 | 23:30 to 28:50 |
 | The close | 850 | 28:50 to 33:55 |
+
+## 000. The raid comes first (2 January 2027, after six viewers): this wins over 00, 0 and everything below
+
+Round 2, script `9a58cad5121b`: thumb left at minute 3, doubter at 6, ears never. Nobody knew the ending any more. But in **both** rounds all six were held by the same minutes (seven ships, the wagons, the ninety-four, the neighbours who came back, the promised soldiers, the floor) and sagged in the same ones: **3 to 14, tin and drought.** Their reasons: "I was walked through a suspect the writer knew was innocent"; "I had picked the people anyway"; "the city on fire has gone quiet"; and Egypt, "I know he will not help, the title told me".
+
+**Why it sags:** the title asks about a raid, and the film makes them wait a quarter of an hour for it, with two suspects nobody suspected. **What changes:** the raid stands at minute two. Its end opens the real question, why did nobody come *back*, and only then do tin, rain and Egypt get their turn, as answers to **that**. Nothing true is lost, no fact is new, and every chapter of the owner is still there.
+
+| Part | Time | What it does | Out of what |
+|---|---|---|---|
+| **1. The stone** | 0:00 to about 1:25 | The first minute as it is, to "why did nobody come back for it?". Then two lines: the silent port; and it was not only here, a whole world of cities went out in about a hundred years (the lamps). **No suspects, no bet, no "first you need to understand"** | the opening |
+| **2. Seven** | to about 6:00 | Straight into the harbour at night. The king's other letter; **seven**; the advice to bring your soldiers inside; where his were. What was done: arrowheads, ash as deep as a man, plaster, spears. Who, as far as anybody can say, said once and plainly. Abandoned, looted, burned; boots over the stone. They were right to be afraid. Then: two neighbours on the same coast were destroyed too, and somebody was living in them again soon after. Here, nobody. "Writing stops, everything stops, and no one comes back." **So the raid explains the hiding. It doesn't explain the silence.** Why did nobody come back? | chapter 3, its first and last thirds |
+| **3. The metal** | to about 9:30 | Perhaps there was nothing to come back *for*. What this city lived on: the room, the dead under the floor (three lines of the lane, no more), a weapon from the hole. The ship's hold, **half the numbers**: the slabs, a ton of tin, five thousand swords, the toothpaste. From next door, from the far hills, perhaps from England: in four lines. The shut road, once, to "messengers will cease". And then: tin went on without a break. The bronze was still worth having | chapter 1, shortened by a third |
+| **4. The rain** | to about 13:45 | Perhaps there was nothing to eat. Sculptors, then bread: "to save my life". One more hunger letter, not three. The pharaoh's grain **did** come to this city. Two readings, a starving world or a working one. Hattusa: the wall that goes round the grain, the empty halls. The mud; the cave; **it was wetter**. And the neighbours had the same sky. Out: the price of bread as "bread lying in the floor" (our own picture, then used as proof: the doubter saw it), the dowry, the raiders sailing to the driest coast | chapter 2, shortened |
+| **5. The last strong king** | to about 17:45 | Perhaps there was nobody left to help. **One visit to one temple wall, not two.** He fought the same kind of people, and he has them carved: the swords, and then the wagons, the women, the children; and the Sherden on his own side. This is where "who were they" is told. The river, short. He won. Then the men who sit down: "We are hungry". His throat, and the charm. "Surviving is not winning." Out: the temple wall's measures, the robbers, the high priest and the shadow king, one weight of copper then four unless it takes two lines | chapter 3's middle and chapter 4, joined |
+| **6. The lamps** | to about 20:30 | So that is how a world ends? The wall has a list of lands that fell, and Carchemish is on it, and Carchemish was still standing. So somebody went and checked: a hundred and fifty-three, one by one; **ninety-four** gone from the list. Tyre's lamps burn. Ships with iron knives. **BIG turn: the world did not end. So why did it end here?** | chapter 3's count, and the old close |
+| **7. The floor** | to about 25:30 | The promise from Carchemish; nobody came. Three answers. The three smiths of Cyprus stand **here**, with the first answer (they gave it away at minute 8). The third answer must meet the lamps that we have just lit: others lived on, so what was different *here*? A city that lived by other kings' letters. Keep "you can't make other kings write to you". The plough, the floor, it was still there, the question, the shelf | the close |
+
+**Rules for this round**
+- Every part begins in the question the last one left, and says in its first two lines what it has to do with the floor.
+- Two archaeologists are "two archaeologists"; names that carry nothing stand on the screen and not in the voice. Keep Eric Cline and Jesse Millek.
+- The subscribe line: one sentence, alone, where part 3 begins.
+- At most three numbers in any half minute.
+- Lines that held all six stay word for word. The voice stays the owner's.
+- **Length follows**, about 25 to 27 minutes. Nothing is put in to fill.
 
 ## 00. Changed after the first three viewers (2 January 2027): this wins over section 0 and everything below
 

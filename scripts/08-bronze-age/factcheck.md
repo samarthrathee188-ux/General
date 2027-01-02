@@ -1,41 +1,36 @@
 # Fact-check: the Bronze Age city that hid its bronze
 
-Script: 00095b9cad5d
-Open: 8
+Script: 9a58cad5121b
+Open: 1
 
-Fourth check, 2 January 2027, of the rewritten script (28.7 minutes). Wrong 1, over 7, thin 0, against us 0. Every line was read once. Pages were opened again for the new and reworded lines and for the end. The round before is `round-1/factcheck-round-3.md`.
+Fifth check, 2 January 2027, of the eight changed places and the lines around them. Wrong 0, over 1, thin 0, against us 0. **All eight open lines of the fourth check (script 00095b9cad5d) are closed. One picture note beside one of them is open**:
+it still shows what the cut sentence used to say. Nothing else in the script changed, and those lines keep their verdict. The third check is `round-1/factcheck-round-3.md`.
 
-**None of the eight needs a new fact, a new scene or the architect.** Seven are a few words; one (35) is a picture note. Four come from the cuts: 391, 397, 484 and 485 each lost a sentence that had kept them fair or told the
-viewer what they were about. Two were passed by the earlier checks and should not have been (179, 424). In 126 the thought is ours and the id is not; in 35 the picture denies the words.
-
-**Does the ending hold? Yes, once 484 and 485 are repaired.** There are three answers. Two are in print, are quoted correctly, and what speaks against each is said aloud. The third is ours, says "may" and "we think", and the film says that it
-cannot tell which is true. What is wrong is only the pointing: after the cut, two scholars who weighed the whole collapse seem to have weighed why nobody fetched the bronze. 397 should be repaired with them, because it is the evidence for 483.
-
-**The three lines the writer was least sure of:** 27:11 is line 483, which is ok, but the two after it are open. 22:35 is line 397, open. 6:14 is line 126, open.
+**Does the ending hold? Yes, as it stands.** There are three answers. Two are in print, are quoted correctly, and what speaks against each is said aloud. The third is ours, says "may" and "our reading, of one city", and the film says that it
+cannot tell which is true. Knapp and Manning now speak of the whole collapse, as they do on the page.
 
 ## Still open
 
 | Line | The words | Id | What the source says | Verdict | The smallest honest wording |
 |---|---|---|---|---|---|
-| 35 | the night map: one clay table, the coasts in low relief, a small oil lamp ... | none | The next line says "around twelve fifty BC, with one lamp lit for **every** great city". Ugarit burned between 1200 and 1175 BC (A39), so in 1250 its lamp is lit. The picture denies the words | **wrong** | Picture only: "one small oil lamp for each great city, Ugarit's too", and let Ugarit's lamp go out while the hundred years run, with the others |
-| 126 | That's Babylon, talking to Egypt. And that's how a road could close. Nobody has to order ... | R3 | Reopened (Handcock p.13). The letter says that the robbers will **slay** the messengers, and then messengers will cease to pass. Nobody in it is frightened. The fear is ours, and it carries R3's id | **over** | "And that's how a road could close. Nobody has to order it. If the men who walk it get killed, one day nobody will." |
-| 179 | Now think of what's under that floor. In Egypt, people paid for a sack of wheat ... | I1 | Reopened (Cerny pp.173-175). The documents say "spelt, 1 khar, **makes** 1 deben", and he explains "makes" as "equivalent to". That is a price counted in copper. It does not show that copper was handed over each time. Rounds 1 to 3 passed this | **over** | "In Egypt, the price of a sack of wheat was counted in copper, by weight." Line 180 still follows from it |
-| 391 | So that's the king you were going to ask for help. He can't always feed the ... | H1 H6 | Reopened (Edgerton). In the same message the vizier says "It was **not because there was nothing to bring** to you that I did not come", and Edgerton writes (p.145) that "grain evidently was available in temple granaries". Pay came late; that he had no food to give is not shown. The cut of the second march ("not because we hungered", H5) took away the line that used to balance this | **over** | "He *doesn't* always feed the men who dig the royal tombs." The state note on 392 ("cannot feed his own men") goes the same way: "does not" |
-| 397 | Grain did get cheaper again, in the end. But for a while, copper bought a quarter ... | I3 I7 J4 | The sum is right: 1 deben, then 4 (Cerny pp.174-175). But these are prices **in Egypt**, and the 4 is from year 4 of Ramesses VII, which Cerny puts at about 1150 BC, a generation or more after Ugarit burned. Put straight before "the bronze in Ugarit's floors", it says that the owners' bronze had lost its worth, and no source says that. It feeds the third answer (483). "Grain did get cheaper again" is right: wheat came back to 2 deben as well as barley (p.175) | **over** | "But for a while, in Egypt, copper bought a quarter of the bread that it used to. That was after Ugarit burned, but the bronze in its floors was mostly copper." |
-| 424 | There's a city called Tyre, and its lamps are *burning*. Nobody has found a sign that ... | A42 | Knapp and Manning, pp.129-130: Tyre, Sarepta and Tell Arqa "have no destruction levels **that can be dated to the late 13th to early 12th centuries**". "Ever" is ours. Rounds 1 to 3 passed this | **over** | "Nobody has found a sign that it was destroyed in these years." |
-| 484 | That's our reading, of something that took more than a hundred years. | A32 | A32 is about the destructions of the whole region, 1250 to 1150 BC. After the cut, the line before it is "It may just have been worth less than the *journey*", so "something that took more than a hundred years" points at the unfetched bronze | **over** | "That's our reading, of one city, in a collapse that took more than a hundred years." |
-| 485 | Knapp and Manning, who weighed it all up, wrote, "There is no final solution," and Jesse ... | A31 V29 | Both reports are right: "There is no final solution" is word for word (A31), and the review has "likely a modern projection" (V29). But "weighed it **all** up" now follows our own guess about the bronze, so it sounds as if the two had weighed why nobody came back for it. They write of the whole Late Bronze Age collapse | **over** | "Knapp and Manning, who weighed up the whole collapse, wrote, 'There is no final solution,' ..." The rest stays |
+| 396 | the merchant's stone, under ash. Then the pans of the scales again, and the copper side is light | none | The sentence that tied the Egyptian price to Ugarit's bronze was cut from 397, but this picture still makes the tie: the merchant's stone, and then the copper side of the scales, light, while the voice says that copper bought a quarter of the bread. That tells the eye that the bronze under this floor had lost three quarters of its worth. The prices are Egypt's only (I1, I3). I named the sentence last time and not the picture, which was my miss | **over** | Picture only: "the pans of the scales again, and the copper side is light". Leave the merchant's stone out; it comes back at 409 and 418 |
 
 ## Closed in this round
 
 | Line | What changed |
 |---|---|
-| 239 (was 287) | The one line that was open. "There's reasonable evidence, they say, that it got drier", and the quotation is right |
-| 485 (was 499) | "Probably a modern idea" is the page's own shade. Only the words before it are open |
+| 35 | Ugarit's lamp is lit at the start and goes out while the hundred years run |
+| 126 | The men who walk the road get killed; nobody is "frightened" |
+| 179 | The price was "counted in copper" |
+| 391 | "Doesn't always", and the state note on 392 with it |
+| 397 | The sentence about the bronze in Ugarit's floors is cut |
+| 424 | "In these years", not "ever" |
+| 484 | "Of one city, in a collapse that took more than a hundred years" |
+| 485 | "Who weighed up the whole collapse" |
 
 ## Lines
 
-The open lines, and every line with a number, a quotation or a claim about somebody's mind. Lines that did not change keep the verdict of rounds 1 to 3, under their new numbers. "Reopened" means that the page itself was read again.
+The open line, and every line with a number, a quotation or a claim about somebody's mind. Lines that did not change keep the verdict of rounds 1 to 3, under their new numbers. "Reopened" means that the page itself was read again.
 
 | Line | The words | Id | What the source says | Verdict | The smallest honest wording |
 |---|---|---|---|---|---|
@@ -49,7 +44,7 @@ The open lines, and every line with a number, a quotation or a claim about someb
 | 28 | We don't know when they were put there. | none | True: no row has a date for them. Said aloud since round 1 | ok | as it is |
 | 32 | in places two metres deep | A39 B5 | Up to two metres, in places | ok | as it is |
 | 33 | The port that other kings relied on to move their grain went silent. For centuries, no town ... | A23 B6 | The Hittite king relied on Ugarit's ship; no town until the Persians | ok | as it is |
-| 35 | the night map: one clay table, the coasts in low relief, a small oil lamp ... | none | The next line says "around twelve fifty BC, with one lamp lit for **every** great city". Ugarit burned between 1200 and 1175 BC (A39), so in 1250 its lamp is lit. The picture denies the words | **wrong** | Picture only: "one small oil lamp for each great city, Ugarit's too", and let Ugarit's lamp go out while the hundred years run, with the others |
+| 35 | the night map: one clay table, the coasts in low relief, a small oil lamp for each great city, Ugarit's too. Ugarit's goes out ... | none | Ugarit's lamp is lit in 1250 BC and goes out inside the hundred years (1200 to 1175 BC, A39). Picture and words agree | ok | as it is |
 | 36 | Picture a map. The eastern Mediterranean, around twelve fifty BC, with one lamp lit for every ... | A32 | 1250 to 1150 BC. The picture note above it is open | ok | as it is |
 | 37 | Now let a hundred years go by. In Greece, the palaces burn. In what is now ... | A33 L7 A36 B9 | The fire in the Greek palaces; the Hittite Empire gone. Both inside the hundred years | ok | as it is |
 | 38 | So how does a world like that come apart in about a hundred years? | A32 | 1250 to 1150 BC | ok | as it is |
@@ -84,7 +79,7 @@ The open lines, and every line with a number, a quotation or a claim about someb
 | 122 | Remember the king of Babylon, with his gold? He had traders who'd gone west, into a ... | R2 R4 | Reopened, Handcock p.13. The same king, Burraburiash; Canaan, "thy land" | ok | as it is |
 | 123 | So he writes to his brother, the pharaoh. Punish those men, he says, and pay the ... | R1 R2 R3 | Reopened. Punish, and repay the money | ok | as it is |
 | 125 | "And then *messengers* will cease to pass between us." | R3 | Reopened, word for word; Handcock 1920 | ok | as it is |
-| 126 | That's Babylon, talking to Egypt. And that's how a road could close. Nobody has to order ... | R3 | Reopened (Handcock p.13). The letter says that the robbers will **slay** the messengers, and then messengers will cease to pass. Nobody in it is frightened. The fear is ours, and it carries R3's id | **over** | "And that's how a road could close. Nobody has to order it. If the men who walk it get killed, one day nobody will." |
+| 126 | That's Babylon, talking to Egypt. And that's how a road could close. Nobody has to order it. If the men who walk it get ... | R3 | The letter: they will slay the messengers, and then messengers will cease to pass. Nobody is frightened any more | ok | as it is |
 | 128 | It sounds like the end. But it wasn't. Generations later, kings were still writing, and a ... | N9 A20 | One marriage, generations later; no longer says that the quarrel was mended | ok | as it is |
 | 129 | So that's our first suspect, a road that could be cut. | R2 R3 | Fair: a suspect, not yet a verdict | ok | as it is |
 | 131 | Ugarit's own trade seems to have run until the city was destroyed. So did its letters. | E1 | Yes, with "seems" | ok | as it is |
@@ -104,7 +99,7 @@ The open lines, and every line with a number, a quotation or a claim about someb
 | 175 | one scholar doubts that many of them are about famine | A25 | Divon | ok | as it is |
 | 176 | But there's more than one of them. A letter says that there's no grain left in Ugarit. One ... | A24 B7 V22 | The anonymous letter is now counted once | ok | as it is |
 | 177 | If there is any goodness in your heart | V4 | Word for word | ok | as it is |
-| 179 | Now think of what's under that floor. In Egypt, people paid for a sack of wheat ... | I1 | Reopened (Cerny pp.173-175). The documents say "spelt, 1 khar, **makes** 1 deben", and he explains "makes" as "equivalent to". That is a price counted in copper. It does not show that copper was handed over each time. Rounds 1 to 3 passed this | **over** | "In Egypt, the price of a sack of wheat was counted in copper, by weight." Line 180 still follows from it |
+| 179 | Now think of what's under that floor. In Egypt, the price of a sack of wheat was counted in copper, by weight. | I1 | Cerny pp.173-175: "makes", "equivalent to". A price counted in copper, and no more than that | ok | as it is |
 | 185 | about twelve fifty BC, the olive trees thin out | A62 | 1250 to 1100 BC | ok | as it is |
 | 186 | it goes on like that for a century and a half | A62 | Yes | ok | as it is |
 | 191 | she asked him to come and take the dowry early | A20 N9 | Yes | ok | as it is |
@@ -170,10 +165,11 @@ The open lines, and every line with a number, a quotation or a claim about someb
 | 387 | So there was some. It only needed asking for, three days running, from inside a temple. | H3 H4 | Yes | ok | as it is |
 | 389 | But that was only last month's. The trouble went on for more than half a year, ... | H6 H8 | In the vizier's "if" | ok | as it is |
 | 390 | It was *half* a ration | H6 | Yes | ok | as it is |
-| 391 | So that's the king you were going to ask for help. He can't always feed the ... | H1 H6 | Reopened (Edgerton). In the same message the vizier says "It was **not because there was nothing to bring** to you that I did not come", and Edgerton writes (p.145) that "grain evidently was available in temple granaries". Pay came late; that he had no food to give is not shown. The cut of the second march ("not because we hungered", H5) took away the line that used to balance this | **over** | "He *doesn't* always feed the men who dig the royal tombs." The state note on 392 ("cannot feed his own men") goes the same way: "does not" |
+| 391 | So that's the king you were going to ask for help. He doesn't always feed the men who dig the royal *tombs*. | H1 H6 | Edgerton pp.140-145: pay came late, and by halves. "Doesn't always" is what the page shows | ok | as it is |
 | 394 | cost about one weight of copper | I1 | About 1 deben | ok | as it is |
 | 395 | for the same sack, they wanted *four* | I3 | 4 deben, as a rule | ok | as it is |
-| 397 | Grain did get cheaper again, in the end. But for a while, copper bought a quarter ... | I3 I7 J4 | The sum is right: 1 deben, then 4 (Cerny pp.174-175). But these are prices **in Egypt**, and the 4 is from year 4 of Ramesses VII, which Cerny puts at about 1150 BC, a generation or more after Ugarit burned. Put straight before "the bronze in Ugarit's floors", it says that the owners' bronze had lost its worth, and no source says that. It feeds the third answer (483). "Grain did get cheaper again" is right: wheat came back to 2 deben as well as barley (p.175) | **over** | "But for a while, in Egypt, copper bought a quarter of the bread that it used to. That was after Ugarit burned, but the bronze in its floors was mostly copper." |
+| 396 | the merchant's stone, under ash. Then the pans of the scales again, and the copper side is light | none | The sentence that tied the Egyptian price to Ugarit's bronze was cut from 397, but this picture still makes the tie: the merchant's stone, and then the copper side of the scales, light, while the voice says that copper bought a quarter of the bread. That tells the eye that the bronze under this floor had lost three quarters of its worth. The prices are Egypt's only (I1, I3). I named the sentence last time and not the picture, which was my miss | **over** | Picture only: "the pans of the scales again, and the copper side is light". Leave the merchant's stone out; it comes back at 409 and 418 |
+| 397 | Grain did get cheaper again, in the end. But for a while, copper bought a quarter of the bread that it used to. | I3 I7 | 1 deben, then 4 (Cerny pp.174-175), and back to 2 by the end of the dynasty. The scene is Egypt's, and the sentence about Ugarit's bronze is gone. The picture note above it (396) is open | ok | as it is |
 | 399 | And the king who won the battle? People in his own palace plotted to kill him. | F3 | Breasted's trial record | ok | as it is |
 | 401 | nobody knew if the plot had worked | V16 | "it has remained unclear" | ok | as it is |
 | 403 | In twenty twelve, a team published a scan of the king's body. Under the linen, his throat ... | V16 V17 | Reopened: BMJ, December 2012 | ok | as it is |
@@ -183,7 +179,7 @@ The open lines, and every line with a number, a quotation or a claim about someb
 | 412 | "but the shadow of a king." | F12 | Breasted's words | ok | as it is |
 | 414 | So the stone in that floor stays shut, and nobody is coming from here to *lift* it. | O1 F12 | Our own step, from what is said before it | ok | as it is |
 | 416 | Egypt held the battle. It lost the *kingdom*. | T5 F12 | By the last Ramesses. Fair after line 412 | ok | as it is |
-| 424 | There's a city called Tyre, and its lamps are *burning*. Nobody has found a sign that ... | A42 | Knapp and Manning, pp.129-130: Tyre, Sarepta and Tell Arqa "have no destruction levels **that can be dated to the late 13th to early 12th centuries**". "Ever" is ours. Rounds 1 to 3 passed this | **over** | "Nobody has found a sign that it was destroyed in these years." |
+| 424 | There's a city called Tyre, and its lamps are *burning*. Nobody has found a sign that it was destroyed in these years. | A42 | Knapp and Manning, pp.129-130: no destruction level of the late 13th to early 12th century | ok | as it is |
 | 426 | And there's Carchemish, inland, with a branch of the Hittite royal house still on its throne. | A36 | Yes | ok | as it is |
 | 428 | And over on Cyprus, three big towns have come through it, and there's something new on the ... | A70 C10 C13 | Six sites in the Levant; three towns on Cyprus | ok | as it is |
 | 430 | The world did not *end*. | A42 A36 C13 | Tyre, Carchemish, and the iron trade | ok | as it is |
@@ -204,7 +200,7 @@ The open lines, and every line with a number, a quotation or a claim about someb
 | 467 | So whichever suspect you picked, we don't think that it was enough by itself. | A31 | Marked as what we think | ok | as it is |
 | 469 | But before, when one kingdom ran short, another could still send it grain. | F1 A22 V21 | Grain sent to the Hittites and to Ugarit | ok | as it is |
 | 470 | This time, the ones who used to help were in trouble *themselves*. | D6 H1 A33 | Hattusa gone, Egypt short; the Greek palaces are not on record as helpers of Ugarit, and the line does not name them | ok | as it is |
-| 472 | Of the kings who wrote to Ugarit, one was gone altogether. | D6 | Hatti. A36 would be a better id beside D6 | ok | as it is |
+| 472 | Of the kings who wrote to Ugarit, one was gone altogether. | D6 A36 | Hatti. A36 is now beside D6 | ok | as it is |
 | 473 | Remember what Babylon had told Egypt, generations before. | R3 N9 | Generations, yes | ok | as it is |
 | 474 | "And then messengers will cease to *pass* between us." | R3 | Word for word, and heard before at line 125 | ok | as it is |
 | 475 | It had come true, in one palace after another. | A33 D6 | The Greek palaces and Hattusa | ok | as it is |
@@ -212,8 +208,8 @@ The open lines, and every line with a number, a quotation or a claim about someb
 | 479 | There wasn't *enough* left, we think, for a city like this to come back to. | none | Marked as ours | ok | as it is |
 | 482 | And the bronze? You'd have to come back to a dead city, and dig, in places ... | A39 B5 | Up to two metres, in places | ok | as it is |
 | 483 | It may just have been worth less than the *journey*. | none | "May just", and the next line marks it as ours | ok | as it is |
-| 484 | That's our reading, of something that took more than a hundred years. | A32 | A32 is about the destructions of the whole region, 1250 to 1150 BC. After the cut, the line before it is "It may just have been worth less than the *journey*", so "something that took more than a hundred years" points at the unfetched bronze | **over** | "That's our reading, of one city, in a collapse that took more than a hundred years." |
-| 485 | Knapp and Manning, who weighed it all up, wrote, "There is no final solution," and Jesse ... | A31 V29 | Both reports are right: "There is no final solution" is word for word (A31), and the review has "likely a modern projection" (V29). But "weighed it **all** up" now follows our own guess about the bronze, so it sounds as if the two had weighed why nobody came back for it. They write of the whole Late Bronze Age collapse | **over** | "Knapp and Manning, who weighed up the whole collapse, wrote, 'There is no final solution,' ..." The rest stays |
+| 484 | That's our reading, of one city, in a collapse that took more than a hundred years. | A32 | 1250 to 1150 BC (A32), now said of the collapse, with our reading kept to one city | ok | as it is |
+| 485 | Knapp and Manning, who weighed up the whole collapse, wrote, "There is no final solution," and Jesse Millek thinks that one great, connected crisis ... | A31 V29 | "There is no final solution" is word for word, and now about the whole collapse. Review: "likely a modern projection" | ok | as it is |
 | 487 | So they were dead, or they'd gone early, or they had nothing to come home to. ... | none | Says that it does not know | ok | as it is |
 | 492 | It's a tomb. And in nineteen twenty-nine, people start to dig in the mound nearby. | N7 | The mound is nearby, not above the tomb | ok | as it is |
 | 497 | There were weapons, and there were tools. In the first forty years, nearly every piece of ... | O1 O5 | The first forty years; hidden | ok | as it is |
@@ -225,7 +221,7 @@ The open lines, and every line with a number, a quotation or a claim about someb
 
 ## Against us
 
-**Open: none** beside the lines above. That the grain may have been there and was only paid out late is counted at 391.
+**Open: none.** The grain may have been there and only paid out late; 391 no longer says otherwise.
 
 **Not open:**
 
@@ -240,13 +236,12 @@ The open lines, and every line with a number, a quotation or a claim about someb
 
 ## For the researcher
 
-- H6 should carry the rest of the vizier's message, "It was not because there was nothing to bring to you that I did not come", and Edgerton p.145 on the temple granaries.
-- I1 should say that the prices are counted in copper ("makes", "equivalent to"), and I3 that Cerny puts the Ramesses VII papyrus at about 1150 BC.
+A42, A65, H6, I1, I3 and V3 now carry what was asked. Small things left, none of them behind a spoken line that is open:
+
+- H6 can add Edgerton, p.145: "grain evidently was available in temple granaries".
 - I7 can add that wheat, too, was back at 2 deben by the end of the dynasty (p.175, entries 11 and 12).
-- A42 should carry its dates: no destruction level of the late 13th to early 12th century.
-- A65 should say "reasonable evidence from several proxies for more arid conditions" (p.111), and that p.136 has "even if".
-- V3 could name the pharaoh: Atwood has the "save my life" letter going to Seti II.
-- Line 472 would stand better on A36 beside D6.
+- A42: the sentence stands on pp.129-130.
+- A65 still says "real enough" before the exact words. The exact words are the ones to use.
 
 ## What could not be opened
 
