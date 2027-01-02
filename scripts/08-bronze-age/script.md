@@ -82,17 +82,17 @@ Because the Late Bronze Age was not primitive. It was *connected*.
 [turn + | rival kings call each other brother, and one feeds another]
 > the harbour of Ugarit at noon: ropes, gulls, blue glass in the sun, yellow resin, a tusk on a man's shoulder
 [rate=1.06] Goods moved constantly. Copper from the mines of Cyprus. Raw blue glass, jars of yellow resin, dyed thread, elephant tusk. {M4 M6 M7 M8 M14}
-And at the centre of it all were ports like Ugarit. Think of it as the warehouse of the ancient world.
+And nearly everything passed through a port like Ugarit. Think of it as the warehouse of the ancient world.
 [rate=1.03] Letters came in from Egypt, from Cyprus, from the Hittites. Scribes in eight languages kept track of it all on clay. {V9 A5 A13 N4}
 > four short looks: fingers and sheep, the man on the headland again, a hand on a sealed pit, jars stacked in the dark. On the headland, the noise of the harbour thins out
 [rate=1.03] On Crete, clerks counted sheep by the thousand. {L6}
 [gap=.7] At Pylos in Greece, they listed the men who watched the *sea*. {L1}
 [rate=1.03] One set of pits at Hattusa could hold two hundred and sixty tons of grain. {K2}
 [rate=1.03 gap=.7] At Ugarit, one harbour store still had eighty jars stacked in it when it was dug up. {P1}
-> a smith's hammer, in time with the next words. It stops on "problem"
-All of it ran on bronze.
+> a smith's hammer, in time with the next words. It stops on "matter"
+And all of it hung on one metal.
 Bronze is copper plus tin. Copper was easy. Cyprus had hills of it. {J3 J7}
-[gap=.7] *Tin* was the problem.
+[gap=.7] *Tin* was another matter.
 [rate=1.03] Almost none of these kingdoms had tin of their own. It came from somewhere else, over land and by sea, and people still argue about where. {J7 V15}
 [open metal | where did the tin come from, and did it run out?]
 > a cold forge. Tools on the wall lose their shine one by one
@@ -140,7 +140,7 @@ And in with all that, there's a ton of tin. {J3}
 It sank off southern Turkey, more than a hundred years before Ugarit burned, and nobody knows what became of the people on board. {J5 M1 M11}
 > blue dark, the same slabs on a steep slope, a diver's lamp coming down
 [turn - | it never arrived]
-[rate=1.03] In nineteen eighty-two, a sponge diver saw the metal. It lay more than forty metres down, on a slope that runs away into the dark. {M1}
+[rate=1.03] A diver looking for sponges saw the metal, in nineteen eighty-two. It lay more than forty metres down, on a slope that runs away into the dark. {M1}
 [rate=1.03 gap=.7] It was so deep that the archaeologists could only go down twice a day, for twenty minutes. {M2}
 > fingers close on a grey lump, and it smears
 And when they got to the tin, some of it came apart in their fingers. The sea had turned it into something like *toothpaste*. {M5}
@@ -445,7 +445,11 @@ And they come out a second time, and now it isn't about food. {H5}
 > shapes behind a curtain: a woman, a boy, a man with a cup. No faces
 [rate=1.03] One of the king's own queens is in it, with her son. So are a butler, and a captain of archers, and the wives of the men on the gate, who carry the messages. {F3}
 The plotters were put on trial, and we've got the record. But the king was dead before it began. {F5 F6}
-[rate=1.06 gap=.7] One scholar says he was murdered. The guidebook to his temple says poison, with a question mark. {H9 T6}
+For a long time, nobody knew if the plot had worked. {V16}
+> the mummy's neck under its thick collar of linen, seen by a scanner: layer after layer turns clear. Calm, no blood, no face in close-up
+[rate=.97 gap=.7] In twenty twelve, they put his mummy through a scanner. Under the linen, his throat had been *cut*. {V16 V17}
+> in the grey of the scan, one small bright shape: an eye
+And in the wound there was a charm, in the shape of an eye. Whoever wrapped him had, most probably, been trying to heal it. {V17}
 > a torch goes down into a cut stone passage. Eight shadows on the wall
 [tone=close] And later on, out among the tombs, a torch is going down into the dark. There are eight men behind it, and among them are a stonecutter, a water-carrier and a slave. {F8 F10}
 [tone=close] They open the coffins, and there's the king. {F8}

@@ -14,3 +14,6 @@ Checked 2 January 2027, before the script, so that the plan leans on what exists
 | Mud cores, a cave stone, a wreck | `floor.js`, `deep.js` (sea floor, seen in film two), `bore.js` | the core, the stalagmite cut open, ingots on the sea bed |
 
 **So the plan should come back to few places, each in several states** (Ugarit by day, by night, burning, empty; the same map, lit and going out), and not open a new one for every line. Each place costs hours to build and minutes to use again.
+
+## The look, asked for by the owner on 2 January 2027
+The owner sent a film as inspiration: ideas only, no copying, and better. **Read `docs/studies/painted-borders.md` before the production prompt and before the design sheet**; its table says, idea by idea, how ours goes further. In one line: that film is about four fifths map and has nobody in it, so ours uses the map only as the road to a place, and then stands in the room.
