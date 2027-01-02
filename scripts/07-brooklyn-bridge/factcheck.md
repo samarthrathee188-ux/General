@@ -1,25 +1,25 @@
 # Fact-check: Brooklyn Bridge, the man who felt fine
 
-Script: b0a12ac15e8c
-Open: 5
+Script: db1d425d77e3
+Open: 0
 
 Check of the second version, 2 January 2027. The earlier check (`round-1/factcheck.md`, draft e0e86259c905) ended at 0 open. A diff gives the changed lines; each was read against the page or its full scan text, not against our rows: Smith p.13-17, 31-38, 42-43, 48-51; Hill p.76 (page picture), 237, 246-247; the Sun of 23 April 1872, p.1; Bert's list of his papers. Unchanged lines keep their verdict, unless a new neighbour changes what they say.
 
-**Open now: wrong 0, over 5 (lines 171, 182, 210, 246, 253), thin 0.**
+**Open now: 0.** Draft b0a12ac15e8c had five lines open, all "over": 171, 182, 210 (picture), 246 and 253. All five are mended in db1d425d77e3, and a diff shows that nothing else was touched. Each was read again with the lines around it.
 
 "Line" is the line in `script.md`; "p." is the printed page.
 
 ## Lines
 
-The five open lines come first, then the changed lines that are ok, then the unchanged ones with a number, a quotation or a claim about somebody's mind.
+The five mended lines come first, then the changed lines that are ok, then the unchanged ones with a number, a quotation or a claim about somebody's mind.
 
 | Line | The words | Id | What the source says | Verdict | The smallest honest wording |
 |---|---|---|---|---|---|
-| 171 | "And he carries it out, through the iron room" | S41 S75 | "The apparatus thus arranged was then taken into the open air", p.34. He went down, killed the dog and filled the bottle himself; who carried it, he does not say | over | "And out it goes, through the iron room, with the tap open." |
-| 182 | "he says that it's far too little gas to make anybody ill" | S76 S82 | He gives two reasons in one sentence: "the small amount of air" **and** "the process extended over eight or ten minutes at least", p.35. The second was in the last version and has been cut. Without it, line 183 makes him silent about the slowness, and he was not: he counted it on his own side | over | "He writes that down, too, and he says that it's far too little gas, and too slow, to make anybody ill." No minutes needed. Line 183 then stands |
-| 210 (picture) | Under the name NUSSDORF, ON THE DANUBE, a thread of blood closes, while the voice tells what was found in the dead man | H13 H16 | The threads are the frog's, in a laboratory. Nobody watched a vessel close at Nussdorf; the bubbles were found 32 hours after death | over | Keep the name on the map only, and take it off before the threads appear; or write RECONSTRUCTION on the screen |
-| 246 | "The doctor gives his reason for one of the other rules, and it isn't gas." | S87 | The reason is real, p.14 and 37-38, but he gives it against stairs and for a lock at the top of the shaft. He does not mention rule four there, and on p.15 the rule stands without a reason. That the two belong together is our reading. Row S87 says "his own reason for rule four", which is also too sure | over | "One of the other rules fits something that the doctor says in his book, and it isn't about gas." Line 247 can stay as it is |
-| 253 | "The doctor never did explain that hour." | S73 D3 | Words unchanged, meaning changed. Six lines earlier he now explains why a man must rest just after coming out, and "that hour" points at the "first hour" of the rule just read. So the film says that he gave a reason, and then that he never did. What he left "involved in obscurity" is how a man can die an hour later, as Myers did, p.42-43 | over | "The doctor never did explain Myers's hour." |
+| 171 | "And out it goes, through the iron room, with the tap open." | S41 S75 | "Was then taken into the open air", p.34; he does not say by whom, and now neither do we | ok (was over) | |
+| 182 | "he says that it's far too little gas, and too slow, to make anybody ill" | S75 S76 S82 | Both of his reasons: "the small amount of air" and "the process extended over eight or ten minutes at least", p.35. Line 183 is fair now | ok (was over) | |
+| 210 (picture) | The name NUSSDORF over the map only; then the frog's blood threads, with RECONSTRUCTION on the screen | H13 H16 | The name is gone before the threads appear, so they cannot pass for the dead man's. Keep that order in the build | ok (was over) | |
+| 246 | "One of the other rules fits something that the doctor says in his book, and it isn't about gas." | S87 | p.14, 37-38. "Fits" claims no more than we can see; he does not name the rule there | ok (was over) | |
+| 253 | "The doctor never did explain Myers's hour." | S73 D3 | "Involved in obscurity", 1873 and 1886. It no longer contradicts 247. In 254, "it" is the first hour after coming out, which is the hour that Myers had; the sheet stands on the screen, and nothing says that he foresaw Myers | ok (was over) | |
 | 36 | "We don't know if Myers ever read the sheet." | S79 | No source says | ok | |
 | 66 | "The doctor's book has him well that morning, too. But it says that he'd never been down before" | S64 S65 N3 | "Without inconvenience"; "for the first time on the 22d of April". Landlord: "perfectly well" | ok | |
 | 67 | "that hour in the yard is only in the doctor's book, and not in the newspaper" | S65 N9 | True. See "Against us", 1 | ok | |
@@ -34,7 +34,7 @@ The five open lines come first, then the changed lines that are ok, then the unc
 | 172, 173 | "only a few *drops*"; 5 MINIMS | S75 | Five minims | ok | |
 | 174 | "It isn't warmth that's pushing it, he says. It's about as warm outside as it was below." | S82 | "Almost exactly alike", p.34-35 | ok | |
 | 177, 180 | "In the next half hour, a few *more* drops come out."; from 5 to 8 MINIMS | S75 | "Increased during the next half hour to eight minims". 5 + 3 = 8 | ok | |
-| 183 | "He doesn't bring up the half hour again." | S76 S82 | True of p.35, and fair only once 182 is mended | ok | |
+| 183 | "He doesn't bring up the half hour again." | S76 S82 | True of p.35, and fair because 182 gives both of his reasons | ok | |
 | 184 | "this next bit's ours, and not his" | S82 | Said openly. It covers 185 to 187. Do not cut it | ok | |
 | 185 | "the gas is *still* coming" | S75 | He takes the oil as the measure of the gas, p.35 | ok | |
 | 186 | "a man could feel fine for an hour, and it could still be the gas" | S74 S75 | The bottle shows half an hour, not an hour. "Could" and line 184 hold it, and Hill has "an hour or more" (H10). Add H10 to the ids | ok | |
@@ -51,7 +51,7 @@ The five open lines come first, then the changed lines that are ok, then the unc
 | 227 | Another engineer, another river, "it *works*" | H5 | Moir, the Hudson Tunnel, "proving its efficacy", p.237 | ok | |
 | 229 | Nobody can tell you; the pigs, "more than a few minutes late" | H11 | "More than a very few minutes", p.247 | ok | |
 | 231 | "the illness wasn't finished with Roebling when he went back to work" | B2 B9 | "No longer able to labor as he had done before" | ok | |
-| 243 | The question now stands straight before the sheet | S79 S87 | No claim that he knew why, once 246 and 253 are mended | ok | |
+| 243 | The question now stands straight before the sheet | S79 S87 | No claim that he knew why | ok | |
 | 247 | "Coming out is such a shock to the body, he says, that just afterwards, it can't take even a little strain." | S87 | "A violent reaction"; unfit "to bear even the slightest fatigue during the period immediately following" | ok | |
 | 6 | "about an hour to live" | S65 S66 | Nearly an hour, then a short walk and a flight of stairs | ok | |
 | 7, 11, 18, 240 | The yard, the cup | S19 | Marked RECONSTRUCTION | ok | |
@@ -94,7 +94,7 @@ The five open lines come first, then the changed lines that are ok, then the unc
 None is open. In order of weight:
 
 1. **The newspaper does not only lack the hour; it leaves hardly any room for it.** The landlord has Myers back "about three hours" after he left for work (N9). A shift of two and a half hours, the lock, the stair and nearly an hour in the yard come to well over three and a half. It is a landlord's round figure, and line 67 already says that the hour is the doctor's alone, so a fair viewer is warned. If the writer wants to be stricter: "and the newspaper hardly leaves room for it."
-2. **The newspaper tells the death differently.** He came in "tottering", was taken up to his room, and died there "in a few minutes", "in convulsions", "foaming at the mouth". The doctor has him sink down on the stairs and dead before he reached the bed. N1 to N3 leave this out. The film quotes only the doctor. The hour and the place are not touched by it.
+2. **The newspaper tells the death differently.** He came in "tottering", was taken up to his room, and died there "in a few minutes", "in convulsions", "foaming at the mouth". The doctor has him sink down on the stairs and dead before he reached the bed. Row N10 has it now. The film quotes only the doctor; the upload text should say that the newspaper differs. The hour and the place are not touched by it.
 3. **The Danube case: "No gas was found in the heart."** That gas blocked the way into the lungs is Hill's conclusion, not something seen. Line 211 gives it as his. The man had also "told a comrade that he had felt bad", and Hill does not say when, so nobody may add that he felt fine.
 4. Myers's lungs were congested; nobody there wrote of foam or bubbles in them. Line 212 keeps the two men apart.
 5. His third reason, that men get used to it (S85), is no longer counted aloud. Line 150 leaves room for it.
@@ -105,12 +105,8 @@ None is open. In order of weight:
 
 ## The ending
 
-**The end itself holds, but the approach to it does not yet.** Rule four is real, word for word, and was up on the job. Saying first that his reason was not gas is the honest thing. But line 246 gives him a link that he never wrote, and line 253 now contradicts line 247. Both are repaired with a few words, and the last line does not change. The sources carry everything that the story needs: nothing goes to the architect.
+**It holds.** Rule four is real, word for word, and was up on the job. The film says first that the doctor's thought was not about gas, calls the link a fit and not his reason, and leaves Myers's hour unexplained, as he did. Nothing goes to the architect.
 
 ## For the researcher
 
-- S87: he does not tie this reason to rule four; say that the link is ours. The rows for p.15 say nothing of a reason.
-- S41: "carried out" should be "taken into the open air", and nobody is named.
-- S84: killed by Smith himself, with prussic acid.
-- N1 to N3: add "tottering", "in a few minutes", "in convulsions", "foaming at the mouth" (scan text).
-- H16: add that the examination was 32 hours after death, and that he had told a comrade he had felt bad and had eaten nothing that day.
+Done: S41, S84, S87, H16 and the new row N10 were read against the pages and say what the pages say. Nothing is left open.
