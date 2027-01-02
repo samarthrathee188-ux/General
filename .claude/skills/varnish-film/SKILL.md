@@ -42,6 +42,7 @@ python studio/lessons.py for <step>      what our own films taught that step
 Steps 1 to 9 are run as `varnish-script` says: read it before step 1. What follows is for the rest.
 
 # How to run it
+0. **vidIQ comes before the helper** at steps 1, 3, 15, 16 and 17: you make the calls in `varnish-vidiq` and leave a page in `research/vidiq/`. It finds; it never decides.
 1. Run the gate. Start at the first STOP. Say in one line where you are.
 2. Give each agent the slug and its work order, nothing else: no opinions, no praise, no hint of what you hope to hear. **One exception:** whoever makes pictures (`visual-director`, `film-builder`, `package-architect` for the package) also gets the sentence "Make visuals look better." Without it the work stays simpler than it could be; the maker of the model measured it, at 15 to 40% more output. If its type is not offered, start a `general-purpose` agent with "Read `.claude/agents/<name>.md` and every skill named in its `skills:` line, then follow it exactly", and the slug. **If an agent file changed during this session,** start its message with "Your agent file has changed: read `.claude/agents/<name>.md` first." A running session can still hold the old text.
    **Usage is limited by the week.** Two helpers at once, three at most, one small job each. Their model and effort stand in their files: do not give others. A new helper for new work, never a big old one woken up. Each film has its own chat. The measurements: `docs/helper-settings.md`.

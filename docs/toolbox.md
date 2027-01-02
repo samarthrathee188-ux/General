@@ -32,6 +32,7 @@ no invented facts, no "you won't believe", nothing spoken without a source id.
 | `made-to-stick`, `contagious` | wondelai/skills @ 5702729 | One idea, made concrete; what people pass on |
 | `copy-editing` | coreyhaines31/marketingskills @ 52e78c7 | One editing pass, one job |
 | `ai-slop-detector` | FeedHive/ai-slop-detector @ 95d5507 | 120 patterns that read as machine-made. The spoken ones are also in `studio/scriptcheck.py` |
+| `varnish-vidiq` | ours, 2 January 2027 | Which vidIQ call at which step, what it costs, what it is worth, and the A/B/C set |
 | agents `topic-scout`, `story-researcher`, `story-architect`, `script-writer`, `fact-checker`, `cold-viewer`, `script-judge` | ours (`.claude/agents/`) | The script room. Each one's `skills:` line loads its skills in full when it starts |
 | `blender-pbr-materials`, `blender-lighting-lookdev` | EL4CTEO/blender-skills @ d26a132, without its scripts | Measured values for real materials; how to light and judge them |
 | `animation-principles`, `shot-composition` | iart-ai/motion-design-skills @ 1af5229 | Timing, easing, weight; framing and depth |
@@ -81,8 +82,7 @@ Not copied: ToggleOps' `youtube-script-writer`. Its terms are "for this job only
 
 ## Connectors
 
-These belong to the owner's Claude account, not to this repository, so each place has to be connected once: vidIQ (150 credits a month, next refill 21 January
-2027), ToggleOps (free tier), Canva, Google Drive. The YouTube channel has been connected to vidIQ
+These belong to the owner's Claude account, not to this repository, so each place has to be connected once: vidIQ (**2,000 credits a month** since 2 January 2027, next refill 2 February; use it through `.claude/skills/varnish-vidiq/`), ToggleOps (free tier), Canva, Google Drive. The YouTube channel has been connected to vidIQ
 since 25 December 2026 (channel `UChHgarZXE7gWLTFcDqoihIg`). `vidiq_channel_analytics` with report `audience_retention` reads the curve for 5 credits; on day one YouTube had no data yet.
 
 ## Not in git, and how to get it back

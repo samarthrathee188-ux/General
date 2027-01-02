@@ -5,6 +5,7 @@ Update this file whenever something important changes, and push. Newest state on
 **Updated:** 2 January 2027
 
 **The field is wider (the owner, 2 January 2027):** explainers, how things work and true "what if", with question titles, reverse-engineered from last month's winners. Measured and written up in `docs/studies/question-explainers.md`; new tool `ytscout/month.py`.
+**vidIQ is built into the loop (2 January 2027):** skill `varnish-vidiq`, test results `docs/studies/vidiq.md`, first page `research/vidiq/caisson-leads.md`. About 210 credits a film. Not tried yet: its thumbnail maker and film watcher, which wait for the owner's yes; no helper has read a vidIQ page in a real run yet.
 **New in the toolbox:** `explainer-video`, 133 worked three.js examples, cutaways and exploded views above all; tested, and fetched by `tools/setup-studio.sh`.
 **Film four:** the owner sent two videos (2 January 2027); both are studied in `docs/studies/deadly-rooms.md`. We propose the illness of the Brooklyn Bridge caissons as a detective story. **Waiting for the owner's pick;** then `/varnish-film` from step 2, in a new chat.
 

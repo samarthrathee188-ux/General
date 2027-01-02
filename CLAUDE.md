@@ -45,6 +45,8 @@ roam; the look, the voice and the way we handle evidence stay the same. The olde
 seven-sub-niche plan is in `docs/varnish-launch.md` and `docs/varnish-brand.md`; the
 brand assets there still stand.
 
+**vidIQ** (2,000 credits a month) is part of the loop: `.claude/skills/varnish-vidiq/`. It finds what is blowing up; its scores cannot tell a hit from a flop (tested, `docs/studies/vidiq.md`).
+
 **Order of work:** `/varnish-film` (or, on a laptop, `claude --agent showrunner`) runs the whole loop, agents in `.claude/agents/`:
 topic, owner's pick, facts, five leads, plan, script, fact-check, three blind viewers, judge, production prompt and work orders, picture design, sound,
 a cold reading of the stills with the sound off, the build, a cold screening, owner watches, title and thumbnail, upload sheet, owner uploads, then what viewers taught us. **`python studio/storygate.py <slug>` says what is done,

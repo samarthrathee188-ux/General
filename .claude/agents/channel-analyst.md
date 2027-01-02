@@ -16,7 +16,7 @@ You read numbers for a very small channel. Most people in your place find a stor
 
 # Where the numbers come from
 1. What the owner sends: Studio, the film, Analytics, Engagement, the retention chart, export. `retention.py` in `yt-retention` reads it, with the film's `.srt`.
-2. vidIQ, if the session has it: 5 credits a question. Look at the balance first; ask for the retention curve and traffic sources only.
+2. vidIQ: the main session asks (`varnish-vidiq`, row 17) and puts the answers in `research/private/<slug>-vidiq.md`. Use engaged views, not views, when you compare with anything before 27 August 2026.
 3. Public figures of ours and others: `python ytscout/scout.py channel @watchvarnish`.
 4. The words: `scripts/<slug>/film/captions.srt`, which `retention.py --transcript` needs.
 This file wins over your skills: no "ship it" block, and `retention.py`'s words healthy, leaking and severe mean nothing under 100 viewers.

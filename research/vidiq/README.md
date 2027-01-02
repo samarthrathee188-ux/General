@@ -1,0 +1,1 @@
+One page per step, written by the main session from vidIQ and read by the helper of that step. `<date>-topic.md`, `<slug>-leads.md`, `<slug>-package.md`. What to ask and what it costs: `.claude/skills/varnish-vidiq/SKILL.md`. No private figures, no user names.
