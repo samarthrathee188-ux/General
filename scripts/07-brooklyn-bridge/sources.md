@@ -1,7 +1,8 @@
 # Sources: the illness in the caissons of the Brooklyn Bridge, 1870 to 1873
 
 Status: **first pass**, 2 January 2027. Every row without the word LEAD was read in the **scan text** of the book or paper itself, and the sentences round it.
-**No page has been eye-checked yet:** the page pictures at archive.org sit on hosts this session may not reach, and the Library of Congress answered the one picture we asked for with a check for robots.
+**Seen on the page picture (the producer, 2 January 2027), and right word for word where quoted:** Smith 1873 pages 33, 34, 36, 41, 44 and 50 (S39, S40, S42, S43, S47, S48, S53, S64, S65, S66, S69, S70, and S50 as far as page 41 goes); Roebling 1872 page 88 (R5 to R8).
+**Everything else has been read in scan text only.** Page pictures open at `https://archive.org/download/<name>/page/n<leaf>_w1000.jpg`: for Smith 1873 the leaf is the page number plus 5; in Roebling 1872 page 88 is leaf 94. The Library of Congress answered the one picture we asked for with a check for robots, so the newspapers (N rows) are still unseen.
 So before any of these words is shown as writing, or read out as a quotation, somebody must look at the page picture. Letters the scan garbled have been put right in quotations; anything more doubtful is marked OCR-UNCERTAIN.
 Lines marked **LEAD** come from search summaries. **A LEAD may not be spoken in the film.**
 

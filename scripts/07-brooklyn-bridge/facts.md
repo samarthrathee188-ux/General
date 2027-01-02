@@ -1,6 +1,6 @@
 # Facts: the illness in the caissons of the Brooklyn Bridge
 
-Every id is a row in `sources.md`. All was read in scan text; **no page picture has been seen yet**, so look at the page before any quotation is spoken or shown.
+Every id is a row in `sources.md`. All was read in scan text. The top of `sources.md` lists the rows whose page picture has been seen; for any other, look at the page before a quotation is spoken or shown.
 
 ## The big idea
 
