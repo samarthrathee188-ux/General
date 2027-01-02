@@ -168,7 +168,7 @@ He does see the value of the work in Paris. {S39}
 > The dog is never shown. The bottle, his hands, the lamp.
 Then he fills it up with olive oil, right to the top, and jams in a cork, with one little tube through it. {S41 S75 S84}
 [rate=1.05] So there isn't any air in there. If gas comes out of that blood, it has to push some oil out through the *tube*. {S41 S75 S76}
-[tone=close] And he carries it out, through the iron room, with the tap open. {S41 S75}
+[tone=close] And out it goes, through the iron room, with the tap open. {S41 S75}
 [tone=close gap=.6] Out comes the oil. It isn't much, only a few *drops*. {S75}
 > Close on the tip of the tube. Oil creeps out and hangs. The bottle stays full: what moves is the oil at the tip, never a level going down inside. On the screen, in his own measure: 5 MINIMS.
 [gap=.9] It isn't warmth that's pushing it, he says. It's about as warm outside as it was below. {S82}
@@ -179,7 +179,7 @@ Then he fills it up with olive oil, right to the top, and jams in a cork, with o
 [hold 5]
 > Nobody speaks. The bottle on a table in daylight. One more drop gathers at the tip, and falls. The number on the screen goes from 5 to 8 MINIMS. The pulse comes back under it: this is Myers's hour, in glass.
 [tone=close] It sat there, out in the fresh air, and it *still* wasn't finished. {S75}
-[gap=0.6] He writes that down, too, and he says that it's far too little gas to make anybody ill. {S75 S76}
+[gap=0.6] He writes that down, too, and he says that it's far too little gas, and too slow, to make anybody ill. {S75 S76 S82}
 [tone=close gap=.8] He doesn't bring up the half hour again. {S76 S82}
 So this next bit's ours, and not his. A bottle hasn't got any lungs. It can't tell you how a man dies. {S82}
 [gap=.6] But he'd said that once you're out, it can only get better. And here's blood that's out, and the gas is *still* coming. {S74 S75}
@@ -207,7 +207,7 @@ A scientist puts a frog under pressure, behind glass, and shines a light through
 Nobody writes that they looked for bubbles in John Myers. {S72 S73}
 [rate=1.05] But there's another man, who worked in another box, on the Danube. Half an hour after coming out, he was in pain. At about two hours, he was dead. {H16}
 [gap=.7] They found bubbles in the blood vessels around his brain, and his lungs were full of bloody *foam*. {H16}
-> Nobody is shown. A river on an old map, and then the threads of blood from the frog's foot again, and one of them closes. Name on screen: NUSSDORF, ON THE DANUBE.
+> Nobody is shown. A river on an old map. Name on screen, over the map only: NUSSDORF, ON THE DANUBE. The name goes off before the picture changes: then the threads of blood from the frog's foot again, and one of them closes. RECONSTRUCTION, on the screen.
 [gap=.8] The scientist with the frog says that was the gas, blocking the blood on its way into his lungs. {H16}
 [tone=close] We can't say that Myers had the same. But gas is how we'd read his hour now, from a few lines in an old book. {S72 S73 H16}
 [gap=.8] So what could anybody have done for him?
@@ -243,14 +243,14 @@ And the illness wasn't finished with Roebling when he went back to work. {B2 B9}
 [gap=1.0] So could anybody have known about that *hour*?
 [open known | could anybody have known about that hour?]
 [tone=close] There's that sheet of rules, up where nobody can miss it, with the bit about the empty stomach. {S79}
-The doctor gives his reason for one of the other rules, and it isn't gas. {S87}
+One of the other rules fits something that the doctor says in his book, and it isn't about gas. {S87}
 Coming out is such a shock to the body, he says, that just afterwards, it can't take even a little strain. {S87}
 [tone=close gap=.7] This is number *four*. {S79}
 [tone=close gap=1.3] "Exercise as little as may be during the first hour after coming out, | and lie down if possible." {S79}
 [turn + | he had marked the hour]
 [hold 1.5]
 > The sheet, full frame. TO READ: 4TH. EXERCISE AS LITTLE AS MAY BE DURING THE FIRST HOUR AFTER COMING OUT, AND LIE DOWN IF POSSIBLE.
-[tone=close gap=.5] The doctor never did explain that hour. {S73 D3}
+[tone=close gap=.5] The doctor never did explain Myers's hour. {S73 D3}
 [tone=close end=down] But he'd put it up on the *wall*. {S79}
 [close known]
 > Hold on the sheet for two seconds after the last word. Cut to black. Nothing else is said.

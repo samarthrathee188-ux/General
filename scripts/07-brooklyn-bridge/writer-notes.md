@@ -143,6 +143,18 @@ Also new: a picture note at the line from Paris, which keeps the frog off the sc
 
 **Not done:** nobody gives a year for Moir's tube that we have confirmed, so none is said. "That hour", in the last line but one, was left as it is because the judge wants the sheet untouched.
 
+## Five lines after the second fact-check
+
+Put in by the producer, in the checker's own words (`factcheck.md`, draft b0a12ac15e8c).
+
+| before | after |
+|---|---|
+| And he carries it out, through the iron room, with the tap open. | And out it goes, through the iron room, with the tap open. |
+| and he says that it's far too little gas to make anybody ill. | and he says that it's far too little gas, and too slow, to make anybody ill. |
+| > Nobody is shown. A river on an old map, and then the threads of blood from the frog's foot again, and one of them closes. Name on screen: NUSSDORF, ON THE DANUBE. | > Nobody is shown. A river on an old map. Name on screen, over the map only: NUSSDORF, ON THE DANUBE. The name goes off before the picture changes: then the threads of blood from the frog's foot again, and one of them closes. RECONSTRUCTION, on the screen. |
+| The doctor gives his reason for one of the other rules, and it isn't gas. | One of the other rules fits something that the doctor says in his book, and it isn't about gas. |
+| The doctor never did explain that hour. | The doctor never did explain Myers's hour. |
+
 ## Rules used
 
 | skill or rule | where | what it changed |
