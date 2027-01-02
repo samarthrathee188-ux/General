@@ -63,7 +63,7 @@ person first, one number or one name the whole world knows, a second sentence th
 1. **Known by everyone.** The title holds a name, place or object a teenager in any country knows, or a
    situation needing no explanation (living in a mall).
 2. **A place, a thing or an event big enough to walk around in,** that should have been impossible or nearly failed, with at least five turns nobody expects (the owner, 2 January 2027; it replaces "one person against something enormous"). People come through it; none of them is the subject. Evidence: `studies/place-films.md`.
-3. **Demand is visible.** Another film on the name or the shape has passed 1M views.
+3. **Demand is visible NOW** (the owner, 2 January 2027). Long films only: in the last month at least three channels under 100,000 subscribers passed 100,000 views on it (`python research/now.py`, `research/now_lead.py`), and vidIQ shows a phrase for it with more than 50,000 searches a month and competition under 45. Old hits do not count. Checked before any research starts.
 4. **The best films on it leave room**: short, old, dull, or missing the best part.
 5. **Sources we can open.** At least five primary documents reachable before a line is written.
 6. **Full ads and a clean conscience.** No violence as spectacle, no living private person accused.
