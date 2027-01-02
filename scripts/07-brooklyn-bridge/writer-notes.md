@@ -8,7 +8,7 @@ Never spoken. This paragraph is about the first draft, 2 January 2027; what chan
 |---|---|---|
 | 1, a choice of words against the clock: the first line of Lead 2. **Picked** | "John Myers has finished his first morning shift under what will be the Brooklyn Bridge. He feels fine. He has about an hour to live. He's about forty, and stout, and he's just climbed a winding stair, out of the dark, and into the yard. Somebody gives him a cup of coffee." | The title's whole question is there in three sentences, with a name and a clock. We know something that he doesn't, so a cup of coffee is enough to watch |
 | 2, a thing | "There's a small bottle on a doctor's knee, corked tight, with a glass tube coming out of the top. There's a drop of oil on the end of the tube. He's watching it, because he thinks it's about to prove that somebody in Paris is wrong." | It asks what's in the bottle, and the title asks why a man died. It also spends the 8:36 turn, and "about to prove Paris wrong" is false: the bottle came before the Paris papers |
-| 3, a sentence somebody said | "\"Pay only when leaving.\" That's what the French workmen used to say about the air they worked in. It sounds like something you'd hear in a bar. In New York, in the spring of eighteen seventy-two, a man called John Myers had just left, and he didn't think that he owed anybody anything." | The best sentence in the sources, but you need the box and the air before it means anything. It works at 4:50 because Rourke's knee has gone first |
+| 3, a sentence somebody said | ""Pay only when leaving." That's what the French workmen used to say about the air they worked in. It sounds like something you'd hear in a bar. In New York, in the spring of eighteen seventy-two, a man called John Myers had just left, and he didn't think that he owed anybody anything." | The best sentence in the sources, but you need the box and the air before it means anything. It works at 4:50 because Rourke's knee has gone first |
 | 4, a wrong belief | "If you've just done something dangerous, and an hour later you feel fine, you'd say that you'd got away with it. So did the men under the Brooklyn Bridge. And their doctor thought that feeling fine was the best proof he had." | It argues before it shows, and nobody wrote down that the men said so. It gives the doctor's mistake away in half a minute |
 | 5, a place | "Under the East River, in the dark, there's a wooden box as big as seven building lots. You can't whistle in it. The lamps jump when you talk. The men in there are hungry, and healthy, and it's only when they go home that they start to die." | The strangest picture, and the strongest rival. But it makes a place the hero, and "start to die" is far too big for three deaths. It is the fastest minute of the film instead |
 | 6, a choice | "He can stay in a dark iron room for another ten minutes, or somebody can open the tap a bit wider, and he can go home. He's finished work. He's hungry. Nothing hurts. Which would you do?" | Good, and honest, but it is anybody's choice and nobody's in particular. Nothing says that Myers asked for the tap. It lives at 5:05, where it belongs to all of them |
@@ -48,7 +48,7 @@ From `docs/studies/kallaway.md`, asked for by the coordinator for the owner. The
 | 3. Who could lose what, by when? | John Myers, his life, in about an hour (S65, S66) |
 | 4. The guess by 0:30, and why it is fair and wrong | His heart. He is forty, stout, and has just climbed a stair after a shift (S64, S13). The heart was "perfectly normal" (S72). The second guess is that the box is poisoning them. The illness never starts down there (S32) |
 | 5. The clue that makes the answer fair | 0:23, "it hasn't bothered him at all": he was well below. The second clue is the hour itself, which the title gives away. The third is the knee that stops hurting when it goes back (S53) |
-| 6. The question in the same breath as the answer | After the death: what was going on inside him? After the heart: is it the place? After the box: what is it about leaving? After the second death: what if you feel ill? After the leaking bottle: what does it do in there? After the bubbles: could anybody have known? |
+| 6. The question in the same breath as the answer | After the death: what was going on inside him? After the heart: is it the place? After the box: what is it about leaving? After the second death: what if you feel ill? After the leaking bottle: what does it do to a man? (H13) After the bubbles: what could anybody have done for him? (S50, H5, H11) In the yard, straight before the sheet: could anybody have known about that hour? (S79, S87) |
 
 **The four faults, in order.** *Delay:* the subject is in the first sentence, but the spoken question came at 1:02. It is at 0:44 now. *Confusion:* "under what will be the Brooklyn Bridge" could mean standing beneath it, and the stair out of the dark settles that two lines later. *Irrelevance:* nothing in the first minute touched the listener's own life. Now one line does. *Disinterest:* the belief in row 2 was never said aloud. Now it is, straight after it has failed.
 
@@ -66,7 +66,7 @@ From `docs/studies/kallaway.md`, asked for by the coordinator for the owner. The
 | 2:46 | "It always starts after you've left." Full stop | The same line, and then "So what is it about leaving?" It stays open until the soda at 6:16 |
 | 3:45 | "Now go back to some weeks before Myers, to a man who doesn't feel well." | "So it's no use feeling well. What if you feel ill?" |
 | 9:16 | The chapter ended on "leaking" | "So if it keeps on coming, what does it do in there?" |
-| 10:12 | The first question was kept open on paper until the end, although the frog had answered it | It closes on the frog. "But could anybody have known, that spring?" opens, and the sheet on the wall answers that one |
+| 10:12, changed again in the rewrite | The first question was kept open on paper until the end, although the frog had answered it | It closes behind the glass. "So what could anybody have done for him?" opens there, and the tube answers it. "Could anybody have known" is asked once, before the sheet |
 
 **Left alone:** no power words, no hidden "this is old", and no fifth and sixth question where the story has none. "You'd say that you've got away with it" is what a listener would say. It is not put in anybody's mouth from 1872.
 
@@ -106,21 +106,63 @@ From `docs/studies/kallaway.md`, asked for by the coordinator for the owner. The
 
 Also new: a picture note at the line from Paris, which keeps the frog off the screen until its own line.
 
+## Rewrite after the judge, round 1
+
+2 January 2027. From `round-1/review.md` and the three viewers. Ids and voice marks are left out. Nothing was recorded, so the times in the older sections are those of the first draft. By the checker's count the film is now about 13.6 minutes; the stretch from the tube to the concrete fell from 322 spoken words to 241 and lost six pauses.
+
+**Must fix**
+
+| Point | Before | After | Why |
+|---|---|---|---|
+| 1, the question | "But could anybody have known, that spring?" before the tube, and "So could anybody have known about that hour?" in the yard | Before the tube: "So what could anybody have done for him?" In the yard, once, straight before the sheet: "So could anybody have known about that hour?" | Each question is followed by its own answer |
+| 1, the tube | "He's seen all those knees... and he'd be in the way of the work." / "So he wants to bring the air up to the man." / "...somewhere above ground. There's a bed that slides into it, and there's thick glass at the ends, for the light." | "He knows that going back down works. But it's hard to get a sick man down there, so he wants to bring the air up to the man." / "It's an iron tube, nine feet long, with a bed that slides into it." | Only what a listener needs to see it |
+| 1, the plan and Moir | "So did they ever build it?" / "My plan would be as follows," / "Thirteen years later, he brings out another book..." / "The man in Paris is in it, and he's still in error." / "In the end, another engineer puts one in... After that, it's part of the kit..." | "But in his book it says, "My plan would be as follows," and it never mentions anybody using it." / "In the end, it's another engineer who puts one in, at a tunnel under another river, and it works." | The second book is gone. So are the question about the tube and the two turns that were turns for a tube and for nobody we follow |
+| 1, the end of the tube | "So would it have saved John Myers?" / "Nobody can tell you that." | "Whether it would have saved John Myers, nobody can tell you." | The doubter: then why ask me? |
+| 1 and "two lines that pull", Roebling | "And it didn't help Roebling to have the right idea." | "And the illness wasn't finished with Roebling when he went back to work." | It picks up "he's back on the job" and puts it right |
+| 2, the count | "He's got three reasons, and two of them are good." | "He's got his reasons, and two of them are good." | It promises only the two that are told, and does not say that there are no more |
+| 2, the clock | "...if you take three minutes to come out, the bubbles won't form, and he's talking about far higher pressures than this. But the doctor finds that men can be given six to eight minutes, and still fall ill." | "Take three minutes to come out, the professor says, and the bubbles won't form. But the doctor finds that men can take six, and they still fall ill." | Three against six. The pressures, and "6 to 8", are in the picture note |
+| 2, the break | "So the doctor thinks that it's the blood itself. The pressure drives it in deep, he says, and it gets stuck." | A longer pause, the pulse stops, then: "So the doctor has an idea of his own. He thinks that the pressure pushes a man's blood in deep, and when the pressure comes off, it stays there." | One viewer took this for the third reason |
+| 3, the drops | "It's five minims, he says, and that's a few drops." / "In the next half hour, three more come out." / "It's eight in all..." | "It isn't much, only a few drops." / "In the next half hour, a few more drops come out." / "...he says that it's far too little gas to make anybody ill." | The recogniser heard "minims" as "minutes", so the word and its numbers are only on the screen: 5, then 8 |
+| 3, page 35 | "And it's slow, he says, spread over eight or ten minutes at least." | (cut) | It makes sense only beside the page |
+| 3, what has fallen | "And here's blood that's out, and it's still coming." / "He had two good reasons, and one of them was leaking." | "And here's blood that's out, and the gas is still coming." / "So a man could feel fine for an hour, and it could still be the gas." / "He had two good reasons, and one of them was leaking." | The plain sentence first, then the good one. "This next bit's ours" has lost its faster rate |
+| 4, the dates | "And he can't have read about the bubbles in Paris when he did it. By the time they were in print, his box was full of concrete. We've worked that out from the dates. He doesn't say it." | "He's tried it, with that small bottle of his, before those papers from Paris were even out." | One clause. The note has the two dates and OUR READING OF THE DATES. The bottle of minute 6 is also named, because the listener had not connected the two |
+| 5, his own reason | (nothing) | "The doctor gives his reason for one of the other rules, and it isn't gas. Coming out is such a shock to the body, he says, that just afterwards, it can't take even a little strain." | S87, before the rule is read. Nothing was added after the sheet |
+
+**Better if**
+
+| Point | Before | After |
+|---|---|---|
+| 1, the lungs | (never paid) | The man on the Danube (H16), and "We can't say that Myers had the same. But gas is how we'd read his hour now, from a few lines in an old book." He stands after "nobody writes that they looked for bubbles in John Myers", because that line is the reason to go to somebody else |
+| 2, the name | (never said) | "And if you've been waiting for the name, that's the bends." |
+| 3, the other new man | "there's another new man" | "there's another new man, this one from England" |
+| 4, the two accounts | "The doctor doesn't tell it like that, though... And that hour in the yard, that's only in the doctor's book. The newspaper doesn't mention it. Either way, he'd felt well. And if you feel well..." | "The doctor's book has him well that morning, too. But it says that he'd never been down before, and we can't tell you which of them is right. And that hour in the yard is only in the doctor's book, and not in the newspaper. But if you feel well, doesn't that count for something?" |
+| 5, had he read it | (nothing) | "We don't know if Myers ever read the sheet." Early, beside the first rule |
+| The doubter's warmth | (nothing) | "It isn't warmth that's pushing it, he says. It's about as warm outside as it was below." |
+| Ears: who are "they"? | "And up they go, in the iron room, with the tap open." | "And he carries it out, through the iron room, with the tap open." |
+| The doubter: whose hour? | "And it can take an hour, or more, before there are enough of them" | "And it can take an hour, the scientist writes, or more, before there are enough bubbles" |
+
+**Not done:** nobody gives a year for Moir's tube that we have confirmed, so none is said. "That hour", in the last line but one, was left as it is because the judge wants the sheet untouched.
+
 ## Rules used
 
 | skill or rule | where | what it changed |
 |---|---|---|
 | viral-hooks | 0:44, "So what was going on inside him" | In the first reading the question was spoken at 1:02, after the divers, and now it follows the death at once |
 | spoken-script | S53, "And it's worse" | More than two lines in three carried a stressed word, and now two in five do, so this one can be heard |
-| copy-editing | S52, "And his book never mentions anybody using it" | "That's all there is" stood before it, which was untrue because the plan fills a page, and the claim is now only what the book leaves out |
+| copy-editing | S52, "it never mentions anybody using it" | "That's all there is" stood before it, which was untrue because the plan fills a page, and the claim is now only what the book leaves out |
 | line-editor | B9, "he was in pain, every day, for the rest of his life" | "Some of it" stood in the middle of the blow and weakened it, and both the words and the line about going home are gone |
-| ai-slop-detector | S81, "We've worked that out from the dates" | "That's our sum, not his" was neat and hard to follow, and now two short plain sentences say who worked out what |
+| ai-slop-detector | H11, "Whether it would have saved John Myers, nobody can tell you" | It was a question that the next line answered itself, and now it is one plain statement |
 | rule 15 | S74, "He doesn't name anybody here, but think of Myers" | "And look at Myers" made it sound as if the doctor had pointed at him, and now the film says itself that he did not |
-| rule 16 | S70, "far higher pressures than this" | "More than twice the pressure in the box" asked the ear to do a sum, and now it only has to hear which one is bigger |
-| rule 17 | S71, "But the doctor finds that men can be given six to eight minutes" | It said "his own men" straight after the professor, which could have been either of them, and now the doctor is named |
+| rule 16 | S70 and S71, "three minutes" and "six" | Three numbers and a comparison of pressures stood in two lines, and now the ear gets three against six and the screen has the rest |
+| rule 17 | S71, "But the doctor finds that men can take six" | It said "his own men" straight after the professor, which could have been either of them, and now the doctor is named |
 | rule 18 | H13, "until the blood stops" | The line ended on a hair and a full stop, and the blood had a small sentence to itself, and now the long breath runs into the word "stops" |
-| lesson 5 | 12:08, "So could anybody have known about that hour?" | The question was only asked in the last minute, and now it is opened at 10:12 as well, so that the sheet on the wall answers something we have been carrying |
+| lesson 5 | the yard, "So could anybody have known about that hour?" | It was asked twice, 138 seconds apart, and now it is asked once, when the coffee and the hour are back on the screen and the sheet can answer at once |
 | lesson 15 | 0:00 to 12:35 | It was written as single lines and is now heard whole: three readings by the narrator, the first two of which moved pauses and the opening question |
+| rule 12 | the tube, S52 to H5 | The second book and the man in Paris stood between the plan and the engineer who built it, joined only by "then", and now the plan runs straight into the tunnel |
+| rule 15 | S87, "it isn't gas" | The doctor's own reason for rule four was a warning in the fact-check, and now the film says it before the rule is read |
+| lesson 35 | S41, "with that small bottle of his" | The bottle of minute 6 came back only in the picture, and one listener missed it, and now the voice says that it is the same one |
+| lesson 37 | H10, "before there are enough bubbles" | "Enough of them" pointed at nothing once the bends had come between, and now the bubbles are named again |
+| lesson 18 | S50, "So what could anybody have done for him?" | The tube, the second book and the pain stood between a question and its answer, and now the question before the tube is the one that the tube answers |
 | lesson 18 | 1:18, "Is it the place where he's just been?" | The doctor, his rules and his bunks stood between the answer and this question, and now the question comes first |
 | lesson 37 | 1:46, "And down there is a wooden box" | After the question had moved away, "He'd been in a wooden box" pointed at the doctor, and now it picks up the place and nobody is meant by mistake |
 | lesson 37 | S41, "But the doctor hasn't only argued about it" | "He" pointed at the man in Paris once the line before had grown, and now the doctor is named |

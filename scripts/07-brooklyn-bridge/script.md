@@ -33,6 +33,7 @@ So somebody checks. At the morgue, they look at his heart, and it's "perfectly n
 > TO READ, on the page of his book: THE SUBJECT IS INVOLVED IN OBSCURITY. Name on screen: DR. ANDREW H. SMITH.
 [gap=0.6] And he's a careful man, this doctor. He's had a sheet of rules printed, and put up where nobody can miss it. {S79}
 The first one says never to go down there on an empty stomach. {S79}
+We don't know if Myers ever read the sheet.
 > The sheet fills the frame for three seconds. All nine rules are there to be read, by anybody quick enough. The voice reads only the first. No highlight on any other.
 There's a room fitted up with bunks, and hot baths, for when the men come out. {S80 S19}
 
@@ -62,11 +63,11 @@ And he says that Myers had already been down in the box once, the day before, ju
 Down there, he was all right. But as soon as he came out, his knees shook, and he felt *sick*. {N3}
 [turn - | he had felt it the day before]
 [tone=close] In the morning, he was well again. So he went to work. {N3}
-[gap=.7] The doctor doesn't tell it like that, though. In his book, Myers had never been down until that morning, and we can't tell you which of them is right. {S64 N3}
-And that hour in the yard, that's only in the doctor's book. The newspaper doesn't mention it. {S65 N9}
-[gap=.5] Either way, he'd felt *well*. And if you feel well, doesn't that count for something? {S65 N3}
+[gap=.7] The doctor's book has him well that morning, too. But it says that he'd never been down before, and we can't tell you which of them is right. {S64 S65 N3}
+And that hour in the yard is only in the doctor's book, and not in the newspaper. {S65 N9}
+[gap=.5] But if you feel well, doesn't that count for something? {S65 N3}
 [open well | does feeling well mean that you are safe?]
-[rate=1.05] A few weeks later, there's another new man, and he's told to do one shift, and no more than that on his first day. {S60}
+[rate=1.05] A few weeks later, there's another new man, this one from England, and he's told to do one shift, and no more than that on his first day. {S60}
 [rate=1.05] But he does his one shift, and he feels perfectly well, so that afternoon, he goes down *again*. {S60}
 [tone=close gap=1.1] The next day, he's *dead*. {S61}
 [turn - | the second man who felt well]
@@ -146,45 +147,46 @@ A professor there has been putting animals under pressure, and letting it off. A
 [turn - | the careful doctor throws out the right answer]
 [gap=0.7] Why would a careful man say no to that?
 [open no | why does he say no to the right answer?]
-[gap=0.6] He's got three reasons, and two of them are good. The first one's the clock. {S71 S74 S85}
-The professor says that if you take three minutes to come out, the bubbles won't form, and he's talking about far higher pressures than this. {S70 S71}
-But the doctor finds that men can be given six to eight minutes, and still fall *ill*. {S71}
+[gap=0.6] He's got his reasons, and two of them are good. The first one's the clock. {S71 S74}
+Take three minutes to come out, the professor says, and the bubbles won't form. {S70}
+[gap=.7] But the doctor finds that men can take *six*, and they still fall ill. {S71}
+> Two clocks side by side. Under the first: PARIS, 3 MINUTES, UP TO 5 ATMOSPHERES. Under the second: THE BRIDGE DOCTOR, 6 TO 8 MINUTES, UP TO 2. The pressures are only on the screen.
 [gap=0.6] The other good one is the hour. {S74}
 [gap=0.5] If there's gas loose in a man, the doctor says, he ought to be getting rid of it with every breath. {S74}
 So the worst of it should be when he steps out of the door, and after that, he can only get better. {S74}
-[tone=close gap=.7] He doesn't name anybody here, but think of Myers. He steps out, he drinks his coffee, and for nearly an hour, he's fine. {S65 S19}
-> RECONSTRUCTION, on the screen. The yard again, the same picture as the opening, the cup. The pulse, very low.
-So the doctor thinks that it's the blood itself. The pressure drives it in deep, he says, and it gets stuck. {S36}
+[tone=close gap=1.2] He doesn't name anybody here, but think of Myers. He steps out, he drinks his coffee, and for nearly an hour, he's fine. {S65 S19}
+> RECONSTRUCTION, on the screen. The yard again, the same picture as the opening, the cup. The pulse, very low. It stops before the next line, and the picture goes back to the doctor's desk.
+So the doctor has an idea of his own. He thinks that the pressure pushes a man's blood in deep, and when the pressure comes off, it stays there. {S36}
 He does see the value of the work in Paris. {S39}
 [tone=close gap=.9] But if it's meant to explain a box like this, he writes, then the man in Paris "is in *error*." {S39}
 
 == The bottle
-[gap=.5] But the doctor hasn't only argued about it. He's tried it. {S41 S75}
+[gap=.5] But the doctor hasn't only argued about it. He's tried it, with that small bottle of his, before those papers from Paris were even out. {S41 S75 S81 P5}
 [turn + | he has tested it himself, with his own hands]
-And he can't have read about the bubbles in Paris when he did it. By the time they were in print, his box was full of concrete. We've worked that out from the dates. He doesn't say it. {S81 S25 S38}
-> Two dates on one line, small: BOX FULL OF CONCRETE, JULY 1872. THE PARIS PAPERS, FROM AUGUST 1872.
-[gap=0.6] A dog has been down there for seven hours, breathing that air. The doctor goes down, and he puts some of its *blood* in a bottle. {S41 S81 S84}
+> Two dates on one line, small: BOX FULL OF CONCRETE, JULY 1872. THE PARIS PAPERS, FROM AUGUST 1872. Under them, smaller: OUR READING OF THE DATES.
+[gap=0.6] A dog has been down there for seven hours, breathing that air. The doctor goes down, and he puts some of its *blood* in the bottle. {S41 S81 S84}
 > The dog is never shown. The bottle, his hands, the lamp.
-Then he fills the bottle up with olive oil, right to the top, and jams in a cork, with one little tube through it. {S41 S75 S84}
+Then he fills it up with olive oil, right to the top, and jams in a cork, with one little tube through it. {S41 S75 S84}
 [rate=1.05] So there isn't any air in there. If gas comes out of that blood, it has to push some oil out through the *tube*. {S41 S75 S76}
-[tone=close] And up they go, in the iron room, with the tap open. {S75}
-[tone=close gap=.9] Out comes the oil. It's five minims, he says, and that's a few *drops*. {S75}
-> Close on the tip of the tube. Oil creeps out and hangs. The bottle stays full: what moves is the oil at the tip, never a level going down inside.
+[tone=close] And he carries it out, through the iron room, with the tap open. {S41 S75}
+[tone=close gap=.6] Out comes the oil. It isn't much, only a few *drops*. {S75}
+> Close on the tip of the tube. Oil creeps out and hangs. The bottle stays full: what moves is the oil at the tip, never a level going down inside. On the screen, in his own measure: 5 MINIMS.
+[gap=.9] It isn't warmth that's pushing it, he says. It's about as warm outside as it was below. {S82}
 [gap=.7] Now it's out in the open, and the squeeze is off. In a man, he'd say, by now the worst should be *over*. {S74 S75}
 [hold 2]
-[tone=heavy gap=1.2] In the next half hour, | three *more* come out. {S75}
+[tone=heavy gap=1.2] In the next half hour, | a few *more* drops come out. {S75}
 [turn -! | out in the open air, the blood is still giving up its gas]
 [hold 5]
-> Nobody speaks. The bottle on a table in daylight. One more drop gathers at the tip, and falls. The pulse comes back under it: this is Myers's hour, in glass.
+> Nobody speaks. The bottle on a table in daylight. One more drop gathers at the tip, and falls. The number on the screen goes from 5 to 8 MINIMS. The pulse comes back under it: this is Myers's hour, in glass.
 [tone=close] It sat there, out in the fresh air, and it *still* wasn't finished. {S75}
-[gap=0.6] He writes that down, too. It's eight in all, and he says that's far too little to make anybody ill. {S75 S76}
-And it's slow, he says, spread over eight or ten minutes at least. {S82}
+[gap=0.6] He writes that down, too, and he says that it's far too little gas to make anybody ill. {S75 S76}
 [tone=close gap=.8] He doesn't bring up the half hour again. {S76 S82}
-[rate=1.05] So this next bit's ours, and not his. A bottle hasn't got any lungs. It can't tell you how a man dies. {S82}
-[gap=.6] But he'd said that once you're out, it can only get better. And here's blood that's out, and it's still coming. {S74 S75}
-[gap=1.0] He had two good reasons, and one of them was *leaking*. {S71 S74 S75}
+So this next bit's ours, and not his. A bottle hasn't got any lungs. It can't tell you how a man dies. {S82}
+[gap=.6] But he'd said that once you're out, it can only get better. And here's blood that's out, and the gas is *still* coming. {S74 S75}
+[gap=.7] So a man could feel fine for an hour, and it could still be the gas. {S74 S75}
+He had two good reasons, and one of them was *leaking*. {S71 S74 S75}
 [close no]
-[gap=.6] So if it keeps on coming, what does it do in there?
+[gap=.6] And if it keeps on coming, what does it do to a man?
 [open doing | what does the gas do inside a man?]
 
 == Behind glass
@@ -198,39 +200,35 @@ A scientist puts a frog under pressure, behind glass, and shines a light through
 [close doing]
 [hold 1.5]
 [gap=0.7] He turns the pressure up again, and they shrink, and they're *gone*. {H6 H13}
-[gap=.6] So that's the French saying, and it was never only a joke. The air gets into you down there, and it only hurts you on the way out. {P2 H12 H13}
-[gap=0.6] And it can take an hour, or more, before there are enough of them, in the wrong place, to stop you. {H10}
-[tone=close gap=.7] Until then, you could be standing in a yard, with a cup of coffee. {H10 S19}
-[gap=.5] Nobody writes that they looked for bubbles in John Myers. So this is his hour as we'd read it now, from a few lines in an old book. {S72 S73}
-[gap=.8] But could anybody have *known*, that spring?
-[open known | could anybody have known about that hour?]
+[gap=.6] And if you've been waiting for the name, that's the *bends*. {H3}
+[gap=.6] So the French saying was never only a joke. The air gets into you down there, and it only hurts you on the way out. {P2 H12 H13}
+[gap=0.6] And it can take an hour, the scientist writes, or more, before there are enough bubbles, in the wrong place, to stop you. {H10}
+[tone=close gap=.9] Until then, you could be standing in a yard, with a cup of coffee. {H10 S19}
+Nobody writes that they looked for bubbles in John Myers. {S72 S73}
+[rate=1.05] But there's another man, who worked in another box, on the Danube. Half an hour after coming out, he was in pain. At about two hours, he was dead. {H16}
+[gap=.7] They found bubbles in the blood vessels around his brain, and his lungs were full of bloody *foam*. {H16}
+> Nobody is shown. A river on an old map, and then the threads of blood from the frog's foot again, and one of them closes. Name on screen: NUSSDORF, ON THE DANUBE.
+[gap=.8] The scientist with the frog says that was the gas, blocking the blood on its way into his lungs. {H16}
+[tone=close] We can't say that Myers had the same. But gas is how we'd read his hour now, from a few lines in an old book. {S72 S73 H16}
+[gap=.8] So what could anybody have done for him?
+[open saved | could anything have saved him? unanswered]
 [close hour]
 
 == My plan would be
-The doctor gets very close, and it's an odd sort of close. He's wrong about the cause, but he goes and designs the right *machine*. {S50 S51 S36}
+The doctor gets very close. He's wrong about the cause, but he goes and designs the right *machine*. {S50 S51 S36}
 [turn + | the wrong theory and the right machine]
-He's seen all those knees. He knows that going back down works. But it's hard to get a sick man down there, he says, and to look after him, and he'd be in the way of the work. {S48 S78}
-So he wants to bring the air up to the man. {S78}
-[rate=1.05] It's an iron tube, nine feet long, somewhere above ground. There's a bed that slides into it, and there's thick glass at the ends, for the light. {S50 S78}
+He knows that going back down works. But it's hard to get a sick man down there, so he wants to bring the air up to the man. {S48 S78}
+[rate=1.05] It's an iron tube, nine feet long, with a bed that slides into it. {S50 S78}
 > Drawn in his own ink lines first, then the lines become iron. Never shown in use at the bridge.
 [rate=1.05] You shut the door, and let in the air, until he gives you a sign that the pain's *gone*. {S51}
-And you let it out again, only this time, if you need to, you take *hours*. {S51 S77}
+And you let the air out again, only this time, if you need to, you take *hours*. {S51 S77}
 > The hand on the tap, barely turning.
-[gap=.5] So did they ever build it?
-[open tube | did anybody ever build it?]
-[gap=.9] "My plan *would* be as follows," it says. And his book never mentions anybody using it. {S52}
-[turn - | it stayed on paper]
-[rate=1.05] Thirteen years later, he brings out another book. The tube's in it, and it's still a plan. {D2}
-[gap=.6] The man in Paris is in it, and he's still in *error*. {D1}
-[rate=1.05] In the end, another engineer puts one in, at a tunnel under another river, and it *works*. After that, it's part of the kit, wherever men work in air like this. {H5}
-[turn + | somebody builds it and it works]
-[close tube]
+[gap=.7] But in his book it says, "My plan *would* be as follows," and it never mentions anybody using it. {S52}
+[rate=1.05] In the end, it's another engineer who puts one in, at a tunnel under another river, and it *works*. {H5}
 > Name on screen: E. W. MOIR, HUDSON TUNNEL.
-[tone=close gap=.5] So would it have saved John Myers?
-[open saved | would the tube have saved him? unanswered]
-[gap=0.8] Nobody can tell you that. The scientist with the frog tried it on pigs that were badly hit, and if he was more than a few minutes late, he couldn't cure them. {H11}
+[tone=close gap=.9] Whether it would have saved John Myers, nobody can tell you. The scientist with the frog tried it on pigs that were badly hit, and if he was more than a few minutes late, he couldn't cure them. {H11}
 [turn - | there may be no time for it]
-[tone=close] And it didn't help Roebling to have the right idea. {B9 R6}
+And the illness wasn't finished with Roebling when he went back to work. {B2 B9}
 [tone=heavy gap=1.2] The book about his family says that he was in pain, | every *day*, | for the rest of his life. {B9}
 
 == The yard
@@ -243,7 +241,10 @@ And you let it out again, only this time, if you need to, you take *hours*. {S51
 [tone=close] And there's one thing that nobody in this story argues about. {S65 N3 S32}
 [tone=close gap=.8] He was all right while he was down there. It came for him after he'd *left*. {S65 S66 N3}
 [gap=1.0] So could anybody have known about that *hour*?
+[open known | could anybody have known about that hour?]
 [tone=close] There's that sheet of rules, up where nobody can miss it, with the bit about the empty stomach. {S79}
+The doctor gives his reason for one of the other rules, and it isn't gas. {S87}
+Coming out is such a shock to the body, he says, that just afterwards, it can't take even a little strain. {S87}
 [tone=close gap=.7] This is number *four*. {S79}
 [tone=close gap=1.3] "Exercise as little as may be during the first hour after coming out, | and lie down if possible." {S79}
 [turn + | he had marked the hour]
