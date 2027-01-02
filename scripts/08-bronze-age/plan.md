@@ -13,6 +13,23 @@ Length set by the owner: 30 to 36 minutes (2 January 2027; 5,700 words, asked fo
 | 4. Why Egypt lived, broken | 900 | 23:30 to 28:50 |
 | The close | 850 | 28:50 to 33:55 |
 
+## 0. Changed after the first fact-check (2 January 2027): this section wins over everything below it
+
+**The answer at 31:50 claimed too much.** Carchemish promised help and its king was still on his throne, so "the kings were gone" is false; and two printed answers to our own question were missing. The end is now **three answers, weighed aloud**, as the suspects were. It fits the film's form, and gives the viewer something to choose between.
+
+1. **They were dead, or taken.** Drews thinks so of the smiths (O3). Eric Cline wonders it of Ugarit, and then: no mass graves, and no word of slavery (V18).
+2. **They had gone already.** Jesse Millek says it of many such places: most people had left before the fire (V24). It fits the order at 21:30, abandoned, looted, burned (A39). Against it: who leaves without the bronze?
+3. **They lived, and there was not enough to come back to.** This one is ours, and the film says "we think". Nearly all the other cities of northern Syria were soon lived in again, and this one was not for three centuries (V19). What was different here? This city lived by other kings' letters, ships and grain (N4, A23, V9). When it had been hungry before, the pharaoh's grain came (V21). This time one king of those who wrote to it was gone, and the others had troubles of their own (D6, F12, B8); and the help that Carchemish promised, if that letter is from the end, did not come (A9).
+
+Nobody is told which is true. The last thing said before the floor is opened is that all three leave it shut.
+
+**Also new:**
+- **V21 belongs in chapter 2,** soon after the king's "to save my life": help had come to Ugarit before. It makes the silence at the end heavier, and it is the seed of answer 3.
+- **V18 is the best line anybody has left us for the BIG turn:** "Writing stops, everything stops, and no one comes back." It can stand where the question turns over. V19 carries that turn better than A41 alone.
+- **The rain's alibi has to be fair:** one team reads the mud of Ugarit's own coast as the start of a dry spell of three hundred years (V13, V25). Others say that its dates are loose (A61). And the towns next door had the same sky (A41, V19).
+- **Chapter 4 in the right order:** the march about evil done comes before the half ration (H5, H6). Then the high prices under later kings. Then plainly back to the king who won the battle: the wax, the trial, the scan (V16, V17). The robbed king is another, much older one.
+- The merchant himself never came back, and he left a fine alabaster chariot knob, a sign of royal favour, on his floor (V20). Use it if it helps the last minutes; do not follow him.
+
 ## 1. Promise
 
 - **Lead 2**, widened, as the producer set it after the strangers' test. Working title: **"Why Did a Bronze Age City Hide Its Bronze and Never Come Back?"**
