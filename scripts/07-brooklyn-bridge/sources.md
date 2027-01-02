@@ -2,7 +2,8 @@
 
 Status: **first pass**, 2 January 2027. Every row without the word LEAD was read in the **scan text** of the book or paper itself, and the sentences round it.
 **Seen on the page picture (the producer, 2 January 2027), and right word for word where quoted:** Smith 1873 pages 33, 34, 36, 41, 44 and 50 (S39, S40, S42, S43, S47, S48, S53, S64, S65, S66, S69, S70, and S50 as far as page 41 goes); Roebling 1872 page 88 (R5 to R8).
-**Everything else has been read in scan text only.** Page pictures open at `https://archive.org/download/<name>/page/n<leaf>_w1000.jpg`: for Smith 1873 the leaf is the page number plus 5; in Roebling 1872 page 88 is leaf 94. The Library of Congress answered the one picture we asked for with a check for robots, so the newspapers (N rows) are still unseen.
+Smith 1873 pages 35 (S76, S82) too; Hill 1912 pages 110, 112, 237, 246 and 247 (H3 to H6, H10 to H14, all right word for word where quoted; the glass chamber and the bubbles of H13 are both on page 112).
+**Everything else has been read in scan text only.** Page pictures open at `https://archive.org/download/<name>/page/n<leaf>_w1000.jpg`: for Smith 1873 the leaf is the page number plus 5; for Hill 1912 (`caissonsicknessp00hilluoft`) plus 17; in Roebling 1872 page 88 is leaf 94. The Library of Congress answered the one picture we asked for with a check for robots, so the newspapers (N rows) are still unseen.
 So before any of these words is shown as writing, or read out as a quotation, somebody must look at the page picture. Letters the scan garbled have been put right in quotations; anything more doubtful is marked OCR-UNCERTAIN.
 Lines marked **LEAD** come from search summaries. **A LEAD may not be spoken in the film.**
 
@@ -284,5 +285,6 @@ Nothing above was changed. **Smith 1873, same book as the S rows: the page pictu
 | H11 | p.247, scan text | "We have failed to cure pigs, dangerously affected, by recompression when the interval has been more than a very few minutes" |
 | H12 | about p.110, scan text | "Bert recognized that the bubbles do not appear immediately on decompression, but take time to form" |
 | H13 | p.111-112, scan text | How Hill saw it (H6): "a chamber with glass windows, in which we placed a frog so that the web of its feet might be illuminated with an arc light and projected microscopically on to a screen". After a long exposure and a sudden release of the pressure he had "the keen pleasure of seeing the bubbles appear in the capillaries, grow in size and stop the circulation, to shrink and disappear again on putting up the pressure". He gives no time for how long they took to grow |
+| H14 | p.110 (page picture seen) | Why Smith's refusal was a fair one, in the words of the man who proved the bubbles: small animals are not seriously affected from the lower pressures, so Bert used 5 to 10 atmospheres, and "This gave A. H. Smith and others grounds for refusing to apply the gas embolism theory to men who are affected after exposure to +1 or 2 atmospheres" |
 
 **Our own reading, and it must be called that:** that the three minims which came in the half hour after the lock (S75) answer his own objection (S74). Smith does not remark on it, and no source we read does. A sealed bottle has no lungs to carry gas away, so it is not a proof about a man.
