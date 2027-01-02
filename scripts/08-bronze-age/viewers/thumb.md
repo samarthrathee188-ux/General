@@ -1,3 +1,7 @@
+Script: b8ef0be277e8
+
+Left at: minute 3, line 49 - "That is what this film is about. And we are not going to give you one villain, because the evidence does not allow it." (with line 50, "Over the next half hour")
+
 ## Log
 
 | minute | what I am waiting for | what I feel | still here, drifting or gone | the line that did it |
@@ -28,3 +32,25 @@
 | 24 | the battle, then I don't know what | battle is fun for a moment, "Our plans will succeed!". But the city from the title is gone from the screen. Then men sitting down who won't get up, that is a hook | drifting | 409 "like a strong wall." / 424 "men are sitting down behind a temple, and they won't get up." |
 | 25 | whether they get paid; how this answers the title | the first strike, told well, "We are hungry". It is a good little story but it is a different video. I have no idea why I am in Egypt except that the hunger is everywhere. The city and its bronze have gone quiet | drifting | 426 "We are hungry" (up) / 439 |
 | 26 | the wine cup, maybe; anything about Ugarit | half a ration, copper price times four, year of the hyenas, wax people to kill the king. Each one is nice on its own, but it is one thing after another and the question from the title is not being answered. I can see it: Egypt lived but broken, as announced | gone | 450 "Now go back to the king who won the battle." |
+| 27 | the end; the cup | the slit throat and the eye charm, that I look at. Then tomb robbers and "the living put their metal in the ground... taking it off the dead", a neat line but it feels like tying Egypt back on by a string | drifting | 458 "his throat had been cut." (up) / 472 "The temples, meanwhile" |
+| 28 | the summary to finish; still the cup | recap. "Egypt only had time for Egypt" is decent, and "Surviving is not winning" sounds like a poster. "Our three suspects are all still standing there." Then the recap of everything I just heard | gone | 482 "Surviving is not winning." |
+| 29 | the wine cup, which I remember only because nothing else is left | "none of the three suspects was enough by itself." Exactly what I said at minute 3. Then "that's our reading", "no final solution". Then more places that survived | gone | 493 "None of the three suspects was enough by itself." |
+| 30 | the cup, then the end | iron knives, then the cup is a grave in Italy with a verse, and I never hear what the verse says or what it has to do with anything. "But not here." pulls me a little | drifting | 515-516 "it isn't counting anything. It's a verse." (unpaid) / 522 "But not here." |
+| 31 | the title's answer, at last | "meant for Carchemish... hold the town until he comes... nobody came." That gets me, it pays off minute one. Then "So why did nobody come back for the bronze?" and three answers. Half an hour late, but I want them | still here (won back) | 528 "Hold the town until he comes." / 531 "nobody came." |
+| 32 | the third answer to land | dead or taken, left early, no reason to come back. The third is "nobody can prove it". But would you leave all that under the floor? That's my question too, and it isn't answered by the letters. The table and chairs come round again | drifting | 545 "leave all that under the floor?" (up) / 547 "nobody can prove it." |
+| 33 | the floor opening again | "you can't make other kings write to you" is good. "We can't tell you which." Then a plough, a trowel, the stone comes up. "It was still there." I feel that one, even though I knew they dug it up | still here | 561 "you can't make other kings write to you." / 572 "It was still there." |
+| 34 | nothing | questions to me, then letters published in French, a hundred more in storerooms. Winding down. I'm asleep or flicking | gone | 579 "Which of the three could your town not do without?" |
+
+## After
+
+**What it was about:** why a port city on the Syrian coast was burned and nobody came back for the bronze hidden under its floors, and the answer is that it was a bit of everything, nobody can say for sure, and there was nobody left around to make coming back worth it.
+
+**What I would tell a friend tomorrow:** "There's this ancient city where people buried their bronze under the floor and never dug it up. The king wrote begging for soldiers because seven enemy ships had shown up. Seven. His own army and navy were all somewhere else. Then it goes on for ages about the whole Bronze Age, and somebody checked all the cities that supposedly burned and most of them hadn't, and then there's Egypt and the first strike."
+
+**What I lost or got wrong:** I could not have told you what the cup in Italy has to do with anything, or what the verse said. In the ships part I got tangled between the king's seven, the Cyprus official's "your own people" and the twenty more. I'm not sure whether there really was a famine at Ugarit or the letters can't be dated, both were said. By the Egypt part I had lost why I was there.
+
+**What I guessed before it was said:** that no single suspect would be the answer (minute 3; it was said at minute 29). That each of the three would get its alibi in turn. That "who were they" meant the Sea Peoples. That the bronze was found by modern diggers still in place.
+
+**The moment I will remember:** "And then he says how many there are. Seven."
+
+**Did it win me back after I left:** yes, in pieces: the house with the dead under the floor (minute 6), the tin ship (minute 7), the seven ships (minutes 17 and 18), Carchemish never arriving (minute 31), the stone lifting (minute 33). It never held me from one of those to the next; minutes 26 and 28 to 29 lost me completely.

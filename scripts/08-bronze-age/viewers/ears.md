@@ -1,3 +1,7 @@
+Script: b8ef0be277e8
+Left at: never
+Nearest to leaving: minute 9, the line "A king of Babylon says he melted down a load of Egypt's gold"; also drifting at minutes 2, 4, 8, 14 and 26. I was won back each time (10, 12, 15, 19).
+
 ## Log
 
 | minute | what I am waiting for | what I feel | here / drifting / gone | the line that did it |
@@ -19,3 +23,43 @@
 | 15 | What the cave says | Empty halls burned, then six seconds of nothing, I look at the phone. "It used to be told as the storming of a living capital", I cannot unpack that. Then the mud, the olive trees disappearing: perfect, I see it. A second witness in a cave, I want it. | drifting, then here | "As you come up to our story, about twelve fifty BC, the olive trees thin out." |
 | 16 | If not the rain, what caused the hunger | "It was wetter." Short, and I laughed. Mud says dry, stone says wet, clear. Two men, Knapp and something, the names are gone but "two archaeologists" is enough. "Was human" I get. The rain has only half an alibi, I think. The two suspects are out, so it is the people. I can see that coming. | here | "it was wetter." |
 | 17 | Who the raiders are | "Afraid of something quicker than hunger", yes, I wait for this. Then the subscribe ask, I roll my eyes. Then the harbour, no ships, the king's letter: now the start of the film returns and I am awake. "My father": the king of Cyprus is his father? "Driest corner of it" takes me two tries. | here | "My father, now the ships of the enemy have come." |
+| 18 | Who the seven ships are | "Seven." That is the best word in the film. Then seven seconds quiet, I check the phone did not stop. "Somebody else's country" is good. Then Cyprus official: "people from your own country, in your own ships", then "twenty more of them". Ugarit people attacking Ugarit? These ships or other ships? I am lost here, but "seven" holds me in the room. | here, then lost (drifting) | "Except that there are twenty more of them now, and they've put to sea." |
+| 19 | Are these the seven ships | Won back. Big painted temple, soldiers carved, then ox carts, women, children. Simple words, strong. I wipe my hands and think about it. Sherden, a new name, but "on the pharaoh's side" is easy. Sea Peoples is clear. | here | "Then you see the wagons." |
+| 20 | What is left after the checking | The pharaoh's wall may be boasting. Carchemish I drop, I get "it was still standing". Then a man goes through one hundred fifty-three burned places and takes ninety-four off. Numbers I can follow, and it is a surprise. Did the world burn or not? | here | "Ninety-four of them, gone from the list." |
+| 21 | So who did it, if all three have an alibi | Third one also gets off, "merely a symptom", a hard word. Then "Is the raid a story as well? No." Clear and good. Arrowheads, ash over your head (you told me two metres before). So raiders did burn Ugarit but did not end the world. I think I have it. I am not fully sure. | here | "No." |
+| 22 | Why nobody came back to Ugarit when the neighbours did | Very good. They walked on top of the bronze and never found it. "If this is what they were afraid of, they were right." Then the neighbours got people again, and Ugarit not. Now that is the question from the start and I want it. "Abandoned, and looted, and burned" I follow. | here | "And whoever looted this city walked over the bronze, and never found it." |
+| 23 | Why nobody helped Ugarit | Writing stops, no one comes back, then eight seconds of quiet, I think the episode finished. "He's going to win his battle": who is he? Then I hear Nile and Egypt, so the pharaoh. The question "somebody should have helped" is good. | here, a bit shaken by the silence | "So somebody should have helped to put it back." |
+| 24 | Why this strong king does not help | Boats, arrows, "Our plans will succeed!", easy to follow even without seeing. Feet and walls measured, I skip the numbers. Then men sit behind a temple and will not get up. I want to know why. I also notice it is long and I am nearly finished cooking. | here | "men are sitting down behind a temple, and they won't get up." |
+| 25 | What the strike shows about Egypt | A small story with real men, no grain, they sit, then they walk into a temple and get their food. I follow all of it and I like it. "Eighteen days have elapsed", "Verily", old words, I guess. "Evil is done": by whom, what evil? Ramesses the Second now, I thought we had the Third. | here | "We are hungry: eighteen days have elapsed in the month." |
+| 26 | To come back to Ugarit and its empty ground | Copper for wheat, one then four, clear. "Year of the hyenas", nice. Then wax people? They have writing and get past guards? I do not understand it at all. A queen, son, butler, captain, wives. Did they kill the king or not? This is Egypt gossip now and my city is gone. | drifting | "Inside his palace, somebody's making people out of wax." |
+| 27 | How long Egypt goes on | Throat cut under the linen: I stop chopping. A charm in the shape of an eye, so sad. Then robbers take gold and burn the king. "At Ugarit they put metal in the ground; in Egypt they took it off the dead", that ties it for me. Then temples and farmland, my attention slides again. | here, then drifting | "Under the linen, his throat had been cut." |
+| 28 | The answer | It winds down. Babylon's neighbour married a princess and said the throne is his: whose, whose? I let it go. "Surviving is not winning", yes. Then the recap of the three suspects helps me a lot, I can hold it again. But I want the answer, not a repeat. | here, after a skim | "And our three suspects are all still standing there." |
+| 29 | The end | The answer: before, another kingdom could send grain, this time the helpers were in trouble too. Simple, I get it, I would have been happy to stop there. Then Tyre, Carchemish, Assyria, more places. Carchemish again, I only remember it was on the wall list. | drifting after the answer | "And there's Carchemish, inland, with a branch of the Hittite royal house still on its throne." |
+| 30 | The wine cup verse | Iron from the sky, I like that. Then the cup, Greek letters again, "It's a verse." What verse? I wait, and you do not tell me. Young scribes doodling is sweet. "But not here." lands. | here, cheated a bit on the cup | "It's a verse." |
+| 31 | Three answers for the bronze | "One of those lamps had made this city a promise": lamps? I never saw lamps. Then "meant for Carchemish" and "the king is on his way... nobody came". That hurts, very good. Then back to the bronze, three answers, numbered. I follow. | here | "But if it was at the end, nobody came." |
+| 32 | The third answer | "They had no reason to come back." That is a good answer and I can say it in my own words: the city lived from other people wanting things, and they stopped. Table and five chairs return, I remember them, I smile. The messengers line I remember now, but still not who said it. | here | "Everybody wanted something from somebody else, and that, we think, was how Ugarit lived." |
+| 33 | The floor being opened | Farmer, plough, tomb, 1929, then quiet, then "It was still there." That got me. I stood with the spoon. "All three leave the floor shut" I get on the second thought. | here | "It was still there." |
+| 34 | Nothing, it is ending | "Which of the three could your town not do without?" Which three, answers or suspects? "Metal, rain, neighbours", so suspects. The letters in French, storerooms, a soft goodbye. | here, mildly | "And what would you put under the floor?" |
+
+## After
+
+**About:** A rich port city, Ugarit, was burned about three thousand years ago, its people hid bronze under the floors and did not come back, and the film thinks no single thing killed that world, but when Ugarit fell the kings who used to help it were gone or busy, so there was nothing to return to.
+
+**What I would tell a friend:** "There was this city where they hid their swords under the floor and never came back for them, and they found them in 1929, still there. The king wrote asking for help and the letter was never sent. Only seven enemy ships did damage. They check tin, drought and raiders, and none of them is the whole reason. There is also Egypt, where the workers went on strike for food and somebody cut the king's throat."
+
+**What I lost or got wrong:**
+- All the places in the list at minute 2 and 4; I could not say which were the two great powers.
+- Which side was right about where the tin came from, and why I needed to know.
+- Minute 9: who was banning whom, and when.
+- "And then messengers will cease to pass between us": I never knew who said it.
+- Who "we lose" at Hattusa.
+- Minute 18: I thought for a moment the raiders were Ugarit's own people in Ugarit's own ships. I still do not know if the official's twenty ships are the same enemy as the seven.
+- The wax people. I did not understand them.
+- Who married whose princess in Babylon.
+- The verse on the Italian cup: I never heard what it says.
+- "Lamps" that made promises: I did not know a lamp meant a city.
+- I am not sure if the Carchemish letter and the never-sent letter are about the same day.
+
+**What I guessed before it was said:** That bronze was hidden because tin was precious and people were afraid. That each suspect would get off, after the first two did. That the answer would be "all of them together". That the bronze would still be there.
+
+**The moment I will remember:** "Seven." And then, at the end, "It was still there."
