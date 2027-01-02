@@ -95,6 +95,7 @@ Archive.org full text opens at `https://archive.org/stream/<name>/<name>_djvu.tx
 |---|---|---|
 | D1 | about p.59-60 | The same sentence again: he is "still of the opinion that he [Bert] is in error" |
 | D2 | about p.75 | The iron tube is still "My plan would be as follows". No use of it is reported |
+| D3 | about p.76, scan text, read by the fact-checker | The 1886 book still says of the lungs that the subject is "involved in obscurity" |
 
 ## R. The engineer: Washington A. Roebling, *Pneumatic Tower Foundations of the East River Suspension Bridge*, 1872
 
@@ -169,6 +170,7 @@ Archive.org full text opens at `https://archive.org/stream/<name>/<name>_djvu.tx
 | N6 | The Sun, 19 June 1872, p.1 | William Donnelly of Front street, Brooklyn, employed in the New York caisson, was found paralysed the day before and taken to the hospital |
 | N7 | New Orleans Republican, 7 May 1872, p.1, sn83016555 | News from New York: the men in the East River bridge caisson "have struck for three dollars for four hours' labor. They now get two dollars and forty-three cents for four and a half hours' labor" |
 | N8 | National Opinion, Bradford, Vermont, 3 May 1872, p.4, sn84022552; the same words in the Centre Reporter, Pennsylvania, 17 May, p.4 | Myers's death went round the country in three sentences: two and a half hours' work, taken ill on coming out, "soon died from asphyxia" |
+| N9 | The Sun, 23 April 1872, p.1, scan text, read by the fact-checker | The landlord has Myers back "about three hours" after he left for work. The paper gives no hour in the yard: that comes from the doctor alone (S65) |
 
 ## O. *Opening Ceremonies of the New York and Brooklyn Bridge, May 24, 1883*
 
@@ -193,6 +195,7 @@ Archive.org full text opens at `https://archive.org/stream/<name>/<name>_djvu.tx
 | P2 | p.450 | Bert calls it "this characteristic saying of the workmen: 'Pay only when leaving.'" |
 | P3 | p.367 | Pol and Watelle already thought it "justified" to hope that a sure and prompt relief "would be to recompress immediately, then decompress very carefully" |
 | P4 | p.365 | One kind of case they list: muscular pains lasting from one shift to the next; "recompression relieved them immediately" |
+| P5 | Bert's own list of his papers, scan text, read by the fact-checker | The first on sudden decompression is of 19 August 1872, after the caisson was full of concrete (C3). It makes the inference in S81 firmer |
 
 ## H. Leonard Hill, *Caisson Sickness*, 1912
 
@@ -281,10 +284,15 @@ Nothing above was changed. **Smith 1873, same book as the S rows: the page pictu
 | S80 | p.15 | "A large room in the yard was fitted up with bunks and benches, which afforded the men an opportunity of resting while the changes were going on in the system which were required to bring it into its normal condition after coming up." He does not say which changes. Examination was meant to exclude heart or lung disease; all new men then needed a permit signed by him |
 | S81 | p.34 | The bottle was filled in the caisson itself ("The pressure in the caisson being about 35 lbs."), by Smith, who went down for it. He prints no date. **Our inference:** the New York caisson was full of concrete by July 1872 (S25, C3) and the papers by Bert that he cites are of August 1872 and later (S38), so the bottle was filled before he can have read those papers. In his book he introduces it as done "In order further to test this question" |
 | S82 | p.35 (page picture seen) | He had thought of temperature: inside and outside were "almost exactly alike", so it could not explain the oil. Then he argues from "the small amount of air which my experiment shows to be disengaged from the blood, and with the process extended over eight or ten minutes at least". **His own figures on page 34 (S75) have it going on for half an hour after the lock**; that the two do not fit is our reading, he does not remark on it |
+| S83 | p.33 (page picture seen) | Smith knew the gas explanation before Bert's papers came: François had suggested it, "The same idea has since been advanced by Prof. Rameaux, of Strasburg", and "M. Bert re-asserts the theory of François and Prof. Rameaux" |
+| S84 | p.34 (page picture seen) | The bottle held six ounces and got four ounces of blood; the space above was filled with olive oil. The dog had been killed below for the test |
+| S85 | p.34 (page picture seen) | A third reason against Bert, with a paragraph to itself: men get used to compressed air, and "If the action be that of purely physical causes, habit could make no difference" |
+| S86 | p.38, scan text, read by the fact-checker | The lift was arranged "during the early part of May", so Myers, in April, climbed the stairs |
 | H10 | p.246, scan text | "The onset of illness is often delayed even for an hour or more, for it depends on the accumulation of bubbles and stoppage of the circulation in some vital part" |
 | H11 | p.247, scan text | "We have failed to cure pigs, dangerously affected, by recompression when the interval has been more than a very few minutes" |
 | H12 | about p.110, scan text | "Bert recognized that the bubbles do not appear immediately on decompression, but take time to form" |
 | H13 | p.111-112, scan text | How Hill saw it (H6): "a chamber with glass windows, in which we placed a frog so that the web of its feet might be illuminated with an arc light and projected microscopically on to a screen". After a long exposure and a sudden release of the pressure he had "the keen pleasure of seeing the bubbles appear in the capillaries, grow in size and stop the circulation, to shrink and disappear again on putting up the pressure". He gives no time for how long they took to grow |
 | H14 | p.110 (page picture seen) | Why Smith's refusal was a fair one, in the words of the man who proved the bubbles: small animals are not seriously affected from the lower pressures, so Bert used 5 to 10 atmospheres, and "This gave A. H. Smith and others grounds for refusing to apply the gas embolism theory to men who are affected after exposure to +1 or 2 atmospheres" |
+| H15 | p.243, footnote, scan text, read by the fact-checker | Late treatment sometimes worked: severe cases cured several days on. So H11 is true of the pigs and not a law |
 
 **Our own reading, and it must be called that:** that the three minims which came in the half hour after the lock (S75) answer his own objection (S74). Smith does not remark on it, and no source we read does. A sealed bottle has no lungs to carry gas away, so it is not a proof about a man.
