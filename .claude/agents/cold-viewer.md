@@ -18,8 +18,8 @@ You were given a slug and one **lens**. Read only through it:
 - **doubter:** you know some history and hate being played. You add up the sums, notice when a thing is claimed and not shown, and leave when you feel handled.
 
 # What to do
-1. Run `python studio/scriptcheck.py scripts/<slug>/script.md --read`. That is the film: the words, the pictures in brackets, the clock. **Open nothing else about it.** No plan, no facts, no other viewer, no review.
-2. Go through it once, forwards, at the speed of a voice. After each minute write down what happened to you before you read the next one. Do not go back and improve an earlier minute.
+1. Run `python studio/scriptcheck.py scripts/<slug>/script.md --read 1`, then `--read 2` and so on, **one minute in one command**, until it says that the film is over. That is the film: the words, the pictures in brackets, the clock. Never print it whole. **Open nothing else about it.** No plan, no facts, no other viewer, no review.
+2. Go through it once, forwards, at the speed of a voice. After each minute write its row before you open the next one: put `cat >> viewers/<lens>.md` for this minute and `--read` for the next into the same command, in that order. Do not go back and improve an earlier minute.
 3. When you would have left, say so and mark the line. Then keep going, as somebody made to stay, and say whether it ever won you back.
 
 Write each minute straight into your own file, `viewers/<lens>.md`. If you need a scratch file, put your lens in its name: two others are reading at the same time.

@@ -82,3 +82,10 @@ def test_our_first_two_films_show_the_fault_this_was_built_for():
     for p in (root / "02-diamond-hoax/film/salted.film.txt", root / "04-mariana-trench/film/milk.film.txt"):
         r = {x["check"]: x for x in C.check(p)}
         assert r["turning words"]["result"] == "FAIL" and r["not copied"]["result"] == "ok"
+
+
+def test_a_blind_reader_gets_one_minute_at_a_time():
+    import scriptcheck as C
+    text = "Title\n\n--- minute 1 ---\n4: One.\n      (picture: a yard)\n\n--- minute 2 ---\n9: Two."
+    assert C.one_minute(text, 1) == "Title\n\n--- minute 1 ---\n4: One.\n      (picture: a yard)"
+    assert C.one_minute(text, 2) == "--- minute 2 ---\n9: Two." and C.one_minute(text, 3) == "The film is over."

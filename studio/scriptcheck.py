@@ -248,6 +248,14 @@ def check(path: Path) -> list[dict]:
     return out
 
 
+def one_minute(text: str, n: int) -> str:
+    """One minute of the reading copy, so that a blind reader cannot see what comes next."""
+    title, *parts = re.split(r"\n\n(?=--- minute )", text); got = [p for p in parts if p.startswith(f"--- minute {n} ---")]
+    if not got:
+        return "The film is over."
+    return (title + "\n\n" if n == 1 else "") + got[0].strip()
+
+
 def reading_copy(path: Path) -> str:
     """What a viewer gets: the words, the pictures and the clock. No turn marks, no question names, no ids: those would tell
     a blind reader what to feel."""
@@ -268,14 +276,14 @@ def reading_copy(path: Path) -> str:
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("script", nargs="?"); ap.add_argument("--json", action="store_true"); ap.add_argument("--bands", action="store_true"); ap.add_argument("--read", action="store_true", help="print the film as a viewer meets it, for a blind reader"); a = ap.parse_args(argv)
+    ap.add_argument("script", nargs="?"); ap.add_argument("--json", action="store_true"); ap.add_argument("--bands", action="store_true"); ap.add_argument("--read", nargs="?", const=0, type=int, metavar="MINUTE", help="print the film as a viewer meets it, for a blind reader; with a number, that minute only"); a = ap.parse_args(argv)
     if a.bands:
         print(json.dumps(bands(), indent=1)); return 0
     try:
         if not a.script or not Path(a.script).is_file():
             raise CheckError(f"script not found: {a.script}")
-        if a.read:
-            print(reading_copy(Path(a.script))); return 0
+        if a.read is not None:
+            print(one_minute(reading_copy(Path(a.script)), a.read) if a.read else reading_copy(Path(a.script))); return 0
         r = check(Path(a.script))
     except (CheckError, S.StatsError) as e:
         print(f"scriptcheck: {e}", file=sys.stderr); return 2
