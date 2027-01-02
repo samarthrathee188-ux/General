@@ -2,6 +2,8 @@
 
 About **5,700 words, 34 minutes** at 168 words a minute (36 at the narrator's slowest, 160). Every id is a row in `sources.md`. Substance only: the wording is the writer's, except in the owner's opening, where the text is his and the table of repairs at the end names the changed words.
 
+Length set by the owner: 30 to 36 minutes (2 January 2027; 5,700 words, asked for with the opening)
+
 | part | words | time |
 |---|---|---|
 | The owner's opening, repaired | 900 | 0:00 to 5:20 |

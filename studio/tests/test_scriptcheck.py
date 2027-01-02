@@ -89,3 +89,10 @@ def test_a_blind_reader_gets_one_minute_at_a_time():
     text = "Title\n\n--- minute 1 ---\n4: One.\n      (picture: a yard)\n\n--- minute 2 ---\n9: Two."
     assert C.one_minute(text, 1) == "Title\n\n--- minute 1 ---\n4: One.\n      (picture: a yard)"
     assert C.one_minute(text, 2) == "--- minute 2 ---\n9: Two." and C.one_minute(text, 3) == "The film is over."
+
+
+def test_the_length_is_twenty_minutes_at_most_unless_the_owner_asked_for_more(tmp_path):
+    p = tmp_path / "script.md"
+    assert C.wanted_length(p)[:2] == (8, 20)
+    (tmp_path / "plan.md").write_text("# Plan\n\nLength set by the owner: 30 to 36 minutes (2 January 2027)\n", encoding="utf-8")
+    assert C.wanted_length(p)[:2] == (30, 36)

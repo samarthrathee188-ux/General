@@ -182,6 +182,13 @@ def add_voice(add, L: list[dict], seconds: float, at) -> None:
     add("voice", not (flat or crowded or over), f"{toned:.0%} of lines change tone, {stress:.0%} stress a word, {heavy} heavy", flat + crowded + over)
 
 
+def wanted_length(path: Path) -> tuple[float, float, str]:
+    """8 to 20 minutes, unless plan.md beside the script says in one line what the owner asked for: 'Length set by the owner: 30 to 36 minutes'."""
+    p = path.parent / "plan.md"
+    m = re.search(r"^Length set by the owner: (\d+) to (\d+) minutes", p.read_text(encoding="utf-8"), re.M) if p.is_file() else None
+    return (float(m[1]), float(m[2]), f"the owner asked for {m[1]} to {m[2]}") if m else (8.0, 20.0, "12 to 17 is the aim")
+
+
 def check(path: Path) -> list[dict]:
     raw = path.read_text(encoding="utf-8"); f = parse(raw); L = f["lines"]; text = " ".join(l["text"] for l in L); W = len(text.split()); k = W / 1000
     out, film = [], path.name.endswith(".film.txt")
@@ -190,7 +197,8 @@ def check(path: Path) -> list[dict]:
     at = lambda s: f"{int(s) // 60}:{int(s) % 60:02d}"
     b = bands(); tw = len(TURN.findall(text)) / k; lw = len(LIST.findall(text)) / k
 
-    add("length", 8 <= f["seconds"] / 60 <= 20 or W < 700, f"{W} words, about {f['seconds'] / 60:.1f} min (12 to 17 is the aim; excerpts under 700 words are let through)")
+    lo, hi, why = wanted_length(path)
+    add("length", lo <= f["seconds"] / 60 <= hi or W < 700, f"{W} words, about {f['seconds'] / 60:.1f} min ({why}; excerpts under 700 words are let through)")
     add("turning words", tw >= b["turning"]["low"], f"{tw:.1f} per 1,000; hits {b['turning']['low']} to {b['turning']['high']}, median {b['turning']['median']}. If low, the STORY does not turn: change what happens next, do not sprinkle 'but'")
     add("listing words", lw <= b["listing"]["high"], f"{lw:.1f} per 1,000; hits at most {b['listing']['high']}, median {b['listing']['median']}", [f"{l['no']}: {l['text']}" for l in L if LIST.search(l["text"])] if lw > b["listing"]["high"] else [])
 
