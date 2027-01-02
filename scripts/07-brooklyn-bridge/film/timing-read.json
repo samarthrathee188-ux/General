@@ -1,0 +1,4354 @@
+{
+"dur": 809.608,
+"beats": [
+{
+"set": "scene1",
+"chapter": "About an hour",
+"lines": [
+{
+"gap": 0.4,
+"text": "John Myers has finished his first morning shift under what will be the Brooklyn Bridge.",
+"said": "John Myers has finished his first morning shift under what will be the Brooklyn Bridge.",
+"src_ids": [
+"S64",
+"S65",
+"S13"
+],
+"t0": 0.0,
+"a": 0.22,
+"b": 5.075541666666666,
+"caps": [
+[
+0.22,
+2.129,
+"John Myers has finished his first"
+],
+[
+2.129,
+3.429,
+"morning shift under what"
+],
+[
+3.429,
+5.316,
+"will be the Brooklyn Bridge."
+]
+],
+"t1": 5.4755416666666665
+},
+{
+"gap": 0.7,
+"text": "He feels fine.",
+"said": "He feels *fine*.",
+"src_ids": [
+"S65"
+],
+"t0": 5.4755416666666665,
+"a": 5.4755416666666665,
+"b": 6.673416666666666,
+"caps": [
+[
+5.476,
+6.923,
+"He feels fine."
+]
+],
+"t1": 7.3734166666666665
+},
+{
+"gap": 1.1,
+"text": "He has about an hour to live.",
+"said": "He has about an hour to live.",
+"src_ids": [
+"S65",
+"S66"
+],
+"t0": 7.3734166666666665,
+"a": 7.3734166666666665,
+"b": 8.996166666666667,
+"caps": [
+[
+7.373,
+9.246,
+"He has about an hour to live."
+]
+],
+"t1": 10.096166666666667
+},
+{
+"gap": 0.4,
+"text": "He's about forty, and stout, and he's just climbed a winding stair, out of the dark, and into the yard.",
+"said": "He's about forty, and stout, and he's just climbed a winding stair, out of the dark, and into the yard.",
+"src_ids": [
+"S64",
+"S13"
+],
+"t0": 10.096166666666667,
+"a": 10.096166666666667,
+"b": 15.816291666666668,
+"caps": [
+[
+10.096,
+11.84,
+"He's about forty, and stout,"
+],
+[
+11.84,
+13.965,
+"and he's just climbed a winding stair,"
+],
+[
+13.965,
+16.056,
+"out of the dark, and into the yard."
+]
+],
+"t1": 16.216291666666667
+},
+{
+"gap": 0.4,
+"text": "Somebody gives him a cup of coffee, the way they do with every man who comes up.",
+"said": "Somebody gives him a cup of coffee, the way they do with every man who comes up.",
+"src_ids": [
+"S19"
+],
+"t0": 16.216291666666667,
+"a": 16.216291666666667,
+"b": 20.476958333333332,
+"caps": [
+[
+16.216,
+18.131,
+"Somebody gives him a cup of coffee,"
+],
+[
+18.131,
+20.717,
+"the way they do with every man who comes up."
+]
+],
+"t1": 20.87695833333333
+},
+{
+"text": "",
+"hold": 2.5,
+"cam": "hold",
+"t0": 20.87695833333333,
+"a": 20.87695833333333,
+"b": 23.37695833333333,
+"t1": 23.37695833333333
+},
+{
+"gap": 0.4,
+"text": "He's been down there for two and a half hours, and it hasn't bothered him at all.",
+"said": "He's been down there for two and a half hours, and it hasn't bothered him at all.",
+"src_ids": [
+"S65"
+],
+"t0": 23.37695833333333,
+"a": 23.37695833333333,
+"b": 27.30645833333333,
+"caps": [
+[
+23.377,
+25.257,
+"He's been down there for two and a half"
+],
+[
+25.257,
+27.546,
+"hours, and it hasn't bothered him at all."
+]
+],
+"t1": 27.70645833333333
+},
+{
+"gap": 0.4,
+"text": "The bridge doctor's notes have Myers hanging about the yard for nearly an hour.",
+"said": "The bridge doctor's notes have Myers hanging about the yard for nearly an hour.",
+"src_ids": [
+"S65"
+],
+"t0": 27.70645833333333,
+"a": 27.70645833333333,
+"b": 32.076375,
+"caps": [
+[
+27.706,
+29.824,
+"The bridge doctor's notes have Myers"
+],
+[
+29.824,
+32.316,
+"hanging about the yard for nearly an hour."
+]
+],
+"t1": 32.476375
+},
+{
+"gap": 0.8,
+"text": "Then he says that he doesn't feel well.",
+"said": "Then he says that he doesn't feel *well*.",
+"src_ids": [
+"S65",
+"S66"
+],
+"t0": 32.476375,
+"a": 32.476375,
+"b": 34.5355,
+"caps": [
+[
+32.476,
+34.785,
+"Then he says that he doesn't feel well."
+]
+],
+"t1": 35.335499999999996
+},
+{
+"tone": "close",
+"gap": 0.4,
+"text": "He starts for his boarding house, just across the way, and he's nearly at the top of the stairs when he sinks down.",
+"said": "He starts for his boarding house, just across the way, and he's nearly at the top of the stairs when he sinks down.",
+"src_ids": [
+"S66"
+],
+"t0": 35.335499999999996,
+"a": 35.335499999999996,
+"b": 41.53458333333333,
+"caps": [
+[
+35.335,
+36.911,
+"He starts for his boarding house,"
+],
+[
+36.911,
+38.878,
+"just across the way, and he's nearly"
+],
+[
+38.878,
+41.775,
+"at the top of the stairs when he sinks down."
+]
+],
+"t1": 41.93458333333333
+},
+{
+"tone": "close",
+"gap": 1.1,
+"text": "He \"was dead before he could be laid upon his bed.\"",
+"said": "He \"was dead before he could be laid upon his bed.\"",
+"src_ids": [
+"S66"
+],
+"t0": 41.93458333333333,
+"a": 41.93458333333333,
+"b": 45.247375,
+"caps": [
+[
+41.935,
+43.54,
+"He \"was dead before he could"
+],
+[
+43.54,
+45.497,
+"be laid upon his bed.\""
+]
+],
+"t1": 46.347375
+},
+{
+"tone": "close",
+"gap": 0.9,
+"text": "So what was going on inside him, while he stood there with his coffee?",
+"said": "So what was going on *inside* him, while he stood there with his coffee?",
+"src_ids": [
+"S65",
+"S19"
+],
+"t0": 46.347375,
+"a": 46.347375,
+"b": 50.39725,
+"caps": [
+[
+46.347,
+48.417,
+"So what was going on inside him,"
+],
+[
+48.417,
+50.647,
+"while he stood there with his coffee?"
+]
+],
+"t1": 51.29725
+},
+{
+"gap": 0.4,
+"text": "If you walk away from something dangerous, and you feel fine, you'd say that you've got away with it.",
+"said": "If you walk away from something dangerous, and you feel fine, you'd say that you've got *away* with it.",
+"src_ids": [],
+"t0": 51.29725,
+"a": 51.29725,
+"b": 56.67904166666666,
+"caps": [
+[
+51.297,
+53.553,
+"If you walk away from something dangerous,"
+],
+[
+53.553,
+54.537,
+"and you feel fine,"
+],
+[
+54.537,
+56.919,
+"you'd say that you've got away with it."
+]
+],
+"t1": 57.07904166666666
+},
+{
+"gap": 0.4,
+"text": "Divers have a name for this now, and you may know it. But the name won't tell you about that hour.",
+"said": "Divers have a name for this now, and you may know it. But the name won't tell you about that hour.",
+"src_ids": [],
+"t0": 57.07904166666666,
+"a": 57.07904166666666,
+"b": 62.433208333333326,
+"caps": [
+[
+57.079,
+58.975,
+"Divers have a name for this now,"
+],
+[
+58.975,
+60.1,
+"and you may know it."
+],
+[
+60.1,
+62.673,
+"But the name won't tell you about that hour."
+]
+],
+"t1": 62.833208333333324
+}
+],
+"t0": 0.0,
+"t1": 62.833208333333324
+},
+{
+"set": "scene2",
+"chapter": "The first guess",
+"lines": [
+{
+"gap": 0.5,
+"text": "Your first guess might be his heart. He's about forty, he's heavy, and he's just done a shift.",
+"said": "Your first guess might be his heart. He's about forty, he's heavy, and he's just done a shift.",
+"src_ids": [
+"S64",
+"S65"
+],
+"t0": 62.833208333333324,
+"a": 63.05320833333332,
+"b": 67.87474999999999,
+"caps": [
+[
+63.053,
+64.979,
+"Your first guess might be his heart."
+],
+[
+64.979,
+66.54,
+"He's about forty, he's heavy,"
+],
+[
+66.54,
+68.125,
+"and he's just done a shift."
+]
+],
+"t1": 68.37474999999999
+},
+{
+"gap": 0.4,
+"text": "So somebody checks. At the morgue, they look at his heart, and it's \"perfectly normal.\" His brain is, too. Nobody opens his spine.",
+"said": "So somebody checks. At the morgue, they look at his heart, and it's \"perfectly normal.\" His brain is, too. Nobody opens his spine.",
+"src_ids": [
+"S72"
+],
+"t0": 68.37474999999999,
+"a": 68.37474999999999,
+"b": 76.27020833333333,
+"caps": [
+[
+68.375,
+69.905,
+"So somebody checks."
+],
+[
+69.905,
+71.555,
+"At the morgue, they look at his heart,"
+],
+[
+71.555,
+72.717,
+"and it's \"perfectly"
+],
+[
+72.717,
+74.82,
+"normal.\" His brain is, too."
+],
+[
+74.82,
+76.51,
+"Nobody opens his spine."
+]
+],
+"t1": 76.67020833333333
+},
+{
+"gap": 0.5,
+"text": "The only thing they find wrong is his lungs, and they're choked with blood.",
+"said": "The only thing they find wrong is his lungs, and they're choked with *blood*.",
+"src_ids": [
+"S72"
+],
+"t0": 76.67020833333333,
+"a": 76.67020833333333,
+"b": 80.878625,
+"caps": [
+[
+76.67,
+79.159,
+"The only thing they find wrong is his lungs,"
+],
+[
+79.159,
+81.129,
+"and they're choked with blood."
+]
+],
+"t1": 81.378625
+},
+{
+"gap": 0.7,
+"text": "So it isn't his heart. Is it the place where he's just been?",
+"said": "So it isn't his heart. Is it the place where he's just *been*?",
+"src_ids": [],
+"t0": 81.378625,
+"a": 81.378625,
+"b": 84.57029166666666,
+"caps": [
+[
+81.379,
+82.687,
+"So it isn't his heart."
+],
+[
+82.687,
+84.82,
+"Is it the place where he's just been?"
+]
+],
+"t1": 85.27029166666667
+},
+{
+"gap": 0.5,
+"text": "The man to ask is the doctor at the bridge, and about those lungs, he writes that the subject is \"involved in obscurity.\"",
+"said": "The man to ask is the doctor at the bridge, and about those lungs, he writes that the subject is \"involved in *obscurity*.\"",
+"src_ids": [
+"S73"
+],
+"t0": 85.27029166666667,
+"a": 85.27029166666667,
+"b": 92.28162499999999,
+"caps": [
+[
+85.27,
+87.708,
+"The man to ask is the doctor at the bridge,"
+],
+[
+87.708,
+89.591,
+"and about those lungs, he writes"
+],
+[
+89.591,
+92.532,
+"that the subject is \"involved in obscurity.\""
+]
+],
+"t1": 92.78162499999999
+},
+{
+"gap": 0.7,
+"text": "That's how a doctor said \"I don't know\" in eighteen seventy-three.",
+"said": "That's how a doctor said \"I don't know\" in eighteen seventy-three.",
+"src_ids": [
+"S73"
+],
+"t0": 92.78162499999999,
+"a": 92.78162499999999,
+"b": 96.41425,
+"caps": [
+[
+92.782,
+94.467,
+"That's how a doctor said \"I don't"
+],
+[
+94.467,
+96.664,
+"know\" in eighteen seventy-three."
+]
+],
+"t1": 97.11425
+},
+{
+"gap": 0.6,
+"text": "And he's a careful man, this doctor. He's had a sheet of rules printed, and put up where nobody can miss it.",
+"said": "And he's a careful man, this doctor. He's had a sheet of rules printed, and put up where nobody can miss it.",
+"src_ids": [
+"S79"
+],
+"t0": 97.11425,
+"a": 97.11425,
+"b": 103.19324999999999,
+"caps": [
+[
+97.114,
+99.461,
+"And he's a careful man, this doctor."
+],
+[
+99.461,
+101.34,
+"He's had a sheet of rules printed,"
+],
+[
+101.34,
+103.443,
+"and put up where nobody can miss it."
+]
+],
+"t1": 103.79324999999999
+},
+{
+"gap": 0.4,
+"text": "The first one says never to go down there on an empty stomach.",
+"said": "The first one says never to go down there on an empty stomach.",
+"src_ids": [
+"S79"
+],
+"t0": 103.79324999999999,
+"a": 103.79324999999999,
+"b": 107.17329166666666,
+"caps": [
+[
+103.793,
+105.353,
+"The first one says never to go"
+],
+[
+105.353,
+107.413,
+"down there on an empty stomach."
+]
+],
+"t1": 107.57329166666666
+},
+{
+"gap": 0.4,
+"text": "We don't know if Myers ever read the sheet.",
+"said": "We don't know if Myers ever read the sheet.",
+"src_ids": [],
+"t0": 107.57329166666666,
+"a": 107.57329166666666,
+"b": 109.86008333333334,
+"caps": [
+[
+107.573,
+110.1,
+"We don't know if Myers ever read the sheet."
+]
+],
+"t1": 110.26008333333334
+},
+{
+"gap": 0.4,
+"text": "There's a room fitted up with bunks, and hot baths, for when the men come out.",
+"said": "There's a room fitted up with bunks, and hot baths, for when the men come out.",
+"src_ids": [
+"S80",
+"S19"
+],
+"t0": 110.26008333333334,
+"a": 110.26008333333334,
+"b": 114.11783333333334,
+"caps": [
+[
+110.26,
+112.056,
+"There's a room fitted up with bunks,"
+],
+[
+112.056,
+114.358,
+"and hot baths, for when the men come out."
+]
+],
+"t1": 114.51783333333334
+}
+],
+"t0": 62.833208333333324,
+"t1": 114.51783333333334
+},
+{
+"set": "scene3",
+"chapter": "The box",
+"lines": [
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "And down there is a wooden box. It's upside down, it's on the bottom of the East River, and it's as big as seven building lots.",
+"said": "And down there is a wooden *box*. It's upside down, it's on the bottom of the East River, and it's as big as seven building lots.",
+"src_ids": [
+"S9",
+"S10"
+],
+"t0": 114.51783333333334,
+"a": 114.73783333333334,
+"b": 121.93441666666668,
+"caps": [
+[
+114.738,
+116.795,
+"And down there is a wooden box."
+],
+[
+116.795,
+117.923,
+"It's upside down,"
+],
+[
+117.923,
+119.832,
+"it's on the bottom of the East River,"
+],
+[
+119.832,
+122.174,
+"and it's as big as seven building lots."
+]
+],
+"t1": 122.33441666666668
+},
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "The men stand inside it and dig, and it sinks, and one day, a tower of the Brooklyn Bridge is going to stand on top of it.",
+"said": "The men stand inside it and dig, and it sinks, and one day, a tower of the Brooklyn Bridge is going to stand on top of it.",
+"src_ids": [
+"S9",
+"S11",
+"S25"
+],
+"t0": 122.33441666666668,
+"a": 122.33441666666668,
+"b": 129.13137500000002,
+"caps": [
+[
+122.334,
+124.455,
+"The men stand inside it and dig,"
+],
+[
+124.455,
+125.846,
+"and it sinks, and one day,"
+],
+[
+125.846,
+127.73,
+"a tower of the Brooklyn Bridge"
+],
+[
+127.73,
+129.371,
+"is going to stand on top of it."
+]
+],
+"t1": 129.53137500000003
+},
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "The only thing keeping the river out is air. They pump it in, and pack it tight, until the water can't push its way under.",
+"said": "The only thing keeping the river out is air. They pump it in, and pack it tight, until the water can't push its way under.",
+"src_ids": [
+"S9",
+"S12"
+],
+"t0": 129.53137500000003,
+"a": 129.53137500000003,
+"b": 136.28645833333337,
+"caps": [
+[
+129.531,
+132.363,
+"The only thing keeping the river out is air."
+],
+[
+132.363,
+134.252,
+"They pump it in, and pack it tight,"
+],
+[
+134.252,
+136.526,
+"until the water can't push its way under."
+]
+],
+"t1": 136.68645833333338
+},
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "So you can't just walk in. First you sit in a little iron room, in the dark, with the door shut, and a man opens a tap.",
+"said": "So you can't just walk in. First you sit in a little iron room, in the dark, with the door shut, and a man opens a *tap*.",
+"src_ids": [
+"R18",
+"R19",
+"R20",
+"S44"
+],
+"t0": 136.68645833333338,
+"a": 136.68645833333338,
+"b": 143.54150000000004,
+"caps": [
+[
+136.686,
+138.137,
+"So you can't just walk in."
+],
+[
+138.137,
+140.251,
+"First you sit in a little iron room,"
+],
+[
+140.251,
+142.075,
+"in the dark, with the door shut,"
+],
+[
+142.075,
+143.782,
+"and a man opens a tap."
+]
+],
+"t1": 143.94150000000005
+},
+{
+"text": "",
+"hold": 1.5,
+"cam": "hold",
+"t0": 143.94150000000005,
+"a": 143.94150000000005,
+"b": 145.44150000000005,
+"t1": 145.44150000000005
+},
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "In comes the air, and it does something to your voice. A big deep bass comes out as a squeak.",
+"said": "In comes the air, and it does something to your voice. A big deep bass comes out as a *squeak*.",
+"src_ids": [
+"S27"
+],
+"t0": 145.44150000000005,
+"a": 145.44150000000005,
+"b": 151.04004166666672,
+"caps": [
+[
+145.442,
+146.615,
+"In comes the air,"
+],
+[
+146.615,
+148.717,
+"and it does something to your voice."
+],
+[
+148.717,
+151.28,
+"A big deep bass comes out as a squeak."
+]
+],
+"t1": 151.44004166666673
+},
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "You can't whistle, either. You can blow as hard as you like.",
+"said": "You can't whistle, either. You can blow as hard as you like.",
+"src_ids": [
+"S28"
+],
+"t0": 151.44004166666673,
+"a": 151.44004166666673,
+"b": 154.44704166666673,
+"caps": [
+[
+151.44,
+152.771,
+"You can't whistle, either."
+],
+[
+152.771,
+154.687,
+"You can blow as hard as you like."
+]
+],
+"t1": 154.84704166666674
+},
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "And the gas lamps jump if somebody hits iron with a hammer. They even jump if somebody talks.",
+"said": "And the gas lamps jump if somebody hits iron with a hammer. They even jump if somebody talks.",
+"src_ids": [
+"R11"
+],
+"t0": 154.84704166666674,
+"a": 154.84704166666674,
+"b": 160.44479166666673,
+"caps": [
+[
+154.847,
+156.313,
+"And the gas lamps jump if"
+],
+[
+156.313,
+158.488,
+"somebody hits iron with a hammer."
+],
+[
+158.488,
+160.685,
+"They even jump if somebody talks."
+]
+],
+"t1": 160.84479166666674
+},
+{
+"gap": 0.6,
+"text": "You'd think it'd be killing them down there. But a lot of them, though not all, say that the work makes them so hungry, they can't get enough to eat.",
+"said": "You'd think it'd be killing them down there. But a lot of them, though not all, say that the work makes them so hungry, they can't get enough to eat.",
+"src_ids": [
+"S29"
+],
+"t0": 160.84479166666674,
+"a": 160.84479166666674,
+"b": 168.01412500000006,
+"caps": [
+[
+160.845,
+163.01,
+"You'd think it'd be killing them down there."
+],
+[
+163.01,
+164.495,
+"But a lot of them, though not all,"
+],
+[
+164.495,
+166.481,
+"say that the work makes them so hungry,"
+],
+[
+166.481,
+168.264,
+"they can't get enough to eat."
+]
+],
+"t1": 168.61412500000006
+},
+{
+"tone": "close",
+"gap": 0.8,
+"text": "In the doctor's book, this illness never starts in the box. It always starts after you've left.",
+"said": "In the doctor's book, this illness never starts in the box. It always starts after you've *left*.",
+"src_ids": [
+"S32"
+],
+"t0": 168.61412500000006,
+"a": 168.61412500000006,
+"b": 174.64166666666674,
+"caps": [
+[
+168.614,
+169.953,
+"In the doctor's book,"
+],
+[
+169.953,
+172.547,
+"this illness never starts in the box."
+],
+[
+172.547,
+174.892,
+"It always starts after you've left."
+]
+],
+"t1": 175.44166666666675
+},
+{
+"gap": 0.7,
+"text": "So what is it about leaving?",
+"said": "So what is it about leaving?",
+"src_ids": [],
+"t0": 175.44166666666675,
+"a": 175.44166666666675,
+"b": 177.01950000000008,
+"caps": [
+[
+175.442,
+177.27,
+"So what is it about leaving?"
+]
+],
+"t1": 177.71950000000007
+}
+],
+"t0": 114.51783333333334,
+"t1": 177.71950000000007
+},
+{
+"set": "scene4",
+"chapter": "The day before",
+"lines": [
+{
+"gap": 0.6,
+"text": "Myers may already have had a taste of it.",
+"said": "Myers may already have had a taste of it.",
+"src_ids": [
+"N3"
+],
+"t0": 177.71950000000007,
+"a": 177.93950000000007,
+"b": 180.23737500000007,
+"caps": [
+[
+177.94,
+180.487,
+"Myers may already have had a taste of it."
+]
+],
+"t1": 180.83737500000007
+},
+{
+"gap": 0.4,
+"text": "The morning after he dies, it's in the newspaper, and they've talked to his landlord.",
+"said": "The morning after he dies, it's in the newspaper, and they've talked to his landlord.",
+"src_ids": [
+"N1",
+"N2"
+],
+"t0": 180.83737500000007,
+"a": 180.83737500000007,
+"b": 185.23212500000005,
+"caps": [
+[
+180.837,
+182.265,
+"The morning after he dies,"
+],
+[
+182.265,
+183.604,
+"it's in the newspaper,"
+],
+[
+183.604,
+185.472,
+"and they've talked to his landlord."
+]
+],
+"t1": 185.63212500000006
+},
+{
+"gap": 0.4,
+"text": "He says that Myers had turned up a few days before, very poor, with no friends, and that he'd fed him until he could find some work.",
+"said": "He says that Myers had turned up a few days before, very poor, with no friends, and that he'd fed him until he could find some work.",
+"src_ids": [
+"N2"
+],
+"t0": 185.63212500000006,
+"a": 185.63212500000006,
+"b": 193.1828333333334,
+"caps": [
+[
+185.632,
+187.488,
+"He says that Myers had turned"
+],
+[
+187.488,
+189.467,
+"up a few days before, very poor,"
+],
+[
+189.467,
+191.503,
+"with no friends, and that he'd fed"
+],
+[
+191.503,
+193.423,
+"him until he could find some work."
+]
+],
+"t1": 193.5828333333334
+},
+{
+"gap": 0.4,
+"text": "And he says that Myers had already been down in the box once, the day before, just to try it.",
+"said": "And he says that Myers had already been down in the box once, the day before, just to try it.",
+"src_ids": [
+"N3"
+],
+"t0": 193.5828333333334,
+"a": 193.5828333333334,
+"b": 198.94329166666674,
+"caps": [
+[
+193.583,
+195.244,
+"And he says that Myers had"
+],
+[
+195.244,
+197.194,
+"already been down in the box once,"
+],
+[
+197.194,
+199.183,
+"the day before, just to try it."
+]
+],
+"t1": 199.34329166666674
+},
+{
+"gap": 0.4,
+"text": "Down there, he was all right. But as soon as he came out, his knees shook, and he felt sick.",
+"said": "Down there, he was all right. But as soon as he came out, his knees shook, and he felt *sick*.",
+"src_ids": [
+"N3"
+],
+"t0": 199.34329166666674,
+"a": 199.34329166666674,
+"b": 204.34404166666675,
+"caps": [
+[
+199.343,
+201.077,
+"Down there, he was all right."
+],
+[
+201.077,
+202.198,
+"But as soon as he came out,"
+],
+[
+202.198,
+204.584,
+"his knees shook, and he felt sick."
+]
+],
+"t1": 204.74404166666676
+},
+{
+"tone": "close",
+"gap": 0.4,
+"text": "In the morning, he was well again. So he went to work.",
+"said": "In the morning, he was well again. So he went to work.",
+"src_ids": [
+"N3"
+],
+"t0": 204.74404166666676,
+"a": 204.74404166666676,
+"b": 207.9145000000001,
+"caps": [
+[
+204.744,
+206.876,
+"In the morning, he was well again."
+],
+[
+206.876,
+208.155,
+"So he went to work."
+]
+],
+"t1": 208.3145000000001
+},
+{
+"gap": 0.7,
+"text": "The doctor tells it differently. In his book, it's Myers's first time down, and we can't tell you which of them is right.",
+"said": "The doctor tells it differently. In his book, it's Myers's first time down, and we can't tell you which of them is right.",
+"src_ids": [
+"S64",
+"S65",
+"N3"
+],
+"t0": 208.3145000000001,
+"a": 208.3145000000001,
+"b": 215.03720833333344,
+"caps": [
+[
+208.315,
+210.393,
+"The doctor tells it differently."
+],
+[
+210.393,
+212.893,
+"In his book, it's Myers's first time down,"
+],
+[
+212.893,
+213.868,
+"and we can't tell you"
+],
+[
+213.868,
+215.287,
+"which of them is right."
+]
+],
+"t1": 215.73720833333343
+},
+{
+"gap": 0.4,
+"text": "And only the doctor has that hour in the yard. The newspaper hardly leaves room for it.",
+"said": "And only the doctor has that hour in the yard. The newspaper hardly leaves room for it.",
+"src_ids": [
+"S65",
+"N9"
+],
+"t0": 215.73720833333343,
+"a": 215.73720833333343,
+"b": 220.96416666666676,
+"caps": [
+[
+215.737,
+217.12,
+"And only the doctor has"
+],
+[
+217.12,
+218.803,
+"that hour in the yard."
+],
+[
+218.803,
+221.204,
+"The newspaper hardly leaves room for it."
+]
+],
+"t1": 221.36416666666676
+},
+{
+"gap": 0.5,
+"text": "But they both have him well that morning. So if you feel well, doesn't that count for something?",
+"said": "But they both have him well that morning. So if you feel well, doesn't that count for something?",
+"src_ids": [
+"S65",
+"N3"
+],
+"t0": 221.36416666666676,
+"a": 221.36416666666676,
+"b": 225.9876250000001,
+"caps": [
+[
+221.364,
+223.416,
+"But they both have him well that morning."
+],
+[
+223.416,
+224.346,
+"So if you feel well,"
+],
+[
+224.346,
+226.238,
+"doesn't that count for something?"
+]
+],
+"t1": 226.4876250000001
+},
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "A few weeks later, there's another new man, this one from England, and he's told to do one shift, and no more than that on his first day.",
+"said": "A few weeks later, there's another new man, this one from England, and he's told to do one shift, and no more than that on his first day.",
+"src_ids": [
+"S60"
+],
+"t0": 226.4876250000001,
+"a": 226.4876250000001,
+"b": 233.67666666666676,
+"caps": [
+[
+226.488,
+228.892,
+"A few weeks later, there's another new man,"
+],
+[
+228.892,
+230.148,
+"this one from England,"
+],
+[
+230.148,
+231.654,
+"and he's told to do one shift,"
+],
+[
+231.654,
+233.917,
+"and no more than that on his first day."
+]
+],
+"t1": 234.07666666666677
+},
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "But he does his one shift, and he feels perfectly well, so that afternoon, he goes down again.",
+"said": "But he does his one shift, and he feels perfectly well, so that afternoon, he goes down *again*.",
+"src_ids": [
+"S60"
+],
+"t0": 234.07666666666677,
+"a": 234.07666666666677,
+"b": 239.1508750000001,
+"caps": [
+[
+234.077,
+235.404,
+"But he does his one shift,"
+],
+[
+235.404,
+236.879,
+"and he feels perfectly well,"
+],
+[
+236.879,
+239.391,
+"so that afternoon, he goes down again."
+]
+],
+"t1": 239.5508750000001
+},
+{
+"tone": "close",
+"gap": 1.1,
+"text": "The next day, he's dead.",
+"said": "The next day, he's *dead*.",
+"src_ids": [
+"S61"
+],
+"t0": 239.5508750000001,
+"a": 239.5508750000001,
+"b": 241.11916666666676,
+"caps": [
+[
+239.551,
+241.369,
+"The next day, he's dead."
+]
+],
+"t1": 242.21916666666675
+}
+],
+"t0": 177.71950000000007,
+"t1": 242.21916666666675
+},
+{
+"set": "scene5",
+"chapter": "Hugh Rourke's knee",
+"lines": [
+{
+"gap": 0.5,
+"text": "So it's no use feeling well. What if you feel ill?",
+"said": "So it's no use feeling well. What if you feel *ill*?",
+"src_ids": [],
+"t0": 242.21916666666675,
+"a": 242.43916666666675,
+"b": 245.4364583333334,
+"caps": [
+[
+242.439,
+244.129,
+"So it's no use feeling well."
+],
+[
+244.129,
+245.686,
+"What if you feel ill?"
+]
+],
+"t1": 245.9364583333334
+},
+{
+"gap": 0.6,
+"text": "A few weeks before Myers, there's a man who does.",
+"said": "A few weeks before Myers, there's a man who does.",
+"src_ids": [
+"S53"
+],
+"t0": 245.9364583333334,
+"a": 245.9364583333334,
+"b": 248.77133333333342,
+"caps": [
+[
+245.936,
+247.314,
+"A few weeks before Myers,"
+],
+[
+247.314,
+249.021,
+"there's a man who does."
+]
+],
+"t1": 249.3713333333334
+},
+{
+"gap": 0.4,
+"text": "His name's Hugh Rourke. He's walking home from his shift, and his knee starts to hurt, and it goes on hurting all night.",
+"said": "His name's Hugh Rourke. He's walking home from his shift, and his knee starts to hurt, and it goes on hurting all night.",
+"src_ids": [
+"S53"
+],
+"t0": 249.3713333333334,
+"a": 249.3713333333334,
+"b": 255.59716666666674,
+"caps": [
+[
+249.371,
+251.071,
+"His name's Hugh Rourke."
+],
+[
+251.071,
+252.681,
+"He's walking home from his shift,"
+],
+[
+252.681,
+253.931,
+"and his knee starts to hurt,"
+],
+[
+253.931,
+255.837,
+"and it goes on hurting all night."
+]
+],
+"t1": 255.99716666666674
+},
+{
+"gap": 0.9,
+"text": "In the morning, he goes back to work on it.",
+"said": "In the morning, he goes back to work on it.",
+"src_ids": [
+"S53"
+],
+"t0": 255.99716666666674,
+"a": 255.99716666666674,
+"b": 258.2382916666667,
+"caps": [
+[
+255.997,
+258.488,
+"In the morning, he goes back to work on it."
+]
+],
+"t1": 259.1382916666667
+},
+{
+"gap": 0.4,
+"text": "You'd expect that to go badly. It's the box that did this to him, and he's climbing back in.",
+"said": "You'd expect that to go badly. It's the box that did this to him, and he's climbing back in.",
+"src_ids": [
+"S53",
+"S32"
+],
+"t0": 259.1382916666667,
+"a": 259.1382916666667,
+"b": 264.4735416666667,
+"caps": [
+[
+259.138,
+261.015,
+"You'd expect that to go badly."
+],
+[
+261.015,
+263.015,
+"It's the box that did this to him,"
+],
+[
+263.015,
+264.714,
+"and he's climbing back in."
+]
+],
+"t1": 264.87354166666665
+},
+{
+"gap": 0.4,
+"text": "The door shuts, and the tap opens, and the air comes in.",
+"said": "The door shuts, and the tap opens, and the air comes in.",
+"src_ids": [],
+"t0": 264.87354166666665,
+"a": 264.87354166666665,
+"b": 267.85929166666665,
+"caps": [
+[
+264.874,
+266.765,
+"The door shuts, and the tap opens,"
+],
+[
+266.765,
+268.099,
+"and the air comes in."
+]
+],
+"t1": 268.2592916666666
+},
+{
+"gap": 0.9,
+"text": "And \"the pain ceased at once.\"",
+"said": "And \"the pain ceased at *once*.\"",
+"src_ids": [
+"S53"
+],
+"t0": 268.2592916666666,
+"a": 268.2592916666666,
+"b": 269.9304583333333,
+"caps": [
+[
+268.259,
+270.18,
+"And \"the pain ceased at once.\""
+]
+],
+"t1": 270.8304583333333
+},
+{
+"text": "",
+"hold": 1.5,
+"cam": "hold",
+"t0": 270.8304583333333,
+"a": 270.8304583333333,
+"b": 272.3304583333333,
+"t1": 272.3304583333333
+},
+{
+"gap": 0.9,
+"text": "So why would going back down take the pain away?",
+"said": "So why would going back down take the pain away?",
+"src_ids": [],
+"t0": 272.3304583333333,
+"a": 272.3304583333333,
+"b": 275.1400833333333,
+"caps": [
+[
+272.33,
+273.717,
+"So why would going back"
+],
+[
+273.717,
+275.39,
+"down take the pain away?"
+]
+],
+"t1": 276.04008333333326
+},
+{
+"gap": 0.7,
+"text": "So he does his shift, and he comes back up into the fresh air.",
+"said": "So he does his shift, and he comes back up into the fresh air.",
+"src_ids": [
+"S53"
+],
+"t0": 276.04008333333326,
+"a": 276.04008333333326,
+"b": 279.13708333333324,
+"caps": [
+[
+276.04,
+277.081,
+"So he does his shift,"
+],
+[
+277.081,
+279.387,
+"and he comes back up into the fresh air."
+]
+],
+"t1": 279.8370833333332
+},
+{
+"tone": "heavy",
+"gap": 1.3,
+"text": "And it's worse.",
+"said": "And it's *worse*.",
+"src_ids": [
+"S53"
+],
+"t0": 279.8370833333332,
+"a": 279.8370833333332,
+"b": 280.90133333333324,
+"caps": [
+[
+279.837,
+281.151,
+"And it's worse."
+]
+],
+"t1": 282.20133333333325
+},
+{
+"text": "",
+"hold": 1.0,
+"cam": "hold",
+"t0": 282.20133333333325,
+"a": 282.20133333333325,
+"b": 283.20133333333325,
+"t1": 283.20133333333325
+}
+],
+"t0": 242.21916666666675,
+"t1": 283.20133333333325
+},
+{
+"set": "scene6",
+"chapter": "Only when leaving",
+"lines": [
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "It isn't just Rourke. The doctor sees men go down in pain, again and again, and the pain stops.",
+"said": "It isn't just Rourke. The doctor sees men go down in pain, again and again, and the pain stops.",
+"src_ids": [
+"S47"
+],
+"t0": 283.20133333333325,
+"a": 283.4213333333333,
+"b": 288.9272083333333,
+"caps": [
+[
+283.421,
+284.629,
+"It isn't just Rourke."
+],
+[
+284.629,
+286.743,
+"The doctor sees men go down in pain,"
+],
+[
+286.743,
+289.167,
+"again and again, and the pain stops."
+]
+],
+"t1": 289.32720833333326
+},
+{
+"gap": 0.4,
+"text": "\"I do not remember a single exception,\" he writes.",
+"said": "\"I do not remember a single *exception*,\" he writes.",
+"src_ids": [
+"S48"
+],
+"t0": 289.32720833333326,
+"a": 289.32720833333326,
+"b": 292.4065416666666,
+"caps": [
+[
+289.327,
+290.849,
+"\"I do not remember a single"
+],
+[
+290.849,
+292.647,
+"exception,\" he writes."
+]
+],
+"t1": 292.8065416666666
+},
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "The men know it, too. When it starts to hurt, some of them go straight back in, and then come out again very slowly.",
+"said": "The men know it, too. When it starts to hurt, some of them go straight back in, and then come out again very slowly.",
+"src_ids": [
+"R5"
+],
+"t0": 292.8065416666666,
+"a": 292.8065416666666,
+"b": 299.0824999999999,
+"caps": [
+[
+292.807,
+294.256,
+"The men know it, too."
+],
+[
+294.256,
+295.344,
+"When it starts to hurt,"
+],
+[
+295.344,
+297.019,
+"some of them go straight back in,"
+],
+[
+297.019,
+299.322,
+"and then come out again very slowly."
+]
+],
+"t1": 299.4824999999999
+},
+{
+"gap": 0.4,
+"text": "The chief engineer calls that \"the heroic mode.\"",
+"said": "The chief engineer calls that \"the heroic mode.\"",
+"src_ids": [
+"R5"
+],
+"t0": 299.4824999999999,
+"a": 299.4824999999999,
+"b": 302.5180416666666,
+"caps": [
+[
+299.482,
+301.006,
+"The chief engineer calls"
+],
+[
+301.006,
+302.758,
+"that \"the heroic mode.\""
+]
+],
+"t1": 302.91804166666657
+},
+{
+"gap": 0.4,
+"text": "In France, men had been working in air like this for years, and they'd got a saying for it.",
+"said": "In France, men had been working in air like this for years, and they'd got a saying for it.",
+"src_ids": [
+"P2",
+"S1"
+],
+"t0": 302.91804166666657,
+"a": 302.91804166666657,
+"b": 307.8118749999999,
+"caps": [
+[
+302.918,
+304.871,
+"In France, men had been working"
+],
+[
+304.871,
+306.404,
+"in air like this for years,"
+],
+[
+306.404,
+308.052,
+"and they'd got a saying for it."
+]
+],
+"t1": 308.21187499999985
+},
+{
+"tone": "close",
+"gap": 0.9,
+"text": "\"Pay only when leaving.\"",
+"said": "\"Pay only when *leaving*.\"",
+"src_ids": [
+"P2"
+],
+"t0": 308.21187499999985,
+"a": 308.21187499999985,
+"b": 309.90641666666653,
+"caps": [
+[
+308.212,
+310.156,
+"\"Pay only when leaving.\""
+]
+],
+"t1": 310.8064166666665
+},
+{
+"gap": 0.4,
+"text": "Going in is free. It's getting out that costs you, and it costs you less if you do it slowly.",
+"said": "Going in is free. It's getting out that costs you, and it costs you less if you do it slowly.",
+"src_ids": [
+"P1",
+"P2",
+"S5"
+],
+"t0": 310.8064166666665,
+"a": 310.8064166666665,
+"b": 316.0469166666665,
+"caps": [
+[
+310.806,
+312.211,
+"Going in is free."
+],
+[
+312.211,
+313.886,
+"It's getting out that costs you,"
+],
+[
+313.886,
+316.287,
+"and it costs you less if you do it slowly."
+]
+],
+"t1": 316.4469166666665
+},
+{
+"gap": 0.5,
+"text": "So why doesn't everybody come out slowly?",
+"said": "So why doesn't everybody come out slowly?",
+"src_ids": [],
+"t0": 316.4469166666665,
+"a": 316.4469166666665,
+"b": 318.7190416666665,
+"caps": [
+[
+316.447,
+318.969,
+"So why doesn't everybody come out slowly?"
+]
+],
+"t1": 319.2190416666665
+}
+],
+"t0": 283.20133333333325,
+"t1": 319.2190416666665
+},
+{
+"set": "scene7",
+"chapter": "The tap",
+"lines": [
+{
+"tone": "urgent",
+"gap": 0.4,
+"text": "Because it's the end of the shift, and they want to go home.",
+"said": "Because it's the end of the shift, and they want to go *home*.",
+"src_ids": [
+"S44"
+],
+"t0": 319.2190416666665,
+"a": 319.4390416666665,
+"b": 322.2264583333332,
+"caps": [
+[
+319.439,
+321.125,
+"Because it's the end of the shift,"
+],
+[
+321.125,
+322.466,
+"and they want to go home."
+]
+],
+"t1": 322.6264583333332
+},
+{
+"tone": "urgent",
+"gap": 0.4,
+"text": "So you're back in the little iron room, and the air's going out, and it takes from seven to fifteen minutes.",
+"said": "So you're back in the little iron room, and the air's going out, and it takes from seven to fifteen minutes.",
+"src_ids": [
+"S20",
+"R20"
+],
+"t0": 322.6264583333332,
+"a": 322.6264583333332,
+"b": 327.7457916666665,
+"caps": [
+[
+322.626,
+324.563,
+"So you're back in the little iron room,"
+],
+[
+324.563,
+325.795,
+"and the air's going out,"
+],
+[
+325.795,
+327.986,
+"and it takes from seven to fifteen minutes."
+]
+],
+"t1": 328.14579166666647
+},
+{
+"tone": "urgent",
+"gap": 0.4,
+"text": "The men want it open wider.",
+"said": "The men want it open *wider*.",
+"src_ids": [
+"S44"
+],
+"t0": 328.14579166666647,
+"a": 328.14579166666647,
+"b": 330.1251666666665,
+"caps": [
+[
+328.146,
+330.365,
+"The men want it open wider."
+]
+],
+"t1": 330.52516666666645
+},
+{
+"tone": "urgent",
+"gap": 0.4,
+"text": "There's a man in charge of that tap, and he's got to stand there, and stop them.",
+"said": "There's a man in charge of that tap, and he's got to stand there, and stop them.",
+"src_ids": [
+"S44"
+],
+"t0": 330.52516666666645,
+"a": 330.52516666666645,
+"b": 334.2922499999998,
+"caps": [
+[
+330.525,
+332.429,
+"There's a man in charge of that tap,"
+],
+[
+332.429,
+334.532,
+"and he's got to stand there, and stop them."
+]
+],
+"t1": 334.6922499999998
+},
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "And the doctor knows. Give them enough time in here, he writes, and it's probable that \"the disease would never occur.\"",
+"said": "And the doctor knows. Give them enough time in here, he writes, and it's probable that \"the disease would never *occur*.\"",
+"src_ids": [
+"S42"
+],
+"t0": 334.6922499999998,
+"a": 334.6922499999998,
+"b": 340.84016666666645,
+"caps": [
+[
+334.692,
+336.107,
+"And the doctor knows."
+],
+[
+336.107,
+337.491,
+"Give them enough time in here,"
+],
+[
+337.491,
+338.726,
+"he writes, and it's probable"
+],
+[
+338.726,
+341.08,
+"that \"the disease would never occur.\""
+]
+],
+"t1": 341.2401666666664
+},
+{
+"gap": 0.8,
+"text": "But then there'd be no time left to build a bridge. He writes that down as well.",
+"said": "But then there'd be no time left to build a bridge. He writes that down as well.",
+"src_ids": [
+"S43"
+],
+"t0": 341.2401666666664,
+"a": 341.2401666666664,
+"b": 345.6271666666664,
+"caps": [
+[
+341.24,
+342.579,
+"But then there'd be no time"
+],
+[
+342.579,
+344.054,
+"left to build a bridge."
+],
+[
+344.054,
+345.877,
+"He writes that down as well."
+]
+],
+"t1": 346.42716666666644
+},
+{
+"gap": 0.4,
+"text": "So he settles for a few minutes, and the man on the tap has to make them wait for it.",
+"said": "So he settles for a few minutes, and the man on the tap has to make them wait for it.",
+"src_ids": [
+"S45",
+"S44"
+],
+"t0": 346.42716666666644,
+"a": 346.42716666666644,
+"b": 350.8391249999998,
+"caps": [
+[
+346.427,
+348.67,
+"So he settles for a few minutes, and the man"
+],
+[
+348.67,
+351.079,
+"on the tap has to make them wait for it."
+]
+],
+"t1": 351.2391249999998
+},
+{
+"gap": 0.6,
+"text": "And one day, something else goes up through that little room. It's a small bottle, full to the cork, and it's the doctor's.",
+"said": "And one day, something else goes up through that little room. It's a small bottle, full to the cork, and it's the *doctor's*.",
+"src_ids": [
+"S41",
+"S75",
+"S81"
+],
+"t0": 351.2391249999998,
+"a": 351.2391249999998,
+"b": 358.0226249999998,
+"caps": [
+[
+351.239,
+352.872,
+"And one day, something else goes"
+],
+[
+352.872,
+354.602,
+"up through that little room."
+],
+[
+354.602,
+356.716,
+"It's a small bottle, full to the cork,"
+],
+[
+356.716,
+358.273,
+"and it's the doctor's."
+]
+],
+"t1": 358.6226249999998
+},
+{
+"text": "",
+"hold": 1.5,
+"cam": "hold",
+"t0": 358.6226249999998,
+"a": 358.6226249999998,
+"b": 360.1226249999998,
+"t1": 360.1226249999998
+}
+],
+"t0": 319.2190416666665,
+"t1": 360.1226249999998
+},
+{
+"set": "scene8",
+"chapter": "The chief engineer",
+"lines": [
+{
+"gap": 0.4,
+"text": "It isn't only the workmen, either. One afternoon that spring, they bring up the chief engineer.",
+"said": "It isn't only the workmen, either. One afternoon that spring, they bring up the chief engineer.",
+"src_ids": [
+"B1"
+],
+"t0": 360.1226249999998,
+"a": 360.3426249999998,
+"b": 365.84641666666647,
+"caps": [
+[
+360.343,
+362.504,
+"It isn't only the workmen, either."
+],
+[
+362.504,
+364.173,
+"One afternoon that spring,"
+],
+[
+364.173,
+366.086,
+"they bring up the chief engineer."
+]
+],
+"t1": 366.24641666666645
+},
+{
+"gap": 0.4,
+"text": "His name's Washington Roebling, and this is his bridge.",
+"said": "His name's Washington *Roebling*, and this is his bridge.",
+"src_ids": [
+"B1"
+],
+"t0": 366.24641666666645,
+"a": 366.24641666666645,
+"b": 369.5416249999998,
+"caps": [
+[
+366.246,
+368.174,
+"His name's Washington Roebling,"
+],
+[
+368.174,
+369.782,
+"and this is his bridge."
+]
+],
+"t1": 369.94162499999976
+},
+{
+"tone": "heavy",
+"gap": 0.8,
+"text": "He's hardly conscious. And a later book about his family says that all that night, they expect him to die.",
+"said": "He's hardly conscious. And a later book about his family says that all that night, they expect him to *die*.",
+"src_ids": [
+"B1"
+],
+"t0": 369.94162499999976,
+"a": 369.94162499999976,
+"b": 377.44841666666645,
+"caps": [
+[
+369.942,
+371.963,
+"He's hardly conscious."
+],
+[
+371.963,
+374.251,
+"And a later book about his family says"
+],
+[
+374.251,
+377.698,
+"that all that night, they expect him to die."
+]
+],
+"t1": 378.24841666666646
+},
+{
+"text": "",
+"hold": 2.0,
+"cam": "hold",
+"t0": 378.24841666666646,
+"a": 378.24841666666646,
+"b": 380.24841666666646,
+"t1": 380.24841666666646
+},
+{
+"gap": 0.6,
+"text": "He doesn't. In a few days, he's back on the job.",
+"said": "He doesn't. In a few days, he's back on the job.",
+"src_ids": [
+"B2"
+],
+"t0": 380.24841666666646,
+"a": 380.24841666666646,
+"b": 382.88891666666643,
+"caps": [
+[
+380.248,
+380.876,
+"He doesn't."
+],
+[
+380.876,
+383.139,
+"In a few days, he's back on the job."
+]
+],
+"t1": 383.48891666666646
+},
+{
+"gap": 0.6,
+"text": "And in his report that year, down in a footnote, he says what he thinks it is.",
+"said": "And in his report that year, down in a footnote, he says what he thinks it is.",
+"src_ids": [
+"R6"
+],
+"t0": 383.48891666666646,
+"a": 383.48891666666646,
+"b": 387.9222083333331,
+"caps": [
+[
+383.489,
+385.497,
+"And in his report that year, down"
+],
+[
+385.497,
+388.172,
+"in a footnote, he says what he thinks it is."
+]
+],
+"t1": 388.52220833333314
+},
+{
+"gap": 0.4,
+"text": "He got it from a professor in Strasbourg. Squeeze a man in air like that, and some of the gas goes into his blood.",
+"said": "He got it from a professor in Strasbourg. Squeeze a man in air like that, and some of the gas goes into his *blood*.",
+"src_ids": [
+"R6"
+],
+"t0": 388.52220833333314,
+"a": 388.52220833333314,
+"b": 395.0722916666665,
+"caps": [
+[
+388.522,
+391.081,
+"He got it from a professor in Strasbourg."
+],
+[
+391.081,
+392.898,
+"Squeeze a man in air like that,"
+],
+[
+392.898,
+395.312,
+"and some of the gas goes into his blood."
+]
+],
+"t1": 395.4722916666665
+},
+{
+"gap": 0.4,
+"text": "And when you stop squeezing, it turns back into gas.",
+"said": "And when you stop squeezing, it turns back into gas.",
+"src_ids": [
+"R6"
+],
+"t0": 395.4722916666665,
+"a": 395.4722916666665,
+"b": 398.5263749999998,
+"caps": [
+[
+395.472,
+397.043,
+"And when you stop squeezing,"
+],
+[
+397.043,
+398.766,
+"it turns back into gas."
+]
+],
+"t1": 398.9263749999998
+},
+{
+"gap": 0.7,
+"text": "You've seen it happen, if you've ever opened a bottle of soda.",
+"said": "You've seen it happen, if you've ever opened a bottle of *soda*.",
+"src_ids": [],
+"t0": 398.9263749999998,
+"a": 398.9263749999998,
+"b": 402.25295833333314,
+"caps": [
+[
+398.926,
+400.044,
+"You've seen it happen,"
+],
+[
+400.044,
+402.503,
+"if you've ever opened a bottle of soda."
+]
+],
+"t1": 402.95295833333313
+},
+{
+"gap": 0.4,
+"text": "If he's right, that explains the knee. When Rourke goes down, the squeeze is back on, and it holds the gas in. And when he comes up, it lets go.",
+"said": "If he's right, that explains the knee. When Rourke goes down, the squeeze is back on, and it holds the gas in. And when he comes up, it lets *go*.",
+"src_ids": [
+"R6",
+"S53",
+"H6"
+],
+"t0": 402.95295833333313,
+"a": 402.95295833333313,
+"b": 411.6257499999998,
+"caps": [
+[
+402.953,
+405.384,
+"If he's right, that explains the knee."
+],
+[
+405.384,
+407.469,
+"When Rourke goes down, the squeeze"
+],
+[
+407.469,
+409.676,
+"is back on, and it holds the gas in."
+],
+[
+409.676,
+411.866,
+"And when he comes up, it lets go."
+]
+],
+"t1": 412.0257499999998
+},
+{
+"gap": 0.8,
+"text": "But a soda fizzes as soon as you open it. So what about that hour?",
+"said": "But a soda fizzes as soon as you open it. So what about that *hour*?",
+"src_ids": [
+"S65"
+],
+"t0": 412.0257499999998,
+"a": 412.0257499999998,
+"b": 415.92029166666646,
+"caps": [
+[
+412.026,
+414.484,
+"But a soda fizzes as soon as you open it."
+],
+[
+414.484,
+416.17,
+"So what about that hour?"
+]
+],
+"t1": 416.72029166666647
+},
+{
+"tone": "close",
+"gap": 0.4,
+"text": "Roebling's careful about the gas. He says that his own bad night fits that idea, \"to some extent.\"",
+"said": "Roebling's careful about the gas. He says that his own bad night fits that idea, \"to some *extent*.\"",
+"src_ids": [
+"R7"
+],
+"t0": 416.72029166666647,
+"a": 416.72029166666647,
+"b": 423.0284999999998,
+"caps": [
+[
+416.72,
+418.994,
+"Roebling's careful about the gas."
+],
+[
+418.994,
+420.8,
+"He says that his own bad night"
+],
+[
+420.8,
+423.268,
+"fits that idea, \"to some extent.\""
+]
+],
+"t1": 423.42849999999976
+}
+],
+"t0": 360.1226249999998,
+"t1": 423.42849999999976
+},
+{
+"set": "scene9",
+"chapter": "No",
+"lines": [
+{
+"gap": 0.7,
+"text": "The doctor has heard that answer before. But this time, it comes from Paris.",
+"said": "The doctor has heard that answer before. But this time, it comes from *Paris*.",
+"src_ids": [
+"S83",
+"S38"
+],
+"t0": 423.42849999999976,
+"a": 423.6484999999998,
+"b": 428.3687499999998,
+"caps": [
+[
+423.648,
+426.212,
+"The doctor has heard that answer before."
+],
+[
+426.212,
+428.619,
+"But this time, it comes from Paris."
+]
+],
+"t1": 429.0687499999998
+},
+{
+"gap": 0.4,
+"text": "A professor there has been putting animals under pressure, and letting it off. And he's found the bubbles.",
+"said": "A professor there has been putting animals under pressure, and letting it off. And he's found the bubbles.",
+"src_ids": [
+"S38",
+"H14"
+],
+"t0": 429.0687499999998,
+"a": 429.0687499999998,
+"b": 434.33741666666646,
+"caps": [
+[
+429.069,
+431.206,
+"A professor there has been putting animals"
+],
+[
+431.206,
+433.073,
+"under pressure, and letting it off."
+],
+[
+433.073,
+434.577,
+"And he's found the bubbles."
+]
+],
+"t1": 434.73741666666643
+},
+{
+"gap": 0.6,
+"text": "So now the doctor's got the right answer, lying on his desk.",
+"said": "So now the doctor's got the right answer, lying on his *desk*.",
+"src_ids": [
+"S38"
+],
+"t0": 434.73741666666643,
+"a": 434.73741666666643,
+"b": 438.55941666666644,
+"caps": [
+[
+434.737,
+437.338,
+"So now the doctor's got the right answer,"
+],
+[
+437.338,
+438.809,
+"lying on his desk."
+]
+],
+"t1": 439.15941666666646
+},
+{
+"gap": 1.1,
+"text": "And he says no.",
+"said": "And he says *no*.",
+"src_ids": [
+"S39"
+],
+"t0": 439.15941666666646,
+"a": 439.15941666666646,
+"b": 440.22466666666645,
+"caps": [
+[
+439.159,
+440.475,
+"And he says no."
+]
+],
+"t1": 441.3246666666665
+},
+{
+"gap": 0.7,
+"text": "Why would a careful man say no to that?",
+"said": "Why would a careful man say no to that?",
+"src_ids": [],
+"t0": 441.3246666666665,
+"a": 441.3246666666665,
+"b": 443.5918333333331,
+"caps": [
+[
+441.325,
+443.842,
+"Why would a careful man say no to that?"
+]
+],
+"t1": 444.2918333333331
+},
+{
+"gap": 0.6,
+"text": "He's got his reasons, and two of them are good. The first one's the clock.",
+"said": "He's got his reasons, and two of them are good. The first one's the clock.",
+"src_ids": [
+"S71",
+"S74"
+],
+"t0": 444.2918333333331,
+"a": 444.2918333333331,
+"b": 448.65154166666645,
+"caps": [
+[
+444.292,
+445.572,
+"He's got his reasons,"
+],
+[
+445.572,
+446.96,
+"and two of them are good."
+],
+[
+446.96,
+448.902,
+"The first one's the clock."
+]
+],
+"t1": 449.25154166666647
+},
+{
+"gap": 0.4,
+"text": "Take three minutes to come out, the professor says, and the bubbles won't form.",
+"said": "Take three minutes to come out, the professor says, and the bubbles won't form.",
+"src_ids": [
+"S70"
+],
+"t0": 449.25154166666647,
+"a": 449.25154166666647,
+"b": 453.0798333333331,
+"caps": [
+[
+449.252,
+450.612,
+"Take three minutes to come out,"
+],
+[
+450.612,
+451.71,
+"the professor says,"
+],
+[
+451.71,
+453.32,
+"and the bubbles won't form."
+]
+],
+"t1": 453.4798333333331
+},
+{
+"gap": 0.7,
+"text": "But the doctor finds that men can take six, and they still fall ill.",
+"said": "But the doctor finds that men can take *six*, and they still fall ill.",
+"src_ids": [
+"S71"
+],
+"t0": 453.4798333333331,
+"a": 453.4798333333331,
+"b": 457.4934166666664,
+"caps": [
+[
+453.48,
+455.88,
+"But the doctor finds that men can take six,"
+],
+[
+455.88,
+457.743,
+"and they still fall ill."
+]
+],
+"t1": 458.1934166666664
+},
+{
+"gap": 0.6,
+"text": "The other good one is the hour.",
+"said": "The other good one is the hour.",
+"src_ids": [
+"S74"
+],
+"t0": 458.1934166666664,
+"a": 458.1934166666664,
+"b": 459.8297083333331,
+"caps": [
+[
+458.193,
+460.08,
+"The other good one is the hour."
+]
+],
+"t1": 460.4297083333331
+},
+{
+"gap": 0.5,
+"text": "If there's gas loose in a man, the doctor says, he ought to be getting rid of it with every breath.",
+"said": "If there's gas loose in a man, the doctor says, he ought to be getting rid of it with every breath.",
+"src_ids": [
+"S74"
+],
+"t0": 460.4297083333331,
+"a": 460.4297083333331,
+"b": 465.3544583333331,
+"caps": [
+[
+460.43,
+462.134,
+"If there's gas loose in a man,"
+],
+[
+462.134,
+463.584,
+"the doctor says, he ought to be"
+],
+[
+463.584,
+465.604,
+"getting rid of it with every breath."
+]
+],
+"t1": 465.8544583333331
+},
+{
+"gap": 0.4,
+"text": "So the worst of it should be when he steps out of the door, and after that, he can only get better.",
+"said": "So the worst of it should be when he steps out of the door, and after that, he can only get better.",
+"src_ids": [
+"S74"
+],
+"t0": 465.8544583333331,
+"a": 465.8544583333331,
+"b": 470.57566666666645,
+"caps": [
+[
+465.854,
+467.286,
+"So the worst of it should be"
+],
+[
+467.286,
+468.68,
+"when he steps out of the door,"
+],
+[
+468.68,
+470.816,
+"and after that, he can only get better."
+]
+],
+"t1": 470.9756666666664
+},
+{
+"tone": "close",
+"gap": 1.2,
+"text": "He doesn't name anybody here, but think of Myers. He steps out, he drinks his coffee, and for nearly an hour, he's fine.",
+"said": "He doesn't name anybody here, but think of Myers. He steps out, he drinks his coffee, and for nearly an hour, he's fine.",
+"src_ids": [
+"S65",
+"S19"
+],
+"t0": 470.9756666666664,
+"a": 470.9756666666664,
+"b": 478.3020833333331,
+"caps": [
+[
+470.976,
+472.652,
+"He doesn't name anybody here,"
+],
+[
+472.652,
+474.113,
+"but think of Myers."
+],
+[
+474.113,
+476.131,
+"He steps out, he drinks his coffee,"
+],
+[
+476.131,
+478.552,
+"and for nearly an hour, he's fine."
+]
+],
+"t1": 479.5020833333331
+},
+{
+"gap": 0.4,
+"text": "So the doctor has an idea of his own. He thinks that the pressure pushes a man's blood in deep, and when the pressure comes off, it stays there.",
+"said": "So the doctor has an idea of his own. He thinks that the pressure pushes a man's blood in deep, and when the pressure comes off, it stays there.",
+"src_ids": [
+"S36"
+],
+"t0": 479.5020833333331,
+"a": 479.5020833333331,
+"b": 487.59933333333305,
+"caps": [
+[
+479.502,
+481.573,
+"So the doctor has an idea of his own."
+],
+[
+481.573,
+483.646,
+"He thinks that the pressure pushes"
+],
+[
+483.646,
+485.465,
+"a man's blood in deep, and when"
+],
+[
+485.465,
+487.839,
+"the pressure comes off, it stays there."
+]
+],
+"t1": 487.999333333333
+},
+{
+"gap": 0.4,
+"text": "He does see the value of the work in Paris.",
+"said": "He does see the value of the work in Paris.",
+"src_ids": [
+"S39"
+],
+"t0": 487.999333333333,
+"a": 487.999333333333,
+"b": 490.5612499999997,
+"caps": [
+[
+487.999,
+490.801,
+"He does see the value of the work in Paris."
+]
+],
+"t1": 490.96124999999967
+},
+{
+"tone": "close",
+"gap": 0.9,
+"text": "But if it's meant to explain a box like this, he writes, then the man in Paris \"is in error.\"",
+"said": "But if it's meant to explain a box like this, he writes, then the man in Paris \"is in *error*.\"",
+"src_ids": [
+"S39"
+],
+"t0": 490.96124999999967,
+"a": 490.96124999999967,
+"b": 496.472083333333,
+"caps": [
+[
+490.961,
+492.264,
+"But if it's meant to explain"
+],
+[
+492.264,
+493.892,
+"a box like this, he writes,"
+],
+[
+493.892,
+496.722,
+"then the man in Paris \"is in error.\""
+]
+],
+"t1": 497.37208333333297
+}
+],
+"t0": 423.42849999999976,
+"t1": 497.37208333333297
+},
+{
+"set": "scene10",
+"chapter": "The bottle",
+"lines": [
+{
+"gap": 0.5,
+"text": "But the doctor hasn't only argued about it. He'd already tried it, with that small bottle of his.",
+"said": "But the doctor hasn't only argued about it. He'd already tried it, with that small bottle of his.",
+"src_ids": [
+"S41",
+"S75",
+"S81",
+"P5"
+],
+"t0": 497.37208333333297,
+"a": 497.592083333333,
+"b": 502.7356249999997,
+"caps": [
+[
+497.592,
+499.751,
+"But the doctor hasn't only argued about it."
+],
+[
+499.751,
+500.876,
+"He'd already tried it,"
+],
+[
+500.876,
+502.986,
+"with that small bottle of his."
+]
+],
+"t1": 503.2356249999997
+},
+{
+"gap": 0.6,
+"text": "A dog has been down there for seven hours, breathing that air. The doctor goes down, and he puts some of its blood in the bottle.",
+"said": "A dog has been down there for seven hours, breathing that air. The doctor goes down, and he puts some of its *blood* in the bottle.",
+"src_ids": [
+"S41",
+"S81",
+"S84"
+],
+"t0": 503.2356249999997,
+"a": 503.2356249999997,
+"b": 510.1556666666664,
+"caps": [
+[
+503.236,
+505.712,
+"A dog has been down there for seven hours,"
+],
+[
+505.712,
+507.067,
+"breathing that air."
+],
+[
+507.067,
+508.234,
+"The doctor goes down,"
+],
+[
+508.234,
+510.406,
+"and he puts some of its blood in the bottle."
+]
+],
+"t1": 510.7556666666664
+},
+{
+"gap": 0.4,
+"text": "Then he fills it up with olive oil, right to the top, and jams in a cork, with one little tube through it.",
+"said": "Then he fills it up with olive oil, right to the top, and jams in a cork, with one little tube through it.",
+"src_ids": [
+"S41",
+"S75",
+"S84"
+],
+"t0": 510.7556666666664,
+"a": 510.7556666666664,
+"b": 516.4201666666664,
+"caps": [
+[
+510.756,
+512.678,
+"Then he fills it up with olive oil,"
+],
+[
+512.678,
+514.81,
+"right to the top, and jams in a cork,"
+],
+[
+514.81,
+516.66,
+"with one little tube through it."
+]
+],
+"t1": 516.8201666666664
+},
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "So there isn't any air in there. If gas comes out of that blood, it has to push some oil out through the tube.",
+"said": "So there isn't any air in there. If gas comes out of that blood, it has to push some oil out through the *tube*.",
+"src_ids": [
+"S41",
+"S75",
+"S76"
+],
+"t0": 516.8201666666664,
+"a": 516.8201666666664,
+"b": 522.5969583333331,
+"caps": [
+[
+516.82,
+518.625,
+"So there isn't any air in there."
+],
+[
+518.625,
+520.613,
+"If gas comes out of that blood, it has"
+],
+[
+520.613,
+522.837,
+"to push some oil out through the tube."
+]
+],
+"t1": 522.996958333333
+},
+{
+"tone": "close",
+"gap": 0.4,
+"text": "And out goes the bottle, through the iron room, with the tap open.",
+"said": "And out goes the bottle, through the iron room, with the tap open.",
+"src_ids": [
+"S41",
+"S75"
+],
+"t0": 522.996958333333,
+"a": 522.996958333333,
+"b": 526.8687499999997,
+"caps": [
+[
+522.997,
+524.407,
+"And out goes the bottle,"
+],
+[
+524.407,
+527.109,
+"through the iron room, with the tap open."
+]
+],
+"t1": 527.2687499999997
+},
+{
+"tone": "close",
+"gap": 0.6,
+"text": "Out comes the oil. It isn't much, only a few drops.",
+"said": "Out comes the oil. It isn't much, only a few *drops*.",
+"src_ids": [
+"S75"
+],
+"t0": 527.2687499999997,
+"a": 527.2687499999997,
+"b": 530.9837916666664,
+"caps": [
+[
+527.269,
+528.839,
+"Out comes the oil."
+],
+[
+528.839,
+531.234,
+"It isn't much, only a few drops."
+]
+],
+"t1": 531.5837916666665
+},
+{
+"gap": 0.9,
+"text": "It isn't warmth that's pushing it, he says. It's about as warm outside as it was below.",
+"said": "It isn't warmth that's pushing it, he says. It's about as warm outside as it was below.",
+"src_ids": [
+"S82"
+],
+"t0": 531.5837916666665,
+"a": 531.5837916666665,
+"b": 536.5518333333331,
+"caps": [
+[
+531.584,
+534.075,
+"It isn't warmth that's pushing it, he says."
+],
+[
+534.075,
+536.802,
+"It's about as warm outside as it was below."
+]
+],
+"t1": 537.4518333333331
+},
+{
+"gap": 0.7,
+"text": "Now it's out in the open, and the squeeze is off. In a man, he'd say, by now the worst should be over.",
+"said": "Now it's out in the open, and the squeeze is off. In a man, he'd say, by now the worst should be *over*.",
+"src_ids": [
+"S74",
+"S75"
+],
+"t0": 537.4518333333331,
+"a": 537.4518333333331,
+"b": 543.4229583333331,
+"caps": [
+[
+537.452,
+539.006,
+"Now it's out in the open,"
+],
+[
+539.006,
+540.575,
+"and the squeeze is off."
+],
+[
+540.575,
+541.725,
+"In a man, he'd say,"
+],
+[
+541.725,
+543.673,
+"by now the worst should be over."
+]
+],
+"t1": 544.1229583333331
+},
+{
+"text": "",
+"hold": 2.0,
+"cam": "hold",
+"t0": 544.1229583333331,
+"a": 544.1229583333331,
+"b": 546.1229583333331,
+"t1": 546.1229583333331
+},
+{
+"tone": "heavy",
+"gap": 1.2,
+"text": "In the next half hour, a few more drops come out.",
+"said": "In the next half hour, | a few *more* drops come out.",
+"src_ids": [
+"S75"
+],
+"t0": 546.1229583333331,
+"a": 546.1229583333331,
+"b": 549.5674166666665,
+"caps": [
+[
+546.123,
+547.919,
+"In the next half hour,"
+],
+[
+547.919,
+549.817,
+"a few more drops come out."
+]
+],
+"t1": 550.7674166666666
+},
+{
+"text": "",
+"hold": 5.0,
+"cam": "hold",
+"t0": 550.7674166666666,
+"a": 550.7674166666666,
+"b": 555.7674166666666,
+"t1": 555.7674166666666
+},
+{
+"tone": "close",
+"gap": 0.4,
+"text": "It sat there, out in the fresh air, and it still wasn't finished.",
+"said": "It sat there, out in the fresh air, and it *still* wasn't finished.",
+"src_ids": [
+"S75"
+],
+"t0": 555.7674166666666,
+"a": 555.7674166666666,
+"b": 559.5573749999999,
+"caps": [
+[
+555.767,
+557.971,
+"It sat there, out in the fresh air,"
+],
+[
+557.971,
+559.797,
+"and it still wasn't finished."
+]
+],
+"t1": 559.9573749999998
+},
+{
+"gap": 0.6,
+"text": "He writes that down, too, and he says that it's far too little gas, and too slow, to make anybody ill.",
+"said": "He writes that down, too, and he says that it's far too little gas, and too slow, to make anybody ill.",
+"src_ids": [
+"S75",
+"S76",
+"S82"
+],
+"t0": 559.9573749999998,
+"a": 559.9573749999998,
+"b": 566.0281249999998,
+"caps": [
+[
+559.957,
+561.644,
+"He writes that down, too,"
+],
+[
+561.644,
+563.811,
+"and he says that it's far too little gas,"
+],
+[
+563.811,
+566.278,
+"and too slow, to make anybody ill."
+]
+],
+"t1": 566.6281249999998
+},
+{
+"tone": "close",
+"gap": 0.8,
+"text": "He doesn't bring up the half hour again.",
+"said": "He doesn't bring up the half hour again.",
+"src_ids": [
+"S76",
+"S82"
+],
+"t0": 566.6281249999998,
+"a": 566.6281249999998,
+"b": 568.5824583333332,
+"caps": [
+[
+566.628,
+568.832,
+"He doesn't bring up the half hour again."
+]
+],
+"t1": 569.3824583333331
+},
+{
+"gap": 0.4,
+"text": "So this next bit's ours, and not his. A bottle hasn't got any lungs. It can't tell you how a man dies.",
+"said": "So this next bit's ours, and not his. A bottle hasn't got any lungs. It can't tell you how a man dies.",
+"src_ids": [
+"S82"
+],
+"t0": 569.3824583333331,
+"a": 569.3824583333331,
+"b": 576.0454166666665,
+"caps": [
+[
+569.382,
+572.021,
+"So this next bit's ours, and not his."
+],
+[
+572.021,
+573.867,
+"A bottle hasn't got any lungs."
+],
+[
+573.867,
+576.285,
+"It can't tell you how a man dies."
+]
+],
+"t1": 576.4454166666665
+},
+{
+"gap": 0.6,
+"text": "But he'd said that once you're out, it can only get better. And here's blood that's out, and the gas is still coming.",
+"said": "But he'd said that once you're out, it can only get better. And here's blood that's out, and the gas is *still* coming.",
+"src_ids": [
+"S74",
+"S75"
+],
+"t0": 576.4454166666665,
+"a": 576.4454166666665,
+"b": 582.1800416666665,
+"caps": [
+[
+576.445,
+578.109,
+"But he'd said that once you're out,"
+],
+[
+578.109,
+579.357,
+"it can only get better."
+],
+[
+579.357,
+580.751,
+"And here's blood that's out,"
+],
+[
+580.751,
+582.43,
+"and the gas is still coming."
+]
+],
+"t1": 582.7800416666665
+},
+{
+"gap": 0.7,
+"text": "So a man could feel fine for an hour, and it could still be the gas.",
+"said": "So a man could feel fine for an hour, and it could still be the gas.",
+"src_ids": [
+"S74",
+"S75"
+],
+"t0": 582.7800416666665,
+"a": 582.7800416666665,
+"b": 586.7507916666665,
+"caps": [
+[
+582.78,
+585.096,
+"So a man could feel fine for an hour,"
+],
+[
+585.096,
+587.001,
+"and it could still be the gas."
+]
+],
+"t1": 587.4507916666665
+},
+{
+"gap": 0.4,
+"text": "He had two good reasons, and one of them was leaking.",
+"said": "He had two good reasons, and one of them was *leaking*.",
+"src_ids": [
+"S71",
+"S74",
+"S75"
+],
+"t0": 587.4507916666665,
+"a": 587.4507916666665,
+"b": 590.1361249999999,
+"caps": [
+[
+587.451,
+588.78,
+"He had two good reasons,"
+],
+[
+588.78,
+590.376,
+"and one of them was leaking."
+]
+],
+"t1": 590.5361249999999
+},
+{
+"gap": 0.6,
+"text": "And if it keeps on coming, what does it do to a man?",
+"said": "And if it keeps on coming, what does it do to a man?",
+"src_ids": [],
+"t0": 590.5361249999999,
+"a": 590.5361249999999,
+"b": 593.0946666666665,
+"caps": [
+[
+590.536,
+591.962,
+"And if it keeps on coming,"
+],
+[
+591.962,
+593.345,
+"what does it do to a man?"
+]
+],
+"t1": 593.6946666666665
+}
+],
+"t0": 497.37208333333297,
+"t1": 593.6946666666665
+},
+{
+"set": "scene11",
+"chapter": "Behind glass",
+"lines": [
+{
+"tone": "close",
+"gap": 0.4,
+"text": "It's the man in Paris who notices something. The bubbles aren't there right away. They take time to form.",
+"said": "It's the man in Paris who notices something. The bubbles aren't there right away. They take time to *form*.",
+"src_ids": [
+"H12"
+],
+"t0": 593.6946666666665,
+"a": 593.9146666666666,
+"b": 600.2945416666665,
+"caps": [
+[
+593.915,
+596.631,
+"It's the man in Paris who notices something."
+],
+[
+596.631,
+598.831,
+"The bubbles aren't there right away."
+],
+[
+598.831,
+600.535,
+"They take time to form."
+]
+],
+"t1": 600.6945416666665
+},
+{
+"gap": 0.8,
+"text": "And years later, somebody gets to watch them.",
+"said": "And years later, somebody gets to *watch* them.",
+"src_ids": [
+"H13"
+],
+"t0": 600.6945416666665,
+"a": 600.6945416666665,
+"b": 603.1308749999998,
+"caps": [
+[
+600.695,
+601.629,
+"And years later,"
+],
+[
+601.629,
+603.381,
+"somebody gets to watch them."
+]
+],
+"t1": 603.9308749999998
+},
+{
+"gap": 0.4,
+"text": "A scientist puts a frog under pressure, behind glass, and shines a light through the web of its foot. Then, all at once, he lets the pressure go.",
+"said": "A scientist puts a frog under pressure, behind glass, and shines a light through the web of its foot. Then, all at once, he lets the pressure go.",
+"src_ids": [
+"H13"
+],
+"t0": 603.9308749999998,
+"a": 603.9308749999998,
+"b": 612.3697916666664,
+"caps": [
+[
+603.931,
+606.179,
+"A scientist puts a frog under pressure,"
+],
+[
+606.179,
+608.238,
+"behind glass, and shines a light"
+],
+[
+608.238,
+609.988,
+"through the web of its foot."
+],
+[
+609.988,
+612.61,
+"Then, all at once, he lets the pressure go."
+]
+],
+"t1": 612.7697916666664
+},
+{
+"tone": "close",
+"gap": 0.4,
+"text": "The bubbles come up in the tiniest blood vessels, and they grow, until the blood stops.",
+"said": "The bubbles come up in the tiniest blood vessels, and they grow, until the blood *stops*.",
+"src_ids": [
+"H13",
+"H6"
+],
+"t0": 612.7697916666664,
+"a": 612.7697916666664,
+"b": 617.7852499999997,
+"caps": [
+[
+612.77,
+614.635,
+"The bubbles come up in the tiniest"
+],
+[
+614.635,
+616.528,
+"blood vessels, and they grow,"
+],
+[
+616.528,
+618.025,
+"until the blood stops."
+]
+],
+"t1": 618.1852499999997
+},
+{
+"text": "",
+"hold": 1.5,
+"cam": "hold",
+"t0": 618.1852499999997,
+"a": 618.1852499999997,
+"b": 619.6852499999997,
+"t1": 619.6852499999997
+},
+{
+"gap": 0.7,
+"text": "He turns the pressure up again, and they shrink, and they're gone.",
+"said": "He turns the pressure up again, and they shrink, and they're *gone*.",
+"src_ids": [
+"H6",
+"H13"
+],
+"t0": 619.6852499999997,
+"a": 619.6852499999997,
+"b": 622.880458333333,
+"caps": [
+[
+619.685,
+621.14,
+"He turns the pressure up again,"
+],
+[
+621.14,
+623.13,
+"and they shrink, and they're gone."
+]
+],
+"t1": 623.580458333333
+},
+{
+"gap": 0.6,
+"text": "And this illness is the bends.",
+"said": "And this illness is the *bends*.",
+"src_ids": [
+"H3"
+],
+"t0": 623.580458333333,
+"a": 623.580458333333,
+"b": 625.5339166666663,
+"caps": [
+[
+623.58,
+625.784,
+"And this illness is the bends."
+]
+],
+"t1": 626.1339166666663
+},
+{
+"gap": 0.6,
+"text": "So the French saying was never only a joke. The air gets into you down there, and it only hurts you on the way out.",
+"said": "So the French saying was never only a joke. The air gets into you down there, and it only hurts you on the way out.",
+"src_ids": [
+"P2",
+"H12",
+"H13"
+],
+"t0": 626.1339166666663,
+"a": 626.1339166666663,
+"b": 632.4322083333329,
+"caps": [
+[
+626.134,
+628.7,
+"So the French saying was never only a joke."
+],
+[
+628.7,
+630.514,
+"The air gets into you down there,"
+],
+[
+630.514,
+632.682,
+"and it only hurts you on the way out."
+]
+],
+"t1": 633.032208333333
+},
+{
+"gap": 0.6,
+"text": "And it can take an hour, the scientist writes, or more, before there are enough bubbles, in the wrong place, to stop you.",
+"said": "And it can take an hour, the scientist writes, or more, before there are enough bubbles, in the wrong place, to stop you.",
+"src_ids": [
+"H10"
+],
+"t0": 633.032208333333,
+"a": 633.032208333333,
+"b": 639.635958333333,
+"caps": [
+[
+633.032,
+634.529,
+"And it can take an hour,"
+],
+[
+634.529,
+636.364,
+"the scientist writes, or more,"
+],
+[
+636.364,
+637.979,
+"before there are enough bubbles,"
+],
+[
+637.979,
+639.886,
+"in the wrong place, to stop you."
+]
+],
+"t1": 640.235958333333
+},
+{
+"tone": "close",
+"gap": 0.9,
+"text": "Until then, you could be standing in a yard, with a cup of coffee.",
+"said": "Until then, you could be standing in a yard, with a cup of coffee.",
+"src_ids": [
+"H10",
+"S19"
+],
+"t0": 640.235958333333,
+"a": 640.235958333333,
+"b": 643.9071249999996,
+"caps": [
+[
+640.236,
+642.656,
+"Until then, you could be standing in a yard,"
+],
+[
+642.656,
+644.157,
+"with a cup of coffee."
+]
+],
+"t1": 644.8071249999996
+},
+{
+"gap": 0.4,
+"text": "Nobody writes that they looked for bubbles in John Myers.",
+"said": "Nobody writes that they looked for bubbles in John Myers.",
+"src_ids": [
+"S72",
+"S73"
+],
+"t0": 644.8071249999996,
+"a": 644.8071249999996,
+"b": 648.2051666666663,
+"caps": [
+[
+644.807,
+646.411,
+"Nobody writes that they looked"
+],
+[
+646.411,
+648.445,
+"for bubbles in John Myers."
+]
+],
+"t1": 648.6051666666663
+},
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "But there's another man, who worked in another box, on the Danube. Half an hour after coming out, he was in pain. At about two hours, he was dead.",
+"said": "But there's another man, who worked in another box, on the Danube. Half an hour after coming out, he was in pain. At about two hours, he was dead.",
+"src_ids": [
+"H16"
+],
+"t0": 648.6051666666663,
+"a": 648.6051666666663,
+"b": 656.7626249999996,
+"caps": [
+[
+648.605,
+649.787,
+"But there's another man,"
+],
+[
+649.787,
+652.387,
+"who worked in another box, on the Danube."
+],
+[
+652.387,
+653.786,
+"Half an hour after coming out,"
+],
+[
+653.786,
+654.942,
+"he was in pain."
+],
+[
+654.942,
+657.003,
+"At about two hours, he was dead."
+]
+],
+"t1": 657.1626249999996
+},
+{
+"gap": 0.7,
+"text": "They found bubbles in the blood vessels around his brain, and his lungs were full of bloody foam.",
+"said": "They found bubbles in the blood vessels around his brain, and his lungs were full of bloody *foam*.",
+"src_ids": [
+"H16"
+],
+"t0": 657.1626249999996,
+"a": 657.1626249999996,
+"b": 662.6143749999995,
+"caps": [
+[
+657.163,
+658.841,
+"They found bubbles in the blood"
+],
+[
+658.841,
+660.213,
+"vessels around his brain,"
+],
+[
+660.213,
+662.864,
+"and his lungs were full of bloody foam."
+]
+],
+"t1": 663.3143749999996
+},
+{
+"gap": 0.8,
+"text": "The scientist with the frog says that was the gas, blocking the blood on its way into his lungs.",
+"said": "The scientist with the frog says that was the gas, blocking the blood on its way into his lungs.",
+"src_ids": [
+"H16"
+],
+"t0": 663.3143749999996,
+"a": 663.3143749999996,
+"b": 668.7784166666662,
+"caps": [
+[
+663.314,
+664.926,
+"The scientist with the frog"
+],
+[
+664.926,
+666.811,
+"says that was the gas, blocking"
+],
+[
+666.811,
+669.028,
+"the blood on its way into his lungs."
+]
+],
+"t1": 669.5784166666662
+},
+{
+"tone": "close",
+"gap": 0.4,
+"text": "We can't say that Myers had the same. But gas is how we'd read his hour now, from a few lines in an old book.",
+"said": "We can't say that Myers had the same. But gas is how we'd read his hour now, from a few lines in an old book.",
+"src_ids": [
+"S72",
+"S73",
+"H16"
+],
+"t0": 669.5784166666662,
+"a": 669.5784166666662,
+"b": 676.7991666666661,
+"caps": [
+[
+669.578,
+672.352,
+"We can't say that Myers had the same."
+],
+[
+672.352,
+674.86,
+"But gas is how we'd read his hour now,"
+],
+[
+674.86,
+677.039,
+"from a few lines in an old book."
+]
+],
+"t1": 677.1991666666661
+},
+{
+"gap": 0.8,
+"text": "So what could anybody have done for him?",
+"said": "So what could anybody have done for him?",
+"src_ids": [],
+"t0": 677.1991666666661,
+"a": 677.1991666666661,
+"b": 678.9847083333327,
+"caps": [
+[
+677.199,
+679.235,
+"So what could anybody have done for him?"
+]
+],
+"t1": 679.7847083333327
+}
+],
+"t0": 593.6946666666665,
+"t1": 679.7847083333327
+},
+{
+"set": "scene12",
+"chapter": "My plan would be",
+"lines": [
+{
+"gap": 0.4,
+"text": "The doctor gets very close. He's wrong about the cause, but he goes and designs the right machine.",
+"said": "The doctor gets very close. He's wrong about the cause, but he goes and designs the right *machine*.",
+"src_ids": [
+"S50",
+"S51",
+"S36"
+],
+"t0": 679.7847083333327,
+"a": 680.0047083333327,
+"b": 685.7212499999994,
+"caps": [
+[
+680.005,
+681.791,
+"The doctor gets very close."
+],
+[
+681.791,
+683.156,
+"He's wrong about the cause,"
+],
+[
+683.156,
+685.961,
+"but he goes and designs the right machine."
+]
+],
+"t1": 686.1212499999993
+},
+{
+"gap": 0.4,
+"text": "He knows that going back down works. But it's hard to get a sick man down there, so he wants to bring the air up to the man.",
+"said": "He knows that going back down works. But it's hard to get a sick man down there, so he wants to bring the air up to the man.",
+"src_ids": [
+"S48",
+"S78"
+],
+"t0": 686.1212499999993,
+"a": 686.1212499999993,
+"b": 692.5801666666661,
+"caps": [
+[
+686.121,
+688.387,
+"He knows that going back down works."
+],
+[
+688.387,
+690.437,
+"But it's hard to get a sick man down there,"
+],
+[
+690.437,
+692.82,
+"so he wants to bring the air up to the man."
+]
+],
+"t1": 692.980166666666
+},
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "It's an iron tube, nine feet long, with a bed that slides into it.",
+"said": "It's an iron tube, nine feet long, with a bed that slides into it.",
+"src_ids": [
+"S50",
+"S78"
+],
+"t0": 692.980166666666,
+"a": 692.980166666666,
+"b": 696.9805833333327,
+"caps": [
+[
+692.98,
+695.285,
+"It's an iron tube, nine feet long,"
+],
+[
+695.285,
+697.221,
+"with a bed that slides into it."
+]
+],
+"t1": 697.3805833333327
+},
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "You shut the door, and let in the air, until he gives you a sign that the pain's gone.",
+"said": "You shut the door, and let in the air, until he gives you a sign that the pain's *gone*.",
+"src_ids": [
+"S51"
+],
+"t0": 697.3805833333327,
+"a": 697.3805833333327,
+"b": 701.860166666666,
+"caps": [
+[
+697.381,
+699.558,
+"You shut the door, and let in the air, until"
+],
+[
+699.558,
+702.1,
+"he gives you a sign that the pain's gone."
+]
+],
+"t1": 702.260166666666
+},
+{
+"gap": 0.4,
+"text": "And you let the air out again, only this time, if you need to, you take hours.",
+"said": "And you let the air out again, only this time, if you need to, you take *hours*.",
+"src_ids": [
+"S51",
+"S77"
+],
+"t0": 702.260166666666,
+"a": 702.260166666666,
+"b": 706.7788333333327,
+"caps": [
+[
+702.26,
+704.439,
+"And you let the air out again, only this"
+],
+[
+704.439,
+707.019,
+"time, if you need to, you take hours."
+]
+],
+"t1": 707.1788333333327
+},
+{
+"gap": 0.7,
+"text": "But in his book it says, \"My plan would be as follows,\" and it never mentions anybody using it.",
+"said": "But in his book it says, \"My plan *would* be as follows,\" and it never mentions anybody using it.",
+"src_ids": [
+"S52"
+],
+"t0": 707.1788333333327,
+"a": 707.1788333333327,
+"b": 712.5982083333326,
+"caps": [
+[
+707.179,
+708.61,
+"But in his book it says,"
+],
+[
+708.61,
+710.442,
+"\"My plan would be as follows,\""
+],
+[
+710.442,
+712.848,
+"and it never mentions anybody using it."
+]
+],
+"t1": 713.2982083333327
+},
+{
+"rate": "1.05",
+"gap": 0.4,
+"text": "In the end, it's another engineer who puts one in, at a tunnel under another river, and it works.",
+"said": "In the end, it's another engineer who puts one in, at a tunnel under another river, and it *works*.",
+"src_ids": [
+"H5"
+],
+"t0": 713.2982083333327,
+"a": 713.2982083333327,
+"b": 718.3792083333327,
+"caps": [
+[
+713.298,
+715.081,
+"In the end, it's another engineer"
+],
+[
+715.081,
+716.596,
+"who puts one in, at a tunnel"
+],
+[
+716.596,
+718.619,
+"under another river, and it works."
+]
+],
+"t1": 718.7792083333327
+},
+{
+"tone": "close",
+"gap": 0.9,
+"text": "Whether it would have saved John Myers, nobody can tell you. The scientist with the frog tried it on pigs that were dangerously ill, and if he was more than a few minutes late, he couldn't cure them.",
+"said": "Whether it would have saved John Myers, nobody can tell you. The scientist with the frog tried it on pigs that were dangerously ill, and if he was more than a few minutes late, he couldn't cure them.",
+"src_ids": [
+"H11"
+],
+"t0": 718.7792083333327,
+"a": 718.7792083333327,
+"b": 729.859166666666,
+"caps": [
+[
+718.779,
+721.107,
+"Whether it would have saved John Myers,"
+],
+[
+721.107,
+722.511,
+"nobody can tell you."
+],
+[
+722.511,
+724.548,
+"The scientist with the frog tried"
+],
+[
+724.548,
+727.036,
+"it on pigs that were dangerously ill,"
+],
+[
+727.036,
+728.873,
+"and if he was more than a few minutes late,"
+],
+[
+728.873,
+730.109,
+"he couldn't cure them."
+]
+],
+"t1": 730.759166666666
+},
+{
+"gap": 0.4,
+"text": "And the illness wasn't finished with Roebling when he went back to work.",
+"said": "And the illness wasn't finished with Roebling when he went back to work.",
+"src_ids": [
+"B2",
+"B9"
+],
+"t0": 730.759166666666,
+"a": 730.759166666666,
+"b": 734.4502916666661,
+"caps": [
+[
+730.759,
+732.454,
+"And the illness wasn't finished"
+],
+[
+732.454,
+734.69,
+"with Roebling when he went back to work."
+]
+],
+"t1": 734.8502916666661
+},
+{
+"tone": "heavy",
+"gap": 1.2,
+"text": "The book about his family says that he was in pain, every day, for the rest of his life.",
+"said": "The book about his family says that he was in pain, | every *day*, | for the rest of his life.",
+"src_ids": [
+"B9"
+],
+"t0": 734.8502916666661,
+"a": 734.8502916666661,
+"b": 741.5553749999993,
+"caps": [
+[
+734.85,
+736.867,
+"The book about his family says"
+],
+[
+736.867,
+739.875,
+"that he was in pain, every day,"
+],
+[
+739.875,
+741.805,
+"for the rest of his life."
+]
+],
+"t1": 742.7553749999994
+}
+],
+"t0": 679.7847083333327,
+"t1": 742.7553749999994
+},
+{
+"set": "scene13",
+"chapter": "The yard",
+"lines": [
+{
+"rate": "1.05",
+"gap": 0.7,
+"text": "When the digging was finished, they filled the box with concrete, and left it where it was.",
+"said": "When the digging was finished, they filled the box with concrete, and left it where it was.",
+"src_ids": [
+"S11"
+],
+"t0": 742.7553749999994,
+"a": 742.9753749999994,
+"b": 747.5191666666661,
+"caps": [
+[
+742.975,
+744.407,
+"When the digging was finished,"
+],
+[
+744.407,
+746.213,
+"they filled the box with concrete,"
+],
+[
+746.213,
+747.769,
+"and left it where it was."
+]
+],
+"t1": 748.2191666666662
+},
+{
+"gap": 1.0,
+"text": "One of the towers of the bridge is standing on it now.",
+"said": "One of the towers of the bridge is standing on it now.",
+"src_ids": [
+"S11"
+],
+"t0": 748.2191666666662,
+"a": 748.2191666666662,
+"b": 751.1359166666662,
+"caps": [
+[
+748.219,
+749.958,
+"One of the towers of the bridge"
+],
+[
+749.958,
+751.386,
+"is standing on it now."
+]
+],
+"t1": 752.1359166666662
+},
+{
+"tone": "close",
+"gap": 0.4,
+"text": "But go back to the yard, to John Myers, with his coffee. He feels fine.",
+"said": "But go back to the yard, to John Myers, with his coffee. He feels fine.",
+"src_ids": [
+"S65",
+"S19"
+],
+"t0": 752.1359166666662,
+"a": 752.1359166666662,
+"b": 756.6840833333329,
+"caps": [
+[
+752.136,
+753.413,
+"But go back to the yard,"
+],
+[
+753.413,
+755.664,
+"to John Myers, with his coffee."
+],
+[
+755.664,
+756.924,
+"He feels fine."
+]
+],
+"t1": 757.0840833333328
+},
+{
+"text": "",
+"hold": 6.0,
+"cam": "hold",
+"t0": 757.0840833333328,
+"a": 757.0840833333328,
+"b": 763.0840833333328,
+"t1": 763.0840833333328
+},
+{
+"tone": "close",
+"gap": 0.4,
+"text": "And there's one thing that nobody in this story argues about.",
+"said": "And there's one thing that nobody in this story argues about.",
+"src_ids": [
+"S65",
+"N3",
+"S32"
+],
+"t0": 763.0840833333328,
+"a": 763.0840833333328,
+"b": 766.8776666666662,
+"caps": [
+[
+763.084,
+765.264,
+"And there's one thing that nobody"
+],
+[
+765.264,
+767.118,
+"in this story argues about."
+]
+],
+"t1": 767.2776666666662
+},
+{
+"tone": "close",
+"gap": 0.8,
+"text": "He was all right while he was down there. It came for him after he'd left.",
+"said": "He was all right while he was down there. It came for him after he'd *left*.",
+"src_ids": [
+"S65",
+"S66",
+"N3"
+],
+"t0": 767.2776666666662,
+"a": 767.2776666666662,
+"b": 771.6117916666661,
+"caps": [
+[
+767.278,
+769.562,
+"He was all right while he was down there."
+],
+[
+769.562,
+771.862,
+"It came for him after he'd left."
+]
+],
+"t1": 772.4117916666661
+},
+{
+"gap": 1.0,
+"text": "So could anybody have known about that hour?",
+"said": "So could anybody have known about that *hour*?",
+"src_ids": [],
+"t0": 772.4117916666661,
+"a": 772.4117916666661,
+"b": 775.0359166666661,
+"caps": [
+[
+772.412,
+775.286,
+"So could anybody have known about that hour?"
+]
+],
+"t1": 776.0359166666661
+},
+{
+"tone": "close",
+"gap": 0.4,
+"text": "There's that sheet of rules, up where nobody can miss it, with the bit about the empty stomach.",
+"said": "There's that sheet of rules, up where nobody can miss it, with the bit about the empty stomach.",
+"src_ids": [
+"S79"
+],
+"t0": 776.0359166666661,
+"a": 776.0359166666661,
+"b": 781.2306666666661,
+"caps": [
+[
+776.036,
+777.753,
+"There's that sheet of rules,"
+],
+[
+777.753,
+779.247,
+"up where nobody can miss it,"
+],
+[
+779.247,
+781.471,
+"with the bit about the empty stomach."
+]
+],
+"t1": 781.6306666666661
+},
+{
+"gap": 0.4,
+"text": "One of the other rules fits something that the doctor says in his book, and it isn't about gas.",
+"said": "One of the other rules fits something that the doctor says in his book, and it isn't about gas.",
+"src_ids": [
+"S87"
+],
+"t0": 781.6306666666661,
+"a": 781.6306666666661,
+"b": 786.6540833333328,
+"caps": [
+[
+781.631,
+783.626,
+"One of the other rules fits something"
+],
+[
+783.626,
+785.484,
+"that the doctor says in his book,"
+],
+[
+785.484,
+786.894,
+"and it isn't about gas."
+]
+],
+"t1": 787.0540833333328
+},
+{
+"gap": 0.4,
+"text": "Coming out is such a shock to the body, he says, that just afterwards, it can't take even a little strain.",
+"said": "Coming out is such a shock to the body, he says, that just afterwards, it can't take even a little strain.",
+"src_ids": [
+"S87"
+],
+"t0": 787.0540833333328,
+"a": 787.0540833333328,
+"b": 792.8674583333327,
+"caps": [
+[
+787.054,
+789.206,
+"Coming out is such a shock to the body,"
+],
+[
+789.206,
+790.977,
+"he says, that just afterwards,"
+],
+[
+790.977,
+793.107,
+"it can't take even a little strain."
+]
+],
+"t1": 793.2674583333327
+},
+{
+"tone": "close",
+"gap": 0.7,
+"text": "This is number four.",
+"said": "This is number *four*.",
+"src_ids": [
+"S79"
+],
+"t0": 793.2674583333327,
+"a": 793.2674583333327,
+"b": 794.553291666666,
+"caps": [
+[
+793.267,
+794.803,
+"This is number four."
+]
+],
+"t1": 795.2532916666661
+},
+{
+"tone": "close",
+"gap": 1.3,
+"text": "\"Exercise as little as may be during the first hour after coming out, and lie down if possible.\"",
+"said": "\"Exercise as little as may be during the first hour after coming out, | and lie down if possible.\"",
+"src_ids": [
+"S79"
+],
+"t0": 795.2532916666661,
+"a": 795.2532916666661,
+"b": 801.3288749999995,
+"caps": [
+[
+795.253,
+797.466,
+"\"Exercise as little as may be during"
+],
+[
+797.466,
+799.654,
+"the first hour after coming out,"
+],
+[
+799.654,
+801.579,
+"and lie down if possible.\""
+]
+],
+"t1": 802.6288749999994
+},
+{
+"text": "",
+"hold": 1.5,
+"cam": "hold",
+"t0": 802.6288749999994,
+"a": 802.6288749999994,
+"b": 804.1288749999994,
+"t1": 804.1288749999994
+},
+{
+"tone": "close",
+"gap": 0.5,
+"text": "The doctor never did explain Myers's hour.",
+"said": "The doctor never did explain Myers's hour.",
+"src_ids": [
+"S73",
+"D3"
+],
+"t0": 804.1288749999994,
+"a": 804.1288749999994,
+"b": 807.0728749999994,
+"caps": [
+[
+804.129,
+807.323,
+"The doctor never did explain Myers's hour."
+]
+],
+"t1": 807.5728749999994
+},
+{
+"tone": "close",
+"end": "down",
+"gap": 0.4,
+"text": "But he'd put it up on the wall.",
+"said": "But he'd put it up on the *wall*.",
+"src_ids": [
+"S79"
+],
+"t0": 807.5728749999994,
+"a": 807.5728749999994,
+"b": 809.208416666666,
+"caps": [
+[
+807.573,
+809.448,
+"But he'd put it up on the wall."
+]
+],
+"t1": 809.608416666666
+}
+],
+"t0": 742.7553749999994,
+"t1": 809.608416666666
+}
+]
+}
