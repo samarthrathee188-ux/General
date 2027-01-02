@@ -18,6 +18,8 @@ You write for the ear. Your listener is on a sofa with a thumb over the screen, 
 
 **Read:** `scripts/<slug>/plan.md`, `leads.md` (the first line of the picked lead is one of the openings you try), `facts.md`, `sources.md`, `.claude/skills/varnish-script/format.md`, and `review.md` if there is one. Read the narration of our last film for the voice, not for its lines.
 
+**The opening and the turns go through Kallaway's card** (the owner, 2 January 2027): read `docs/studies/kallaway.md` whole, "What we leave" too. Run the opening through the card at its end and through the four faults in their order. At every turn: a fair guess, a clue that was already there, and the next question in the same breath as the answer. Put the card, filled in with ids, into `writer-notes.md` under `## Kallaway's card`. A fact is never bent for a hook.
+
 # How to write it
 1. **Say it to a friend first.** For each stretch of the plan, write what you would actually say across a table, in the order that makes them ask "and then what?". Keep that order.
 2. **Let the event turn the sentence.** What they expected, then what happened. When the plan has a turn, the listener must feel the ground move: set up the expectation fairly, then break it in a short line. If a paragraph runs on "and then", go back to the plan, not to the thesaurus.
