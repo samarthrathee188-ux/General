@@ -8,7 +8,7 @@ R="$(cd "$(dirname "$0")/.." && pwd)"; H="${VARNISH_HOME:-$HOME/varnish}"; V="$H
 say(){ printf '\n== %s\n' "$*"; }; have(){ command -v "$1" >/dev/null 2>&1; }; bad=0
 say "Programs"; for c in ffmpeg node npm python3; do have $c && echo "ok  $c" || { echo "MISSING  $c"; bad=1; }; done
 [ $bad = 0 ] || { echo "Install the missing programs first (Ubuntu: sudo apt install ffmpeg nodejs npm python3-venv; Mac: brew install ffmpeg node python)."; exit 1; }
-say "Python tools"; PY="$H/.venv/bin/python"; [ -x "$PY" ] || python3 -m venv "$H/.venv"; "$PY" -m pip install -q --disable-pip-version-check -r "$R/tools/requirements-studio.txt"; "$PY" -c "import kokoro_onnx,soundfile,numpy,PIL;print('ok  kokoro, soundfile, numpy, pillow')"
+say "Python tools"; PY="$H/.venv/bin/python"; [ -x "$PY" ] || python3 -m venv "$H/.venv"; "$PY" -m pip install -q --disable-pip-version-check -r "$R/tools/requirements-studio.txt"; "$PY" -c "import kokoro_onnx,onnx,soundfile,numpy,PIL;print('ok  kokoro, soundfile, numpy, pillow')"
 say "3D engine"; cd "$R/studio/scene3d"
 if node -e "require('playwright')" 2>/dev/null; then npm install --silent --no-audit --no-fund --no-package-lock --omit=optional; else npm install --silent --no-audit --no-fund --no-package-lock; npx playwright install chromium; fi
 [ -f node_modules/three/build/three.module.js ] && echo "ok  three.js $(node -p "require('./node_modules/three/package.json').version")"

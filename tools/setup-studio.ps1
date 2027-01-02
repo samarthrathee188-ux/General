@@ -21,7 +21,7 @@ Write-Host "`n== Python tools" -ForegroundColor Cyan
 $Py = Join-Path $Work ".venv\Scripts\python.exe"
 if (-not (Test-Path $Py)) { python -m venv (Join-Path $Work ".venv"); Check "making the Python environment" }
 & $Py -m pip install -q --disable-pip-version-check -r (Join-Path $PSScriptRoot "requirements-studio.txt"); Check "installing the Python tools"
-& $Py -c "import kokoro_onnx,soundfile,numpy,PIL;print('ok  kokoro, soundfile, numpy, pillow')"; Check "loading the Python tools"
+& $Py -c "import kokoro_onnx,onnx,soundfile,numpy,PIL;print('ok  kokoro, soundfile, numpy, pillow')"; Check "loading the Python tools"
 
 Write-Host "`n== 3D engine" -ForegroundColor Cyan
 Push-Location (Join-Path $Repo "studio\scene3d")

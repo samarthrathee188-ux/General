@@ -1,6 +1,7 @@
 # What the voice, score, thumbnails and research tools need. Versions as measured working on 25 December 2026.
 kokoro-onnx==0.6.1
 onnxruntime==1.32.0
+onnx==1.24.0             # delivery.py opens the voice model with it; without it nothing is spoken
 numpy==2.5.5
 soundfile==0.14.0
 pillow==13.0.0
