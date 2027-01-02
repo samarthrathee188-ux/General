@@ -6,7 +6,7 @@ Update this file whenever something important changes, and push. Newest state on
 
 **The field is wider (the owner, 2 January 2027):** explainers, how things work and true "what if", with question titles, reverse-engineered from last month's winners. Measured and written up in `docs/studies/question-explainers.md`; new tool `ytscout/month.py`.
 **New in the toolbox:** `explainer-video`, 133 worked three.js examples, cutaways and exploded views above all; tested, and fetched by `tools/setup-studio.sh`.
-**No film four yet:** the owner has asked for the research, not the film. Kallaway's teaching is read and written up, with a card for every opening: `docs/studies/kallaway.md`. Open: whether the invented stories get their own channel (we advise: later).
+**Film four is asked for (2 January 2027):** the owner wants it built around one YouTube video that blew up recently, and will send the link. Study that video first (vidIQ if it has credits), then `/varnish-film` from step 1 with that subject. Kallaway's teaching is read and written up, with a card for every opening: `docs/studies/kallaway.md`. Open: whether the invented stories get their own channel (we advise: later).
 
 **Every helper now has its own model, effort and memory limit (1 January 2027),** tested where it mattered: `docs/helper-settings.md`. Two helpers at once, three at most, and a new chat for each film.
 
