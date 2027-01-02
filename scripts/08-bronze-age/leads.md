@@ -88,13 +88,37 @@ Five ways in. Every film opens in the scene of the letter, so every first line i
 | 4 | Every city burned. Of 153 places, 94 are false (D1) | Nobody in the picture; only what we thought we knew. This is its weak place | Guess: then nothing happened. Clue: 23 places are badly destroyed, and Ugarit lies under ash two metres deep (D2, A39) |
 | 5 | They were raiders from nowhere. Women and children rode with them (T3) | The families in the wagons, everything, that day | Guess: they came to burn and go. Clue: nobody brings a wagon of children to a raid (T3) |
 
-Pick: Lead 1
+Pick: Lead 2
+
+**Changed by the producer on 2 January 2027, after three strangers saw the five.** The package-architect had picked Lead 1; what follows further down was written for it, and its facts and warnings hold.
+
+**Lead 2 is widened so that it carries the whole collapse.** Working title: **"Why Did a Bronze Age City Hide Its Bronze and Never Come Back?"** Lead 1's night map stays inside the film, and as a second package for the A/B/C set.
+
+- **One question, two halves, five chapters.** What were they afraid of? Each of the owner's suspects (metal, rain, the people from the sea) is a fair answer, and each has an alibi. Why did nobody come back? That is the collapse itself: the world that had made this city worth living in was no longer there.
+- **The sharp edge:** two neighbour towns were destroyed as well, and people lived there again shortly after (A41). At Ugarit no town rose again for centuries (A40, B6). So fire alone is no answer.
+- **The bronze must be met in the first minute, and again in every chapter**, or the promise is broken: what it was made of and where that came from (J1, J2, V14), what it was worth to hungry people, who was coming for it, who still had some, and the floor opened by diggers at the end (O1). It may not become a counter.
+- **The owner's opening keeps its place.** The letter first (V1, V2), then the floor.
+- **Honest limits.** O1, O2, O3 and O5 are Drews's reading, much of it Schaeffer's. Other scholars read some hoards, elsewhere, as scrap or offerings (Z7). "Hidden" is certain; "hidden in terror" is not. Nobody knows who came, who died, or what any one person thought. The seventy-four pieces lay under the high priest's house and are weapons and tools (O5), one hoard and not the whole city's.
+
+## What strangers said
+
+Three pretend viewers, each with the five titles and pictures in words, in another order, none told the pick. A hint, not a measurement.
+
+| lead | first tap | second tap | never | in their words |
+|---|---|---|---|---|
+| 2, hidden bronze | 3 | | | "I get it in one second"; "what were they running from"; but "ten minutes of material stretched to 34" if it stays one hole in one floor |
+| 5, children in the wagons | | 2 | | two of three would still be watching this one after 25 minutes; "what happened to the children?" |
+| 1, kingdoms fall together | | 1 | | "the prettiest"; "it's the question every one of these documentaries already asks"; one would watch it longest, "like a disaster film" |
+| 3, Egypt hungry | | | | read twice by all three; "day 18 of what?" |
+| 4, ninety-four ruins | | | 3 | "homework" |
+
+**What would make them leave, said by all three:** a history lesson about kingdoms and dates before they have seen the city and the hole; names nobody can say; "we may never know" with nothing to chew on. Two do not know who the Sea Peoples are: explain it in one sentence when they first appear. "74 pieces" says too little: pieces of what?
+
+## Written for Lead 1, before the strangers
 
 It bets that the whole event, asked in the form that has done best on this shelf, draws more people than any one scene in it, and that a dark map of lamps stops a thumb among burning cities. It is proved wrong if strangers tap Lead 2 or Lead 5 first, or say of Lead 1 "I have seen this one".
 
 **First and second in line for the test set:** Lead 5 (pity, and a title we did not find anywhere), then Lead 2 (would I hide it?). They promise one chapter more than the whole, so they stand behind Lead 1, not before it.
-
-**Lesson 58 is still open.** Three strangers should see the five, shuffled, without the pick named. On the Brooklyn film all three tapped another one than ours. Believe them over this page.
 
 ## What the plan must keep, if Lead 1 stands
 
