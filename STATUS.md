@@ -11,6 +11,8 @@ Update this file whenever something important changes, and push. Newest state on
 **The leading feeling is awe, with dread inside the chapters (the owner, 2 January 2027).** vidIQ was consulted on how to write it: its script tool has no answer to an idea, but three breakout place films were read through it (15 credits): `docs/studies/place-scripts.md`. **Warning there: a 2.4M film has told the same list of events in the same order; ours needs its own shape (the climb, from the river bed up).** **The owner chose the climb (2 January 2027): it is settled, the architect plans it and does not choose again.**
 **Now:** step 2 again, facts for the whole bridge: origin, struggle, building, scandal, fear, today. Then leads, plan, script, fact-check, NEW viewers, NEW judge. **The owner wants the script and the narration audio together before anything is drawn.** vidIQ: 66 credits are approved for three test thumbnails; anything more, ask. Page pictures at archive.org open; `sources.md` says how.
 
+**An idea for film five, not started:** the burned library of Herculaneum, read by machine; from the owner's vidIQ blueprint, `research/vidiq/2027-01-02-blueprint-film-five.md`. It waits for the owner's word and for what viewers do with film four.
+
 **Every helper now has its own model, effort and memory limit (1 January 2027),** tested where it mattered: `docs/helper-settings.md`. Two helpers at once, three at most, and a new chat for each film.
 
 **Film two, the Mariana Trench, is live** (`Pd-xqSzNDd8`, "Mariana Trench: What the First Two Men Saw at the Bottom", second cut, 12:06; the owner said so on 27 December 2026). **It is finished. Its faults are lessons, not repairs**
