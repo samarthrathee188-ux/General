@@ -1,4 +1,6 @@
-# Sources: the illness in the caissons of the Brooklyn Bridge, 1870 to 1873
+# Sources: the Brooklyn Bridge, whole
+
+Widened on 2 January 2027. **The illness in the caissons** is in S, D, R1 to R20, C, B, N, O, P, H, J, E and X, and the notes just below speak of those. **The whole bridge** is in G, A, K, R21 to R39, L, T, F, I, W and Q; each row says whether its page was seen as a picture or read in scan text. W rows are second-hand. Q rows are LEADs.
 
 Status: **first pass**, 2 January 2027. Every row without the word LEAD was read in the **scan text** of the book or paper itself, and the sentences round it.
 **Seen on the page picture (the producer, 2 January 2027), and right word for word where quoted:** Smith 1873 pages 33, 34, 36, 41, 44 and 50 (S39, S40, S42, S43, S47, S48, S53, S64, S65, S66, S69, S70, and S50 as far as page 41 goes); Roebling 1872 page 88 (R5 to R8).
@@ -246,6 +248,217 @@ Archive.org full text opens at `https://archive.org/stream/<name>/<name>_djvu.tx
 | X5 | LEAD, history.com summary | Roebling was first struck after fighting the Brooklyn caisson fire in 1870 |
 | X6 | LEAD, mentalfloss.com summary | David McCullough stresses that Emily Roebling never took over as chief engineer |
 
+## G. S. W. Green, *A Complete History of the New York and Brooklyn Bridge*, 1883
+
+`https://archive.org/details/completehistoryo00gree`, scan text. A cheerful book sold at the opening: good on sights and dates, careless with engineering numbers.
+
+| Id | Page | What it says |
+|---|---|---|
+| G1 | p.11 | Henry C. Murphy brought the bridge bill into the State Senate on 25 January 1867; it passed on 16 April 1867 |
+| G2 | p.9-11 | The US government required a clear channel and a height of at least 135 feet above high water |
+| G3 | p.12 | John A. Roebling was appointed engineer on 23 May 1867 |
+| G4 | p.12 | "in 1869, while standing on the Fulton Ferry Dock fixing the location of the Brooklyn tower, a ferryboat, colliding with the side of the slip, caught and crushed Mr. Roebling's foot" |
+| G5 | p.12-13 | John Roebling's estimate: five years and $7,000,000, without the land |
+| G6 | p.13 | It took about $15,000,000 with the land, and more than twice the time |
+| G7 | p.13 | Work stood still for months because New York's comptroller, John Kelly, refused the city's money; the Court of Appeals settled it |
+| G8 | p.13 | The delay helped the bridge: steel had come in meanwhile, and without the wait "iron would have been employed as at first intended" |
+| G9 | p.14 | The floor at the towers is 119 feet above high water; the tower top is 159 feet above the roadway |
+| G10 | p.15 | The Brooklyn caisson: 168 by 102 feet, a roof of yellow pine 15 feet thick, a room nine and a half feet high under it, an iron-shod edge |
+| G11 | p.22 | E. F. Farrington, master mechanic, on the inside of the caisson: "everything wore an unreal, weird appearance. There was a confused sensation in the head, like 'the rush of many waters.'" |
+| G12 | p.22 | Farrington: "What with the flaming lights, the deep shadows, the confusing noise of hammers, drills, and chains, the half-naked forms flitting about", one might "get a realizing sense of Dante's Inferno" |
+| G13 | p.23 | Escaping air threw water 30 to 60 feet up, and "Now and then a workman caught a fish thrown up in the column of water" |
+| G14 | p.26-27 | The Brooklyn caisson stopped 44 and a half feet below high water on hard clay, sand and boulders, was held on 72 brick piers and filled with concrete |
+| G15 | p.27 | Timber kept under water does not decay; the outside was tinned against sea-worms |
+| G16 | p.27 | The New York caisson: 172 by 102 feet, a lid 22 feet thick, sunk to 78 and a half feet |
+| G17 | p.31 | One tower 350 feet "from base to peak", the other 316, and neither "has settled two inches!" The book is of 1883 |
+| G18 | p.30 | On the tower tops the cables rest on saddles, and the saddles on iron rollers, so that the cables can move |
+| G19 | p.32-35 | Each anchorage weighs about 60,000 tons; 129 by 119 feet at the base, 85 feet high in front |
+| G20 | p.33-34 | The New York anchorage stands in "the Swamp": three steam pumps, an old dock, and "black, unwholesome mud and refuse of old tan-pits" |
+| G21 | p.37 | The first rope went across on 14 August 1876, laid on the river bed and lifted |
+| G22 | p.38-39 | 25 August 1876: Farrington was the first man over, on a board hung from ropes, in 22 minutes, with thousands watching |
+| G23 | p.40 | A footbridge of slats four feet wide hung over the tower tops. Farrington crossed it fourteen times in one day |
+| G24 | p.40 | The public asked and got leave to walk it, "a unique semi-celestial walk"; from below the walkers looked "like erect ants" |
+| G25 | p.41-47 | Each of the four cables: nearly 16 inches thick, 3,578 and a half feet long, 19 strands of 278 wires, each wire little more than an eighth of an inch |
+| G26 | p.41-47 | Nearly 200 miles of wire went into one strand |
+| G27 | p.46 | 14 June 1878: a rope gave way and a whole strand "sprang into the river, killing two men and injuring three" |
+| G28 | p.46 | "If the strand had struck across a ferry-boat it would have caused a terrible disaster." It was cut into 400-foot lengths and fished up |
+| G29 | p.51 | Slanting ropes spread from the tower tops like a fan. "These ropes or braces would themselves nearly or quite support the whole roadway, with no help from the cables" |
+| G30 | p.55-57 | The footpath runs about twelve feet above the road. The lattice sides "offer slight resistance to the wind, which up here is comparatively unbroken" |
+| G31 | p.55-57 | The road has gaps and sliding joints so that it can grow and shrink with heat and cold |
+| G32 | p.57 | "Probably the boldest of us would gasp if he could see the traffic which the year 1903 will witness upon it" |
+| G33 | p.62 | The ferries carried 51,364,886 passengers in the year to 30 April 1883 |
+| G34 | p.69 | Tolls of 14 May 1883: a walker 1 cent, horse and vehicle 10, cattle 5 each, sheep and hogs 2 each |
+| G35 | p.58 | In 1880 New York had 1,206,299 people; Brooklyn, a city of its own, had 566,663, the third in the country |
+
+## A. *Report of the Committee* on the New York and Brooklyn Bridge, 1884: the trustees' own books, bids and letters
+
+`https://archive.org/details/reportcommitte00new`. Page pictures: leaf is the page number plus 7. **Seen as pictures, and right word for word: pages 133 to 140, 142, 143 and 411.** The rest is scan text.
+
+| Id | Page | What it says |
+|---|---|---|
+| A1 | p.33-38 | Nine firms bid for the cable wire in December 1876. J. Lloyd Haigh of Brooklyn got it on 15 January 1877 at 8 and 7/10 cents a pound. The executive committee had first recommended the Roeblings' own firm |
+| A2 | p.133, page picture seen | Roebling to Murphy, 9 July 1878: "It was noticed that the pile of rejected wire instead of increasing, as it should from the constant rejections, was all the time growing smaller" |
+| A3 | p.133, page picture seen | "A watch was therefore set on the morning of the 5th of July, and the trick was at once discovered" |
+| A4 | p.133, page picture seen | The good wagon-load left with its certificate, was driven to another building, unloaded, and filled with rejected wire, "which then went to the Bridge with the same certificate of inspection" |
+| A5 | p.133, page picture seen | Of eighty rings tested, five were up to standard |
+| A6 | p.133, page picture seen | "The distressing point of this affair is, that all the rejected wire which has come to the Bridge, has been worked into the cables, and cannot be removed" |
+| A7 | p.134, page picture seen | "An engineer who has not been educated as a spy or detective is no match for a rascal" |
+| A8 | p.134, page picture seen | "For the present I have ordered a man on horseback to accompany each load" |
+| A9 | p.134, page picture seen | His first guess at the bad wire: "nearer 500 than 300 tons" |
+| A10 | p.137, page picture seen | His worked figure a month later: 442,444 pounds, "or about 221 tons", on average twenty per cent weaker |
+| A11 | p.137-138, page picture seen | That weakened a cable by 1.4 per cent, which he doubles to 2.8 to be safe |
+| A12 | p.138, page picture seen | "Arrangements have, however, been made to add 14¼ tons of wire to each cable" |
+| A13 | p.138, page picture seen | He quotes his report of January 1877: the cables were given a margin of six to allow, among other things, "for any possible imperfection in the manufacture of the cables" |
+| A14 | p.138, page picture seen | "There is still left a margin of at least five times, which I consider perfectly safe, provided nothing further takes place." He names two causes: more weight, and the wire |
+| A15 | p.411, page picture seen | 7 August 1878: the president "was directed to continue the contract with Mr. Haigh for the wire required to complete the large cables" |
+| A16 | p.135-136, page picture seen | Roebling: the contract had gone "to a man who had no standing, commercially or otherwise", and "should be annulled" |
+| A17 | p.about 38, scan text | At the final settlement the committee set the bad wire in the cables at 221 tons; Haigh was charged for 50,000 pounds, which is 25 tons |
+| A18 | p.142, page picture seen | The slanting stays: "in our case I consider them indispensable. We need all the support they will give" |
+| A19 | p.141, scan text | Half loaded, the bridge bends 10 inches at a point 400 feet from the tower; "without trusses and stays the cable alone would deflect three feet" |
+| A20 | p.142, page picture seen | On the saddle rollers: "The friction will increase with the loads and with time", and he expected very little movement in the finished bridge |
+| A21 | p.143, page picture seen | The bridge from anchorage to anchorage weighs 14,680 tons; its moving load was reckoned at 3,100 |
+| A22 | p.92-96, scan text | 1872 inquiry: of $5,000,000 in shares private people had taken $500,000. William M. Tweed held $42,000 |
+| A23 | p.92-96, scan text | William C. Kingsley, the contractor behind the scheme, was voted five per cent of the spending; by January 1871 he had been paid $175,000, which was fifteen per cent of what had been spent |
+| A24 | p.477-481, scan text | 11 September 1882: Brooklyn's mayor Seth Low moved to make Roebling a consultant and put C. C. Martin in his place. Lost, 7 to 10 |
+| A25 | p.477-481, scan text | A letter from Roebling was read out at that meeting. The minutes do not say by whom and do not name his wife |
+| A26 | payments, scan text | Named dead and $250 to $300 paid: French and McGarigle (derrick, 23 October 1871), Enright, John Elliott (fell from the New York tower), Neil Mullen (22 December 1877, arches of the Brooklyn approach) |
+| A27 | p.482, scan text | 13 November 1882: plans were put forward to let out the archways under the approaches |
+| A29 | p.about 135, scan text | The second trick: good wire left at Haigh's works overnight was taken out and bad wire put in its place. It was found "by privately marking the wire", and went on after Haigh had been told |
+| A28 | p.139, page picture seen | 9 January 1882: each cable would take about 12,300 tons to break |
+
+## K. *Report of the Chief Engineer*, 1 January 1877
+
+`https://archive.org/details/reportofchiefeng00roeb`, scan text only; its page pictures are refused here.
+
+| Id | Page | What it says |
+|---|---|---|
+| K1 | p.6 | In the anchorage "we have only two factors to deal with", and they are "granite and gravity" |
+| K2 | p.6 | Granite is "a defiance to the 'gnawing tooth of time'"; gravity is "the only immutable law in nature" |
+| K3 | p.6 | The cables have a margin of six |
+| K4 | p.12-14 | The height of the footbridge was 210 feet, its floor 3 and a half feet wide, in "terrific gales, that rage here almost weekly" |
+| K5 | p.6 | The anchorage margin is about two and three quarters. OCR-UNCERTAIN: the scan shows "2%" |
+
+## R again. Roebling 1872, same book as the R rows above, other pages
+
+Leaf is the page number plus 6.
+
+| Id | Page | What it says |
+|---|---|---|
+| R21 | p.42, page picture seen | The blow-out: "one Sunday morning about six A. M., the south water shaft blew out every particle of compressed air, leaving the caisson in an instant" |
+| R22 | p.42, page picture seen | "a dense column of water, fog, mud, and stones were thrown up five hundred feet into the air, accompanied by a terrific roar" |
+| R23 | p.42, page picture seen | "the whole neighborhood was stampeded and made a rush up Fulton street. Even the toll-collectors at the ferry abandoned their tills" |
+| R24 | p.42, page picture seen | No man was below. Of three on top one was hit by a stone, one jumped into the river, "the third buried himself in a coal pile" |
+| R25 | p.42, page picture seen | "To say that this occurrence was an accident would certainly be wrong, because not one accident in a hundred deserves the name"; it was "the legitimate result of carelessness" |
+| R26 | p.43, scan text | With the air gone, 17,675 tons of caisson dropped ten inches; daylight fell on the dry river bed |
+| R27 | p.51, scan text | The fire was found on the evening of 2 December 1870 |
+| R28 | p.54, page picture seen | After the flood: "For several weeks subsequently the odor of turpentine and other products of the combustion of yellow pine was very strong above the caisson" |
+| R29 | p.55-56, scan text | The fire had spread to points some fifty feet apart and left charcoal "varying from one to three inches in thickness" |
+| R30 | p.56, scan text | Eighteen carpenters, day and night for two months, lay in cut holes and scraped the charcoal "from every burnt stick of timber" |
+| R31 | p.57, page picture seen | They filled the holes with new pine and cement, bolted forty iron straps under the roof, and built stone beneath the burnt part |
+| R32 | p.57, page picture seen | "there are still eleven courses of sound timber above the burnt district" |
+| R33 | p.57, page picture seen | "it is certain that the burnt district is fully as strong, if not stronger than the rest of the caisson" |
+| R34 | p.66-67, scan text | The New York side: bed rock lay at 80 to 92 feet, under quicksand. Going down to all of it would have cost "several hundred thousand dollars and six months' more time" |
+| R35 | p.67, scan text | The layer just above the rock was so hard that "To drive the pipe one inch only, required thirty blows of a five hundred-pound hammer, falling from a height of twenty feet" |
+| R36 | p.87, page picture seen | At 78 feet rock was struck in several places and blasted down; "A slight covering of soil gave the necessary amount of compressible material above these rocky points" |
+| R37 | p.33-34, scan text | Boulders under the Brooklyn caisson were blown up with powder while men worked inside it |
+| R38 | p.58-60, scan text | Light below: 14 calcium lights, 60 gas burners, and candles that smoked |
+| R39 | p.34, scan text | Men lost their sense of smell there: "This is a wise provision of nature, because foul odors certainly have their home in a caisson" |
+
+## L. Newspapers after 1866, Library of Congress
+
+Address: `https://www.loc.gov/resource/<sn>/<date>/ed-1/?sp=<page>`.
+
+| Id | Paper, date, page | What it says |
+|---|---|---|
+| L1 | New-York Tribune, 24 January 1867, p.8, sn83030214, scan text | On 23 January the East River was bridged by an ice field between Peck Slip and Fulton Ferry; thousands walked over, women among them, helped by gentlemen over the ridges of ice; the boats were ice-bound |
+| L2 | the same | The ice heaved under their feet "as if moved by some unseen leviathan"; it broke with hundreds still on it |
+| L21 | the same | Two longshoremen went first. People crossed "in order that they might say, later in their lives", that they had crossed the East River on ice |
+| L3 | the same, and Portland Daily Press, 24 January 1867, p.3, sn83016025, scan text | People were carried off on loose cakes. The Portland paper: one cake took thirty-five; a tug saved all but three, and those were saved half an hour later |
+| L4 | New-York Tribune, 25 May 1883, p.1, sn83030214, scan text | Opening day, 24 May 1883: fine weather, a holiday in Brooklyn, less enthusiasm in New York, guns as the President walked over, fireworks from the bridge |
+| L5 | The Sun, 25 May 1883, p.1, sn83030272, poor scan text | Alderman Fitzpatrick had asked the trustees to put the opening off, because it was Queen Victoria's birthday; he refused to cross with his colleagues that day |
+| L6 | The Sun, 25 May 1883, p.1, scan text | The paths were drenched with river water so that the sparks of the fireworks should not set the planks alight |
+| L7 | New-York Tribune, 31 May 1883, p.1, sn83030214, page picture seen in part | "the shadow of a great calamity settled upon it yesterday". Forty persons were trampled; the accident was "attributed largely to the inefficiency of the police system" |
+| L8 | The Sun, 31 May 1883, p.1, sn83030272, and the Tribune, scan text | Twelve died, on 30 May 1883, six days after the opening |
+| L9 | The Sun, 31 May 1883, p.1, scan text | The place: two short flights of seven steps each near the New York anchorage, about nine feet down in all |
+| L10 | The Sun, 31 May 1883, p.1, scan text | "Somebody shouted out that there was danger and the impression prevailed that the bridge was sinking" |
+| L11 | New-York Tribune, 31 May 1883, scan text | No less than 15,000 people were on the bridge, with twenty-four police on duty |
+| L12 | New-York Tribune, 18 May 1884, p.2, sn83030214, scan text | 17 May 1884: Barnum's circus on its way to Brooklyn: "Jumbo, the white elephant and about twenty other elephants" |
+| L13 | the same | More people walked over "to see whether Jumbo would get there safe or not"; about 3,000 waited in Brooklyn, some on housetops and telegraph poles. It says nothing of a test for the bridge |
+| L14 | New-York Tribune, 25 July 1901, p.1, sn83030214, page picture seen in part | Headline: "BIG BRIDGE SAGS FROM BREAKS". 24 July 1901: twelve of the upright ropes that hang the road from the cables broke. The break was found about 4 p.m., "but traffic was not suspended until nearly 6" |
+| L15 | the same | About fifty thousand people walked across it that evening; "The Bridge people say that the structure was never in danger" |
+| L16 | The Sun, 10 September 1907, p.1, sn83030272, page picture seen | "Edward Basso, who once sold the Brooklyn Bridge to an Italian for $300 and did a year in prison, was working a new game" |
+| L17 | New-York Tribune, 29 July 1922, p.1, sn83030214, scan text | In the night of 14 to 15 June 1922 two of the four cables slipped in their saddles on top of the New York tower: one an inch and three quarters, one half an inch, towards the river |
+| L18 | the same, page picture seen | Gustav Lindenthal, a bridge engineer: the rollers under the saddles "became corroded in a couple of years and ceased to move", so the cables "simply slipped across the saddles" |
+| L19 | the same, page picture seen | Washington Roebling, at home in Trenton, said there was no danger: "I am confident that this is so", and "Brooklyn Bridge cannot take care of it all" |
+| L20 | the same, scan text | Inspectors climbed to the tower tops every day. Cars with motors were barred; trains had to keep 1,000 feet apart and trolleys 100 |
+
+## T. William M. Tweed's testimony, 1877, *Report of the Special Committee ... "Ring" Frauds*, 1878
+
+`https://archive.org/details/reportspecialco00fraugoog`, p.126-132, scan text.
+
+| Id | Page | What it says |
+|---|---|---|
+| T1 | p.126-132 | Tweed, from jail, on New York's $1,500,000 for the bridge: Murphy "told me the appropriation could be passed by paying for it" |
+| T2 | p.126-132 | "it was either fifty-five or sixty-five thousand was agreed upon" |
+| T3 | p.126-132 | He expected "a well-paying dividend stock". It is Tweed's word alone |
+
+## F. Historic American Engineering Record NY-18, Library of Congress
+
+`https://www.loc.gov/item/ny1234/`. Data pages read; photographs by Jet Lowe, 1982, seen. Made for the US government. Pictures: `https://tile.loc.gov/storage-services/service/pnp/habshaer/ny/ny1200/ny1234/photos/120530pv.jpg` is NY-18-40; the number is 120490 plus the last figure.
+
+| Id | Where | What it says or shows |
+|---|---|---|
+| F1 | data pages | Main span 1,595 and a half feet; towers 276.6 feet above high water; the whole bridge 5,989 feet |
+| F2 | data pages | 5,434 wires in each cable and 3,515 miles of wire in each; four cables |
+| F3 | data pages | 1,520 upright ropes and 400 slanting stays |
+| F4 | photographs NY-18-40, 41 | A stone room inside the top of the Brooklyn tower: daylight through an opening, and two cables running in over cast-iron saddles |
+| F5 | photographs NY-18-65, 66 | A narrow stone passage inside the Manhattan anchorage where a cable opens into bare strands looped round iron bars |
+| F6 | photograph NY-18-38 | A man walking up a main cable |
+| F7 | data pages | In the rebuilding of the 1950s the inner trusses were taken out and the outer ones raised |
+
+## I. *The Life and Adventures of Prof. Robert Emmet Odlum*, by his mother, 1885
+
+`https://archive.org/details/lifeadventuresof00odlurich`, p.161-165, scan text, reprinting a New York paper.
+
+| Id | Page | What it says |
+|---|---|---|
+| I1 | p.161-165 | 19 May 1885: Robert Odlum, a swimming teacher of 33, jumped from the bridge and died |
+| I2 | p.161-165 | He meant to show that a fall through air does not kill, so that people in burning buildings would dare to jump into nets |
+| I3 | p.161-165 | A friend drew the police off in a cab while Odlum hid in a black covered wagon. A stop watch gave the fall "Three seconds and a half" |
+
+## W. Wikipedia pages opened, second-hand
+
+`https://en.wikipedia.org/wiki/Brooklyn_Bridge` unless another is named. **Opened, but every row is somebody else's reading of a paper or book closed to us. Say nothing surprising from here without a second source.**
+
+| Id | Page | What it says |
+|---|---|---|
+| W1 | Brooklyn Bridge | From 1876 the city let vaults in the anchorages; wine was kept there at a steady 60 degrees F |
+| W2 | Brooklyn Bridge | The Manhattan vault was called the Blue Grotto, after a shrine to the Virgin Mary by its entrance |
+| W3 | Brooklyn Bridge | In 1978 *New York* magazine read on a cellar wall: "Who loveth not wine, women and song, he remaineth a fool his whole life long" |
+| W4 | Brooklyn Bridge | In the 1950s a fallout shelter was fitted out in an arch under the Manhattan approach; its supplies were still there half a century later |
+| W5 | Brooklyn Bridge | In 1980 the bridge was in danger of being closed; "In some places, half of the strands in the cables were broken". The page does not say which cables |
+| W6 | Brooklyn Bridge | June 1981: two slanting stays snapped and killed a man walking on the bridge |
+| W7 | Brooklyn Bridge | In 1986 the upright ropes, which Haigh's firm had supplied, were replaced |
+| W8 | Brooklyn Bridge | Two hundred maintenance men before the Second World War had become five |
+| W9 | Brooklyn Bridge | Trains ran on it until 1944 and trolleys until 1950; today it has car lanes, no trucks, and a weight limit of 6,000 pounds |
+| W10 | Brooklyn Bridge | About 10,000 walkers and 3,500 cyclists on a weekday in 2016. Cyclists got a lane on the roadway in 2021 |
+| W11 | Brooklyn Bridge | 17 May 2025: the masts of the Mexican navy ship Cuauhtemoc struck the underside; two of the crew died; the bridge was not damaged |
+| W12 | Brooklyn Bridge | In the last restoration the stone was washed back to its first grey |
+| W13 | Steve Brodie (bridge jumper) | Said to have jumped on 23 July 1886 and lived. It was alleged that a dummy was dropped and he slipped out of a rowboat; in 1930 a retired policeman said Brodie had told him he never jumped |
+| W14 | George C. Parker | The man said to have sold the bridge. The page rests mostly on a New York Times column of 2005 |
+| W15 | Emily Warren Roebling | She rode over first in a carriage with a rooster, before the opening. No source of the time was found |
+
+## Q. Search summaries only, whole bridge
+
+| Id | Where seen | What it is said to say |
+|---|---|---|
+| Q1 | LEAD, NBC, CBS, NPR and AP summaries, March 2006 | Workers opened a vault on the Manhattan side: about 350,000 crackers in metal tins, water drums, blankets, medicine, boxes stamped 1957 and 1962 |
+| Q2 | LEAD, NPR, Fortune, Untapped summaries | Names of wine firms in the vaults, rents, and a party there on 11 July 1934 |
+| Q3 | LEAD, several | Barnum offered the elephants as a test, or was asked for one |
+| Q4 | LEAD, several | Parker sold the bridge twice a week for years; sentenced on 17 December 1928 |
+| Q5 | LEAD, several | John Roebling said that without its cables the bridge would sag but not fall |
+| Q6 | LEAD, Wikipedia, from the New York Times of 1902 | In 1898 a jam behind a dead horse buckled part of a truss. Two New York front pages of 30 July 1898 were read and say nothing of it |
+
 # Where the sources disagree
 
 - **Deaths from the pressure.** Smith three (S22), Roebling two (R3), Schuyler three (B12), Kingsley "several" (O1). Smith himself puts one of his three mostly down to kidney disease (S63), which may be why Roebling says two; nobody says so. Say "three, by the doctor's own count".
@@ -255,6 +468,15 @@ Archive.org full text opens at `https://archive.org/stream/<name>/<name>_djvu.tx
 - **The cause.** In the same book Roebling first leans to oxygen (R2) and later to gas in the blood (R6). Smith argues against gas (S39).
 - **St. Louis deaths.** Smith 8 (S7), Hill 12 of 352 men (H9).
 - **The air below.** Roebling calls it very pure (R17); Smith describes smoke and black phlegm (S24).
+- **John Roebling's foot.** Green: a ferryboat hit the slip and crushed it (G4). Schuyler 1931, p.139: on 28 June 1869 he stood on a row of piles when the boat pushed them together, and his toes had to be taken off. Both: lockjaw or its like, dead on 22 July. Say "a ferryboat crushed his foot against the dock".
+- **How much bad wire.** 9 July 1878 "nearer 500 than 300 tons" (A9); a month later about 221 (A10). Use 221 and say it was worked out.
+- **Wires in a cable.** Green 5,282 (G25), the government record 5,434 (F2). The gap is not proof of the added wire.
+- **How far the slanting stays reach.** Green 150 feet (G29), Roebling 350 (A18, same page). Use Roebling.
+- **What the New York tower stands on.** Roebling: thin soil over rock that was blasted level where it stuck up (R36), with rock elsewhere down to 92 feet (R34). Not "on bedrock", and not "on nothing but sand".
+- **Cost.** About $15 million (G6); the government record has 15.5.
+- **Basso's price.** $300 as we read the page; the figure is blurred and could be $200 (L16).
+- **The cables slipping in 1922.** The commissioner and Roebling said no danger; the city barred motor cars all the same (L19, L20).
+- **The fire and Roebling's health.** Green puts his first collapse at the fire of 1870; Schuyler in spring 1872 (B1).
 
 # Looked for and not found
 
@@ -267,6 +489,17 @@ Archive.org full text opens at `https://archive.org/stream/<name>/<name>_djvu.tx
 - **Anything written by a caisson worker.** Only the two men in the Sun (N4, N5), and Smith's quotations.
 - **The name "the bends"** in Smith, Roebling or Jaminet: a search of the three texts gave nothing.
 - **Closed to us:** theses.gla.ac.uk, tekniskkulturarv.dk, cambridge.org, lindahall.org, history.com, enttoday.org (not allowed by this session's network); the Haldane 1908 PDF at PubMed Central (a page check instead of the file); Library of Congress page pictures (check for robots).
+- **Whole bridge: a moment when a stone tower nearly failed.** None in Green, the reports or the papers read. The towers' danger was the ground under them and the men falling from them.
+- **Any record that the bad main-cable wire was ever taken out.** Roebling says it could not be (A6). No later page says it was; no modern engineer's page saying it is still there was opened either.
+- **Emily Roebling speaking to the trustees.** The minutes of 1882 do not name her (A25).
+- **Murphy's answer to Tweed.** Not found.
+- **Barnum's own words on the elephants, and any paper of the time on a test.** Not found.
+- **Parker in a paper of his time.** Not found at the Library of Congress. Basso was (L16).
+- **The wine vaults in a record of their time.** Two searches of the newspapers gave nothing; only W1 to W3.
+- **The size, smell or light of the shelter room, first-hand.** Every news page was closed.
+- **What a worker on the towers or cables said himself.** Only Farrington.
+- **A current inspection or condition rating.** nyc.gov and ntsb.gov were closed.
+- **Closed to us in this pass:** nyc.gov, nytimes.com, ntsb.gov, nps.gov, archives.nyc, smithsonianmag.com, newspapers.com, nyshistoricnewspapers.org, brooklynhistory.org, hathitrust.org, quod.lib.umich.edu, Google Books, nbcnews.com, npr.org, history.com. The Library of Congress page pictures now open, one at a time; two did not show the passage asked for (Jumbo, L12; the cry of the bridge sinking, L10).
 
 # Added at the plan step, 2 January 2027, by the story-architect
 
