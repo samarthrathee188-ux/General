@@ -28,11 +28,11 @@
 - **After the opening day A runs downhill:** the best danger is over, and what is left is a list.
 
 ## The warning for film four
-**A has told this very list of events, in this order, to 2.4 million people.** A wider film with the same chapters is a copy that comes later, and eight copies of another bridge film got 99 to 3,254 views (`deadly-rooms.md`). So ours needs a shape of its own. One to weigh, for the architect to beat:
+**A has told this very list of events, in this order, to 2.4 million people.** A wider film with the same chapters is a copy that comes later, and eight copies of another bridge film got 99 to 3,254 views (`deadly-rooms.md`). So ours needs a shape of its own. **The owner chose this one on 2 January 2027. For film four it is settled:** the architect's three sketches are three ways to build the climb.
 
 > **Climb it.** Begin under the river and go up, one level at a time: the wood, the stone, the wire, the road, the hidden rooms, the top. At each level, the one thing that should have brought the bridge down, and the one thing that holds it up. The question is the same all the way: *how is this still standing?* At the top the viewer knows what every metre under them cost.
 
-It happens to run nearly in the order of time, it puts the viewer in a place at every moment, awe grows with the height, and the dread sits inside each level. It has to be tested against the facts.
+It happens to run nearly in the order of time, it puts the viewer in a place at every moment, awe grows with the height, and the dread sits inside each level. Where a fact does not fit a level, the fact moves or goes; the climb stays.
 
 ## The form to try
 - **0:00 to 0:30.** The bridge today, alive, and one true thing about it that should frighten you. The question.
