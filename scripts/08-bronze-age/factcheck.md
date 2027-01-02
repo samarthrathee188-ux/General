@@ -1,32 +1,37 @@
 # Fact-check: the Bronze Age city that hid its bronze
 
-Script: 83178bd16abb
-Open: 5
+Script: b8ef0be277e8
+Open: 1
 
-Second check, 2 January 2027. **Wrong 0, over 3, thin 1**, and one fact against us that has to be said. Round 1 had 62 open (`round-1/factcheck.md`). Every line was read. Pages were opened again for the lines that
-changed and for the ending; lines that were ok and did not change keep their verdict.
+Third check, 2 January 2027, of the five changed places only. **The five lines open in the second check are closed. One line beside them is open**, found because line 287 was changed and its page was read again: over 1,
+wrong 0, thin 0, against us 0. Round 1 had 62 open (`round-1/factcheck.md`), round 2 had 5 (in the history of this file). Nothing else in the script changed since round 2, and those lines keep their verdict.
 
 **Does the ending hold? Yes.** Two of the three answers are in print and are quoted correctly. What speaks against each of those two is said aloud. The third is marked as ours, and as not provable. Carchemish no longer counts as
-gone, and nobody is told which answer is true. What is left there is two words at line 547 and the picture label for line 569. Just before it, at 493 to 497, something is missing: see Against us.
+gone, nobody is told which answer is true, and Jesse Millek's disagreement with the connected crisis is now spoken, straight after our own reading (499).
 
 ## Still open
 
 | Line | The words | Id | What the source says | Verdict | The smallest honest wording |
 |---|---|---|---|---|---|
-| 4 | Every drawn scene of the ancient world | none | Ancient scenes are covered now, modern ones are not. At line 569 diggers lift the floor stone of this merchant's house. No row puts any bronze under the house where the letters were found. The same gap covers the diver, the raft and the scanner | **over** (picture) | "Every drawn scene, ancient or modern, is a RECONSTRUCTION, and the word can be read on the screen" |
-| 37 | Mycenae in Greece, its palaces burned | A33 L7 | A33 says destroyed. L7 speaks of the Greek palaces' fire in general. D4, and the review reopened: evidence of "warfare or fire" at Midea, Pylos and Tiryns, "with the situation at Mycenae noted as less clear". **Round 1 passed this line, and should not have** | **over** | "Mycenaean Greece, its palaces burned." |
-| 286 | Others say that its dates are too loose | A61 | Reopened, p.103: the sum (119 to 205 years) and the verdict ("This is loose dating") are Knapp and Manning's own. The next line then brings in Knapp and Manning as the two who "weighed all of this". One voice is counted as two, and as judge of its own argument | **thin** | "Two archaeologists, Bernard Knapp and Sturt Manning, say that its dates are too loose. One of the key samples can only be placed somewhere inside a hundred years or more." Then 287: "They don't doubt that it got drier. But the immediate cause, they wrote, 'was *human*.'" |
-| 547 | a few of them tried it here | A41 A40 | A40 has a few late walls on top of the ruins. Nobody says who built them. "Of them" makes them the neighbours | **over** | "Next door, people did start again, and a few people tried it here." |
+| 287 | They don't doubt that it got drier | A65 | Reopened. The sentence that we quote from begins "**even if** climatic change ... was both real and a relevant forcing parameter" (p.136). Their own summing-up (p.111) is "there is **reasonable evidence** from several proxies for more arid conditions", and precise dating "is currently absent". That is not "don't doubt". Row A65 says "real enough", which is also surer than the page. **Rounds 1 and 2 passed this, and my own wording repeated it** | **over** | "There's reasonable evidence, they say, that it got drier. But the immediate cause, they wrote, 'was *human*.'" |
 
-Line 37 belongs to the owner's opening, so the owner should be told.
+## Closed in this round
+
+| Line | What changed |
+|---|---|
+| 4 | Every drawn scene, ancient or modern, carries the word RECONSTRUCTION |
+| 37 | "Mycenaean Greece", not Mycenae. It is in the owner's opening, so the owner should be told |
+| 286 | Knapp and Manning are named where they speak, and are no longer counted twice |
+| 499 | New line, {V29}: Millek thinks that one great, connected crisis is mostly a modern idea |
+| 548 | "a few people", no longer "a few of them" |
 
 ## Lines
 
-Open lines, and every line with a number, a quotation or a claim about somebody's mind. "Reopened" means the page itself was read again in this round.
+The open line, and every line with a number, a quotation or a claim about somebody's mind. "Reopened" means that the page itself was read again in round 2 or 3.
 
 | Line | The words | Id | What the source says | Verdict | The smallest honest wording |
 |---|---|---|---|---|---|
-| 4 | Every drawn scene of the ancient world | none | Ancient scenes are covered now, modern ones are not. At line 569 diggers lift the floor stone of this merchant's house. No row puts any bronze under the house where the letters were found. The same gap covers the diver, the raft and the scanner | **over** (picture) | "Every drawn scene, ancient or modern, is a RECONSTRUCTION, and the word can be read on the screen" |
+| 4 | > FOR EVERY PICTURE. (1) Every drawn scene, ancient or modern, with people in it or ... | none | Ancient and modern scenes are both covered now | ok | as it is |
 | 6 | archaeologists found a letter that was | V1 V2 | Urtenu, a merchant; "probably never sent" | ok | as it is |
 | 8 | It was pressed into clay, likely among the last letters | V2 | "likely one of the archive's last" | ok | as it is |
 | 12 | barely five miles away | V1 | "barely five miles from Ugarit"; "forces and chariots" | ok | as it is |
@@ -37,7 +42,7 @@ Open lines, and every line with a number, a quotation or a claim about somebody'
 | 32 | in places two metres deep | A39 B5 | Up to two metres, in places | ok | as it is |
 | 33 | The port that other kings relied on to move their grain went silent. For centuries, no town ... | A23 B6 | The Hittite king relied on Ugarit's ship; no town until the Persians | ok | as it is |
 | 36 | Within about a hundred years, on either side | A32 A34 A36 B8 | 1250 to 1150 BC. Greece's palaces and Hatti gone, Babylon sacked | ok | as it is |
-| 37 | Mycenae in Greece, its palaces burned | A33 L7 | A33 says destroyed. L7 speaks of the Greek palaces' fire in general. D4, and the review reopened: evidence of "warfare or fire" at Midea, Pylos and Tiryns, "with the situation at Mycenae noted as less clear". **Round 1 passed this line, and should not have** | **over** | "Mycenaean Greece, its palaces burned." |
+| 37 | Mycenaean Greece, its palaces burned. | A33 L7 | L7: the fire in the Greek palaces. No longer says that Mycenae itself burned (D4 has it as less clear) | ok | as it is |
 | 45 | Writing disappeared in Greece for four hundred years | A34 U1 W7 D8 | Gone with the palaces, back in the 8th century BC | ok | as it is |
 | 52 | A climate that turned cooler and drier, for generations. | A62 A65 | "cooler and more arid and unstable" | ok | as it is |
 | 62 | And why a wine cup from a small island in Italy, a place you may never have heard of, ... | W6 W7 U2 | No longer says what most people have heard of | ok | as it is |
@@ -98,8 +103,8 @@ Open lines, and every line with a number, a quotation or a claim about somebody'
 | 281 | it was *wetter* | V11 | "generally wetter conditions" | ok | as it is |
 | 283 | There'd been a short dry spell some decades before | V11 V12 | Yes, and what the long one did is now said, with "probably" (V12) | ok | as it is |
 | 285 | And there's mud from Ugarit's own coast. One team reads it as the start of a dry spell ... | V13 A60 | Reopened. About 300 years; Tell Tweini is "located on the coast of the Ugarit kingdom" | ok | as it is |
-| 286 | Others say that its dates are too loose | A61 | Reopened, p.103: the sum (119 to 205 years) and the verdict ("This is loose dating") are Knapp and Manning's own. The next line then brings in Knapp and Manning as the two who "weighed all of this". One voice is counted as two, and as judge of its own argument | **thin** | "Two archaeologists, Bernard Knapp and Sturt Manning, say that its dates are too loose. One of the key samples can only be placed somewhere inside a hundred years or more." Then 287: "They don't doubt that it got drier. But the immediate cause, they wrote, 'was *human*.'" |
-| 287 | the immediate cause, they wrote | A65 | "human" | ok | as it is |
+| 286 | Two archaeologists, Bernard Knapp and Sturt Manning, say that its dates are too loose. One ... | A61 | Reopened, p.103: 119 to 205 years, "This is loose dating". Now given to the two who say it, once | ok | as it is |
+| 287 | They don't doubt that it got drier | A65 | Reopened. The sentence that we quote from begins "**even if** climatic change ... was both real and a relevant forcing parameter" (p.136). Their own summing-up (p.111) is "there is **reasonable evidence** from several proxies for more arid conditions", and precise dating "is currently absent". That is not "don't doubt". Row A65 says "real enough", which is also surer than the page. **Rounds 1 and 2 passed this, and my own wording repeated it** | **over** | "There's reasonable evidence, they say, that it got drier. But the immediate cause, they wrote, 'was *human*.'" |
 | 291 | people paid for a sack of wheat in copper | I1 | Yes | ok | as it is |
 | 293 | You'd think hungry people wouldn't leave that in the ground. It looks as if they were ... | none | Marked as what one would think | ok | as it is |
 | 295 | Still, somebody was moving. A pharaoh says of the men who attacked him from the west that ... | F2 | Word for word | ok | as it is |
@@ -163,48 +168,43 @@ Open lines, and every line with a number, a quotation or a claim about somebody'
 | 495 | But before, when one kingdom ran short, another could still send it grain. | F1 A22 V21 | Grain sent to the Hittites and to Ugarit | ok | as it is |
 | 497 | it took more than a hundred years to happen | A32 | Yes, and marked as our reading | ok | as it is |
 | 498 | There is no final solution | A31 | Word for word | ok | as it is |
-| 504 | its later kings looked back on all this as their chance | Q6 | "a time of opportunity" | ok | as it is |
-| 506 | And over on Cyprus, three big towns have come through it, and there's something new on the ... | A70 C10 C13 | Six sites in the Levant; three towns on Cyprus | ok | as it is |
-| 507 | it cost far more than silver | C11 C12 | 35 to 40 times | ok | as it is |
-| 513 | And more than four hundred years later, on that small island in Italy, somebody was buried ... | W6 W7 | Some 470 years | ok | as it is |
-| 527 | Hold the town until he comes | A8 | Yes | ok | as it is |
-| 530 | But if it was at the end, *nobody* came | A9 | The authors' own "if" | ok | as it is |
-| 538 | The first is the plainest. They were dead, or they'd been *taken*. | O3 V18 | Drews on the smiths; Cline on Ugarit | ok | as it is |
-| 539 | Drews thinks so, of the smiths on Cyprus. And Eric Cline has wondered about Ugarit. "Maybe ... | O3 V18 | Reopened: "Maybe they were all killed." Word for word | ok | as it is |
-| 540 | But nobody has found a mass grave here, and nobody wrote that they were made slaves. | V18 | Reopened: "we don't have any mass graves, and there's no mention of them being enslaved" | ok | as it is |
-| 542 | The second comes from Jesse Millek, who counted the fires. In many of these places, he ... | V24 | Reopened: many sites "had already been largely abandoned by the time destruction occurred", said straight after Ras Shamra | ok | as it is |
-| 543 | And it fits. The houses here were abandoned first. | A39 | K&M, p.128: "abandoned, then pillaged and burned" | ok | as it is |
-| 546 | The third is our own, and nobody can prove it. They lived, and they had no *reason* to come ... | none | Marked as ours, and as not provable | ok | as it is |
-| 547 | a few of them tried it here | A41 A40 | A40 has a few late walls on top of the ruins. Nobody says who built them. "Of them" makes them the neighbours | **over** | "Next door, people did start again, and a few people tried it here." |
-| 548 | Well, this was a city that lived by its *letters*. It had eight languages in one palace, ... | N4 A23 | Eight languages; the grain is now only counted on | ok | as it is |
-| 550 | Think of what was in those letters. Somebody wanted a table and five chairs. A king wanted ... | C4 V9 A23 | Now "those letters", not this house's door | ok | as it is |
-| 551 | Everybody wanted something from somebody else, and that, we think, was how Ugarit lived. | none | Marked as ours | ok | as it is |
-| 552 | And when it went hungry, a pharaoh's grain came. | V21 | As line 225 | ok | as it is |
-| 555 | But now, of the kings who wrote to it, one was gone, and others had troubles of their own. | D6 F12 | Carchemish, Egypt and Assyria no longer count as gone | ok | as it is |
-| 556 | "And then messengers will cease to *pass* between us." | R3 | Word for word, and heard before at line 180 | ok | as it is |
-| 560 | You can clear the ash out of a street, and put a roof on. But you can't make other kings ... | none | No longer says that there was no king to write to | ok | as it is |
-| 561 | There wasn't *enough* left, we think, for a city like this to come back to. | none | Marked as ours | ok | as it is |
-| 568 | It's a tomb. And in nineteen twenty-nine, people start to dig in the mound nearby. | N7 | The mound is nearby, not above the tomb | ok | as it is |
-| 573 | There were weapons, and there were tools. In the first forty years, nearly every piece of ... | O1 O5 | The first forty years; hidden | ok | as it is |
-| 575 | We can't say if they got away | none | Says that it does not know | ok | as it is |
-| 581 | The merchant doesn't seem to have come back, either. But his letters are still being read. | V20 V10 | Reopened: Urtenu "does not seem to have ever returned" | ok | as it is |
-| 582 | A hundred and thirty of them came out in French in twenty sixteen. | V10 | 2016 | ok | as it is |
-| 583 | And in storerooms in Syria, one scholar thinks, there may be as many as a hundred *more*. | V10 | "as many as", and it is one scholar's belief | ok | as it is |
+| 499 | And Jesse Millek, who counted the fires, thinks that one great, connected crisis is mostly ... | V29 | The review: "likely a modern projection". Said since this round. "Probably" would be the page's own shade rather than "mostly", which was my wording; either is fair | ok | as it is |
+| 505 | its later kings looked back on all this as their chance | Q6 | "a time of opportunity" | ok | as it is |
+| 507 | And over on Cyprus, three big towns have come through it, and there's something new on the ... | A70 C10 C13 | Six sites in the Levant; three towns on Cyprus | ok | as it is |
+| 508 | it cost far more than silver | C11 C12 | 35 to 40 times | ok | as it is |
+| 514 | And more than four hundred years later, on that small island in Italy, somebody was buried ... | W6 W7 | Some 470 years | ok | as it is |
+| 528 | Hold the town until he comes | A8 | Yes | ok | as it is |
+| 531 | But if it was at the end, *nobody* came | A9 | The authors' own "if" | ok | as it is |
+| 539 | The first is the plainest. They were dead, or they'd been *taken*. | O3 V18 | Drews on the smiths; Cline on Ugarit | ok | as it is |
+| 540 | Drews thinks so, of the smiths on Cyprus. And Eric Cline has wondered about Ugarit. "Maybe ... | O3 V18 | Reopened: "Maybe they were all killed." Word for word | ok | as it is |
+| 541 | But nobody has found a mass grave here, and nobody wrote that they were made slaves. | V18 | Reopened: "we don't have any mass graves, and there's no mention of them being enslaved" | ok | as it is |
+| 543 | The second comes from Jesse Millek, who counted the fires. In many of these places, he ... | V24 | Reopened: many sites "had already been largely abandoned by the time destruction occurred", said straight after Ras Shamra | ok | as it is |
+| 544 | And it fits. The houses here were abandoned first. | A39 | K&M, p.128: "abandoned, then pillaged and burned" | ok | as it is |
+| 547 | The third is our own, and nobody can prove it. They lived, and they had no *reason* to come ... | none | Marked as ours, and as not provable | ok | as it is |
+| 548 | Next door, people did start again, and a few people tried it here. So what was different? | A41 A40 | Nobody says who built the late walls, and the line no longer does | ok | as it is |
+| 549 | Well, this was a city that lived by its *letters*. It had eight languages in one palace, ... | N4 A23 | Eight languages; the grain is now only counted on | ok | as it is |
+| 551 | Think of what was in those letters. Somebody wanted a table and five chairs. A king wanted ... | C4 V9 A23 | Now "those letters", not this house's door | ok | as it is |
+| 552 | Everybody wanted something from somebody else, and that, we think, was how Ugarit lived. | none | Marked as ours | ok | as it is |
+| 553 | And when it went hungry, a pharaoh's grain came. | V21 | As line 225 | ok | as it is |
+| 556 | But now, of the kings who wrote to it, one was gone, and others had troubles of their own. | D6 F12 | Carchemish, Egypt and Assyria no longer count as gone | ok | as it is |
+| 557 | "And then messengers will cease to *pass* between us." | R3 | Word for word, and heard before at line 180 | ok | as it is |
+| 561 | You can clear the ash out of a street, and put a roof on. But you can't make other kings ... | none | No longer says that there was no king to write to | ok | as it is |
+| 562 | There wasn't *enough* left, we think, for a city like this to come back to. | none | Marked as ours | ok | as it is |
+| 569 | It's a tomb. And in nineteen twenty-nine, people start to dig in the mound nearby. | N7 | The mound is nearby, not above the tomb | ok | as it is |
+| 574 | There were weapons, and there were tools. In the first forty years, nearly every piece of ... | O1 O5 | The first forty years; hidden | ok | as it is |
+| 576 | We can't say if they got away | none | Says that it does not know | ok | as it is |
+| 582 | The merchant doesn't seem to have come back, either. But his letters are still being read. | V20 V10 | Reopened: Urtenu "does not seem to have ever returned" | ok | as it is |
+| 583 | A hundred and thirty of them came out in French in twenty sixteen. | V10 | 2016 | ok | as it is |
+| 584 | And in storerooms in Syria, one scholar thinks, there may be as many as a hundred *more*. | V10 | "as many as", and it is one scholar's belief | ok | as it is |
 
 ## Against us
 
-**Open: this changes what a fair viewer would believe.**
-
-1. **Our main witness does not believe in the film's big idea (review of Millek, reopened; no row yet).** "Ultimately, Millek suggests that the idea of a vast, interconnected crisis is likely a modern projection, influenced by
-   today's globalised perspective, rather than a reflection of actual conditions in the Late Bronze Age." Lines 493 to 497 give exactly that idea, and call it our reading, which is honest. But the film leans on Millek for the
-   count of the fires (350 to 357), for who burned Ugarit (371) and for the second answer (542), and never says that he rejects this. Round 1 missed it. Smallest line, after 497: "Jesse Millek, who counted the fires, thinks that
-   one great connected crisis is mostly a modern idea."
-
-**Said in the film since round 1:** that the people may have left before the fire (542), the three hundred dry years and the thin coast (285, 388), and that they may have been killed (538 to 540).
+**Open: none.** All four that changed what a fair viewer would believe are now said in the film: that the people may have left before the fire (543), the three hundred dry years and the thin coast (285, 388), that they may have been
+killed (539 to 541), and that Millek doubts the one great crisis (499).
 
 **Not open:**
 
-- The third answer has a weak point of its own: if they lived, the bronze was itself a reason to come back. The film puts that question to the second answer (544) and not to the third. The third is marked as not provable, so it stands.
+- The third answer has a weak point of its own: if they lived, the bronze was itself a reason to come back. The film puts that question to the second answer (545) and not to the third. The third is marked as not provable, so it stands.
 - Millek also notes that food is still found in abandoned places, which speaks against famine, and he doubts that the trading ports collapsed.
 - The cave paper says that the short dry spell before the palace fell may have hurt Mycenaean farming. Line 283 has the spell and not that.
 - Nobody knows when the high priest's seventy-four pieces were hidden. Line 28 says so.
@@ -214,14 +214,10 @@ Open lines, and every line with a number, a quotation or a claim about somebody'
 
 ## For the researcher
 
-| Page | The words | What it would carry |
-|---|---|---|
-| Review of Millek (the page of section D) | "the idea of a vast, interconnected crisis is likely a modern projection", quoted in full above | The open fact; the next free number is V29 |
-| Archaeology, Atwood (the page of V1) | The "save my life" letter went to Seti II | Row V3 could name him; it proves that Merneptah's grain came first (224, 225) |
-
-V27 can be added to the ids of line 78.
+- A65 should say "reasonable evidence from several proxies for more arid conditions" (p.111), and that p.136 has "even if".
+- V3 could name the pharaoh: Atwood has the "save my life" letter going to Seti II. It proves that Merneptah's grain came first (224, 225).
+- V27 can be added to the ids of line 78.
 
 ## What could not be opened
 
 The books on loan (Drews, Cline, Schaeffer) are still out of reach from here, so every O, B and P row rests on what the researcher wrote down, and with it the line the title stands on (20). W3, W4, W6 and W7 rest on Wikipedia.
-`writer-notes.md` does not name the three lines its writer is least sure of; I read its list of facts that "lean on little" instead.
