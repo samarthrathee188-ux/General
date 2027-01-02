@@ -24,6 +24,10 @@ Load the tools with ToolSearch: `+vidiq <word>`. No vidIQ in the session, or no 
 
 **A whole film: about 210 credits with three drawn thumbnails and no second try.** 2,000 come each month (2 February next). Check `balance` (free) at the start and the end of a step. Keep 200 back for the last week. One call of 20 or more, or anything over this table: ask the owner first, with the sum.
 
+# The AI Coach (the owner does this, before each film)
+Our connection has no tool that talks to vidIQ's **AI Coach**; only the owner can, in the app (looked for on 2 January 2027). The `coach_message` tools write to a human being and need a paid coaching plan. So: when a subject is chosen, **give the owner a message to paste**, with the facts already confirmed, the real quotations, the structure we want tested and these rules: no invented quotation or number, nothing we have marked false, one question for the whole film, no forecast. What comes back is a draft and a set of claims: save it word for word as `scripts/<slug>/owner-opening.md`, keep its voice and order, check every fact.
+Its scores and its "this carries 40% of retention" have no source.
+
 # Titles and thumbnails
 1. Our own leads first, then `generate_titles`. Take a word, a turn or an angle from it, seldom a whole title. Strike out what is not true to the letter: on film four it offered "Why This Doctor Ignored the Cure", and he did not ignore it.
 2. A drawn thumbnail obeys `docs/packaging-rulebook.md` like any other: no machine look, no real person's face, body or doings invented, nothing that did not happen. Look at the pixels at full size and at 168. Licence line: "generated with vidIQ for Varnish", with the date. A realistic one needs the AI-use setting, which we set on every film.
