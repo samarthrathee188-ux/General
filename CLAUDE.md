@@ -32,12 +32,14 @@ This file is the handover. Read the linked docs before acting on anything here.
 are true stories with mass appeal, anchored on something the whole world knows. A
 personal link to the topic is not a criterion.
 
-> **One ordinary person quietly beats something enormous. Varnish shows how, and
-> what the story hides.**
+> **A place or an event everybody knows, and the viewer is taken there: how it came to be, what it fought, what went wrong, what nobody told you.**
+
+**The owner, 2 January 2027: the place or the event is the main character, not one man in it.** People come through it, a scene each. One question pulls through the whole subject, so it never
+becomes facts in a row. 18 to 25 minutes when the chapters hold. Why, and how: `docs/studies/place-films.md`; rules 9 and 23 of `docs/rulebook.md`. It replaces "one ordinary person quietly beats something enormous".
 
 **Widened by the owner on 2 January 2027:** explainers, how things work and true "what if" are in, beside stories. Titles begin with how, what if, when, where or why.
 Look first at what won in the last month (`ytscout/month.py`), learn its form, make our own. What the numbers say about this, and why invented stories wait for a second channel:
-`docs/studies/question-explainers.md`. An explainer still needs somebody or something that wants, tries and fails (lesson 1).
+`docs/studies/question-explainers.md`. An explainer still needs something that is wanted, tried and nearly lost (lesson 1).
 
 Every idea must pass the six-part gate in **`docs/growth-playbook.md`**, which holds
 the evidence, the title form, the slate and the lessons of film one. The topics

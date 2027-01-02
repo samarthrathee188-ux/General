@@ -41,7 +41,7 @@ You win or lose the film before it starts. Somebody is on a sofa with a thumb mo
 The pictures go in `scripts/<slug>/thumbnails/`, 1920 by 1080, with what is needed to make them again.
 
 # The leads: `scripts/<slug>/leads.md`
-Run every lead through the card at the end of `docs/studies/kallaway.md` before you write it down.
+Run every lead through the card at the end of `docs/studies/kallaway.md` before you write it down. **Every lead promises the place or the event, whole** (the owner, 2 January 2027; `docs/studies/place-films.md`), never one man in it; the strangest thing that happened there may be the hook.
 The click and the first thirty seconds are one promise, so it is chosen before the story is planned. From `facts.md`, find five ways in, as different as five strangers' reasons to tap.
 - `## The shelf`: twenty films on this subject or its neighbours (`studio/thumbcheck.py --fetch`): what they all promise, what none does.
 - `## Leads`: a table, | lead | title | picture, in one sentence | first spoken line | question it leaves | answered by (which event, roughly when) | ids |. The first line starts inside something happening, and it, the title and the picture ask the *same* question in three different ways. No LEAD-marked id.

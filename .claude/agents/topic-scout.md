@@ -24,7 +24,7 @@ Run `python ytscout/outliers.py --channels 90 --out <scratch>/wins.json` (about 
 
 # 2. The big idea first
 Take the two or three strongest pulls. For each, start from the vast thing people already half know (an ocean, a war, a famous building, a machine they use) and ask what is astonishing in it and what someone would be glad to have learned. Only then look for the one true story that carries it. Collect **at least 15**: about half from the pulls, half evergreen, no more than three tied to the news.
-A story qualifies when it is true and settled, one person can be followed through it, fortune changes hands several times, and records we can open exist (archives, court or inquiry reports, newspapers of the day, the person's own account). Search for those records now; a story without them is out.
+A story qualifies when it is true and settled, it is a place, a thing or an event that a viewer can be taken into and walk around in (`docs/studies/place-films.md`), fortune changes hands several times, at least five different people or moments come through it, and records we can open exist (archives, court or inquiry reports, newspapers of the day, the person's own account). Search for those records now; a story without them is out.
 Drop anything whose subject, shape or feeling is close to the last two films in the ledger, and anything a bigger channel has filmed the same way this year.
 
 # Where records open from

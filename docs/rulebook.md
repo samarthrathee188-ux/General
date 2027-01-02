@@ -22,7 +22,7 @@ measurement; **C** what professionals agree on. A rule marked C loses to one mar
 | 6 | **Beat the curse of knowledge.** The researcher has forgotten what it is like not to know | C | Beside every fact, write what a stranger would have guessed. The gap is the story |
 | 7 | **Hands, objects, weather.** People keep what they can picture | A for learning, C for watching | "He counted the chocolate bars" beats "he was nervous" |
 | 8 | **Turn a number into something with a size** | C | "A third of what Tiffany put on one bag", not "$50,000 of $150,000" |
-| 9 | **One person beats a crowd** | A: 132 effects from 76 papers name a clear character among the things that pull people into a story ([van Laer and others, 2014](https://openaccess.city.ac.uk/id/eprint/6755/)); B: the one weak film we have measured follows nobody | Follow one person who wants something and could lose it |
+| 9 | **The place or the event is the main character; people come through it** (the owner, 2 January 2027; it replaces "one person beats a crowd") | B: of the 70 most watched films on five famous works, 66 are titled after the place and 4 after a person (`studies/place-films.md`). A, for the part people play: 132 effects from 76 papers name a clear character among the things that pull people into a story ([van Laer and others, 2014](https://openaccess.city.ac.uk/id/eprint/6755/)) | The viewer is taken there and walks through it, chapter by chapter. Each person is met where they stand, doing something, for a scene. Nobody is followed from start to end. One question pulls through the whole |
 
 ## 3. Building: what makes them wait?
 
@@ -31,9 +31,11 @@ measurement; **C** what professionals agree on. A rule marked C loses to one mar
 | 10 | **Suspense is two outcomes that could both still happen, with the answer close.** Surprise is a belief that has just moved | Theory, not a test on viewers ([Ely, Frankel and Kamenica, 2015](https://www.journals.uchicago.edu/doi/10.1086/677350)) | Before each big moment, say what each outcome would mean. Never let the viewer be sure |
 | 11 | **More and bigger swings of fortune** | A, a correlation ([2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11421681/)) | A turn at least every two minutes, up and down |
 | 12 | **Every scene forces the next one.** Who wants what, what if they don't get it, why now? | C (Mamet's memo to his writers; Story Grid) | "But" or "so" between events. "Then" means one of them goes |
-| 13 | **In the middle the person stops reacting and starts acting** | C (Weiland) | If nothing changes in how they behave, the middle is soft |
+| 13 | **In the middle something has to change for good** | C (Weiland, said of a person; we use it for the place) | If the place is the same after the middle as before it, the middle is soft |
 | 14 | **The best scene and the last minute are what is remembered** | A, not about films ([2022](https://ideas.repec.org/a/eee/jobhdp/v170y2022ics0749597822000334.html)) | Spend the effort there |
 | 15 | **Say the awkward thing yourself.** Admitting a limit earns trust | C | The fact that hurts the story is in the story |
+
+**Rule 23. Take them there** (the owner, 2 January 2027: "like watching stars in a planetarium so you can feel it"). At the start of each chapter the viewer knows within ten seconds where they are, how big it is, what it sounds like and what could go wrong. Say what is above, below and behind them. An explanation is something they see happening around them, never a talk between two books. Evidence: C, and the test is film four.
 
 ## 4. Writing: what makes them stay in the sentence?
 

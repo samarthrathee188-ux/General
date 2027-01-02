@@ -22,6 +22,8 @@ Then answer from memory: what was it about, in one sentence? What would I tell a
 Run `python studio/scriptcheck.py scripts/<slug>/script.md`. Any FAIL means FIX. Then look for ways it was beaten: "but" where nothing turns, a `[turn]` mark on something that changes nothing, a question marked closed that was not answered, voice marks that fight the feeling of the line.
 
 # 3. The facts
+**First ask: was I taken there?** (the owner, 2 January 2027; `docs/studies/place-films.md`) Count the minutes that are at, in or about the place or event the title names. Under three quarters, or one man followed from start to end, is a FIX to the architect, however good the lines are. So is a chapter where you could not say where you stood. And so is the opposite fault: facts in a row with no question pulling.
+
 `factcheck.md` has already compared every line with its source; do not do it again. Read its open points, then test the five claims the film would be ashamed of if they were wrong. For those lines, compare what is said with what the source says. Report anything stronger, rounder, more certain or more dramatic than its source, sums that do not add up, two lines that contradict each other, and any claim about a person's thoughts that they did not record. Then look the other way: search `sources.md` for the fact that would embarrass the ending, and see whether the film says it. Check that no line rests on a LEAD.
 
 # 4. The other viewers

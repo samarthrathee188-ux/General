@@ -62,7 +62,7 @@ person first, one number or one name the whole world knows, a second sentence th
 
 1. **Known by everyone.** The title holds a name, place or object a teenager in any country knows, or a
    situation needing no explanation (living in a mall).
-2. **One person against something enormous**, with a turn nobody expects.
+2. **A place, a thing or an event big enough to walk around in,** that should have been impossible or nearly failed, with at least five turns nobody expects (the owner, 2 January 2027; it replaces "one person against something enormous"). People come through it; none of them is the subject. Evidence: `studies/place-films.md`.
 3. **Demand is visible.** Another film on the name or the shape has passed 1M views.
 4. **The best films on it leave room**: short, old, dull, or missing the best part.
 5. **Sources we can open.** At least five primary documents reachable before a line is written.
