@@ -58,7 +58,7 @@ Opened. Printed as open access by the journal; read at `https://archive.org/stre
 | A39 | p.128 | Ugarit: near-total destruction between about 1200 and 1175 BC; the layer is up to 2 metres deep in places; "dwellings were abandoned, then pillaged and burned" |
 | A40 | p.128 | No town rose again on Ugarit, though the excavator Callot traces a phase of building on top of the ruins |
 | A41 | p.128 | Ugarit's two near neighbours on the coast, Ras Ibn Hani and Ras Bassit, were destroyed and lived in again shortly after |
-| A42 | p.130 | Tyre, Sarepta and Tell Arqa on the Lebanese coast show no destruction |
+| A42 | p.130 | Tyre, Sarepta and Tell Arqa on the Lebanese coast show no destruction. The dates: no destruction level of the late 13th to early 12th century BC |
 | A43 | p.132 | Cyprus: great buildings were destroyed at Enkomi, Kition, Palaepaphos and others, and some towns abandoned, but over some 100 to 150 years; in between "there is little sign of collapse (rather the reverse)" at Enkomi, Kition and Palaepaphos |
 | A44 | p.117 | If Ramesses II came to the throne in 1290 and not 1279, year 8 of Ramesses III is 1188 BC and not 1177 |
 
@@ -71,7 +71,7 @@ Opened. Printed as open access by the journal; read at `https://archive.org/stre
 | A62 | p.109 | Pollen in a core from the bed of the Sea of Galilee: the driest stretch of the whole Bronze and Iron Ages came between about 1250 and 1100 BC, with fewer olives and other trees |
 | A63 | p.109 | Sofular Cave in north-west Turkey: its stalagmite also shows a drier trend from the 13th to the 10th century BC |
 | A64 | p.109 | After that dry stretch the pollen shows a "dramatic" recovery, more olives than before |
-| A65 | p.136 | The authors' ruling on climate: a shift to "cooler and more arid and unstable conditions" is real enough, but "the immediate cause of the destructions and collapse was human" |
+| A65 | p.136 | The authors' ruling on climate: a shift to "cooler and more arid and unstable conditions" is real enough, but "the immediate cause of the destructions and collapse was human" Exact: "reasonable evidence from several proxies for more arid conditions" (p.111); p.136 begins with "even if" |
 | A66 | p.136 | Why would people hungry from drought migrate "to the most arid part of the basin", as the Sea Peoples story needs? |
 | A67 | p.136 | Maran: when the end came in Greece "it was probably not so much the destruction of the palaces but of the villages which provoked the swift collapse" |
 | A68 | p.135 | On the Sea Peoples: "whoever they were and wherever they came from, they were merely a symptom, not the cause, of the Late Bronze Age collapse" |
@@ -204,7 +204,7 @@ Opened, `https://archive.org/stream/sim_journal-of-near-eastern-studies_1951-07_
 | H3 | p.140 | On the third day they went inside the great temple of Ramesses II: "It was because of hunger and because of thirst that we came here. There is no clothing, no ointment, no fish, no vegetables. Send to Pharaoh our good lord about it" |
 | H4 | p.140 | It worked: the rations of the month before were handed out that same day |
 | H5 | p.140 | A second march was about something else: "it was not because we hungered that we passed. We have an important statement to make. Verily, evil is done in this place of Pharaoh" |
-| H6 | pp.140-141 | The vizier To sent word: "If it happened that there was nothing even in the granaries, I have given you that which I have found." A half-ration was given out |
+| H6 | pp.140-141 | The vizier To sent word: "If it happened that there was nothing even in the granaries, I have given you that which I have found." A half-ration was given out. The message also says: "It was not because there was nothing to bring to you that I did not come" (fact-check, round 4) |
 | H7 | p.137 | Three months earlier the scribe Amennakht had already said: "Twenty days have elapsed in the month, and rations have not been given us." He went and got 46 measures of emmer |
 | H8 | p.138 | The trouble ran on for more than half a year |
 | H9 | p.138 | Less than three years later, Edgerton writes, Ramesses III "was murdered by members of his household" |
@@ -215,9 +215,9 @@ Opened, `https://archive.org/details/in.ernet.dli.2015.105112`
 
 | Id | Page | What it says |
 |---|---|---|
-| I1 | p.174 | Before the trouble a sack of emmer wheat (about 72 litres) cost about 1 deben of copper (about 91 grams) |
+| I1 | p.174 | Before the trouble a sack of emmer wheat (about 72 litres) cost about 1 deben of copper (about 91 grams). The prices are counted in copper ("makes", "equivalent to"); that copper was handed over is not shown |
 | I2 | p.174 | In the first half of the Twentieth Dynasty it cost about 1 1/3 to 2 deben |
-| I3 | p.175 | Under Ramesses VII it was 4 deben as a rule, and the same under Ramesses IX |
+| I3 | p.175 | Under Ramesses VII it was 4 deben as a rule, and the same under Ramesses IX. Cerny puts that papyrus at about 1150 BC, after Ugarit had burned |
 | I4 | p.177 | One single entry under Ramesses VII shows 12 4/5 deben and another 8 |
 | I5 | p.177 | Cerny warns that the highest entry may be the yearly rise just before the harvest |
 | I6 | pp.176-177 | The rise of grain "towards the middle" of the dynasty "is quite conspicuous", with its peak under Ramesses VII |
@@ -424,7 +424,7 @@ A weak source: good for finding, not for a fact the film stands on.
 |---|---|---|
 | V1 | Archaeology | **A second letter, not the one of A1.** Found among the 650 tablets in the house of Urtenu, a merchant. Invaders have come and set up on the shore at Ra'su, "barely five miles from Ugarit". Ammurapi, the king, writes to the viceroy at Carchemish: "Send me forces and chariots and may my lord save me from the forces of this enemy!" |
 | V2 | Archaeology | Of that letter: "likely one of the archive's last and **probably never sent**". So the words "probably never sent" are true of V1, and not of the famous letter A1 to A4 |
-| V3 | Archaeology | Ammurapi to the pharaoh: "In the land of Ugarit there is a severe hunger. May my Lord save it, and may the king give grain to save my life... and to save the citizens of the land of Ugarit" |
+| V3 | Archaeology | Ammurapi to the pharaoh: "In the land of Ugarit there is a severe hunger. May my Lord save it, and may the king give grain to save my life... and to save the citizens of the land of Ugarit" The pharaoh is Seti II, by this article |
 | V4 | Archaeology | A Hittite official: "If there is any goodness in your heart, then send even the remainders of the [grain] staples I requested and thus save me" |
 | V5 | Archaeology | People arriving by sea passed a monumental gatehouse. The temple of Baal stood 150 feet over the city and "may have also been used as a lighthouse" |
 | V6 | Archaeology | Streets and alleys "some barely three feet wide", blocks of several storeys, neighbours sharing oil presses and weaving gear |

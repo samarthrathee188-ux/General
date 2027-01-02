@@ -32,7 +32,7 @@ We don't know when they were put there.
 The city never recovered. Whoever came left a layer of ash across the city, in places two metres deep. {A39 B5}
 The port that other kings relied on to move their grain went silent. For centuries, no town stood there again. {A23 B6}
 [gap=.7] And Ugarit was not alone.
-> the night map: one clay table, the coasts in low relief, a small oil lamp for each great city. Ugarit's is out already. On "burn" the lamps of Greece go out, each with a small breath. On "whole empire" one more goes, inland
+> the night map: one clay table, the coasts in low relief, a small oil lamp for each great city, Ugarit's too. Ugarit's goes out while the hundred years run. On "burn" the lamps of Greece go out, each with a small breath. On "whole empire" one more goes, inland
 Picture a map. The eastern Mediterranean, around twelve fifty BC, with one lamp lit for every great city. {A32}
 [rate=1.03] Now let a hundred years go by. In Greece, the palaces burn. In what is now Turkey, a whole empire goes *out*. {A33 L7 A36 B9}
 [gap=.8 end=up] So how does a world like that come apart in about a hundred years? {A32}
@@ -123,7 +123,7 @@ Remember the king of Babylon, with his gold? He had traders who'd gone west, int
 [gap=.7] So he writes to his brother, the pharaoh. Punish those men, he says, and pay the money back, or they'll do it again. {R1 R2 R3}
 > the tablet, in a hand. One line of it, under a thumb
 [tone=close gap=.9] "And then *messengers* will cease to pass between us." {R3}
-That's Babylon, talking to Egypt. And that's how a road could close. Nobody has to order it. One day, people are just too *frightened* to walk it. {R3}
+That's Babylon, talking to Egypt. And that's how a road could close. Nobody has to order it. If the men who walk it get killed, one day *nobody* will. {R3}
 > a road between two hills, empty. Then one bell, then several. Donkeys
 It sounds like the end. But it wasn't. Generations later, kings were still writing, and a Hittite princess was married to a pharaoh. {N9 A20}
 [rate=1.03] So that's our first suspect, a road that could be cut. {R2 R3}
@@ -176,7 +176,7 @@ And it wasn't a foolish thing to ask. The pharaoh who couldn't spare his sculpto
 [rate=1.03] But there's more than one of them. A letter says that there's no grain left in Ugarit. One more, with no name on it, says, "We will all die of hunger." {A24 B7 V22}
 [gap=.7] And a Hittite official is begging somebody for leftovers. "If there is any goodness in your heart," he says, send me whatever grain remains, and save me. {V4}
 > the merchant's floor. An empty bread bowl stands on the stone
-Now think of what's under that floor. In Egypt, people paid for a sack of wheat in copper, by weight. {I1}
+Now think of what's under that floor. In Egypt, the price of a sack of wheat was counted in copper, by weight. {I1}
 [gap=.7] So that's *bread* lying down there. {I1 O1}
 > a raft on flat, bright water. Men lean on a long tube and push it down
 [end=up] So had the rain failed? You can ask the mud.
@@ -388,13 +388,13 @@ So here's a king who could help somebody. If you had one letter left to send, yo
 > the same sack, half full
 [rate=1.03] But that was only last month's. The trouble went on for more than half a year, and at one point the vizier sends word that even the granaries may have nothing in them. What he's found, he's sent. {H6 H8}
 [gap=.7] It was *half* a ration. {H6}
-[tone=close gap=.9] So that's the king you were going to ask for help. He can't always feed the men who dig the royal *tombs*. {H1 H6}
-[turn - | the king who could help cannot feed his own men]
+[tone=close gap=.9] So that's the king you were going to ask for help. He doesn't always feed the men who dig the royal *tombs*. {H1 H6}
+[turn - | the king who could help does not feed his own men]
 > a pair of scales. On one side a sack. On the other a copper weight goes down, and balances. Then the same sack again, and it takes four
 [rate=1.03] You can weigh what was happening. Before the trouble, a sack of wheat cost about one weight of copper. {I1}
 [gap=.7] Under a later Ramesses, for the same sack, they wanted *four*. {I3}
 > the merchant's stone, under ash. Then the pans of the scales again, and the copper side is light
-Grain did get cheaper again, in the end. But for a while, copper bought a quarter of the bread that it used to. And the bronze in Ugarit's floors was mostly copper. {I3 I7 J4}
+Grain did get cheaper again, in the end. But for a while, copper bought a quarter of the bread that it used to. {I3 I7}
 > the throne room, big, with very few people in it. A curtain moves
 And the king who won the battle? People in his own palace plotted to kill him. {F3}
 The plotters were put on trial, and we've got the record. But the king was dead before it began. {F5 F6}
@@ -421,7 +421,7 @@ At Ugarit, the living put their metal in the ground, and nobody came for it. In 
 == The floor
 > black sea, before dawn. We go along the coast, low. You expect nothing. Then a light
 You'd think, by now, that it all went dark. But go along the coast before it gets light, and look.
-There's a city called Tyre, and its lamps are *burning*. Nobody has found a sign that it was ever destroyed. {A42}
+There's a city called Tyre, and its lamps are *burning*. Nobody has found a sign that it was destroyed in these years. {A42}
 [turn + | not everything went dark]
 And there's Carchemish, inland, with a branch of the Hittite royal house still on its throne. {A36}
 > Cyprus, a harbour. A knife with a pale bone handle goes from hand to hand across a gunwale. Its blade is a different grey
@@ -469,7 +469,7 @@ And when it went hungry, a pharaoh's grain came. {V21}
 Before, when one kingdom ran short, another could still send it grain. {F1 A22 V21}
 [tone=heavy gap=.9] This time, the ones who used to help were in trouble *themselves*. {D6 H1 A33}
 > one after another, the letters on the shelf are only clay
-Of the kings who wrote to Ugarit, one was gone altogether. {D6}
+Of the kings who wrote to Ugarit, one was gone altogether. {D6 A36}
 Remember what Babylon had told Egypt, generations before. {R3 N9}
 [tone=close gap=.9] "And then messengers will cease to *pass* between us." {R3}
 [gap=.7] It had come true, in one palace after another. {A33 D6}
@@ -481,8 +481,8 @@ You can clear the ash out of a street, and put a roof on. But you can't make oth
 > the stone, from above, shut, at the bottom of a pit of ash
 And the bronze? You'd have to come back to a dead city, and dig, in places through more ash than you are tall. {A39 B5}
 [tone=close gap=.8] It may just have been worth less than the *journey*.
-That's our reading, of something that took more than a hundred years. {A32}
-[rate=1.06 gap=.7] Knapp and Manning, who weighed it all up, wrote, "There is no final solution," and Jesse Millek thinks that one great, connected crisis is probably a modern idea. {A31 V29}
+That's our reading, of one city, in a collapse that took more than a hundred years. {A32}
+[rate=1.06 gap=.7] Knapp and Manning, who weighed up the whole collapse, wrote, "There is no final solution," and Jesse Millek thinks that one great, connected crisis is probably a modern idea. {A31 V29}
 > the stone, from above, shut. Nothing beside it now
 [gap=.8] So they were dead, or they'd gone early, or they had nothing to come home to. We can't tell you which.
 [tone=close gap=1.0] But all three leave the floor *shut*.
