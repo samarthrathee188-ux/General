@@ -448,6 +448,26 @@ Address: `https://www.loc.gov/resource/<sn>/<date>/ed-1/?sp=<page>`.
 | W14 | George C. Parker | The man said to have sold the bridge. The page rests mostly on a New York Times column of 2005 |
 | W15 | Emily Warren Roebling | She rode over first in a carriage with a rooster, before the opening. No source of the time was found |
 
+## M. The bridge today: official records, opened 2 January 2027 (the producer)
+
+City: NYC Department of Transportation, *2025 Bridges & Tunnels Annual Condition Report*, https://www.nyc.gov/html/dot/downloads/pdf/dot_bridgereport2025.pdf ; the 2022 edition, https://www.nyc.gov/html/dot/downloads/pdf/dot_bridgereport22.pdf . Safety board: NTSB, preliminary report DCA25MM039 of 30 June 2025, https://www.ntsb.gov/investigations/Pages/DCA25MM039.aspx ("preliminary and subject to change"; no final report found). Press: Associated Press on NBC News, 21 March 2006, https://www.nbcnews.com/id/wbna11951597 . **Still second-hand: 1980, 1981 and the walkers (W5, W6, W10).** Older city reports answered with a robot page.
+
+| Id | Where | What it says |
+|---|---|---|
+| M1 | city 2025, inventory | Brooklyn Bridge, state inspection of 27 November 2024: rating 4.85, "FAIR". In the 2022 edition, inspection of 7 November 2022: 4.80, "FAIR" |
+| M2 | city 2025, rating scale | The scale runs from 1, "Potentially Hazardous", to 7, "New Condition". 5 is "Minor deterioration, and is functioning as originally designed"; 3.001 to 4.999 is called FAIR |
+| M3 | city 2025, inventory | What it would cost to replace it: $2,817,345,380 |
+| M4 | city 2025, p.15 | A restoration begun in 2019, of the approach arches, anchorages and towers, the first of its kind since the bridge was built |
+| M5 | city 2025, p.17 | It "focused primarily on seismic reinforcement": grout about 30 feet down under the Manhattan approach arches, new concrete footings and walls. Against earthquakes, and under the approaches, not under the towers in the river |
+| M6 | city 2025, p.17-18 | Every exposed granite face was cleaned; the stone was then inspected by hand, all of it; the mortar came from the same place, Rosendale, New York, that supplied the first |
+| M7 | city 2022 and 2025, inventory | "No commercial traffic" |
+| M8 | NTSB | 17 May 2025, 8:24 in the evening: the Mexican navy's training ship Cuauhtemoc, 277 aboard, going astern at about 5.9 knots, struck the underside with all three masts, one by one. Two dead and nineteen hurt, all aboard the ship |
+| M9 | NTSB | The ship stood 158 feet high; the Coast Pilot gives 127 feet under the bridge at mean high water |
+| M10 | NTSB | The city's first inspection: "no significant structural damage"; scraped paint, a hit maintenance platform and its rails, and possible damage to the zinc on one hanging cable, "no fraying or broken wires" |
+| M11 | NTSB | Cadets and crew were standing in formation on the yards, up the masts, as the ship left |
+| M12 | AP, 2006 | City workers found "in the structural foundations", in an "attic-like room", some 350,000 packaged crackers, paper blankets, metal drums for water, medical supplies and a drug for drips, put by for a nuclear attack. This confirms the heart of Q1 |
+| M13 | AP, 2006 | The city's commissioner said that there was no way to tell whether the supplies were meant to be used at the bridge or only stored there |
+
 ## Q. Search summaries only, whole bridge
 
 | Id | Where seen | What it is said to say |

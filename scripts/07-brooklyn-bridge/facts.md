@@ -138,7 +138,7 @@ Written down in January 1877: the cables must be six times as strong as needed, 
 - **Holds:** about 60,000 tons each (G19), "granite and gravity" (K1).
 - **Standing there:** a narrow stone passage, bare strands round iron bars (F5); cellars at 60 degrees (W1).
 - **Almost nobody knows:** the anchorage was sunk in an old tannery swamp (G20).
-- **Still there:** the strands in 1982 (F5). Wine and shelter rest on W1 to W4; the 2006 find on Q1, a LEAD.
+- **Still there:** the strands in 1982 (F5). Wine rests on W1 to W3. The store of 350,000 crackers found in 2006 is confirmed (M12); nobody knew if it was a shelter or a cupboard (M13).
 
 **6. The top**
 - **Should have:** the slip of 1922 (L17).
@@ -148,11 +148,10 @@ Written down in January 1877: the cables must be six times as strong as needed, 
 - **Still there:** the room in 1982. Whether the rollers were ever freed was not found.
 
 **7. The bridge today**
-- **Should have:** 1980, near closure (W5); a ship's masts in May 2025, two sailors dead (W11).
-- **Holds:** repair, and lighter loads: no trucks (W9).
+- **Should have:** near closure in 1980 (W5, second-hand); in May 2025 a tall ship drove three masts into it, two sailors dead (M8).
+- **Holds:** "no significant structural damage" (M10). Care: stone checked by hand, footings of the approaches strengthened against earthquakes (M5, M6). Lighter loads: no commercial traffic (M7).
 - **Standing there:** about 10,000 walkers a weekday in 2016 (W10).
-- **Almost nobody knows:** two hundred maintenance men had become five (W8).
-- **Hole: all second-hand. No inspection or current rating was opened. Confirm this level first.**
+- **Almost nobody knows:** the city's own word for it is "fair", 4.85 on a scale where 7 is new (M1, M2); a new one would cost $2.8 billion (M3).
 
 ## Do not say
 
