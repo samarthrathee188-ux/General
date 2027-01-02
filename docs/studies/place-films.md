@@ -16,6 +16,8 @@ The owner, 2 January 2027, after hearing the signed script of film four: our fil
 Rule 9 of the rulebook ("one person beats a crowd"), point 2 of the gate for ideas, and the topic-scout's and researcher's orders. The evidence behind rule 9 is that a clear character helps to carry people into a story. It never said that he has to be the subject. We made him the subject.
 
 ## What we do now
+How three such films are written, read whole: `place-scripts.md`.
+
 1. **The title names a place, a thing or an event, and that is the main character.** It wants something, it is in danger, it changes. At least three quarters of the running time is at it, in it or about what happened to it.
 2. **The viewer goes there.** Each chapter is a part of the place that one enters: where am I, how big is it, what do I hear, what is under my feet, what could go wrong. Speak to the viewer as a visitor where it is natural ("you are seventy-eight feet down"). Every invented view is marked RECONSTRUCTION.
 3. **People come through it.** They are met where they stand, doing something, for a scene. Nobody is followed from beginning to end, nobody is needed in three places, and the film never turns into his biography.
