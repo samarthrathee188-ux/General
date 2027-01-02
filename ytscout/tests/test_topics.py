@@ -32,3 +32,15 @@ def test_english_filter():
     assert not T.english("El Hombre que Hackeó al Pentágono")
     assert not T.english("अल्काट्राज: The Impossible Alcatraz Escape")
     assert not T.english("IMPERIOS OLVIDADOS")
+
+
+def test_a_missing_ytdlp_stops_aloud_instead_of_finding_nothing(monkeypatch):
+    import importlib.util, sys
+    from pathlib import Path
+    import pytest
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    import month, outliers, topics
+    monkeypatch.setattr(importlib.util, "find_spec", lambda name: None)
+    for call in (lambda: topics.search("brooklyn bridge"), lambda: outliers.usual("UC1"), lambda: month.listing("https://www.youtube.com/@x/videos", 5)):
+        with pytest.raises(SystemExit, match="yt-dlp is missing"):
+            call()

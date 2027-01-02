@@ -28,6 +28,7 @@ def opener(title: str) -> str:
 
 
 def listing(url: str, n: int) -> list[dict]:
+    O.T.need_ytdlp()
     r = subprocess.run([sys.executable, "-m", "yt_dlp", "--flat-playlist", "-J", "--no-warnings", "--playlist-end", str(n), url],
                        capture_output=True, text=True, timeout=110)
     return json.loads(r.stdout).get("entries", []) if r.stdout.strip().startswith("{") else []

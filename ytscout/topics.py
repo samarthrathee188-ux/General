@@ -7,7 +7,7 @@ and the last month. It then looks up subscriber counts of the channels that did 
 Numbers are what the search page shows; a search is a sample, not a census.
 """
 from __future__ import annotations
-import argparse, json, math, re, statistics as st, subprocess, sys, time, urllib.parse, urllib.request
+import argparse, importlib.util, json, math, re, statistics as st, subprocess, sys, time, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 YEAR, MONTH = "CAMSBAgFEAE%3D", "CAMSBAgEEAE%3D"       # sorted by views; uploaded this year / this month; videos only
@@ -18,7 +18,14 @@ UA = {"User-Agent": "Mozilla/5.0", "Accept-Language": "en-US,en;q=0.9", "Cookie"
 SKIP = re.compile(r"\b(full movie|movie recap|recap(?:ped)?|trailer|episode \d+|s\d+e\d+|live|news|podcast|asmr|sleep|kids|cartoon|nursery|reaction|bodycam|compilation|hours? of|marathon|audiobook|sermon|gameplay|gaming|game|roblox|minecraft|gta|vlog|doku|hindi|interview|tells all|christmas|full episode|official video|official audio|lyrics?|soundtrack|song|clip|scene|movie|trailer reaction|karaoke|concert)\b", re.I)
 
 
+def need_ytdlp() -> None:
+    """Stop aloud when yt-dlp is missing: without it every search came back empty, and "0 found" looked like an answer."""
+    if importlib.util.find_spec("yt_dlp") is None:
+        raise SystemExit(f"yt-dlp is missing, so nothing can be searched. Install it: {sys.executable} -m pip install yt-dlp")
+
+
 def search(words: str, sp: str = "", n: int = 25) -> list[dict]:
+    need_ytdlp()
     url = f"https://www.youtube.com/results?search_query={urllib.parse.quote_plus(words)}" + (f"&sp={sp}" if sp else "")
     r = subprocess.run([sys.executable, "-m", "yt_dlp", "--flat-playlist", "--no-warnings", "-J", "--socket-timeout", "15",
                         "--playlist-end", str(n), url], capture_output=True, text=True, timeout=60)

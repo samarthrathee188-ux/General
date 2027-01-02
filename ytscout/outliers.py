@@ -36,6 +36,7 @@ def used(title: str, rows: list[dict]) -> str | None:
 def usual(channel_id: str, skip_id: str = "") -> tuple[float | None, float]:
     """The channel's ordinary long video, and how many of its titles read as English.
     The median of its last 40, without the newest three and the video itself."""
+    T.need_ytdlp()
     r = subprocess.run([sys.executable, "-m", "yt_dlp", "--flat-playlist", "--no-warnings", "-J", "--socket-timeout", "15", "--playlist-end", "40",
                         f"https://www.youtube.com/channel/{channel_id}/videos"], capture_output=True, text=True, timeout=70)
     try:

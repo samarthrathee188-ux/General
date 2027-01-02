@@ -118,6 +118,9 @@ Archive.org full text opens at `https://archive.org/stream/<name>/<name>_djvu.tx
 | R14 | p.87 | The first spurs of rock were met at 75 feet; the caisson was stopped at 78 feet |
 | R15 | p.51-54 | The fire in the Brooklyn caisson: after a night of hosing, a hole bored four feet into the roof showed that the fourth course of timber "was one mass of living coals" |
 | R16 | p.53 | To put it out they flooded the caisson with 1,350,000 gallons of water, from thirty-eight streams |
+| R18 | p.70 (page picture seen) | The New York air locks: two pairs, each lock "six and one-half feet in diameter by eight feet in height", "capable of containing thirty men" |
+| R19 | p.70 (page picture seen) | They were "built into the roof of the caisson", the lower half hanging four feet into the room; above them a round well of boiler plate 8 feet 6 inches across led up inside the masonry |
+| R20 | p.70 (page picture seen) | "the locks are dark"; steam coils kept them warm on the way out |
 
 ## C. *Reports of the Executive Committee ... New York Bridge Company*, year ending 1 May 1873
 
@@ -127,6 +130,7 @@ Archive.org full text opens at `https://archive.org/stream/<name>/<name>_djvu.tx
 |---|---|---|
 | C1 | p.11-12 | No report from Roebling, "in consequence of his being away on leave of absence for four months to recruit his health, somewhat shattered by exposure in the caissons" |
 | C2 | p.11-12 | Smith's essay is printed in the same volume and is called "exceedingly interesting" |
+| C3 | printed p.7-8, scan text | The New York caisson was filled with concrete by 12 July 1872, and the masonry was taken up again at once. That tower stood at 59 feet on 7 December 1872. At the time of the report the Brooklyn tower stood 164 feet above high water, the New York tower 88. **How high either stood in March or April 1872 was looked for and not found** |
 
 ## B. Hamilton Schuyler, *The Roeblings: a Century of Engineers, Bridge-builders and Industrialists*, 1931
 
