@@ -1,7 +1,7 @@
 # Why Did a Bronze Age City Hide Its Bronze and Never Come Back?
 
 == The stone
-> FOR EVERY PICTURE. (1) Every drawn scene of the ancient world, with people in it or without, is a RECONSTRUCTION, and the word can be read on the screen. (2) The one house in Ugarit is the home of the film: night, day, burning, in ash, dug out. Same room, same shelf, same floor stone. (3) No cuneiform is invented: wedges are traced from a photograph of a real tablet, or too blurred to read. (4) No count of the bronze on the screen, ever, except where the voice says it
+> FOR EVERY PICTURE. (1) Every drawn scene, ancient or modern, with people in it or without, is a RECONSTRUCTION, and the word can be read on the screen. (2) The one house in Ugarit is the home of the film: night, day, burning, in ash, dug out. Same room, same shelf, same floor stone. (3) No cuneiform is invented: wedges are traced from a photograph of a real tablet, or too blurred to read. (4) No count of the bronze on the screen, ever, except where the voice says it
 > night, one oil lamp, a room a few steps wide. A hand lays a wet clay tablet on a shelf, beside others. At the edge of the light, a floor stone already stands on its side, over a dark hollow. Nobody mentions it. Sound: the lamp, clay on wood
 [tone=close] In the ruins of a merchant's house on the Syrian coast, archaeologists found a letter that was *probably* never sent. {V1 V2}
 > the same shelf, the same tablet, dry, in dust and daylight. Then the night again
@@ -34,7 +34,7 @@ The port that other kings relied on to move their grain went silent. For centuri
 [gap=.7] And Ugarit was not alone.
 > the night map: one clay table, the coasts in low relief, a small oil lamp for each great city. On each name its lamp goes out, with a small breath. Ugarit's is out already
 [rate=1.03] Within about a hundred years, on either side of twelve hundred BC, two of the great powers of the Bronze Age world were gone, and a third had been sacked. {A32 A34 A36 B8}
-[rate=1.03] Mycenae in Greece, its palaces burned. {A33 L7}
+[rate=1.03] Mycenaean Greece, its palaces burned. {A33 L7}
 [rate=1.03] The Hittite Empire in Anatolia, its capital Hattusa emptied, and then burned. {D6 B9}
 Babylon, sacked. {B8}
 [gap=.7] Ugarit, burned, and the two nearest towns on its coast destroyed. {A39 A41}
@@ -283,8 +283,8 @@ And around the time when that palace was destroyed, the stone says...
 [gap=.6] There'd been a short dry spell some decades before. A long one came afterwards, and probably made it harder to start again. But when the palace fell, the cave was dripping. {V11 V12}
 > the tube of mud and the cut stone, side by side on one table. They do not agree
 [gap=.6] And there's mud from Ugarit's own coast. One team reads it as the start of a dry spell three *hundred* years long. {V13 A60}
-Others say that its dates are too loose. One of the key samples can only be placed somewhere inside a hundred years or more. {A61}
-[gap=.6] Two archaeologists, Bernard Knapp and Sturt Manning, weighed all of this, and they don't doubt that it got drier. But the immediate cause, they wrote, "was *human*." {A65}
+Two archaeologists, Bernard Knapp and Sturt Manning, say that its dates are too loose. One of the key samples can only be placed somewhere inside a hundred years or more. {A61}
+[gap=.8] They don't doubt that it got drier. But the immediate cause, they wrote, "was *human*." {A65}
 [close rain]
 [gap=.7] So the rain has an alibi as well, though it isn't as good as the tin's. {V11 A65}
 > the merchant's floor. Beside the stone, an empty bread bowl
@@ -496,6 +496,7 @@ But before, when one kingdom ran short, another could still send it grain. {F1 A
 [tone=heavy gap=.9] This time, the ones who used to help were in trouble *themselves*. {D6 H1 A33}
 [gap=.6] That's our reading, and it took more than a hundred years to happen. {A32}
 [gap=.7] The two archaeologists who weighed it all up wrote, "There is no final solution." {A31}
+[gap=.9] And Jesse Millek, who counted the fires, thinks that one great, connected crisis is mostly a modern idea. {V29}
 > black sea, before dawn. We go along the coast, low. You expect nothing. Then a light
 So you'd think that it all went dark. But go along the coast before it gets light.
 There's Tyre, and the lamps are *burning*. Nobody has found a sign that it was ever destroyed. {A42}
@@ -544,7 +545,7 @@ And it fits. The houses here were abandoned first. {A39}
 [end=up gap=1.0] But would you go, and leave all that under the floor?
 > the shelf. Letters, in all their shapes
 [gap=.8] The third is our own, and nobody can prove it. They lived, and they had no *reason* to come back.
-[gap=.6] Next door, people did start again, and a few of them tried it here. So what was different? {A41 A40}
+[gap=.6] Next door, people did start again, and a few people tried it here. So what was different? {A41 A40}
 Well, this was a city that lived by its *letters*. It had eight languages in one palace, and other kings counted on its ships for their grain. {N4 A23}
 > the table and five chairs, in an empty room. The ladder against the half-finished giant. A ship, tied up, with nobody to load it
 Think of what was in those letters. Somebody wanted a table and five chairs. A king wanted sculptors, and was told to wait. The Hittites needed a ship. {C4 V9 A23}

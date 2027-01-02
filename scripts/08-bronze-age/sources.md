@@ -450,6 +450,7 @@ A weak source: good for finding, not for a fact the film stands on.
 | V26 | Beyond Babylon (the book of section N), entry on the horse-training tablet; read by the fact-checker | "An important factor in Hittite military success was the high quality of their chariotry" |
 | V27 | The same, essay on the "club of the great powers"; read by the fact-checker | "the Great Kings considered themselves 'brothers'" |
 | V28 | The same, on Ugarit; read by the fact-checker | Ugarit was "a center of interaction between Egypt, Crete, Cyprus, and Anatolia" |
+| V29 | Review of Millek (the page of section D) | "Ultimately, Millek suggests that the idea of a vast, interconnected crisis is likely a modern projection" |
 
 **What this changes.** The letter of the opening can be V1. The tin is not settled: one team says Turkey and Central Asia, another England. Z6 is now read. Hole 1 in facts.md is closed: V1 is a voice from close to the end, though "one of the last" is the scholars' judgement and not a date on the tablet.
 
