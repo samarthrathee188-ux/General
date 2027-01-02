@@ -391,6 +391,12 @@ Address: `https://www.loc.gov/resource/<sn>/<date>/ed-1/?sp=<page>`.
 | L18 | the same, page picture seen | Gustav Lindenthal, a bridge engineer: the rollers under the saddles "became corroded in a couple of years and ceased to move", so the cables "simply slipped across the saddles" |
 | L19 | the same, page picture seen | Washington Roebling, at home in Trenton, said there was no danger: "I am confident that this is so", and "Brooklyn Bridge cannot take care of it all" |
 | L20 | the same, scan text | Inspectors climbed to the tower tops every day. Cars with motors were barred; trains had to keep 1,000 feet apart and trolleys 100 |
+| L22 | New-York Tribune, 25 July 1901, p.1 (the page of L14), scan text read by the producer | The rumour that the bridge had broken down "flew around the city like lightning", and the real reason "was known to only a few". "The police were under orders not to say a word about the real trouble" |
+| L23 | New-York Tribune, 25 July 1901, p.1 (the page of L14), scan text read by the producer | "It is singular that thousands of persons walked past the place where the break was and never noticed it" |
+| L24 | New-York Tribune, 25 July 1901, p.1 (the page of L14), scan text read by the producer | Cars stopped from 5:50 to 8:23 in the evening, but for two trains that made one round trip each. Wagons were stopped by 6:30, and only people on foot were let on |
+| L25 | New-York Tribune, 25 July 1901, p.1 (the page of L14), scan text read by the producer | A message by telephone told Police Headquarters that the bridge "had sagged six inches". A report, not a measurement. Inspector Cross went with twenty-five men, and a hundred reserves were called |
+| L26 | New-York Tribune, 25 July 1901, p.1 (the page of L14), scan text read by the producer | Inspector Cross would not let a train leave: "I do not propose to allow a train to leave here until I know everything is all right" |
+| L27 | New-York Tribune, 25 July 1901, p.1 (the page of L14), scan text read by the producer | The acting chief engineer, Samuel R. Probasco, to a reporter: "It was a panic, such as takes hold of people without any reason. The bridge is all right." Reminded that a panic does not usually stop the cars, he shrugged and said: "It did in this case." He admitted that some of the collars had broken |
 
 ## T. William M. Tweed's testimony, 1877, *Report of the Special Committee ... "Ring" Frauds*, 1878
 
