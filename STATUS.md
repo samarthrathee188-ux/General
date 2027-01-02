@@ -5,7 +5,7 @@ Update this file whenever something important changes, and push. Newest state on
 **Updated:** 2 January 2027
 
 **The field is wider (the owner, 2 January 2027):** explainers, how things work and true "what if", with question titles, reverse-engineered from last month's winners. Measured and written up in `docs/studies/question-explainers.md`; new tool `ytscout/month.py`.
-**No film four yet:** the owner has asked for the research, not the film. Open: the transcripts of Kallaway and heyDominik (listed in `research/script-study.txt`), and whether the invented stories get their own channel.
+**No film four yet:** the owner has asked for the research, not the film. Kallaway's teaching is read and written up, with a card for every opening: `docs/studies/kallaway.md`. Open: whether the invented stories get their own channel (we advise: later).
 
 **Every helper now has its own model, effort and memory limit (1 January 2027),** tested where it mattered: `docs/helper-settings.md`. Two helpers at once, three at most, and a new chat for each film.
 

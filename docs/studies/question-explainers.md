@@ -83,5 +83,4 @@ Stars from GitHub, 2 January 2027. "Read" means opened and read, not run.
 
 ## 6. The teachers
 Found: Kallaway "How To Become A Master Storyteller" (`t5Z-Q1bg1tU`, 3.3M), "Give me 15 mins, and I'll make your hooks impossible to skip" (`2byPP_9F0-Q`, 1.36M), heyDominik "I Studied 1,000 Hooks" (`Xqy9L-88wcw`, 928K). Kallaway's next best for us: `LmXpbP7dD48`, `jtmstMt4WLc`, `KyC8r-zitVE`, `pNIYikmYsyw`, `_Z11mjFh2zY`, `LvuoNlYRs7g`, `WluuZB_ck9Q`.
-**Transcripts not read yet:** YouTube refuses them to a cloud machine. All ten are in `research/script-study.txt`; on a laptop, `python studio/transcripts.py research` fetches them.
-Both men teach short videos for selling. Our own evidence (`docs/long-form-script-research.md`) wins where they differ.
+**Read:** eleven Kallaway transcripts and a summary of heyDominik, written up in `docs/studies/kallaway.md`.
