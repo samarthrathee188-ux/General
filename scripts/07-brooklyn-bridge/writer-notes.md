@@ -171,6 +171,8 @@ Put in by the producer, in the judge's own words (`review.md`, draft db1d425d77e
 | pigs that were badly hit | pigs that were dangerously ill |
 | And out it goes, through the iron room, with the tap open. | And out goes the bottle, through the iron room, with the tap open. |
 
+Then two neighbours, in the fact-checker's words: "That's the bends." became "And this illness is the bends.", and "Roebling's careful about it." became "Roebling's careful about the gas."
+
 ## Rules used
 
 | skill or rule | where | what it changed |

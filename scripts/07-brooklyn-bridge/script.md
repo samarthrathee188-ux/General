@@ -137,7 +137,7 @@ And when you stop squeezing, it turns back into gas. {R6}
 If he's right, that explains the knee. When Rourke goes down, the squeeze is back on, and it holds the gas in. And when he comes up, it lets *go*. {R6 S53 H6}
 [gap=.8] But a soda fizzes as soon as you open it. So what about that *hour*? {S65}
 [close knee]
-[tone=close] Roebling's careful about it. He says that his own bad night fits that idea, "to some *extent*." {R7}
+[tone=close] Roebling's careful about the gas. He says that his own bad night fits that idea, "to some *extent*." {R7}
 
 == No
 [gap=0.7] The doctor has heard that answer before. But this time, it comes from *Paris*. {S83 S38}
@@ -201,7 +201,7 @@ A scientist puts a frog under pressure, behind glass, and shines a light through
 [close doing]
 [hold 1.5]
 [gap=0.7] He turns the pressure up again, and they shrink, and they're *gone*. {H6 H13}
-[gap=.6] That's the *bends*. {H3}
+[gap=.6] And this illness is the *bends*. {H3}
 [gap=.6] So the French saying was never only a joke. The air gets into you down there, and it only hurts you on the way out. {P2 H12 H13}
 [gap=0.6] And it can take an hour, the scientist writes, or more, before there are enough bubbles, in the wrong place, to stop you. {H10}
 [tone=close gap=.9] Until then, you could be standing in a yard, with a cup of coffee. {H10 S19}
