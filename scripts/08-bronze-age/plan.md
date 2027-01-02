@@ -2,7 +2,7 @@
 
 About **5,700 words, 34 minutes** at 168 words a minute (36 at the narrator's slowest, 160). Every id is a row in `sources.md`. Substance only: the wording is the writer's, except in the owner's opening, where the text is his and the table of repairs at the end names the changed words.
 
-Length set by the owner: 30 to 36 minutes (2 January 2027; 5,700 words, asked for with the opening)
+Length set by the owner: 27 to 36 minutes (2 January 2027: "more than 20 and even more than 30 preferably, with the whole film staying interesting"; the producer lowered the floor from 30 after three viewers were bored by the same seven minutes)
 
 | part | words | time |
 |---|---|---|
@@ -12,6 +12,29 @@ Length set by the owner: 30 to 36 minutes (2 January 2027; 5,700 words, asked fo
 | 3. Migrants, not invaders | 1,100 | 17:00 to 23:30 |
 | 4. Why Egypt lived, broken | 900 | 23:30 to 28:50 |
 | The close | 850 | 28:50 to 33:55 |
+
+## 00. Changed after the first three viewers (2 January 2027): this wins over section 0 and everything below
+
+Round 1, script `b8ef0be277e8`: thumb left at minute 3, doubter at minute 26, ears never. **All three were held by the room, and all three drifted in the same places.**
+
+| Minutes | What happened to them | What becomes of it |
+|---|---|---|
+| 1 | held | stays, word for word, up to the question "why did nobody come back for it?" and the ash and the silent port after it |
+| 2 | the roll call of four empires: "I know this list", "I counted four places" | One picture, two or three sentences: it was not only Ugarit. No tour. Egypt's hunger, robbers and plots are not given away here |
+| 3 | "not one villain" and "each has an alibi": **two of three knew the ending, and it was the ending** | Three suspects, one breath each, and the viewer is asked to bet on one. Not a word about alibis, about there being no single villain, or about half an hour. The list of what you will hear goes. The wine cup goes, here and at the end: it was never paid |
+| 4 and 5 | "a school map", sheep and jars, gold that came up short told three times | About 45 seconds, inside the merchant's room: kings who call each other brother and need each other. One good complaint, once in the whole film. The queen without grain and the pharaoh's ships are kept for chapter 2, where they were heard a second time. Then tin, which woke all three: "No tin, no bronze." "No one fixed it" needs something that was broken, or it goes |
+| 8 and 9 | the quarrel of two laboratories, then bans, gold, robbed traders: "I do not know why I need this for the city" | The toothpaste and the far hills stay, England in two or three lines. **One** shut road, told clearly: who, to whom, what it did. It ends in Babylon's line about messengers, because that comes back. And each minute says what it has to do with the floor |
+| 13 and 14 | the queen and the ships again; "lose who?"; no weather yet | The queen once. The wall round the grain and the empty halls are the best of it: say who. The mud comes sooner |
+| 17 | the subscribe line in the middle of the walk: "gone", nearly | One short sentence, standing alone before the walk begins |
+| 18 to 23 | **held all three** (seven; the wagons; ninety-four; nobody came back) | stays. Only: say once and plainly who burned Ugarit and how sure anybody is. One was told three different things. The official on Cyprus and his twenty ships lost two of them: clearer, or out |
+| 24 to 28 | Egypt is "another film, and a good one"; the wax men lost all three; "the city from the title is gone" | **From about six minutes to about three and a half, and with one question from the first line: this is the last king on this sea who could send help. Can he?** The river, short. The men who sit down: the heart of it. One weight of copper, then four. The king with his throat cut, and the charm. Then "Surviving is not winning." Out: the wax, the list of plotters, the year of the hyenas, the temples' land, Babylon's sack, "Egypt only had time for Egypt" (it is against the grain he sent, and the doubter saw it). The robbers only if they take two or three lines and lead home to the floor |
+| 28 to 30 | the recap; "exactly what I said at minute three"; iron, sheep, cup | No recap and no verdict here. The turn is the other way round: **the world did not end.** Tyre's lamps, a king at Carchemish, ships with iron knives, in under a minute. So why did it end *here*? That makes the question harder, and one of those lamps had made a promise |
+| 31 to 33 | won all three back | stays, and comes sooner. What used to be the verdict ("none of the three was enough; before, somebody could help") is now inside the third answer, where it is an answer to something. Millek's doubt and "no final solution" stand there too, in one breath |
+| 34 | a soft landing | the question to the viewer, the shelf that goes on, and out |
+
+**The bronze must be seen or named at the end of every chapter, and once inside chapters 2 and 4.** "This is what I stayed for, and it is twenty minutes late."
+**The word "alibi" at most twice in the film,** and the three suspects are not let go in the same way: one is cleared, one is only half cleared, one did it here and not there.
+**Length follows.** About 29 to 31 minutes. Nothing is put in to fill.
 
 ## 0. Changed after the first fact-check (2 January 2027): this section wins over everything below it
 
