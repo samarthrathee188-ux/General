@@ -1,22 +1,22 @@
 # Fact-check: Brooklyn Bridge, the man who felt fine
 
-Script: 1fbb4642203f
-Open: 2
+Script: e45e28314c3a
+Open: 0
 
 Check of the second version, 2 January 2027. The earlier check (`round-1/factcheck.md`, draft e0e86259c905) ended at 0 open. A diff gives the changed lines; each was read against the page or its full scan text, not against our rows: Smith p.13-17, 31-38, 42-43, 48-51; Hill p.76 (page picture), 237, 246-247; the Sun of 23 April 1872, p.1; Bert's list of his papers. Unchanged lines keep their verdict, unless a new neighbour changes what they say.
 
-**Open now: wrong 0, over 2, thin 0 (lines 140 and 204).** This is the check after the judge's touch-up. A diff against db1d425d77e3 shows nine changed lines (one of them a picture note). All the new facts are true to their sources. What is open is where two lines point: 204 lost the half that said what was being named, and 140 did not change, but a new line now stands before it. The five lines that were open in b0a12ac15e8c (now 172, 183, 211, 247 and 254) were mended before this and stay ok.
+**Open now: 0.** After the judge's touch-up (1fbb4642203f) two lines were open, both "over": 140 and 204. Both are mended in e45e28314c3a, and a diff shows that nothing else was touched. The five lines that were open in b0a12ac15e8c (now 172, 183, 211, 247 and 254) stay ok.
 
 "Line" is the line in `script.md`; "p." is the printed page.
 
 ## Lines
 
-The two open lines come first, then the lines of the touch-up, the five mended before it, the other changed lines that are ok, then the unchanged ones with a number, a quotation or a claim about somebody's mind.
+The two lines mended last come first, then the lines of the touch-up, the five mended before it, the other changed lines that are ok, then the unchanged ones with a number, a quotation or a claim about somebody's mind.
 
 | Line | The words | Id | What the source says | Verdict | The smallest honest wording |
 |---|---|---|---|---|---|
-| 140 | "Roebling's careful about it." | R7 | Words unchanged, meaning changed. "It" was the gas. Line 138 now stands before it and asks about the hour, so Roebling is heard to be careful about the hour, and his "to some *extent*" sounds like an answer to the soda question. That question is ours. He hedges about the gas as the cause, and his footnote says nothing of a delay | over | "Roebling's careful about the gas." The rest of the line can stay |
-| 204 | "That's the *bends*." | H3 | The line before it is now the bubbles shrinking and going, so "that" names the moment when they vanish. Hill uses the word for what seizes the men. The old opening, "if you've been waiting for the name", told the listener that a name for the illness was coming | over | "And this illness is the *bends*." |
+| 140 | "Roebling's careful about the gas." | R7 | "Would seem to confirm the above view to some extent", and that view is the gas in the blood. Line 138's question about the hour can no longer be heard as his | ok (was over) | |
+| 204 | "And this illness is the *bends*." | H3 | The name is now tied to the illness, not to the bubbles vanishing. Hill uses it for what seizes the men; no claim about where it was born | ok (was over) | |
 | 66 | "The doctor tells it differently. In his book, it's Myers's first time down, and we can't tell you which of them is right." | S64 N3 | "For the first time on the 22d of April"; the landlord has him down the day before | ok | |
 | 67 | "only the doctor has that hour in the yard. The newspaper hardly leaves room for it." | S65 N9 | Back "about three hours" after he went off, in the Sun; the shift alone was two and a half hours, and coming out took at least seven minutes. "Hardly" is right, because the landlord's figure is round | ok | |
 | 68 | "But they both have him well that morning." | S65 N3 | Landlord: "perfectly well". Doctor: the morning shift "without inconvenience". It is about the time before he fell ill, and "that morning" follows line 65 | ok | |
@@ -78,7 +78,7 @@ The two open lines come first, then the lines of the touch-up, the five mended b
 | 111, 112 | "from seven to fifteen minutes"; they want it wider | S20 S44 | p.16, 36 | ok | |
 | 114, 116 | "the disease would never *occur*", "probable"; no time left to build | S42 S43 | p.36 | ok | |
 | 126, 130 | Roebling expected to die; back in a few days | B1 B2 | The one source is named | ok | |
-| 132-136, 140 | The footnote, the professor in Strasbourg, "to some *extent*" (for the start of 140 see above) | R6 R7 | p.88 | ok | |
+| 132-136, 140 | The footnote, the professor in Strasbourg, "to some *extent*" | R6 R7 | p.88 | ok | |
 | 143-147 | He has heard it before; he says no | S83 S38 S39 | Bert "re-asserts" it | ok | |
 | 156, 157 | His argument about the breath | S74 | p.34 | ok | |
 | 162 | "is in *error*", about a box like this | S39 | "He is in error" | ok | |

@@ -1,7 +1,5 @@
 # Why Did a Brooklyn Bridge Worker Feel Fine, Then Die?
 
-The spoken words only. Draft e0e86259c905, fact-checked. The version with voice marks, pictures and sources is `script.md`.
-
 ## About an hour
 
 John Myers has finished his first morning shift under what will be the Brooklyn Bridge.
@@ -32,7 +30,6 @@ If you walk away from something dangerous, and you feel fine, you'd say that you
 
 Divers have a name for this now, and you may know it. But the name won't tell you about that hour.
 
-
 ## The first guess
 
 Your first guess might be his heart. He's about forty, he's heavy, and he's just done a shift.
@@ -51,8 +48,9 @@ And he's a careful man, this doctor. He's had a sheet of rules printed, and put 
 
 The first one says never to go down there on an empty stomach.
 
-There's a room fitted up with bunks, and hot baths, for when the men come out.
+We don't know if Myers ever read the sheet.
 
+There's a room fitted up with bunks, and hot baths, for when the men come out.
 
 ## The box
 
@@ -78,7 +76,6 @@ In the doctor's book, this illness never starts in the box. It always starts aft
 
 So what is it about leaving?
 
-
 ## The day before
 
 Myers may already have had a taste of it.
@@ -93,18 +90,17 @@ Down there, he was all right. But as soon as he came out, his knees shook, and h
 
 In the morning, he was well again. So he went to work.
 
-The doctor doesn't tell it like that, though. In his book, Myers had never been down until that morning, and we can't tell you which of them is right.
+The doctor tells it differently. In his book, it's Myers's first time down, and we can't tell you which of them is right.
 
-And that hour in the yard, that's only in the doctor's book. The newspaper doesn't mention it.
+And only the doctor has that hour in the yard. The newspaper hardly leaves room for it.
 
-Either way, he'd felt well. And if you feel well, doesn't that count for something?
+But they both have him well that morning. So if you feel well, doesn't that count for something?
 
-A few weeks later, there's another new man, and he's told to do one shift, and no more than that on his first day.
+A few weeks later, there's another new man, this one from England, and he's told to do one shift, and no more than that on his first day.
 
 But he does his one shift, and he feels perfectly well, so that afternoon, he goes down again.
 
 The next day, he's dead.
-
 
 ## Hugh Rourke's knee
 
@@ -132,7 +128,6 @@ And it's worse.
 
 *(silence)*
 
-
 ## Only when leaving
 
 It isn't just Rourke. The doctor sees men go down in pain, again and again, and the pain stops.
@@ -150,7 +145,6 @@ In France, men had been working in air like this for years, and they'd got a say
 Going in is free. It's getting out that costs you, and it costs you less if you do it slowly.
 
 So why doesn't everybody come out slowly?
-
 
 ## The tap
 
@@ -171,7 +165,6 @@ So he settles for a few minutes, and the man on the tap has to make them wait fo
 And one day, something else goes up through that little room. It's a small bottle, full to the cork, and it's the doctor's.
 
 *(silence)*
-
 
 ## The chief engineer
 
@@ -195,8 +188,9 @@ You've seen it happen, if you've ever opened a bottle of soda.
 
 If he's right, that explains the knee. When Rourke goes down, the squeeze is back on, and it holds the gas in. And when he comes up, it lets go.
 
-Roebling's careful about it. He says that his own bad night fits that idea, "to some extent."
+But a soda fizzes as soon as you open it. So what about that hour?
 
+Roebling's careful about the gas. He says that his own bad night fits that idea, "to some extent."
 
 ## No
 
@@ -210,11 +204,11 @@ And he says no.
 
 Why would a careful man say no to that?
 
-He's got three reasons, and two of them are good. The first one's the clock.
+He's got his reasons, and two of them are good. The first one's the clock.
 
-The professor says that if you take three minutes to come out, the bubbles won't form, and he's talking about far higher pressures than this.
+Take three minutes to come out, the professor says, and the bubbles won't form.
 
-But the doctor finds that men can be given six to eight minutes, and still fall ill.
+But the doctor finds that men can take six, and they still fall ill.
 
 The other good one is the hour.
 
@@ -224,53 +218,51 @@ So the worst of it should be when he steps out of the door, and after that, he c
 
 He doesn't name anybody here, but think of Myers. He steps out, he drinks his coffee, and for nearly an hour, he's fine.
 
-So the doctor thinks that it's the blood itself. The pressure drives it in deep, he says, and it gets stuck.
+So the doctor has an idea of his own. He thinks that the pressure pushes a man's blood in deep, and when the pressure comes off, it stays there.
 
 He does see the value of the work in Paris.
 
 But if it's meant to explain a box like this, he writes, then the man in Paris "is in error."
 
-
 ## The bottle
 
-But the doctor hasn't only argued about it. He's tried it.
+But the doctor hasn't only argued about it. He'd already tried it, with that small bottle of his.
 
-And he can't have read about the bubbles in Paris when he did it. By the time they were in print, his box was full of concrete. We've worked that out from the dates. He doesn't say it.
+A dog has been down there for seven hours, breathing that air. The doctor goes down, and he puts some of its blood in the bottle.
 
-A dog has been down there for seven hours, breathing that air. The doctor goes down, and he puts some of its blood in a bottle.
-
-Then he fills the bottle up with olive oil, right to the top, and jams in a cork, with one little tube through it.
+Then he fills it up with olive oil, right to the top, and jams in a cork, with one little tube through it.
 
 So there isn't any air in there. If gas comes out of that blood, it has to push some oil out through the tube.
 
-And up they go, in the iron room, with the tap open.
+And out goes the bottle, through the iron room, with the tap open.
 
-Out comes the oil. It's five minims, he says, and that's a few drops.
+Out comes the oil. It isn't much, only a few drops.
+
+It isn't warmth that's pushing it, he says. It's about as warm outside as it was below.
 
 Now it's out in the open, and the squeeze is off. In a man, he'd say, by now the worst should be over.
 
 *(silence)*
 
-In the next half hour, three more come out.
+In the next half hour, a few more drops come out.
 
 *(silence)*
 
 It sat there, out in the fresh air, and it still wasn't finished.
 
-He writes that down, too. It's eight in all, and he says that's far too little to make anybody ill.
-
-And it's slow, he says, spread over eight or ten minutes at least.
+He writes that down, too, and he says that it's far too little gas, and too slow, to make anybody ill.
 
 He doesn't bring up the half hour again.
 
 So this next bit's ours, and not his. A bottle hasn't got any lungs. It can't tell you how a man dies.
 
-But he'd said that once you're out, it can only get better. And here's blood that's out, and it's still coming.
+But he'd said that once you're out, it can only get better. And here's blood that's out, and the gas is still coming.
+
+So a man could feel fine for an hour, and it could still be the gas.
 
 He had two good reasons, and one of them was leaking.
 
-So if it keeps on coming, what does it do in there?
-
+And if it keeps on coming, what does it do to a man?
 
 ## Behind glass
 
@@ -286,49 +278,47 @@ The bubbles come up in the tiniest blood vessels, and they grow, until the blood
 
 He turns the pressure up again, and they shrink, and they're gone.
 
-So that's the French saying, and it was never only a joke. The air gets into you down there, and it only hurts you on the way out.
+And this illness is the bends.
 
-And it can take an hour, or more, before there are enough of them, in the wrong place, to stop you.
+So the French saying was never only a joke. The air gets into you down there, and it only hurts you on the way out.
+
+And it can take an hour, the scientist writes, or more, before there are enough bubbles, in the wrong place, to stop you.
 
 Until then, you could be standing in a yard, with a cup of coffee.
 
-Nobody writes that they looked for bubbles in John Myers. So this is his hour as we'd read it now, from a few lines in an old book.
+Nobody writes that they looked for bubbles in John Myers.
 
-But could anybody have known, that spring?
+But there's another man, who worked in another box, on the Danube. Half an hour after coming out, he was in pain. At about two hours, he was dead.
 
+They found bubbles in the blood vessels around his brain, and his lungs were full of bloody foam.
+
+The scientist with the frog says that was the gas, blocking the blood on its way into his lungs.
+
+We can't say that Myers had the same. But gas is how we'd read his hour now, from a few lines in an old book.
+
+So what could anybody have done for him?
 
 ## My plan would be
 
-The doctor gets very close, and it's an odd sort of close. He's wrong about the cause, but he goes and designs the right machine.
+The doctor gets very close. He's wrong about the cause, but he goes and designs the right machine.
 
-He's seen all those knees. He knows that going back down works. But it's hard to get a sick man down there, he says, and to look after him, and he'd be in the way of the work.
+He knows that going back down works. But it's hard to get a sick man down there, so he wants to bring the air up to the man.
 
-So he wants to bring the air up to the man.
-
-It's an iron tube, nine feet long, somewhere above ground. There's a bed that slides into it, and there's thick glass at the ends, for the light.
+It's an iron tube, nine feet long, with a bed that slides into it.
 
 You shut the door, and let in the air, until he gives you a sign that the pain's gone.
 
-And you let it out again, only this time, if you need to, you take hours.
+And you let the air out again, only this time, if you need to, you take hours.
 
-So did they ever build it?
+But in his book it says, "My plan would be as follows," and it never mentions anybody using it.
 
-"My plan would be as follows," it says. And his book never mentions anybody using it.
+In the end, it's another engineer who puts one in, at a tunnel under another river, and it works.
 
-Thirteen years later, he brings out another book. The tube's in it, and it's still a plan.
+Whether it would have saved John Myers, nobody can tell you. The scientist with the frog tried it on pigs that were dangerously ill, and if he was more than a few minutes late, he couldn't cure them.
 
-The man in Paris is in it, and he's still in error.
-
-In the end, another engineer puts one in, at a tunnel under another river, and it works. After that, it's part of the kit, wherever men work in air like this.
-
-So would it have saved John Myers?
-
-Nobody can tell you that. The scientist with the frog tried it on pigs that were badly hit, and if he was more than a few minutes late, he couldn't cure them.
-
-And it didn't help Roebling to have the right idea.
+And the illness wasn't finished with Roebling when he went back to work.
 
 The book about his family says that he was in pain, every day, for the rest of his life.
-
 
 ## The yard
 
@@ -348,12 +338,16 @@ So could anybody have known about that hour?
 
 There's that sheet of rules, up where nobody can miss it, with the bit about the empty stomach.
 
+One of the other rules fits something that the doctor says in his book, and it isn't about gas.
+
+Coming out is such a shock to the body, he says, that just afterwards, it can't take even a little strain.
+
 This is number four.
 
 "Exercise as little as may be during the first hour after coming out, and lie down if possible."
 
 *(silence)*
 
-The doctor never did explain that hour.
+The doctor never did explain Myers's hour.
 
 But he'd put it up on the wall.
