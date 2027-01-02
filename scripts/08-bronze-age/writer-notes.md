@@ -1,16 +1,16 @@
 # Writer's notes: the city under the floor
 
-Never spoken. Script after round 3: 5,063 words, about 28:43 by the checker's clock. The big turn is at 19:00, which is 66%. All 18 checks pass, and so does the gate for this step. What the third round changed is under `## Round 3`; `## Round 2` is kept as it was written, and its times belong to the older script (`round-1/script-b8ef0be277e8.md`).
+Never spoken. Script after round 4: 4,286 words, about 24:15 by the checker's clock (it was 5,063 and 28:43). The big turn is at 19:47, which is 82%. All 18 checks pass, and so does the gate for this step. `## Round 4` says what changed last. `## Round 2` and `## Round 3` are kept as they were written: their times belong to `round-1/script-b8ef0be277e8.md` and `round-2/script-9a58cad5121b.md`.
 
 ## Openings
 
-The first minute is the owner's and held all three viewers, so round 3 left it alone. The others were written down after the draft, to test his against them, and not before it as the method asks.
+The first minute is the owner's and held all three viewers, so rounds 3 and 4 left it alone, but for one word (`## Round 4`). The others were written down after the draft, to test his against them, and not before it as the method asks.
 
 | | The opening | Why it wins or loses |
 |---|---|---|
 | 1, a place and a thing: the letter. **Picked, the owner's own** | "In the ruins of a merchant's house on the Syrian coast, archaeologists found a letter that was probably never sent. It was pressed into clay, likely among the last letters of a city called Ugarit. The city burned, and the tablet is still here. The message is short, and practical. Enemies have come ashore, barely five miles away." | Settled by the owner, and it stands up: a real object, a place, somebody in trouble inside twenty seconds. What it lacked was the bronze of the title, so that now lands at 0:39 |
 | 2, a moment: Lead 2's first line | "The enemy is ashore, five miles from Ugarit, and all over the city people are putting their bronze under the floor. A sword goes down into the dark, and after it an axe, and after that the stone. Somebody stands on it, to see if it rocks. Then they go out into the lane, and they never come back for it." | The quickest way to the title. It loses because it says as a fact that the hiding happened on that night. Nobody knows when it was (O1, O5) |
-| 3, a sentence somebody said | "\"My father, now the ships of the enemy have come.\" That's a king, writing to another king, more than three thousand years ago. They've been setting fire to his towns, and his soldiers are away, and so are all his ships. And then he says how many of the enemy there are, and it's seven." | The best single letter in the film. It loses because it spends the word seven in the first minute, and at 14:33 that word does much more, when we are standing in the empty harbour |
+| 3, a sentence somebody said | "\"My father, now the ships of the enemy have come.\" That's a king, writing to another king, more than three thousand years ago. They've been setting fire to his towns, and his soldiers are away, and so are all his ships. And then he says how many of the enemy there are, and it's seven." | The best single letter in the film. It loses because it spends the word seven in the first minute, and at 2:13 that word does much more, when we are standing in the empty harbour |
 | 4, a wrong belief | "You may have heard that around twelve hundred BC, strangers came from the sea and burned the whole Bronze Age world. There's a list of the places they're supposed to have burned, and it's a hundred and fifty-three long. Somebody went and checked it. When he'd finished, ninety-four of them had to come off." | It argues with a book before we have stood anywhere. Nobody is in danger but the list |
 | 5, a choice | "You've got a bag of bronze, and it's worth more than anything else in the house. The enemy's five miles off. You can carry it, and it'll slow you down. Or you can lift that stone in the floor, and come back for it. Nearly everybody in this city seems to have chosen the floor." | Warm, and it puts the viewer in it. But it is all guesswork about why, in the place where the film has to be surest. Its question is the film's last one, "what would you put under the floor?" |
 | 6, a picture of the end | "In nineteen twenty-nine, people start to dig into a mound in Syria. They go on for forty years. They find streets, and wells, and letters in eight languages. And nearly every time that they find bronze, it's in a hole in the floor, or in a wall, where somebody put it to keep it safe." | A true puzzle, and it gives away the last picture. Its fact is already in the owner's opening in one line, and the digging stays for the last two minutes |
@@ -22,25 +22,27 @@ The first minute is the owner's and held all three viewers, so round 3 left it a
 | 1. Title, picture and first sentence name the same thing | Nearly. The title and picture say Ugarit's hidden bronze; the first sentence says a house in that city; "Bronze." comes at 0:39 {O1}. The gap is the price of the owner's settled first lines, and the picture notes put the lifted floor stone on the screen from the first frame |
 | 2. Everybody believes ___. The truth is ___ | Everybody believes that raiders burned it, and that was the end. The truth is that the towns next door were destroyed too, and somebody was living in them again shortly after {A41 V19}; here no town stood again until the Persians {A40 B6} |
 | 3. Who could lose what, by when? | The people of one port, the city itself and all that they own, with the enemy five miles away {V1 O1} |
-| 4. What will the viewer guess by 0:30, why reasonable, why wrong? | "The raiders killed it." Reasonable: enemies ashore {V1}, two metres of ash {A39 B5}. Wrong: that explains the fire, and not the centuries after it {A41 B6} |
-| 5. Where is the clue that makes the true answer fair? | At 1:57: "They knew each other. They wrote to each other." {R1 A20}. Then the cracked houses at 2:53, and people who stayed {P3}. Then, at 8:41, the grain that a pharaoh did send to Ugarit {V21}, and Babylon's line about messengers at 6:10 {R3} |
-| 6. What question opens in the same breath as the answer? | "If this is what they were afraid of, they were right" (18:37) goes straight into the towns next door, where somebody was living again (18:56), and "Why did nobody come back?" (19:45) {B5 D5 A41 V19} |
+| 4. What will the viewer guess by 0:30, why reasonable, why wrong? | "The raiders killed it." Reasonable: enemies ashore {V1}, ash in places two metres deep {A39 B5}. Wrong: that explains the fire, and not the centuries after it {A41 B6}. The film now agrees with the guess first (to 4:20) and breaks it at 4:24 |
+| 5. Where is the clue that makes the true answer fair? | In the first half minute: the king begs another king for soldiers {V1}. Then 2:19, everything that could have stopped them was in somebody else's country {B1}. Then the letters on the shelf from 9:18, the grain that a pharaoh did send to Ugarit at 10:09 {V21}, and Babylon's line about messengers at 8:25 {R3} |
+| 6. What question opens in the same breath as the answer? | "So the raid explains the fire ... It doesn't explain *this*. Why did nobody come back?" (5:09 to 5:16) {D5 O1 V19} |
 
-**The four faults, in order.** Delay: the letter is in the first sentence, the danger in the fifth; the bronze is at 0:39. The first scene outside the house used to begin at about 5:10 and now begins at 2:42. Confusion: two letters from two moments, so the second is called "another letter, undated"; the map names two places in place of eight. Irrelevance: the viewer bets on one of three suspects at 1:51, and each chapter comes back to the floor. Disinterest: nothing says any more that there will be no single villain.
+**The four faults, in order.** Delay: the title asks about a raid, and the film stood in it only at 14 minutes; now it is in the harbour at 1:33. Confusion: two letters from two moments, so the second is called "another letter, undated"; the one map has two places on it. Irrelevance: every part begins with what it has to do with the floor. Disinterest: no suspects, no list and no "first you need to understand" between the first minute and the raid.
 
 **At the turns** (guess; clue; next question in the same breath):
-- 5:09, tin "came from next door" {J7}. Guess: very far away. Clue: the ship lay off Turkey (4:18). Next: then who brought the other third?
-- 6:45, the tin is cleared {D7 E1}. Guess: a cut road. Clue: trade and letters ran until the end (6:35). Next: then why did nobody fetch what was still worth having?
-- 8:48, "somebody had *helped*" {V21}. Guess: the pharaoh never helps. Clue: he answers politely. Next, and much later: who could help after the fire?
-- 12:37, "it was *wetter*" {V11}. Guess: drought. Clue: the cave is near a palace that burned. Next: whatever they feared was quicker than hunger.
-- 15:53, "There are *children*" {T3 G8}. Guess: killers. Clue: "desperate people on the move" (1:45). Next: who were they?
-- 18:56, somebody was living next door *again* {A41}. Guess: fire ended it. Clue: the cracked walls. Next: why not here?
-- 21:21, "We are *hungry*" {H1}. Guess: the last strong king can help. Clue: "Can he?" (20:32). Next: can he feed anybody?
-- 24:27, the world did not *end* {A42 A36 C13}. Guess: it all went dark. Clue: the ninety-four fires that went out. Next: why here?
+- 2:13, "*Seven*" {B1}. Guess: a great fleet. Clue: the ships and soldiers were away (0:28). Next: did they come for the city?
+- 4:29, somebody was living next door *again* {A41}. Guess: fire ends a city. Clue: "some of these people may have got away" (3:47). Next: why not here?
+- 7:35, the tin "came from *next door*" {J1}. Guess: very far away. Clue: the ship lay off Turkey (6:26). Next: and the other third?
+- 8:51, tin went on without a *break* {D7 E1}. Guess: bronze was finished. Clue: trade and letters ran to the end (8:45). Next: then why did nobody fetch it?
+- 10:16, "somebody had *helped*" {V21}. Guess: the pharaoh never helps. Clue: he answers politely. Next: what would have to break, for that to stop?
+- 13:08, "it was *wetter*" {V11}. Guess: drought. Clue: the cave is near a palace that burned. Next: and the neighbours under the same sky?
+- 14:55, "There are *children*" {T3 G8}. Guess: killers. Clue: nobody can name the raiders (3:36). Next: who were they?
+- 16:17, "We are *hungry*" {H1}. Guess: the last strong king can help. Clue: it is his own wall that praises him (14:29). Next: can he feed anybody?
+- 18:31, *ninety-four* gone from the list {D1}. Guess: the whole world burned. Clue: Carchemish, on the list and still standing (18:03). Next: was ours a story as well?
+- 19:45, the world did not end, so why did it end *here*? {A42 A36 C13}. Guess: everything went dark. Clue: the ninety-four, just before. Next: the promise from Carchemish.
 
 ## Passes
 
-The first seven rows are rounds 1 and 2, the last five are round 3. Two of the older lines have since been cut; they are marked.
+The first seven rows are rounds 1 and 2, then five of round 3, then five of round 4. Some of the older lines have since been cut.
 
 | Pass | One line before | The same line after |
 |---|---|---|
@@ -56,8 +58,13 @@ The first seven rows are rounds 1 and 2, the last five are round 3. Two of the o
 | (c) concrete, round 3 | "For generations, the palaces managed." | "Now let a hundred years go by. In Greece, the palaces burn. In what is now Turkey, a whole empire goes out." One lamp for every great city, and you watch them |
 | (d) feeling, round 3 | "He's going to win his battle." The outcome was given away before the battle | "If anybody on this sea can still send help to a burned city, it's him. *Can* he?" |
 | (e) ear, round 3 | "they were sailing for the driest corner of it." One listener needed it twice | "why would they head for the driest coast on it?" |
+| (a) clear, round 4 | "Of the kings who wrote to Ugarit, one was gone altogether." One viewer: "which one?" | "Of the kings who wrote to Ugarit, the great king of the Hittites was gone altogether." |
+| (b) so what, round 4 | "So the raiders are only half of it. They came, and they went away again." | "So the raid explains the fire. It may even explain why there's bronze under the floor. It doesn't explain *this*." |
+| (c) concrete, round 4 | The houses were abandoned first, and nothing to see it by | "The merchant had a fine alabaster knob from a chariot, a sign that the king favoured him. It was still in the house." |
+| (d) feeling, round 4 | "So that's it. Nobody can order the rain." A viewer knew the fake-out | "It looks like our answer. No king can order the rain." |
+| (e) ear, round 4 | "It never got where it was going", just after the crew, in the joined line | "The ship never got where it was going, and nobody knows what became of them." |
 
-**The minute where I would have left,** now, is the one from 8:52 to 9:25, where several letters about hunger come close together. It is shorter than it was, and it ends on the floor: "So that's *bread* lying down there." The second is 13:06 to 13:45, after the cave, where the rain is weighed up.
+**The minute where I would have left,** now, is 10:20 to 11:06: four letters about grain, one after another. Two of the old ones are gone from it, and it ends on a question that walks to Hattusa. The second is 15:10 to 15:38, where we are told who the strangers were between the children and the river.
 
 **Small joins in the owner's opening that are not in the plan's table.** Each is small, and he should be told.
 - "**likely** among the last letters", as the source has it {V2}.
@@ -69,7 +76,7 @@ The first seven rows are rounds 1 and 2, the last five are round 3. Two of the o
 
 **Where I left the plan**
 - No count of the bronze after the first minute except "nearly every piece", as the plan warns against a counter.
-- Round 3: the film is 28:40, just under the "about 29 to 31" of section 00. Everything that section asks for is in, and it also says that nothing is put in to fill.
+- Round 4: see the end of `## Round 4`.
 
 **Facts I wanted and did not have, or that lean on little**
 - When the high priest's seventy-four pieces went under the floor. The film now says that we don't know.
@@ -79,7 +86,7 @@ The first seven rows are rounds 1 and 2, the last five are round 3. Two of the o
 - Whether the murdered traders' quarrel was ever settled. "It was mended" is gone; the film says only that kings were still writing, generations later {N9 A20}.
 - Whether the king of the seven ships is the same man as the king of the first letter. We say that we do not know.
 - Whether any sword lay in Ugarit's floors. The row says weapons and tools, so the voice never says sword there. The title's picture does.
-- Whether Ugarit ever asked Egypt for help after the fire. No source. The film never says that it asked; it says "if you had one letter left to send".
+- Whether Ugarit ever asked Egypt for help after the fire. No source. The film says so: "We don't know if anybody from Ugarit ever did."
 - What the bronze in the floors was worth against the cost of a journey back. "It may just have been worth less than the *journey*" is ours, and is said as ours.
 - Ship length and Hattusa's wall {W3 W4} rest on Wikipedia.
 
@@ -265,23 +272,131 @@ Four lines that were written for his opening in round 1 or 2, and are not his, w
 
 **Shared words, checked again** against the transcript of the Painted Borders film. Runs of five words or more that are left, all quotations, names or plain facts: "will all die of hunger", "of the Sea of Galilee", "no grain in her lands", "sent grain in ships to keep", "two thousand measures of grain", "a matter of life or death", "letter to the king of Cyprus. My father".
 
+## Round 4
+
+By section 000 of the plan, after six viewers: the raid comes first. The writer of this round did not write the draft. Spoken lines: 303 before, 255 now, and 156 of those are word for word the old ones. Most of the others are old lines with a new first or last word.
+
+### What moved
+
+| What | From | To |
+|---|---|---|
+| The harbour at night, the king's letter, "Seven", the good advice | 13:53, chapter 3 | 1:33 |
+| The raid: arrowheads, plaster, ash, who it was, the order of it, the boots | 17:44 | 2:42 to 4:02 |
+| "That it was fear is how one historian reads it" | the end of the tin chapter | 4:02, just before "they were *right*" |
+| The neighbours, the earthquake, Eric Cline's line, "Why did nobody come back?" | the big turn at 18:56 | 4:24 to 5:16, an ordinary turn now |
+| The ash "in places two metres deep", told twice | 1:05 and 17:53 | once, 2:56, with the owner's sentence |
+| The gift to the gods | after the smiths of Cyprus | 5:31, as the first and smallest reason not to come back |
+| Tin, now an answer to "was there anything to come back *for*?" | 2:31 | 5:28 |
+| Hunger and rain, now "was there anything to *eat*?" The mud stands after Hattusa again, beside the cave | 7:49 | 9:02 |
+| "They'd had the same *sky*", and the thinly settled coast | the neighbours | 13:36, where it weighs against the rain |
+| The temple wall: the wagons, the children, the Sherden, the river | two visits, 15:41 and 20:17 | one visit, 14:17 to 15:47. The warning that it is the pharaoh's own praise now stands before the battle |
+| The list with Carchemish on it, and the count of the fires | 16:26 | 17:55, after Egypt |
+| "So is the raid on Ugarit a story as well? *No.*" | 17:44 | 18:34, after the ninety-four |
+| "The world did not *end*. So why did it end *here*?" | 24:25 | 19:43. It is the one big turn |
+| The three smiths of Cyprus | 6:56 | 20:30, inside the first answer |
+
+### What went, and why
+
+| What | Why |
+|---|---|
+| The three suspects, the bet and every line that paid it back | Section 000: "I had picked the people anyway" |
+| "First, you need to understand", what Egypt and Cyprus had, the king of Babylon's gold | It stood between the first minute and the raid, and a viewer left there |
+| Leaning houses, wells, the ship's length, the weight of a slab, the jars, the sponge diver, the three thousand kilometres, thirty years of argument | Three lines of the lane, half the numbers of the ship |
+| The hunger letter about Ugarit's empty stores, the Hittite official and his leftovers | One more hunger letter, not three |
+| The dowry; the price of bread as "*bread* lying down there"; the raiders sailing to the driest coast; the men from the west; "hunger makes people *move*" | Section 000. With the bread goes the tie that the fact-check had turned down |
+| The storerooms of the temple at Hattusa; the key sample and its hundred years | Shorter; the doubt about the dates is still said |
+| The Hittite king scolding Ugarit about its ships | An undated letter, tied to one night: the doubter was right |
+| The temple wall's measures, the two weights of copper and four, the robbers, the high priest and the shadow king | Section 000. **The open picture note at old line 396 goes with the prices** |
+| "Twenty-three were hit really hard", "merely a symptom", "only one place on that whole list has more" | Numbers and a quotation that carried little |
+| The hundred and thirty letters in French | "A strange last fact" |
+| The names of Drews, Cohen, Knapp and Manning, and of two of the three Ramesses | They can stand on the screen. Jesse Millek and Eric Cline are kept |
+
+### What is new, and has not been seen by the checker
+- 1:29 "But begin with this one city, and with what it was afraid of."
+- 2:35 "Nobody can say if it was those same seven ships that came for the city itself. But somebody did." {A4 D5}
+- 2:42 spearpoints, hand to hand, fires all over the city at the same time {V19 B5}
+- 3:24 Millek as the man "who has gone through every city that was supposed to have burned in these years" {D1}
+- 3:40 "two archaeologists say that it was in that order" {A39}
+- 3:50 the merchant's alabaster knob {V20}
+- 5:09 "So the raid explains the fire. It may even explain why there's bronze under the floor. It doesn't explain *this*."
+- 5:31 to 5:47 the gift, and "bronze itself that was finished" {O5 A32 C10}
+- 8:55 "So bronze wasn't finished."
+- 9:20 eight languages "in the one palace" {N4}
+- 13:45 the rain and this floor {V13 V25 A41 O1}
+- 13:54 "somebody has to clear away a burned city, and nobody does that alone"
+- 14:38 "these may be the same people that Ugarit was so afraid of" {V23}
+- 15:58 "We don't know if anybody from Ugarit ever did."
+- 17:36 "Nobody was coming from here to lift a stone in Ugarit."
+- 17:40 "**In the end**, it lost the kingdom" {F12}, because the shadow king no longer stands before it and it took about a century
+- 18:34 "Ugarit's fire was real. And for all the real fires, he could find just one place ...": the two sentences are joined anew {D2 D5}
+- 18:57 "And the people in the wagons? We can't follow them."
+- 21:53 "A lamp can go on burning by itself. Ugarit's, we think, was fed by the *others*." A picture of ours, and said as ours
+
+### Time, so that the new order does not bend it
+The raid is told first, and what comes after it is older. So 5:47 says "go back to a day before the fire", 6:26 "more than a hundred years before Ugarit burned", 8:06 "generations before the fire", 9:09 "the ones from before the fire". The pharaoh's grain and the letter "to save my *life*" still have no order. The sea battle has no date beside the raid, only "the same years" {A69}. The strike is "some twenty years later, under the same king" {G1 H2}. The prices, which are later still, are gone.
+
+The house is seen in this order: night, burning, ash and boots, grass, an earlier day (the screen says so), ash, dug out, the first night again. The note at the top of the script says the same.
+
+### The viewers' points, in one line each
+
+| Point | Answer |
+|---|---|
+| "Says where his own had gone": his own what? | "his own *men* had gone" |
+| "Put it down to", "dowry", "vizier", "merely a symptom", "necessities of their mouths" | All gone; the vizier is "the king's chief minister" |
+| "Defies belief" | Kept once, 5:31, now after a plain sentence that says what the idea was |
+| Too many Ramesses | One |
+| Eight languages, new and late | 9:20, with the shelf |
+| Eight seconds of wind is long | Five |
+| Which ship, where, when did it sink? | 6:26, before we step into it |
+| The doubt comes after the feeling (the hunger letter, Carchemish) | The doubt stands first, 10:20 and 20:04 |
+| "Abandoned, looted, burned": says who? | Two archaeologists |
+| "Somebody builds one more wall": who? | "So the city gets one more wall." |
+| The bronze is treated as if it was hidden for the raid | 4:02 to 4:11 and 5:09, "it may even explain" |
+| Others lived on, so the third answer is weak | 21:23 to 21:58 begins with exactly that |
+| "Surviving is not winning" sounds like a poster | Kept: the owner asked for it |
+
+### The owner's sentences that are gone since round 3
+In full, as they stood in the script before this round. Any of them can come back; the ids are in `round-2/script-9a58cad5121b.md`.
+
+1. So how does a world like that come apart in about a hundred years?
+2. There are three suspects.
+3. A supply chain that could snap.
+4. A climate that turned cooler and drier, for generations.
+5. And desperate people on the move, looking for food.
+6. First, you need to understand what was *lost*.
+7. Egypt has grain and gold. Cyprus has copper. And a lot of it passes through ports like Ugarit.
+8. We have the letters. The great kings call each other *brother*, and they arrange royal marriages. (Now, at 8:15, only: "So he writes to his brother, the pharaoh. That's what great kings call each other.")
+9. And they complain, the way brothers do. A king of Babylon says he melted down a load of Egypt's gold, to check it, and not even a quarter of it was there. (Our wording of his line about complaints.)
+10. But what these kingdoms *leaned* on was lying under that floor.
+11. So we go to the mud and the stone that recorded a drought no king could order away. (Now, at 12:44: "No king can order the rain.")
+12. But hunger makes people *move*. (His last line for the chapter on the drought.)
+
+Three of his sentences were changed and not cut: "says where his own had gone" is "says where his own *men* had gone"; "It lost the *kingdom*" is "In the end, it lost the *kingdom*"; "Whoever came left a layer of ash across the city, in places two metres deep" stands at 2:56 and no longer in the first minute. Three others moved: "These kingdoms were not isolated tribes. They knew each other. They wrote to each other." is now at 9:13, and "Bronze is copper plus tin" with what follows it is at 6:11.
+
+### Where this round left the plan
+- It runs 24:15, and section 000 says about 25 to 27. It also says that nothing is put in to fill. The raid is 3:50 and not 4:35, and the lamps are 2:00 and not 2:45.
+- Two lines from the old chapter 3 that the plan does not name stand in part 6, because they pay for the wagons: Ashdod {A56} and the fires lit from the inside {A54}.
+- The alabaster knob is the one fact that no earlier script had. Section 0 of the plan allows it.
+
+**Shared words.** The transcript of the Painted Borders film is not in this repository, so this round could not run the five-word test. The old lines passed it in round 3. In the new ones I looked for the two phrases of it that we know from `docs/studies/painted-borders.md` and the owner's text ("Tin was the problem", "at the centre of it all"), and neither is there.
+
 ## Rules used
 
 | skill or rule | where | what it changed |
 |---|---|---|
-| viral-hooks | 1:48 to 1:54 | The open loop was closed by ourselves with "we are not going to give you one villain"; now the viewer is asked which of three it was, and holds the answer |
-| spoken-script | 6:45, "If you picked the tin, I'm sorry" | "So the tin road has its alibi" was a label on a folder; the line now speaks to one person who made a bet |
-| copy-editing | 22:17, "So that's the king you were going to ask for help" | The so-what sweep found three Egyptian troubles in a row with no reason to care; the strike now answers the question that the chapter opens with |
-| line-editor | 11:33, "we lose the people of Hattusa" | "We lose them" pointed at three groups of people; the noun stands there now |
-| ai-slop-detector | 26:31 to 26:37 | "This time, the ones who used to help were in trouble themselves" was followed by "others had troubles of their own", the same thought in a neater coat; the second one is gone |
-| rule 16 | 13:06, {A65} | "They don't doubt that it got drier" was surer than the page; "There's reasonable evidence, they say" leaves the doubt in and is still easy to hear |
-| rule 17 | 20:33, "The raiders come straight into it" | It said "They", and after "*Can* he?" nobody could have said who they were |
-| rule 18 | 18:20, "We can't be sure of the *name*" | Three scholars in a row ended on a hedge; the stretch now ends on the one word that is in doubt |
-| rule 19 | 1:57, "These kingdoms were not isolated tribes" | The cuts were made first, and then each join was read for nothing but "he", "they" and "these"; "These were not isolated tribes" had lost the map it pointed at, and now has its noun |
-| rule 23 | 2:42 | The first scene outside the house came after about five minutes of summary; now you step into the lane before the third minute |
-| lesson 5 | 28:11, {J7 A62 N4} | "They had their metal, and their rain, and their neighbours" only listed; the line now gathers the three suspects as three things that the city lived on, and then asks the viewer |
-| lesson 18 | 25:03 to 27:35 | The old chapter put iron, Assyria and a wine cup between the promise from Carchemish and the answers; the world that went on is now 38 seconds, and stands before the promise |
-| lesson 35 | 1:51, 6:45, 13:13, 17:17, 26:22 | The wine cup was planted aloud and its payoff did not reach the viewers, so both ends are gone; the bet is planted aloud and paid aloud four times |
-| lesson 37 | 20:33, 11:33, 10:45 | After the cuts "it", "them" and "their own" pointed at the wrong things; each is a noun again |
-| lesson 38 | 20:14 to 23:54, Egypt | It does not fit whole: the owner asked for the Egypt chapter before the floor is paid. So the chapter is 3:37 in place of about six minutes, asks one question about Ugarit, and names the floor three times |
-| lesson 49 | 1:54 | "You will hear", "at the end, you will see": those promises of later things are gone, and the film goes straight into the room |
+| viral-hooks | 1:29 to 1:33 | After the map stood three suspects and "First, you need to understand what was *lost*"; now one sentence sends us back to the fear, and we are in the harbour before the title's promise is two minutes old |
+| spoken-script | 9:02, "But you can't *eat* bronze." | The chapter on the rain began "Go back up the lane by day, to any house where letters are kept"; now it begins with what anybody would say across the table to the line before it |
+| copy-editing | 5:09 | "So the raiders are only half of it" did not say which half; now the line says what the raid explains, what it may explain and what it doesn't |
+| line-editor | 22:12, {D6 A36} | "One was gone altogether" left the listener to guess which king; the great king of the Hittites stands there now |
+| ai-slop-detector | 12:44 | "So that's it. Nobody can order the rain. But a king can write a *letter*." was a fake ending with a neat turn on top; "It looks like our answer" is plain and no surer than we are |
+| rule 16 | 16:48, "the king's chief minister" | It said "vizier", which one listener did not know; the words now do it without a lesson |
+| rule 17 | 14:17 and 16:32 | There were three men called Ramesses; now there is one, and after the first time he is "the king" |
+| rule 18 | 19:45, "So why did it end *here*?" | The question was followed by the quay and the promise in the same chapter; now the part ends on "here", and then on two seconds of nothing |
+| rule 23 | 6:26 to 6:34 | The hold came first and its place and date a minute later; now we hear where she lies and when she sank, and step in "while it's still *afloat*" |
+| lesson 60 | 1:33 to 5:16 | The raid that the title promises stood at 17:44; now it is told by minute five, and what it can't explain opens the harder question |
+| lesson 18 | 5:09 to 5:28 | After "they were *right*" and the neighbours came a walk to Egypt; now "Why did nobody come back?" is asked at once, and the next spoken thought is a first answer to it |
+| lesson 5 | 23:48, {J7 A62 N4} | The three things were the three suspects from the map; now they are what the three middle parts left behind: the grey metal of the ship, the mud, a letter |
+| lesson 35 | 14:43 and 18:57 | The wagons were shown and then dropped; now the film asks what became of the people in them, and says that we can't follow them |
+| lesson 37 | 7:07, 20:13 | After the cuts "it" pointed at the crew, and at the town; both are nouns again, "the ship" and "that letter" |
+| lesson 38 | 13:54 to 17:44, Egypt | It does not fit whole, as the owner asked for Egypt before the floor is paid. The chapter is one visit to one wall in place of two, and begins and ends at the stone |
+| lesson 49 | 1:05 to 1:33 | "There are three suspects" promised half an hour of later things; nothing now says what will come |
