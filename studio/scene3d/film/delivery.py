@@ -92,7 +92,7 @@ BUNDLE = (110, 330)                  # sounds in one breath of the model: Kokoro
 def phonemes(kokoro, text: str, say: dict) -> str:
     """The text as sounds. say.json gives a name another spelling ("Pee-car") or its exact sounds ("/plˈɪni/")."""
     vocab = kokoro.tokenizer.vocab; ph = lambda t: " ".join("".join(c for c in kokoro.tokenizer.phonemize(t, "en-us") if c in vocab).split())
-    exact = {x: y[1:-1] for x, y in say.items() if y[:1] == "/" and y[-1:] == "/" and x in text}
+    exact = {x: y[1:-1] for x, y in say.items() if y[:1] == "/" and y[-1:] == "/" and re.search(rf"(?<!\w){re.escape(x)}(?!\w)", text)}   # a whole word: Mycenae is not in Mycenaeans
     for x, y in say.items():
         if x not in exact and y[:1] != "/":
             text = text.replace(x, y)
