@@ -62,6 +62,7 @@ Not copied: ToggleOps' `youtube-script-writer`. Its terms are "for this job only
 | The gate; what our films taught us; a finished film measured | ours | `studio/storygate.py`; `studio/lessons.py` with `research/lessons.json`; `studio/filmcheck.py`; `studio/silent.py`, the test with the sound off |
 | Library of Congress newspaper search | ours | `research/evening_star.py` |
 | Topic scoring; films beating their own channel | ours | `ytscout/topics.py --score`; `ytscout/outliers.py` with `outlier-seeds.txt` |
+| How, what if and why explainers that won in the last month | ours | `ytscout/month.py` with `month-seeds.txt` |
 | The words for pictures, and what our renderer does with each | ours | `studio/visual_words.json`, `python studio/shotcheck.py --words` |
 | Is every object designed? Does a still look like a film? | ours | `studio/shotcheck.py`; `studio/framecheck.py` |
 | Contact shadows, light shafts, motion blur, wet floors | ours | `ao`, `rays`, `shutter` in `studio/scene3d/film/stage.js`; `wet.js` |

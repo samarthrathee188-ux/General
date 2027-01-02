@@ -35,6 +35,10 @@ personal link to the topic is not a criterion.
 > **One ordinary person quietly beats something enormous. Varnish shows how, and
 > what the story hides.**
 
+**Widened by the owner on 2 January 2027:** explainers, how things work and true "what if" are in, beside stories. Titles begin with how, what if, when, where or why.
+Look first at what won in the last month (`ytscout/month.py`), learn its form, make our own. What the numbers say about this, and why invented stories wait for a second channel:
+`docs/studies/question-explainers.md`. An explainer still needs somebody or something that wants, tries and fails (lesson 1).
+
 Every idea must pass the six-part gate in **`docs/growth-playbook.md`**, which holds
 the evidence, the title form, the slate and the lessons of film one. The topics
 roam; the look, the voice and the way we handle evidence stay the same. The older
@@ -120,6 +124,9 @@ python studio/thumb.py ab "Variant A" "Variant B" --brand varnish --bg hero.jpg
 
 # which true stories are beating their own channels now? (about a minute, no key)
 python ytscout/outliers.py --channels 90 --out wins.json
+
+# which how / what if / why explainers won in the last month, and does the channel repeat it? (73 seconds)
+python ytscout/month.py --out month.json     # --titles @Channel: do question titles beat plain ones there?
 
 # is an idea in demand, crowded, winnable? one "slug|search words|must-have word" per line
 python ytscout/topics.py ideas.txt --english --score --out out.json
