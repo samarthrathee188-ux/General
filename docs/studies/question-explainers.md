@@ -71,7 +71,7 @@ Stars from GitHub, 2 January 2027. "Read" means opened and read, not run.
 
 | Repository | Stars, licence | Verdict |
 |---|---|---|
-| doorlessai/explainer-video | 8,664, MIT | **Best find for pictures.** 133 three.js and canvas styles, cutaways and exploded views among them; the same engine as ours. Read, not run. Study its camera and cutaway code; do not ship its copies of other channels' looks |
+| doorlessai/explainer-video | 8,664, MIT | **Best find for pictures.** 133 three.js and canvas styles, cutaways and exploded views among them; the same engine as ours. Run on 2 January 2027: a bulldozer and its hydraulic cylinder taken apart, clean and detailed; 72 frames at 1920x1080 and one still in 29 s, start included, one process. That one scene is 793 lines of code, so it is a book of examples, not a button. `framecheck.py` calls its still flat and smooth as plastic: our light, texture and air still have to go on. Study its camera and cutaway code; do not ship its copies of other channels' looks |
 | yaxeen/storytelling-skills | 86, MIT | Read. `channel-formula` is good: compare your winners with your flops. The rest repeats what we have, with figures that carry no source |
 | Jakeschincariol/youtube-agent-skill | 12,996, MIT | We already have its three best parts |
 | TubeLabHQ/youtube-research-skills | 1,928, MIT | Not opened. By its description does what `ytscout` does |

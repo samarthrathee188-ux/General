@@ -63,6 +63,7 @@ Not copied: ToggleOps' `youtube-script-writer`. Its terms are "for this job only
 | Library of Congress newspaper search | ours | `research/evening_star.py` |
 | Topic scoring; films beating their own channel | ours | `ytscout/topics.py --score`; `ytscout/outliers.py` with `outlier-seeds.txt` |
 | How, what if and why explainers that won in the last month | ours | `ytscout/month.py` with `month-seeds.txt` |
+| Cutaways, exploded views, labels that follow a part: 133 worked examples in three.js | doorlessai/explainer-video @ ec2b640, MIT | `~/varnish/explainer-video`, put there by the installer. Read `styles/INDEX.md`, then one style's `STYLE.md` and `demo/index.html`. Test: `CHROME_PATH=/opt/pw-browsers/chromium node core/render/render-video.mjs machine-cutaway-3d --fps 24 --duration 3 --out cut.mp4` |
 | The words for pictures, and what our renderer does with each | ours | `studio/visual_words.json`, `python studio/shotcheck.py --words` |
 | Is every object designed? Does a still look like a film? | ours | `studio/shotcheck.py`; `studio/framecheck.py` |
 | Contact shadows, light shafts, motion blur, wet floors | ours | `ao`, `rays`, `shutter` in `studio/scene3d/film/stage.js`; `wet.js` |
