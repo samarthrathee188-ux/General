@@ -65,7 +65,30 @@ Three looks, all on 2 January 2027: 219 films this morning (`v1-john-myers/leads
 | 4 | It is either perfect or falling down. The city's own word is between the two (M1) | 277 people on the ship, that evening (M8) | Guess: the ship must have hurt it. Clue: three masts hit it one by one, and the inspectors found scraped paint and no broken wires (M8, M10) |
 | 5 | Nothing burns under water. The ceiling did (R15) | The tower that was to stand on that roof, if the fire went on (R15, R29) | Guess: pour water on it. Clue: a night of hosing did not reach it, so they drowned the whole room (R15, R16) |
 
-Pick: Lead 1
+Pick: Lead 5
+
+**Changed by the producer on 2 January 2027, after three strangers saw the five.** The package-architect had picked Lead 1.
+
+**Lead 5 is widened so that it carries the whole climb.** Working title: **"How Does the Brooklyn Bridge Stand on Wood That Burned?"** In reserve, and for the A/B/C set: "How Did the Brooklyn Bridge Catch Fire Under a River?" The picture, the first line and the words on the picture stay those of Lead 5.
+
+- **Why it is the same question as the owner's** ("how is this still standing?"): the burned roof was never taken out. They scraped it, patched it with new pine, strapped it and built stone beneath it (R30, R31), there are eleven sound courses above (R32), and the Brooklyn tower was built on top of it.
+- **What it asks of the plan: the fire may not be over by minute six.** All three strangers would stay for this one, and all three would leave if it is put out early and general history follows. So the burned wood is what the film keeps coming back to: each level we climb puts more weight on it and has a bad day of its own, and the viewer keeps knowing what is at the bottom. The last answer is about that wood and about the room that was left for things to go wrong (A13, A14).
+- **Only the Brooklyn tower stands on it.** The New York one has its own box and its own trouble (R34, R36). Say "one of its two towers".
+- **It is not a gauge or a counter.** Film two had one.
+
+## What strangers said
+
+Three pretend viewers, each with titles and pictures in words, in another order, none told the pick. A hint, not a measurement.
+
+| lead | first tap | second tap | never | in their words |
+|---|---|---|---|---|
+| 5, fire under a river | 2 | 1 | | "sounds impossible"; "odd in a good way"; the only one all three would still be watching after 20 minutes |
+| 3, hidden inside | 1 | 1 | | "on a thousand videos"; all three would leave it early |
+| 2, sagging, 50,000 people | | 1 | | all three read it twice; "12 what?" |
+| 1, fire, fraud and rust | | | 1 | "a recap of everything I've already watched"; but "the best view" and "three troubles in turn" might hold one |
+| 4, how safe | | | 2 | "a local news segment" |
+
+**What follows is the package-architect's, written for Lead 1.** Its facts, warnings and order of the climb hold; where it says what opens the film, the lines above win.
 
 It bets that a stranger taps for the whole life of a bridge they already know, when the title says three things that should have ended it, in the order we climb past them. It is wrong if three strangers who see all five, in a shuffled order, tap another one first, or if they say "I have seen that" and mean the bad wire.
 
@@ -81,6 +104,8 @@ It bets that a stranger taps for the whole life of a bridge they already know, w
 - The feat film with 2.4 million views tells many of these events in the order of the years. Ours goes by height, and must be felt as a climb in the first minute.
 
 ## Doubts
+
+- The evening of 1901 now has six more rows, L22 to L27: nobody told the crowd, the police were under orders, and the engineer called it a panic. It may be the best scene of the road.
 
 - "Sagging" in Lead 2 is the newspaper's word (L14); the bridge's own people said it was never in danger (L15). Fifty thousand is the paper's estimate for the whole evening, not for one moment.
 - The tower room and the bare strands in Lead 3 are known from photographs of 1982 (F4, F5). We have not seen how they look today.
