@@ -1,6 +1,6 @@
 # Writer's notes: the hour John Myers felt fine
 
-Never spoken. First draft, 2 January 2027. 2,322 words. Our narrator speaks it in **12:35** (a table read of the whole script). The question is asked at 0:44 and the big turn falls at 8:36, 68%. Times below are the voice's own. The speech recogniser heard every line; what it got wrong was the spelling of names, and "Rourke", which it heard once as "work".
+Never spoken. This paragraph is about the first draft, 2 January 2027; what changed after the fact-check is under "Touch-up" below. 2,322 words. Our narrator speaks it in **12:35** (a table read of the whole script). The question is asked at 0:44 and the big turn falls at 8:36, 68%. Times below are the voice's own. The speech recogniser heard every line; what it got wrong was the spelling of names, and "Rourke", which it heard once as "work".
 
 ## Openings
 
@@ -21,7 +21,7 @@ Never spoken. First draft, 2 January 2027. 2,322 words. Our narrator speaks it i
 | (b) so what | "Nobody wrote down any bubbles in John Myers. They wrote down what they saw, and it's only from all this that you can read it now." | "Nobody writes that they looked for bubbles in John Myers. So this is his hour as we'd read it now, from a few lines in an old book." |
 | (c) concrete | "The bubbles come when you're leaving." | "The air gets into you down there, and it only hurts you on the way out." |
 | (d) feeling | "And Roebling, who had the right idea from the start, went home with it. He was in pain, some of it, every day, for the rest of his life." | "And it didn't help Roebling to have the right idea. He was in pain, every day, for the rest of his life." One blow, and not a bill of particulars |
-| (e) ear | "Then there's one, in a blood vessel that's thinner than a hair, and it grows. And the blood stops." | "When they do, it's in the tiniest blood vessels, and they grow, until the blood stops." The stop now ends a long breath, and the hair, which had no source, is gone |
+| (e) ear | "Then there's one, in a blood vessel that's thinner than a hair, and it grows. And the blood stops." | "When they do, it's in the tiniest blood vessels, and they grow, until the blood stops." (the start has changed again since: see Touch-up) The stop now ends a long breath, and the hair, which had no source, is gone |
 
 Stress marks went from 69% of the lines to 40%. At 69% the voice would have leaned on everything.
 
@@ -29,7 +29,7 @@ Stress marks went from 69% of the lines to 40%. At 69% the voice would have lean
 
 - **Bert is not named aloud.** He is "the professor", then "the man in Paris", with his name on the screen. Strasbourg has a professor too, and two French names in one minute would have to be sorted by the listener.
 - **The coffee and the doctor's second reason.** The doctor does not mention Myers on page 34. The line says so: "He doesn't name anybody here, but think of Myers."
-- **Hungry men.** Page 19 to 23 gives it as what the men said, with many exceptions. It was "most of them" in the draft. Now it is "they say".
+- **Hungry men.** Page 19 to 23 gives it as what the men said, with many exceptions. It was "most of them" in the draft. Now it is "a lot of them, though not all, say".
 - **"If he's right"** stands before the explanation of the knee, because at that point it is only Roebling's professor.
 - **110 cases and three deaths** are not spoken, as the plan asks.
 
@@ -46,7 +46,7 @@ From `docs/studies/kallaway.md`, asked for by the coordinator for the owner. The
 | 1. Title, picture and first sentence name the same thing | A bridge worker who feels fine. The title says "Brooklyn Bridge worker", "feel fine" and "die"; the first three sentences say all three again by 0:08; the picture is the man and his coffee. The thumbnail does not exist yet, so its third of this is still open |
 | 2. Everybody believes ___. The truth is ___ | **Believed:** if you come out feeling fine, you've got away with it. The new man acted on it (S60), and the doctor argued from it: after the door it can only get less (S74). **True:** the illness always comes after the pressure is off (S32), and an hour or more can pass first (S73, H10) |
 | 3. Who could lose what, by when? | John Myers, his life, in about an hour (S65, S66) |
-| 4. The guess by 0:30, and why it is fair and wrong | His heart. He is forty, stout, and has just climbed a stair after a shift (S64, S13). The heart was "perfectly normal" (S72). The second guess is that the box is poisoning them. Down there they are well (S29, S32) |
+| 4. The guess by 0:30, and why it is fair and wrong | His heart. He is forty, stout, and has just climbed a stair after a shift (S64, S13). The heart was "perfectly normal" (S72). The second guess is that the box is poisoning them. The illness never starts down there (S32) |
 | 5. The clue that makes the answer fair | 0:23, "it hasn't bothered him at all": he was well below. The second clue is the hour itself, which the title gives away. The third is the knee that stops hurting when it goes back (S53) |
 | 6. The question in the same breath as the answer | After the death: what was going on inside him? After the heart: is it the place? After the box: what is it about leaving? After the second death: what if you feel ill? After the leaking bottle: what does it do in there? After the bubbles: could anybody have known? |
 
@@ -70,6 +70,42 @@ From `docs/studies/kallaway.md`, asked for by the coordinator for the owner. The
 
 **Left alone:** no power words, no hidden "this is old", and no fifth and sixth question where the story has none. "You'd say that you've got away with it" is what a listener would say. It is not put in anybody's mouth from 1872.
 
+## Touch-up after the first fact-check
+
+2 January 2027. All 23 open rows are changed, and nothing else but the neighbours named here. Line numbers are those of `factcheck.md` (draft 2a5accce5e6a). Voice marks and ids are left out of the table. The first three sentences and all 20 turns stand. Nothing was recorded: the times in the other sections are those of the first draft.
+
+| Line | Before | After | Why this wording |
+|---|---|---|---|
+| 12 | He's been down there for two and a half hours, and it hasn't bothered him at all. He hangs about the yard for nearly an hour. | He's been down there for two and a half hours, and it hasn't bothered him at all. The bridge doctor's notes have Myers hanging about the yard for nearly an hour. | over to the doctor's name: only he has the hour |
+| 24 | Your first guess might be his heart. He's forty, he's heavy, and he's been working all morning. | Your first guess might be his heart. He's about forty, he's heavy, and he's just done a shift. | "about", and one shift in place of all morning |
+| 25, 26 | So somebody checks. At the morgue, they look at his heart, and it's "perfectly normal." His brain is, too. The only thing wrong is his lungs, and they're choked with blood. | So somebody checks. At the morgue, they look at his heart, and it's "perfectly normal." His brain is, too. Nobody opens his spine. The only thing they find wrong is his lungs, and they're choked with blood. | what they found, and what they did not open. The spine stands before the lungs, so that the blood still has the last word |
+| 30 | The man to ask is the doctor at the bridge, and he writes that the subject is "involved in obscurity." | The man to ask is the doctor at the bridge, and about those lungs, he writes that the subject is "involved in obscurity." | his words are about the lungs, and the line says so |
+| 36 | He's had a room fitted up with bunks, and hot baths, for when they come out. | There's a room fitted up with bunks, and hot baths, for when the men come out. | no word on who had it done; "the men", because "he" has gone from the line |
+| 40 | The men stand inside it and dig, and it sinks, and one day, the Brooklyn Bridge is going to stand on top of it. | The men stand inside it and dig, and it sinks, and one day, a tower of the Brooklyn Bridge is going to stand on top of it. | a tower, not the bridge |
+| 46 | In comes the air, and the first thing to go is your voice. A big deep bass comes out as a squeak. | In comes the air, and it does something to your voice. A big deep bass comes out as a squeak. | no order is claimed |
+| 49 | You'd think it'd be killing them down there. But they're well. They say that the work makes them so hungry, they can't get enough to eat. | You'd think it'd be killing them down there. But a lot of them, though not all, say that the work makes them so hungry, they can't get enough to eat. | a lot of them, not all. The checker's "this illness doesn't start down there" is left out, because line 51 says it ten seconds later and it is the turn. The turn mark has moved down to line 51 |
+| 64 | The doctor doesn't tell it like that, though. In his book, Myers had never been down until that morning, and we can't tell you which of them is right. | The doctor doesn't tell it like that, though. In his book, Myers had never been down until that morning, and we can't tell you which of them is right. And that hour in the yard, that's only in the doctor's book. The newspaper doesn't mention it. | the newspaper's silence is said aloud |
+| 65 | But if you feel well, doesn't that count for something? | Either way, he'd felt well. And if you feel well, doesn't that count for something? | neighbour: the newspaper now stood before this question, and "but" answered nothing. Both accounts have him well that morning |
+| 123 | He's hardly conscious. And all that night, they expect him to die. | He's hardly conscious. And a later book about his family says that all that night, they expect him to die. | the one source is named. "Family's history" would be heard as an illness that runs in the family |
+| 139 | Then the same answer reaches the doctor, and it comes from Paris. | The doctor has heard that answer before. But this time, it comes from Paris. | he knew it already; Paris is what is new |
+| 147 | He's got two good reasons. The first one's the clock. | He's got three reasons, and two of them are good. The first one's the clock. | three, and two good ones, so line 181 stands |
+| 149 | But the doctor's men are taking six to eight minutes, and they're still falling ill. | But the doctor finds that men can be given six to eight minutes, and still fall ill. | no longer given as his men's usual time, so it agrees with line 108 |
+| 150 | The other reason is the hour. | The other good one is the hour. | neighbour: there are three reasons now |
+| 156 | And the man in Paris, he writes, "is in error." | He does see the value of the work in Paris. But if it's meant to explain a box like this, he writes, then the man in Paris "is in error." | the praise and the limit are both there, and "error" still ends the chapter |
+| 159 | But he hasn't only argued about it. He's tried it. | But the doctor hasn't only argued about it. He's tried it. | neighbour: "he" had begun to point at the man in Paris |
+| 163, 165 | A dog has been down there for seven hours, breathing that air. The doctor goes down, and he fills a bottle with its blood. Then he fills it up with olive oil, right to the top, and jams in a cork, with one little tube through it. | A dog has been down there for seven hours, breathing that air. The doctor goes down, and he puts some of its blood in a bottle. Then he fills the bottle up with olive oil, right to the top, and jams in a cork, with one little tube through it. | the checker's gentler choice. Some blood, and the oil goes into the bottle and not into the blood |
+| 170 | Now it's out in the open, and the squeeze is off. By his own argument, the worst should be over. | Now it's out in the open, and the squeeze is off. In a man, he'd say, by now the worst should be over. | his argument was about a man, and that is said before the blow |
+| 177, 178 | He writes that down, too. It's eight in all, and he says that's far too little to make anybody ill, and he leaves it there. He doesn't say a word about the half hour. | He writes that down, too. It's eight in all, and he says that's far too little to make anybody ill. And it's slow, he says, spread over eight or ten minutes at least. He doesn't bring up the half hour again. | "he leaves it there" went, because he does go on. "It's slow" says no more than his "process extended over" |
+| 187 to 191 | Years later, somebody gets to watch. A scientist puts a frog under pressure, behind glass, and shines a light through the web of its foot. Then, all at once, he lets the pressure go. The bubbles aren't there right away. They take time to form. When they do, it's in the tiniest blood vessels, and they grow, until the blood stops. | It's the man in Paris who notices something. The bubbles aren't there right away. They take time to form. And years later, somebody gets to watch them. A scientist puts a frog under pressure, behind glass, and shines a light through the web of its foot. Then, all at once, he lets the pressure go. The bubbles come up in the tiniest blood vessels, and they grow, until the blood stops. | Paris has its own finding, before the frog and in the present tense, so that nobody hears that the doctor could have read it |
+| 209 | It's an iron tube, nine feet long, up in the yard. There's a bed that slides into it, and there's thick glass at the ends, for the light. | It's an iron tube, nine feet long, somewhere above ground. There's a bed that slides into it, and there's thick glass at the ends, for the light. | "at some point above ground" |
+| 229 | He was in pain, every day, for the rest of his life. | The book about his family says that he was in pain, every day, for the rest of his life. | the same book is named again |
+| 233 | The bridge is standing on it now. | One of the towers of the bridge is standing on it now. | one tower |
+| 241 | He puts down the cup. And there on the wall, behind him, is that sheet, with the bit about the empty stomach. | There's that sheet of rules, up where nobody can miss it, with the bit about the empty stomach. | no cup put down, no wall behind him |
+| 247 | The doctor never could explain that hour. | The doctor never did explain that hour. | did not, where we had could not |
+| 11, 17, 154, 237 (pictures) | Notes without a label | Each begins with RECONSTRUCTION, and the word stands on the screen | no source puts Myers, this cup and the sheet in one place |
+
+Also new: a picture note at the line from Paris, which keeps the frog off the screen until its own line.
+
 ## Rules used
 
 | skill or rule | where | what it changed |
@@ -77,15 +113,17 @@ From `docs/studies/kallaway.md`, asked for by the coordinator for the owner. The
 | viral-hooks | 0:44, "So what was going on inside him" | In the first reading the question was spoken at 1:02, after the divers, and now it follows the death at once |
 | spoken-script | S53, "And it's worse" | More than two lines in three carried a stressed word, and now two in five do, so this one can be heard |
 | copy-editing | S52, "And his book never mentions anybody using it" | "That's all there is" stood before it, which was untrue because the plan fills a page, and the claim is now only what the book leaves out |
-| line-editor | B9, "He was in pain, every day, for the rest of his life" | "Some of it" stood in the middle of the blow and weakened it, and both the words and the line about going home are gone |
+| line-editor | B9, "he was in pain, every day, for the rest of his life" | "Some of it" stood in the middle of the blow and weakened it, and both the words and the line about going home are gone |
 | ai-slop-detector | S81, "We've worked that out from the dates" | "That's our sum, not his" was neat and hard to follow, and now two short plain sentences say who worked out what |
 | rule 15 | S74, "He doesn't name anybody here, but think of Myers" | "And look at Myers" made it sound as if the doctor had pointed at him, and now the film says itself that he did not |
 | rule 16 | S70, "far higher pressures than this" | "More than twice the pressure in the box" asked the ear to do a sum, and now it only has to hear which one is bigger |
-| rule 17 | S71, "But the doctor's men are taking six to eight minutes" | It said "his own men" straight after the professor, which could have been either of them, and now the owner is named |
+| rule 17 | S71, "But the doctor finds that men can be given six to eight minutes" | It said "his own men" straight after the professor, which could have been either of them, and now the doctor is named |
 | rule 18 | H13, "until the blood stops" | The line ended on a hair and a full stop, and the blood had a small sentence to itself, and now the long breath runs into the word "stops" |
 | lesson 5 | 12:08, "So could anybody have known about that hour?" | The question was only asked in the last minute, and now it is opened at 10:12 as well, so that the sheet on the wall answers something we have been carrying |
 | lesson 15 | 0:00 to 12:35 | It was written as single lines and is now heard whole: three readings by the narrator, the first two of which moved pauses and the opening question |
 | lesson 18 | 1:18, "Is it the place where he's just been?" | The doctor, his rules and his bunks stood between the answer and this question, and now the question comes first |
 | lesson 37 | 1:46, "And down there is a wooden box" | After the question had moved away, "He'd been in a wooden box" pointed at the doctor, and now it picks up the place and nobody is meant by mistake |
+| lesson 37 | S41, "But the doctor hasn't only argued about it" | "He" pointed at the man in Paris once the line before had grown, and now the doctor is named |
+| rule 18 | S74, "In a man, he'd say, by now the worst should be over" | The checker's wording ended on "by now", and now the line still ends on "over", just before the silence |
 
 **A lesson that does not fit:** 26 (show a size by what somebody else does) has nothing to hold here. The sizes that matter are a few drops and an hour.
